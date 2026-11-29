@@ -300,7 +300,7 @@ function render(){
 /* ---------- inicio ---------- */
 const VIEWS = {};
 VIEWS.home = () => {
-  topbar("Renfe · Operador/a CGIO", { home:true, right:[{id:"tb-search",icon:"search",label:"Buscar",on:()=>go({name:"search"})},{id:"tb-stats",icon:"stats",label:"Estadísticas",on:()=>go({name:"stats"})}] });
+  topbar("Renfe · CGIO", { home:true, right:[{id:"tb-search",icon:"search",label:"Buscar",on:()=>go({name:"search"})},{id:"tb-stats",icon:"stats",label:"Estadísticas",on:()=>go({name:"stats"})}] });
   const total = D.questions.length, seen = Object.keys(P.q).filter(id => Q[id]).length;
   let ok = 0; for(const id in P.q){ if(Q[id] && P.q[id][2]) ok++; }
   const fails = D.questions.filter(q => isFailed(q.id)).length;
