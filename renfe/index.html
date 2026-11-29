@@ -316,7 +316,7 @@ VIEWS.home = () => {
     <div class="sync" id="syncline">${esc(syncMsg)}</div>
     ${resume && !resume.done ? `<button class="card row" id="resume" style="border-radius:var(--r)"><div class="txt"><b>Continuar ${esc(resume.title)}</b><small>Pregunta ${resume.i+1} de ${resume.ids.length}</small></div>${chev}</button>` : ""}
     <div class="modes">
-      <button class="mode primary" id="m-sim"><span class="tag">Tipo examen</span><h3>Simulacro</h3><p>60 preguntas de los 5 bloques, 4 opciones, 60 minutos; cada fallo resta 0,44.</p></button>
+      <button class="mode primary" id="m-sim"><span class="tag">Tipo examen</span><h3>Simulacro</h3><p>80 preguntas de los 5 bloques, 4 opciones; cada acierto suma 1 y cada fallo resta 0,44.</p></button>
       <button class="mode" id="m-hard"><span class="tag">Recta final</span><h3>Muy difícil</h3><p>Solo preguntas de nivel difícil y muy difícil, con tiempo.</p></button>
       <button class="mode" id="m-fails"><span class="tag">${fails} pendientes</span><h3>Repasar fallos</h3><p>Las preguntas que fallaste la última vez que salieron.</p></button>
       <button class="mode" id="m-mix"><span class="tag">Repaso</span><h3>No vistas</h3><p>20 preguntas que aún no te han salido, de todo el temario.</p></button>
@@ -416,17 +416,17 @@ VIEWS.notes = () => {
 VIEWS.examsetup = () => {
   const hard = view.kind === "hard";
   topbar(hard ? "Simulacro muy difícil" : "Simulacro");
-  const n = ls("renfe-exlen-" + view.kind) || 60;
+  const n = ls("renfe-exlen-" + view.kind) || 80;
   $("#app").innerHTML = `<div class="stack">
     <h2 style="font-size:30px">${hard ? "Simulacro muy difícil" : "Simulacro de examen"}</h2>
     <div class="card stack small">
-      <div>Tipo test con <b>4 opciones</b>, una correcta. La prueba vale <b>80 puntos</b>: cada acierto suma 80 ÷ nº de preguntas (1,33 en 60) y cada <b>fallo resta 0,44</b> (un tercio de acierto). En blanco no puntúa. Se aprueba con <b>40 puntos</b>.</div>
+      <div>Tipo test con <b>4 opciones</b>, una correcta. Cada <b>acierto suma 1 punto</b> y cada <b>fallo resta 0,44</b>. En blanco no puntúa. Se aprueba con la mitad de los puntos (40 de 80).</div>
       <div>Reparto por bloques (estimado, las bases no lo publican): RD 929/2020 25 %, Plan de Igualdad 15 %, Libro Blanco 13 %, Experiencia de Cliente 15 %, Conocimientos ferroviarios 32 %. Tiempo: 1 minuto por pregunta.</div>
       <div>${hard ? "Solo preguntas de nivel <b>difícil y muy difícil</b>, con más peso del muy difícil." : "Mezcla de niveles con peso en medio y difícil, como un examen real."}</div>
       <div>No ves si aciertas hasta entregar. Después puedes revisar cada pregunta con su fragmento de apuntes.</div>
     </div>
     <div class="eyebrow">Número de preguntas</div>
-    <div class="seg" id="exlen">${[30,60].map(k=>`<button aria-pressed="${k===n}" data-n="${k}">${k}</button>`).join("")}</div>
+    <div class="seg" id="exlen">${[40,60,80].map(k=>`<button aria-pressed="${k===n}" data-n="${k}">${k}</button>`).join("")}</div>
     <p class="muted small" id="extime" style="margin:0"></p>
     <button class="btn primary block" id="ex-go">Empezar</button>
   </div>`;
@@ -576,7 +576,7 @@ function finish(){
   let ok = 0, ko = 0;
   s.ids.forEach(id => { const a = s.ans[id]; if(a === undefined) return; const good = a === Q[id].a; if(good) ok++; else ko++; if(s.mode === "exam") record(id, good); });
   const blank = s.ids.length - ok - ko;
-  const net = ok - ko/3, nota = Math.max(0, net / s.ids.length * 10), pts = Math.max(0, net * 80 / s.ids.length);
+  const net = ok - ko*0.44, nota = Math.max(0, net / s.ids.length * 10), pts = Math.max(0, net);
   s.done = true; s.res = { ok, ko, blank, net, nota, pts, secs: Math.floor((Date.now()-s.start)/1000) };
   if(s.mode === "exam") { P.exams.push({ at:Date.now(), kind:s.kind, n:s.ids.length, ok, ko, blank, nota: Math.round(nota*100)/100 }); P.exams = P.exams.slice(-60); scheduleSave(); }
   ls("renfe-session", null);
@@ -596,9 +596,9 @@ VIEWS.result = () => {
   $("#app").innerHTML = `<div class="stack">
     <div class="card stack">
       <div class="eyebrow">${esc(s.title)}</div>
-      <div class="score"><b>${fmt1(r.pts ?? r.nota*8)}<small style="font-size:.45em;opacity:.7"> / 80</small></b><span class="verdict ${pass?"pass":"fail"}">${pass ? "Apto" : "No apto"}</span></div>
+      <div class="score"><b>${fmt1(r.pts ?? r.net)}<small style="font-size:.45em;opacity:.7"> / ${s.ids.length}</small></b><span class="verdict ${pass?"pass":"fail"}">${pass ? "Apto" : "No apto"}</span></div>
       <div class="kv"><div><b>${r.ok}</b><span>aciertos</span></div><div><b>${r.ko}</b><span>errores</span></div><div><b>${r.blank}</b><span>en blanco</span></div><div><b>${fmt1(r.net)}</b><span>netas</span></div></div>
-      <p class="small muted" style="margin:0">Puntos = aciertos × ${fmt1(80/s.ids.length)} − errores × ${fmt1(80/s.ids.length/3)}. Apto desde 40 (equivale a un ${fmt1(r.nota)} sobre 10). Tiempo: ${fmtTime(r.secs)}.</p>
+      <p class="small muted" style="margin:0">Puntos = aciertos − errores × 0,44. Apto desde ${fmt1(s.ids.length/2)} (equivale a un ${fmt1(r.nota)} sobre 10). Tiempo: ${fmtTime(r.secs)}.</p>
     </div>
     ${weak.length ? `<div class="eyebrow">Temas a reforzar en este test</div><div class="list">${weak.map(([tid,b]) => `<button class="row" data-topic="${tid}"><div class="num">${TOP[tid].num}</div><div class="txt"><b>${esc(TOP[tid].title)}</b><small>${b.ok} de ${b.n} correctas</small></div>${chev}</button>`).join("")}</div>` : ""}
     <div class="eyebrow">Revisión</div>
