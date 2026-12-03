@@ -117,7 +117,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .question{font-size:19px;line-height:1.4;font-weight:700;margin:0}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;gap:12px;align-items:flex-start;text-align:left;border:2px solid var(--line);background:var(--surface);border-radius:var(--r);padding:12px 14px;cursor:pointer;line-height:1.4;width:100%}
-.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px;text-transform:lowercase}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px}
 .opt span:last-child{min-width:0;padding-top:2px}
 .opt.sel{border-color:var(--ink)}
 .opt.blank{border-style:dashed}
@@ -141,6 +141,15 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .grid-nav button.ans{background:var(--sunken)}
 .grid-nav button.flg{border-color:var(--warn);color:var(--warn)}
 .grid-nav button.cur{outline:2px solid var(--accent)}
+.grid-nav button sup{font-size:10px;margin-left:1px}
+.mm-wrap{overflow:auto;height:calc(100dvh - 190px);min-height:360px;border:1px solid var(--line);border-radius:var(--r);background:var(--sunken);touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;cursor:grab}
+.mm-wrap svg{display:block}
+.mm-c{cursor:pointer}
+.mm-tools .btn{flex:0 0 auto;padding-left:12px;padding-right:12px}
+.resumen h4{margin-top:14px}
+.grid-legend{display:flex;flex-wrap:wrap;gap:12px}.grid-legend span{display:flex;align-items:center;gap:5px}
+.lg{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid var(--line);background:var(--surface)}
+.lg.ans{background:var(--sunken)}.lg.ok{background:var(--ok-soft);border-color:var(--ok)}.lg.ko{background:var(--ko-soft);border-color:var(--ko)}.lg.flg{border:2px solid var(--warn)}
 .grid-nav button.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
 .grid-nav button.ko{background:var(--ko-soft);border-color:var(--ko);color:var(--ko)}
 /* Resultados */
@@ -212,7 +221,7 @@ const ICON = {
 };
 const chev = '<svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>';
 const LVL = {1:"Fácil",2:"Medio",3:"Difícil",4:"Muy difícil"};
-const LETTERS = ["a","b","c","d","e"];
+const LETTERS = ["A","B","C","D","E"];
 function toast(msg){ const t=document.createElement("div"); t.className="toast"; t.textContent=msg; document.body.appendChild(t); setTimeout(()=>t.remove(),2200); }
 function ls(k, v){ try{ if(v===undefined){ const s=localStorage.getItem(k); return s?JSON.parse(s):null; } localStorage.setItem(k, JSON.stringify(v)); }catch(e){ return null; } }
 
@@ -349,6 +358,7 @@ VIEWS.topic = () => {
   $("#app").innerHTML = `<div class="stack">
     <div><div class="eyebrow">Grupo ${t.grupo} · ${t.lab}</div><h2 style="font-size:26px;margin-top:4px">${esc(t.title)}</h2><p class="small muted" style="margin:6px 0 0"><b>Enunciado oficial:</b> ${esc(t.full)}</p></div>
     <p class="muted" style="margin:0">${esc(t.summary)}</p>
+    <div class="btns">${t.resumen ? `<button class="btn" id="t-res">Resumen</button>` : ""}${t.mapa ? `<button class="btn" id="t-map">Mapa mental</button>` : ""}</div>
     <div class="eyebrow">Preguntas por test</div>
     <div class="seg" id="len">${[10,20,30,0].map(n=>`<button aria-pressed="${n===len}" data-n="${n}">${n||"Todas"}</button>`).join("")}</div>
     <div class="eyebrow">Elige nivel</div>
@@ -373,6 +383,8 @@ VIEWS.topic = () => {
   if($("#t-casos")) $("#t-casos").onclick = () => startSession({ title:`${t.lab} · Supuestos`, ids: shuffle(QBY[t.id].filter(q=>q.k).map(q=>q.id)), mode:"study", kind:"casos" });
   $("#t-exam").onclick = () => { const ids = shuffle(QBY[t.id].filter(q=>q.l>=2).map(q=>q.id)).slice(0,30); startSession({ title:`Examen · ${t.lab}`, ids, mode:"exam", kind:"custom", minutes:Math.round(ids.length*1.2) }); };
   document.querySelectorAll("[data-sec]").forEach(b => b.onclick = () => go({ name:"notes", id:t.id, sec:b.dataset.sec }));
+  if($("#t-res")) $("#t-res").onclick = () => go({ name:"resumen", id:t.id });
+  if($("#t-map")) $("#t-map").onclick = () => go({ name:"mapa", id:t.id });
 };
 const lawName = id => id === "apuntes" ? "Apuntes" : ((D.laws && D.laws[id]) || id);
 const sortByLevel = ids => ids.sort((a,b) => Q[a].l - Q[b].l);
@@ -400,6 +412,101 @@ function md(src, hl){
   if(hl){ hl.forEach(w => { if(w.length < 4) return; const re = new RegExp("(>[^<]*?)(" + w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "gi"); out = out.replace(re, "$1<mark>$2</mark>"); }); }
   return out;
 }
+
+/* ---------- resumen y mapa mental ---------- */
+VIEWS.resumen = () => {
+  const t = TOP[view.id];
+  topbar(`Resumen · ${t.lab}`, { right: t.mapa ? [{id:"tb-map",icon:"grid",label:"Mapa mental",on:()=>go({name:"mapa",id:t.id})}] : [] });
+  $("#app").innerHTML = `<div class="stack">
+    <div><div class="eyebrow">Grupo ${t.grupo} · ${t.lab}</div><h2 style="font-size:24px;margin-top:4px">${esc(t.title)}</h2></div>
+    <div class="card notes resumen">${md(t.resumen)}</div>
+    <div class="btns">${t.mapa ? `<button class="btn" id="r-map">Ver mapa mental</button>` : ""}<button class="btn" id="r-notes">Apuntes completos</button><button class="btn primary" id="r-test">Test del tema</button></div>
+  </div>`;
+  if($("#r-map")) $("#r-map").onclick = () => go({ name:"mapa", id:t.id });
+  $("#r-notes").onclick = () => go({ name:"notes", id:t.id });
+  $("#r-test").onclick = () => go({ name:"topic", id:t.id });
+};
+const MM_COLORS = ["#c0392b","#00798c","#b7791f","#3d8b5f","#7d4fa8","#2563b8","#c2571a","#2f8584","#a3446c","#5f7a1f"];
+let MM = null;
+VIEWS.mapa = () => {
+  const t = TOP[view.id];
+  topbar(`Mapa mental · ${t.lab}`);
+  if(!MM || MM.id !== t.id){
+    const open = new Set(["r"]);
+    MM = { id:t.id, open, zoom: 1 };
+  }
+  $("#app").innerHTML = `<div class="stack" style="gap:10px">
+    <div class="small muted">Toca una rama para desplegarla o plegarla. Arrastra para moverte.</div>
+    <div class="btns mm-tools"><button class="btn" id="mm-all">Desplegar todo</button><button class="btn" id="mm-none">Plegar</button><button class="btn" id="mm-out" aria-label="Alejar">−</button><button class="btn" id="mm-in" aria-label="Acercar">+</button></div>
+    <div class="mm-wrap" id="mmw"><svg id="mm"></svg></div>
+  </div>`;
+  const all = []; const walk = (n, id) => { if(n.h && n.h.length){ all.push(id); n.h.forEach((c,i) => walk(c, id + "." + i)); } }; walk(t.mapa, "r");
+  $("#mm-all").onclick = () => { all.forEach(x => MM.open.add(x)); drawMM(t); };
+  $("#mm-none").onclick = () => { MM.open = new Set(["r"]); MM.fit = undefined; drawMM(t, true); };
+  $("#mm-in").onclick = () => { MM.zoom = Math.min(2, MM.zoom * 1.2); drawMM(t); };
+  $("#mm-out").onclick = () => { MM.zoom = Math.max(0.4, MM.zoom / 1.2); drawMM(t); };
+  const w = $("#mmw"); let drag = null;
+  w.onpointerdown = e => { if(e.pointerType !== "mouse") return; drag = { x:e.clientX, y:e.clientY, l:w.scrollLeft, t:w.scrollTop, moved:false }; };
+  w.onpointermove = e => { if(!drag) return; const dx = e.clientX-drag.x, dy = e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy) > 4) drag.moved = true; w.scrollLeft = drag.l - dx; w.scrollTop = drag.t - dy; };
+  w.onpointerup = w.onpointerleave = () => { setTimeout(() => drag = null, 0); };
+  MM.isDrag = () => drag && drag.moved;
+  drawMM(t, true);
+};
+function drawMM(t, center){
+  const svg = $("#mm"); if(!svg) return;
+  const cv = drawMM.cv || (drawMM.cv = document.createElement("canvas").getContext("2d"));
+  const css = getComputedStyle(document.documentElement);
+  const ink = css.getPropertyValue("--ink").trim() || "#222", surf = css.getPropertyValue("--surface").trim() || "#fff";
+  const wrap = (txt, maxW, font) => { cv.font = font; const words = String(txt).split(/\s+/); const lines = []; let cur = "";
+    for(const w of words){ const tr = cur ? cur + " " + w : w; if(cv.measureText(tr).width > maxW && cur){ lines.push(cur); cur = w; } else cur = tr; } if(cur) lines.push(cur); return lines; };
+  const FS = [16, 14, 13, 12.5], GAPX = 46, GAPY = 10;
+  const build = (n, id, depth, color) => {
+    const fs = FS[Math.min(depth, 3)], font = `${depth < 2 ? 700 : 500} ${fs}px system-ui, -apple-system, sans-serif`;
+    const lines = wrap(n.t, depth === 0 ? 170 : depth === 1 ? 190 : 210, font);
+    cv.font = font; const tw = Math.max(...lines.map(l => cv.measureText(l).width));
+    const node = { n, id, depth, color, font, fs, lines, w: tw + 22, h: lines.length * (fs + 4) + 14, kids: [] };
+    const has = n.h && n.h.length; node.has = has; node.isOpen = has && MM.open.has(id);
+    if(node.isOpen) node.kids = n.h.map((c, i) => build(c, id + "." + i, depth + 1, depth === 0 ? MM_COLORS[i % MM_COLORS.length] : color));
+    return node;
+  };
+  const root = build(t.mapa, "r", 0, "#555");
+  const sizeOf = nd => { nd.sh = nd.kids.length ? Math.max(nd.h, nd.kids.reduce((s,k) => s + sizeOf(k), 0) + GAPY * (nd.kids.length - 1)) : nd.h; return nd.sh; };
+  const place = (nd, x, top, dir) => { nd.x = x; nd.y = top + nd.sh / 2; let y = top + (nd.sh - (nd.kids.reduce((s,k)=>s+k.sh,0) + GAPY*(nd.kids.length-1))) / 2;
+    nd.kids.forEach(k => { const kx = dir > 0 ? x + nd.w / 2 + GAPX + k.w / 2 : x - nd.w / 2 - GAPX - k.w / 2; place(k, kx, y, dir); y += k.sh + GAPY; }); };
+  // reparto izquierda / derecha
+  const narrow = $("#mmw").clientWidth < 640;
+  const R = [], L = []; root.kids.forEach((k, i) => (narrow || i < Math.ceil(root.kids.length / 2) ? R : L).push(k));
+  [...R, ...L].forEach(sizeOf);
+  const hR = R.reduce((s,k)=>s+k.sh,0) + GAPY*Math.max(0,R.length-1), hL = L.reduce((s,k)=>s+k.sh,0) + GAPY*Math.max(0,L.length-1);
+  const H = Math.max(hR, hL, root.h);
+  root.x = 0; root.y = H / 2;
+  let y = (H - hR) / 2; R.forEach(k => { place(k, root.w/2 + GAPX + k.w/2, y, 1); y += k.sh + GAPY; });
+  y = (H - hL) / 2; L.forEach(k => { place(k, -root.w/2 - GAPX - k.w/2, y, -1); y += k.sh + GAPY; });
+  const nodes = []; const coll = (nd, dir) => { nd.dir = dir; nodes.push(nd); nd.kids.forEach(k => coll(k, dir)); };
+  nodes.push(root); R.forEach(k => coll(k, 1)); L.forEach(k => coll(k, -1));
+  const minX = Math.min(...nodes.map(n => n.x - n.w/2)) - 20, maxX = Math.max(...nodes.map(n => n.x + n.w/2)) + 30;
+  const W = maxX - minX, HH = H + 40;
+  if(MM.fit === undefined){ const cw = $("#mmw").clientWidth - 8; MM.zoom = Math.max(0.55, Math.min(1, cw / W)); MM.fit = true; }
+  const z = MM.zoom;
+  svg.setAttribute("viewBox", `${minX} -20 ${W} ${HH}`); svg.setAttribute("width", W * z); svg.setAttribute("height", HH * z);
+  let edges = "", body = "";
+  nodes.forEach(nd => nd.kids.forEach(k => {
+    const x1 = nd.x + Math.sign(k.x - nd.x) * nd.w / 2, x2 = k.x - Math.sign(k.x - nd.x) * k.w / 2, mx = (x1 + x2) / 2;
+    edges += `<path d="M${x1},${nd.y} C${mx},${nd.y} ${mx},${k.y} ${x2},${k.y}" fill="none" stroke="${k.color}" stroke-width="${k.depth === 1 ? 3 : 1.8}" stroke-opacity=".8"/>`;
+  }));
+  nodes.forEach(nd => {
+    const x = nd.x - nd.w / 2, y = nd.y - nd.h / 2, c = nd.color, isRoot = nd.depth === 0;
+    const fill = isRoot ? "var(--accent)" : nd.depth === 1 ? c : surf, tc = isRoot || nd.depth === 1 ? "#fff" : ink;
+    body += `<g class="mm-n${nd.has ? " mm-c" : ""}" data-id="${nd.id}"><rect x="${x}" y="${y}" width="${nd.w}" height="${nd.h}" rx="${isRoot ? 14 : 10}" fill="${fill}" stroke="${isRoot ? "none" : c}" stroke-width="${nd.depth === 1 ? 0 : 1.6}"/>`;
+    nd.lines.forEach((l, i) => { body += `<text x="${nd.x}" y="${y + 7 + (i + 1) * (nd.fs + 4) - 4}" text-anchor="middle" font-size="${nd.fs}" font-weight="${nd.depth < 2 ? 700 : 500}" fill="${tc}" font-family="system-ui,-apple-system,sans-serif">${esc(l)}</text>`; });
+    if(nd.has && !nd.isOpen && !isRoot){ const bx = nd.dir > 0 ? x + nd.w + 2 : x - 2; body += `<circle cx="${bx}" cy="${nd.y}" r="10" fill="${c}"/><text x="${bx}" y="${nd.y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">+${nd.n.h.length}</text>`; }
+    body += `</g>`;
+  });
+  svg.innerHTML = edges + body;
+  svg.querySelectorAll(".mm-c").forEach(g => g.onclick = () => { if(MM.isDrag && MM.isDrag()) return; const id = g.dataset.id; if(id === "r") return; MM.open.has(id) ? MM.open.delete(id) : MM.open.add(id); drawMM(t); });
+  if(center){ const w = $("#mmw"); w.scrollLeft = narrow ? 0 : ((0 - minX) * z) - w.clientWidth / 2; w.scrollTop = (H / 2 + 20) * z - w.clientHeight / 2; }
+}
+
 VIEWS.notes = () => {
   const t = TOP[view.id];
   topbar(`Apuntes · ${t.lab}`);
@@ -420,7 +527,7 @@ VIEWS.examsetup = () => {
   $("#app").innerHTML = `<div class="stack">
     <h2 style="font-size:30px">${hard ? "Simulacro muy difícil" : "Simulacro de examen"}</h2>
     <div class="card stack small">
-      <div>Tipo test con <b>4 opciones</b>, una correcta. Cada <b>error resta 1/3</b> de acierto y las preguntas en blanco no puntúan. Se aprueba con un <b>5</b>.</div>
+      <div>Tipo test con <b>4 opciones</b>, una correcta. <span id="pentxt"></span>; las preguntas en blanco no puntúan. Se aprueba con un <b>5</b>. En el examen oficial resta 1/3.</div>
       <div>Como el cuestionario del Decreto 179/2021: <b>50 preguntas en 1 hora</b>, repartidas entre los 7 grupos del temario en proporción a su número de temas. Puntúa de 0 a 50 y se aprueba con 25; en la app verás también la nota sobre 10.</div>
       <div>${hard ? "Solo preguntas de nivel <b>difícil y muy difícil</b>, con más peso del muy difícil." : "Mezcla de niveles con peso en medio y difícil, como un examen real."}</div>
       <div>No ves si aciertas hasta entregar. Después puedes revisar cada pregunta con su fragmento de apuntes.</div>
@@ -428,11 +535,12 @@ VIEWS.examsetup = () => {
     <div class="eyebrow">Número de preguntas</div>
     <div class="seg" id="exlen">${[25,50].map(k=>`<button aria-pressed="${k===n}" data-n="${k}">${k}</button>`).join("")}</div>
     <p class="muted small" id="extime" style="margin:0"></p>
+    ${penSeg()}
     <button class="btn primary block" id="ex-go">Empezar</button>
   </div>`;
   let sel = n;
-  const upd = () => $("#extime").textContent = `Tiempo: ${Math.round(sel*1.2)} minutos.`;
-  upd();
+  const upd = () => { $("#extime").textContent = `Tiempo: ${Math.round(sel*1.2)} minutos.`; const t = penTxt(getPen()); $("#pentxt").innerHTML = `<b>${t[0].toUpperCase()+t.slice(1)}</b>`; };
+  upd(); bindPen(upd);
   document.querySelectorAll("#exlen button").forEach(b => b.onclick = () => { sel = +b.dataset.n; ls("pl-exlen-" + view.kind, sel); document.querySelectorAll("#exlen button").forEach(x => x.setAttribute("aria-pressed", x === b)); upd(); });
   $("#ex-go").onclick = () => { const ids = buildExam(sel, hard); startSession({ title: hard ? "Simulacro muy difícil" : "Simulacro", ids, mode:"exam", kind: view.kind, minutes: Math.round(sel*1.2) }); };
 };
@@ -461,12 +569,17 @@ function buildExam(n, hard){
 let session = null, tickTimer = null;
 function startSession(o){
   if(!o.ids.length) return toast("No hay preguntas para este test");
-  session = { title:o.title, ids:o.ids, mode:o.mode, kind:o.kind, i:0, ans:{}, flags:{}, order:{}, done:false, start:Date.now(), minutes:o.minutes || 0 };
+  session = { title:o.title, ids:o.ids, mode:o.mode, kind:o.kind, i:0, ans:{}, flags:{}, order:{}, done:false, start:Date.now(), minutes:o.minutes || 0, pen: o.pen ?? getPen() };
   o.ids.forEach(id => session.order[id] = shuffle(Q[id].o.map((_, i) => i)));
   ls("pl-session", session);
   go({ name:"test" });
 }
 function saveSession(){ ls("pl-session", session); }
+const PENS = [[0,"Sin penalización"],[0.25,"−1/4"],[1/3,"−1/3"],[0.5,"−1/2"]];
+const getPen = () => { const p = ls("pl-pen"); return typeof p === "number" ? p : 1/3; };
+const penTxt = p => p === 0 ? "los errores no restan" : `cada error resta ${({0.25:"1/4",0.5:"1/2"})[p] || "1/3"} de acierto`;
+const penSeg = () => `<div class="eyebrow">Penalización por fallo</div><div class="seg" id="pen">${PENS.map(([v,l])=>`<button aria-pressed="${Math.abs(v-getPen())<1e-9}" data-p="${v}">${l}</button>`).join("")}</div>`;
+const bindPen = cb => document.querySelectorAll("#pen button").forEach(b => b.onclick = () => { ls("pl-pen", +b.dataset.p); document.querySelectorAll("#pen button").forEach(x => x.setAttribute("aria-pressed", x === b)); cb && cb(); });
 function remaining(){ return session.minutes ? session.minutes*60 - Math.floor((Date.now()-session.start)/1000) : null; }
 function fmtTime(s){ s = Math.max(0,s); const m = Math.floor(s/60), r = s%60; return `${m}:${String(r).padStart(2,"0")}`; }
 VIEWS.test = () => {
@@ -475,7 +588,7 @@ VIEWS.test = () => {
   const id = s.ids[s.i], q = Q[id];
   if(!q){ s.ids.splice(s.i,1); return render(); }
   const exam = s.mode === "exam";
-  topbar(s.title, { right: exam ? [{ id:"tb-grid", icon:"grid", label:"Ver todas las preguntas", on: showGrid }] : [] });
+  topbar(s.title, { right: [{ id:"tb-grid", icon:"grid", label:"Mapa de preguntas", on: showGrid }] });
   const ord = s.order[id], chosen = s.ans[id];
   const answered = chosen !== undefined;
   const showRes = !exam && answered;
@@ -493,14 +606,14 @@ VIEWS.test = () => {
   })();
   const nAns = Object.values(s.ans).filter(a => a !== -1).length;
   $("#app").innerHTML = `<div class="stack">
-    <div class="qhead"><span class="count">${s.i+1} / ${s.ids.length}</span>${exam && s.minutes ? `<span class="timer" id="timer"></span>` : `<span class="small muted">${nAns} respondidas</span>`}</div>
+    <div class="qhead"><span class="count">${s.i+1} / ${s.ids.length}</span><span class="small muted">${nAns}/${s.ids.length} contestadas</span>${exam && s.minutes ? `<span class="timer" id="timer"></span>` : ""}</div>
     <div class="progress"><i style="width:${pct(s.i+1, s.ids.length)}%"></i></div>
     <div class="qmeta"><span class="chip">${t.lab} · ${esc(t.title)}</span><span class="chip ${q.l===4?"l4":""}">${LVL[q.l]}</span></div>
     <p class="question">${esc(q.q)}</p>
     <div class="opts">${opts}</div>
     ${showRes ? feedbackHTML(q, chosen) : ""}
     <div class="bottombar"><div class="btns">
-      ${exam ? `<button class="btn flag" id="flag" aria-pressed="${!!s.flags[id]}">Dudosa</button>` : ""}
+      <button class="btn flag" id="flag" aria-pressed="${!!s.flags[id]}">${s.flags[id] ? "★ Marcada" : "Marcar para revisar"}</button>
       ${s.i > 0 ? `<button class="btn" id="prev">Anterior</button>` : ""}
       ${s.i < s.ids.length-1 ? `<button class="btn primary" id="next" ${!exam && !answered ? "disabled" : ""}>Siguiente</button>` : `<button class="btn primary" id="finish" ${!exam && !answered ? "disabled" : ""}>${exam ? "Entregar" : "Ver resultado"}</button>`}
     </div></div>
@@ -552,17 +665,22 @@ function openSheet(title, html){
 }
 function closeSheet(){ $("#sheet-root").innerHTML = ""; document.body.style.overflow = ""; }
 function showGrid(){
-  const s = session;
-  openSheet("Todas las preguntas", `<div class="stack">
-    <p class="small muted" style="margin:0">${Object.values(s.ans).filter(a=>a!==-1).length} respondidas · ${Object.values(s.flags).filter(Boolean).length} dudosas · ${s.ids.length - Object.values(s.ans).filter(a=>a!==-1).length} en blanco</p>
-    <div class="grid-nav">${s.ids.map((id,i)=>`<button data-i="${i}" class="${s.ans[id]!==undefined&&s.ans[id]!==-1?"ans":""} ${s.flags[id]?"flg":""} ${i===s.i?"cur":""}">${i+1}</button>`).join("")}</div>
-    <button class="btn primary" id="sh-submit">Entregar examen</button></div>`);
+  const s = session, exam = s.mode === "exam";
+  const nA = Object.values(s.ans).filter(a=>a!==-1).length, nF = Object.values(s.flags).filter(Boolean).length;
+  const cls = id => { const a = s.ans[id]; if(a === undefined || a === -1) return ""; if(!exam) return a === Q[id].a ? "ok" : "ko"; return "ans"; };
+  openSheet("Mapa de preguntas", `<div class="stack">
+    <p class="small muted" style="margin:0">${nA}/${s.ids.length} contestadas · ${nF} marcadas · ${s.ids.length - nA} sin contestar</p>
+    <div class="grid-legend small muted">${exam ? `<span><i class="lg ans"></i>Contestada</span>` : `<span><i class="lg ok"></i>Acertada</span><span><i class="lg ko"></i>Fallada</span>`}<span><i class="lg"></i>Sin contestar</span><span><i class="lg flg"></i>Marcada</span></div>
+    <div class="grid-nav">${s.ids.map((id,i)=>`<button data-i="${i}" class="${cls(id)} ${s.flags[id]?"flg":""} ${i===s.i?"cur":""}">${i+1}${s.flags[id]?"<sup>★</sup>":""}</button>`).join("")}</div>
+    ${nF ? `<button class="btn" id="sh-flagged">Ir a la siguiente marcada</button>` : ""}
+    ${exam ? `<button class="btn primary" id="sh-submit">Entregar examen</button>` : ""}</div>`);
+  if($("#sh-flagged")) $("#sh-flagged").onclick = () => { const n = s.ids.length; for(let k=1;k<=n;k++){ const j=(s.i+k)%n; if(s.flags[s.ids[j]]){ s.i=j; break; } } saveSession(); closeSheet(); render(); window.scrollTo(0,0); };
   document.querySelectorAll(".grid-nav button").forEach(b => b.onclick = () => { s.i = +b.dataset.i; saveSession(); closeSheet(); render(); window.scrollTo(0,0); });
-  $("#sh-submit").onclick = () => { closeSheet(); confirmSubmit(); };
+  if($("#sh-submit")) $("#sh-submit").onclick = () => { closeSheet(); confirmSubmit(); };
 }
 function confirmSubmit(){
   const s = session, blank = s.ids.length - Object.values(s.ans).filter(a=>a!==-1).length;
-  openSheet("¿Entregar el examen?", `<div class="stack"><p style="margin:0">${blank ? `Te quedan <b>${blank}</b> preguntas en blanco.` : "Has respondido todas las preguntas."} ${Object.values(s.flags).filter(Boolean).length ? `Tienes ${Object.values(s.flags).filter(Boolean).length} marcadas como dudosas.` : ""}</p>
+  openSheet("¿Entregar el examen?", `<div class="stack"><p style="margin:0">${blank ? `Te quedan <b>${blank}</b> preguntas en blanco.` : "Has respondido todas las preguntas."} ${Object.values(s.flags).filter(Boolean).length ? `Tienes ${Object.values(s.flags).filter(Boolean).length} marcadas para revisar.` : ""}</p>
     <div class="btns"><button class="btn" id="c-no">Seguir</button><button class="btn primary" id="c-yes">Entregar</button></div></div>`);
   $("#c-no").onclick = closeSheet; $("#c-yes").onclick = () => { closeSheet(); finish(); };
 }
@@ -572,7 +690,7 @@ function finish(){
   let ok = 0, ko = 0;
   s.ids.forEach(id => { const a = s.ans[id]; if(a === undefined || a === -1) return; const good = a === Q[id].a; if(good) ok++; else ko++; if(s.mode === "exam") record(id, good); });
   const blank = s.ids.length - ok - ko;
-  const net = ok - ko/3, nota = Math.max(0, net / s.ids.length * 10);
+  const pen = s.pen ?? 1/3, net = ok - ko*pen, nota = Math.max(0, net / s.ids.length * 10);
   s.done = true; s.res = { ok, ko, blank, net, nota, secs: Math.floor((Date.now()-s.start)/1000) };
   if(s.mode === "exam") { P.exams.push({ at:Date.now(), kind:s.kind, n:s.ids.length, ok, ko, blank, nota: Math.round(nota*100)/100 }); P.exams = P.exams.slice(-60); scheduleSave(); }
   ls("pl-session", null);
@@ -594,7 +712,7 @@ VIEWS.result = () => {
       <div class="eyebrow">${esc(s.title)}</div>
       <div class="score"><b>${fmt1(r.nota)}</b><span class="verdict ${pass?"pass":"fail"}">${pass ? "Apto" : "No apto"}</span></div>
       <div class="kv"><div><b>${r.ok}</b><span>aciertos</span></div><div><b>${r.ko}</b><span>errores</span></div><div><b>${r.blank}</b><span>en blanco</span></div><div><b>${fmt1(r.net)}</b><span>netas</span></div></div>
-      <p class="small muted" style="margin:0">Nota = (aciertos − errores ÷ 3) ÷ ${s.ids.length} × 10${s.ids.length === 50 ? ` · Sobre 50 puntos: <b>${fmt1(r.nota*5)}</b> (se aprueba con 25)` : ""}. Tiempo: ${fmtTime(r.secs)}.</p>
+      <p class="small muted" style="margin:0">Nota = (aciertos − errores${(s.pen ?? 1/3) ? " × " + ({0.25:"1/4",0.5:"1/2"}[s.pen] || "1/3") : " × 0"}) ÷ ${s.ids.length} × 10${s.ids.length === 50 ? ` · Sobre 50 puntos: <b>${fmt1(r.nota*5)}</b> (se aprueba con 25)` : ""}. Tiempo: ${fmtTime(r.secs)}.</p>
     </div>
     ${weak.length ? `<div class="eyebrow">Temas a reforzar en este test</div><div class="list">${weak.map(([tid,b]) => `<button class="row" data-topic="${tid}"><div class="num">${TOP[tid].num}</div><div class="txt"><b>${esc(TOP[tid].title)}</b><small>${b.ok} de ${b.n} correctas</small></div>${chev}</button>`).join("")}</div>` : ""}
     <div class="eyebrow">Revisión</div>
