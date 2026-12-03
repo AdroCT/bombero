@@ -120,6 +120,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px;text-transform:lowercase}
 .opt span:last-child{min-width:0;padding-top:2px}
 .opt.sel{border-color:var(--ink)}
+.opt.blank{border-style:dashed}
 .opt.sel .k{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .opt.ok{border-color:var(--ok);background:var(--ok-soft)}
 .opt.ok .k{background:var(--ok);border-color:var(--ok);color:var(--surface)}
@@ -484,8 +485,13 @@ VIEWS.test = () => {
     if(showRes){ if(oi === q.a) cls = "ok"; else if(oi === chosen) cls = "ko"; }
     else if(chosen === oi) cls = "sel";
     return `<button class="opt ${cls}" data-o="${oi}" ${showRes ? "disabled" : ""}><span class="k">${LETTERS[k]}</span><span>${esc(q.o[oi])}</span></button>`;
-  }).join("");
-  const nAns = Object.keys(s.ans).length;
+  }).join("") + (() => {
+    let cls = "";
+    if(showRes){ if(chosen === -1) cls = "sel"; }
+    else if(chosen === -1) cls = "sel";
+    return `<button class="opt blank ${cls}" data-o="-1" ${showRes ? "disabled" : ""}><span class="k">–</span><span>Dejar en blanco <small class="muted">(no suma ni resta)</small></span></button>`;
+  })();
+  const nAns = Object.values(s.ans).filter(a => a !== -1).length;
   $("#app").innerHTML = `<div class="stack">
     <div class="qhead"><span class="count">${s.i+1} / ${s.ids.length}</span>${exam && s.minutes ? `<span class="timer" id="timer"></span>` : `<span class="small muted">${nAns} respondidas</span>`}</div>
     <div class="progress"><i style="width:${pct(s.i+1, s.ids.length)}%"></i></div>
@@ -495,7 +501,6 @@ VIEWS.test = () => {
     ${showRes ? feedbackHTML(q, chosen) : ""}
     <div class="bottombar"><div class="btns">
       ${exam ? `<button class="btn flag" id="flag" aria-pressed="${!!s.flags[id]}">Dudosa</button>` : ""}
-      ${exam && answered ? `<button class="btn ghost" id="clear">Dejar en blanco</button>` : ""}
       ${s.i > 0 ? `<button class="btn" id="prev">Anterior</button>` : ""}
       ${s.i < s.ids.length-1 ? `<button class="btn primary" id="next" ${!exam && !answered ? "disabled" : ""}>Siguiente</button>` : `<button class="btn primary" id="finish" ${!exam && !answered ? "disabled" : ""}>${exam ? "Entregar" : "Ver resultado"}</button>`}
     </div></div>
@@ -504,7 +509,7 @@ VIEWS.test = () => {
     const oi = +b.dataset.o;
     if(exam){ if(s.ans[id] === oi) delete s.ans[id]; else s.ans[id] = oi; saveSession(); render(); return; }
     if(answered) return;
-    s.ans[id] = oi; record(id, oi === q.a); saveSession(); render();
+    s.ans[id] = oi; if(oi !== -1) record(id, oi === q.a); saveSession(); render();
     const fb = $(".feedback"); if(fb) fb.scrollIntoView({ block:"nearest", behavior:"smooth" });
   });
   const nav = d => { s.i += d; saveSession(); render(); window.scrollTo(0,0); };
@@ -512,14 +517,13 @@ VIEWS.test = () => {
   if($("#prev")) $("#prev").onclick = () => nav(-1);
   if($("#finish")) $("#finish").onclick = () => exam ? confirmSubmit() : finish();
   if($("#flag")) $("#flag").onclick = () => { s.flags[id] = !s.flags[id]; saveSession(); render(); };
-  if($("#clear")) $("#clear").onclick = () => { delete s.ans[id]; saveSession(); render(); };
   if($("#see-notes")) $("#see-notes").onclick = () => openSource(q);
   if(exam && s.minutes){ const tick = () => { const r = remaining(); const el = $("#timer"); if(el){ el.textContent = fmtTime(r); el.classList.toggle("low", r < 300); } if(r <= 0){ clearInterval(tickTimer); toast("Tiempo agotado"); finish(); } }; tick(); tickTimer = setInterval(tick, 1000); }
 };
 function feedbackHTML(q, chosen){
-  const ok = chosen === q.a;
+  const ok = chosen === q.a, bl = chosen === -1;
   return `<div class="feedback ${ok?"good":"bad"} stack" style="gap:10px">
-    <div><h3>${ok ? "Correcta" : "Incorrecta"}</h3>${ok ? "" : `<p class="small">La respuesta correcta es: <b>${esc(q.o[q.a])}</b></p>`}</div>
+    <div><h3>${ok ? "Correcta" : bl ? "En blanco: no resta" : "Incorrecta"}</h3>${ok ? "" : `<p class="small">La respuesta correcta es: <b>${esc(q.o[q.a])}</b></p>`}</div>
     <p>${esc(q.e)}</p>
     <div class="quote">“${esc(q.c)}”<small>${esc(q.r || "")} · ${esc(SEC[q.s]?.title || "")}</small></div>
     <button class="btn" id="see-notes">Ver apuntes de este apartado</button>
@@ -550,14 +554,14 @@ function closeSheet(){ $("#sheet-root").innerHTML = ""; document.body.style.over
 function showGrid(){
   const s = session;
   openSheet("Todas las preguntas", `<div class="stack">
-    <p class="small muted" style="margin:0">${Object.keys(s.ans).length} respondidas · ${Object.values(s.flags).filter(Boolean).length} dudosas · ${s.ids.length - Object.keys(s.ans).length} en blanco</p>
-    <div class="grid-nav">${s.ids.map((id,i)=>`<button data-i="${i}" class="${s.ans[id]!==undefined?"ans":""} ${s.flags[id]?"flg":""} ${i===s.i?"cur":""}">${i+1}</button>`).join("")}</div>
+    <p class="small muted" style="margin:0">${Object.values(s.ans).filter(a=>a!==-1).length} respondidas · ${Object.values(s.flags).filter(Boolean).length} dudosas · ${s.ids.length - Object.values(s.ans).filter(a=>a!==-1).length} en blanco</p>
+    <div class="grid-nav">${s.ids.map((id,i)=>`<button data-i="${i}" class="${s.ans[id]!==undefined&&s.ans[id]!==-1?"ans":""} ${s.flags[id]?"flg":""} ${i===s.i?"cur":""}">${i+1}</button>`).join("")}</div>
     <button class="btn primary" id="sh-submit">Entregar examen</button></div>`);
   document.querySelectorAll(".grid-nav button").forEach(b => b.onclick = () => { s.i = +b.dataset.i; saveSession(); closeSheet(); render(); window.scrollTo(0,0); });
   $("#sh-submit").onclick = () => { closeSheet(); confirmSubmit(); };
 }
 function confirmSubmit(){
-  const s = session, blank = s.ids.length - Object.keys(s.ans).length;
+  const s = session, blank = s.ids.length - Object.values(s.ans).filter(a=>a!==-1).length;
   openSheet("¿Entregar el examen?", `<div class="stack"><p style="margin:0">${blank ? `Te quedan <b>${blank}</b> preguntas en blanco.` : "Has respondido todas las preguntas."} ${Object.values(s.flags).filter(Boolean).length ? `Tienes ${Object.values(s.flags).filter(Boolean).length} marcadas como dudosas.` : ""}</p>
     <div class="btns"><button class="btn" id="c-no">Seguir</button><button class="btn primary" id="c-yes">Entregar</button></div></div>`);
   $("#c-no").onclick = closeSheet; $("#c-yes").onclick = () => { closeSheet(); finish(); };
@@ -566,7 +570,7 @@ function finish(){
   const s = session; if(s.done) return go({ name:"result" }, false);
   clearInterval(tickTimer);
   let ok = 0, ko = 0;
-  s.ids.forEach(id => { const a = s.ans[id]; if(a === undefined) return; const good = a === Q[id].a; if(good) ok++; else ko++; if(s.mode === "exam") record(id, good); });
+  s.ids.forEach(id => { const a = s.ans[id]; if(a === undefined || a === -1) return; const good = a === Q[id].a; if(good) ok++; else ko++; if(s.mode === "exam") record(id, good); });
   const blank = s.ids.length - ok - ko;
   const net = ok - ko/3, nota = Math.max(0, net / s.ids.length * 10);
   s.done = true; s.res = { ok, ko, blank, net, nota, secs: Math.floor((Date.now()-s.start)/1000) };
@@ -584,7 +588,7 @@ VIEWS.result = () => {
   s.ids.forEach(id => { const q = Q[id]; const b = byTopic[q.t] ||= { ok:0, n:0 }; b.n++; if(s.ans[id] === q.a) b.ok++; });
   const weak = Object.entries(byTopic).filter(([,b]) => b.n >= 2).sort((a,b) => a[1].ok/a[1].n - b[1].ok/b[1].n).slice(0,4);
   const filter = view.filter || (s.mode === "exam" ? "ko" : "all");
-  const items = s.ids.filter(id => { const a = s.ans[id], q = Q[id]; if(filter === "ko") return a !== undefined && a !== q.a; if(filter === "blank") return a === undefined; return true; });
+  const items = s.ids.filter(id => { const a = s.ans[id], q = Q[id]; if(filter === "ko") return a !== undefined && a !== -1 && a !== q.a; if(filter === "blank") return a === undefined || a === -1; return true; });
   $("#app").innerHTML = `<div class="stack">
     <div class="card stack">
       <div class="eyebrow">${esc(s.title)}</div>
@@ -610,11 +614,11 @@ VIEWS.result = () => {
 function reviewItem(id, s){
   const q = Q[id], a = s.ans[id], ord = s.order[id];
   const letter = oi => LETTERS[ord.indexOf(oi)];
-  const st = a === undefined ? "En blanco" : a === q.a ? "Correcta" : "Incorrecta";
+  const st = a === undefined || a === -1 ? "En blanco" : a === q.a ? "Correcta" : "Incorrecta";
   return `<div class="review">
     <div class="small muted">${s.ids.indexOf(id)+1}. ${TOP[q.t].lab} · ${LVL[q.l]} · <b>${st}</b></div>
     <div class="q">${esc(q.q)}</div>
-    ${a !== undefined && a !== q.a ? `<div class="a ko">Tu respuesta: ${letter(a)}) ${esc(q.o[a])}</div>` : ""}
+    ${a !== undefined && a !== -1 && a !== q.a ? `<div class="a ko">Tu respuesta: ${letter(a)}) ${esc(q.o[a])}</div>` : ""}
     <div class="a ok">Correcta: ${letter(q.a)}) ${esc(q.o[q.a])}</div>
     <div class="small">${esc(q.e)}</div>
     <button class="linkbtn" data-src="${id}">Ver artículo y apuntes (${esc(q.r || "")})</button>
