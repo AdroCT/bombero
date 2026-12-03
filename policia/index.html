@@ -142,6 +142,14 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .grid-nav button.flg{border-color:var(--warn);color:var(--warn)}
 .grid-nav button.cur{outline:2px solid var(--accent)}
 .grid-nav button sup{font-size:10px;margin-left:1px}
+.ftest{display:block;text-align:left;width:100%;cursor:pointer;padding:14px}
+.fst{margin-left:auto;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--sunken)}
+.fst.good,.fgrid b.good{color:var(--ok)}.fst.good{background:var(--ok-soft)}.fst.bad,.fgrid b.bad{color:var(--ko)}.fst.bad{background:var(--ko-soft)}.fst.warn,.fgrid b.warn{color:var(--warn)}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}.fgrid div{display:flex;flex-direction:column}.fgrid span{font-size:11.5px;color:var(--muted)}.fgrid b{font-size:15.5px;font-variant-numeric:tabular-nums}
+.fspark{width:100%;height:46px;margin-top:8px;display:block}
+.fweek summary{display:flex;gap:8px;align-items:baseline;cursor:pointer;list-style:none;flex-wrap:wrap}.fweek summary::-webkit-details-marker{display:none}
+.fsess{border-top:1px solid var(--line);padding:10px 0 4px;margin-top:10px}.fsess label{display:flex;gap:8px;align-items:center;cursor:pointer}.fsess input{width:20px;height:20px}
+.fsess ul{margin:6px 0 0 28px;padding:0;font-size:14.5px;line-height:1.45}.fsess.done{opacity:.55}.fsess.done b{text-decoration:line-through}
 .icard{display:block;text-align:left;width:100%;cursor:pointer;padding:14px}
 .ihead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}.ihead b{font-size:17px}
 .ibadge{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
@@ -228,6 +236,7 @@ const ICON = {
   back: '<svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>',
   close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>',
+  gear: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
   plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   stats: '<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
@@ -260,6 +269,7 @@ function merge(remote){
   (remote.exams||[]).forEach(e => { if(!seen.has(e.at)) P.exams.push(e); });
   P.exams.sort((a,b) => a.at - b.at); P.exams = P.exams.slice(-60);
   if(remote.inst && (!P.inst || (remote.inst.at||0) > (P.inst.at||0))) P.inst = remote.inst;
+  if(remote.fis && (!P.fis || (remote.fis.at||0) > (P.fis.at||0))) P.fis = remote.fis;
 }
 async function initStore(){
   try{
@@ -346,6 +356,7 @@ VIEWS.home = () => {
       <button class="mode" id="m-mix"><span class="tag">${casos} casos</span><h3>Supuestos prácticos</h3><p>20 casos aplicados de todo el temario, con corrección al momento.</p></button>
     </div>
     ${instHomeCard()}
+    ${fisHomeCard()}
     ${[...new Set(D.topics.map(t=>t.grupo))].map(g => { const ts = D.topics.filter(t=>t.grupo===g); return `<div class="eyebrow">Grupo ${g} · ${esc(ts[0].grupo_title)}</div><div class="list">${ts.map(topicRow).join("")}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas sobre los ${D.topics.length} temas del Decreto 179/2021 (anexo III). Apuntes redactados a partir de las leyes consolidadas y vigentes del BOE (octubre de 2026); comprueba siempre las bases de tu convocatoria.</p>
@@ -355,6 +366,7 @@ VIEWS.home = () => {
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>q.k).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("No hay supuestos prácticos"); startSession({ title:"Supuestos prácticos", ids, mode:"study", kind:"casos" }); };
   $("#m-inst").onclick = () => go({ name:"inst" });
+  $("#m-fis").onclick = () => go({ name:"fis" });
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
   const rb = $("#resume"); if(rb) rb.onclick = () => { session = resume; go({ name:"test" }); };
   document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => go({ name:"topic", id:b.dataset.topic }));
@@ -430,6 +442,170 @@ function md(src, hl){
   return out;
 }
 
+
+
+/* ---------- preparación física ---------- */
+// Pruebas de agente (Decreto 179/2021, anexo V, tal como las recogen las bases de 2025). Editables: cada ayuntamiento puede variar.
+const FIS_DEF = [
+  { id:"v60", n:"Carrera 60 m", u:"s", low:true, min:{ h:10, m:12 }, tip:"Pista, salida a la voz. 2 intentos." },
+  { id:"bal", n:"Balón medicinal", u:"m", low:false, min:{ h:5.90, m:5.90 }, tip:"Por encima de la cabeza, pies paralelos. 4 kg hombres / 3 kg mujeres." },
+  { id:"r1k", n:"Carrera 1000 m", u:"s", low:true, min:{ h:230, m:250 }, tip:"Pista. 1 intento." },
+  { id:"n50", n:"Natación 50 m", u:"s", low:true, min:{ h:55, m:58 }, tip:"Estilo libre, gorro obligatorio. 1 intento." }
+];
+function fisData(){ if(!P.fis) P.fis = { at:0, sexo:null, tests: FIS_DEF.map(t => ({ ...t, min: { ...t.min } })), marks:[], dias:4, fecha:"", done:{} }; return P.fis; }
+function fisSave(){ P.fis.at = Date.now(); scheduleSave(); }
+const fisMin = t => t.min[fisData().sexo || "h"];
+const fmtT = (v, u) => { if(v == null || v === "" || isNaN(v)) return "—"; if(u === "m") return (+v).toFixed(2).replace(".", ",") + " m"; v = +v; if(v >= 60){ const m = Math.floor(v / 60), r = v - m * 60; return `${m}:${(r < 10 ? "0" : "") + r.toFixed(r % 1 ? 1 : 0).replace(".", ",")}`; } return v.toFixed(v % 1 ? 2 : 0).replace(".", ",") + " s"; };
+function parseT(str, u){ str = String(str).trim().replace(",", "."); if(!str) return null; if(u === "m") return +str || null; const m = str.match(/^(\d+)[:'](\d+(?:\.\d+)?)"?$/); if(m) return +m[1] * 60 + +m[2]; const n = parseFloat(str); return isNaN(n) ? null : n; }
+const fisBest = id => { const t = fisData().tests.find(x => x.id === id); const ms = fisData().marks.filter(m => m.t === id); if(!ms.length) return null; const last = ms.slice().sort((a, b) => b.d.localeCompare(a.d))[0]; return { last, best: ms.reduce((b, m) => (t.low ? m.v < b.v : m.v > b.v) ? m : b, ms[0]) }; };
+// margen positivo = aprobado con holgura (en %)
+const fisMargin = (t, v) => v == null ? null : (t.low ? (fisMin(t) - v) / fisMin(t) : (v - fisMin(t)) / fisMin(t)) * 100;
+function fisHomeCard(){
+  const f = fisData(); const st = f.tests.map(t => { const b = fisBest(t.id); return b ? fisMargin(t, b.last.v) : null; });
+  const ok = st.filter(x => x != null && x >= 0).length;
+  return `<button class="card row" id="m-fis" style="border-radius:var(--r)"><div class="txt"><b>Preparación física</b><small>${f.marks.length ? `${ok} de ${f.tests.length} pruebas con marca de apto · ` : "Apunta tus marcas y te preparo un plan · "}${f.fecha ? "Físicas el " + new Date(f.fecha).toLocaleDateString("es-ES", { day:"numeric", month:"short" }) : "sin fecha de examen"}</small></div>${chev}</button>`;
+}
+function fisExamDate(){
+  const f = fisData(); if(f.fecha) return new Date(f.fecha);
+  return null;
+}
+function fisSuggestDate(){
+  try{ const ev = instUpcoming().filter(e => e.k === "fisicas"); return ev[0] ? ev[0].dt : null; }catch(e){ return null; }
+}
+VIEWS.fis = () => {
+  const f = fisData();
+  topbar("Preparación física", { right:[{ id:"tb-fcfg", icon:"gear", label:"Ajustes", on:() => fisConfig() }] });
+  if(!f.sexo){ $("#app").innerHTML = `<div class="stack"><h2 style="font-size:26px">Preparación física</h2>
+      <p class="muted" style="margin:0">Las marcas mínimas son distintas para hombres y mujeres. ¿Cuáles usamos?</p>
+      <div class="btns"><button class="btn primary" data-sx="h">Hombres</button><button class="btn primary" data-sx="m">Mujeres</button></div></div>`;
+    document.querySelectorAll("[data-sx]").forEach(b => b.onclick = () => { f.sexo = b.dataset.sx; fisSave(); render(); }); return; }
+  const ex = fisExamDate(), sug = !ex && fisSuggestDate();
+  const days = ex ? Math.ceil((ex - new Date(new Date().toDateString())) / 864e5) : null;
+  $("#app").innerHTML = `<div class="stack">
+    <div class="card stack" style="gap:8px">
+      <div class="eyebrow">Examen de físicas</div>
+      ${ex ? `<div><b style="font-size:22px;font-family:var(--display)">${ex.toLocaleDateString("es-ES", { weekday:"long", day:"numeric", month:"long", year:"numeric" })}</b><div class="small muted">${days >= 0 ? (days === 0 ? "Es hoy" : `Faltan ${days} días (${Math.ceil(days / 7)} semanas)`) : "Fecha pasada: pon la siguiente"}</div></div>` : `<p class="small muted" style="margin:0">Sin fecha. ${sug ? `En tu guía de instancias tienes físicas el ${sug.toLocaleDateString("es-ES", { day:"numeric", month:"long" })}.` : "Ponla para ajustar el plan a las semanas que quedan."}</p>`}
+      <div class="btns">${sug ? `<button class="btn primary" id="f-sug">Usar ${sug.toLocaleDateString("es-ES", { day:"numeric", month:"short" })}</button>` : ""}<button class="btn" id="f-date">${ex ? "Cambiar fecha" : "Poner fecha"}</button></div>
+    </div>
+    <div class="eyebrow">Tus pruebas · marcas de ${f.sexo === "h" ? "hombres" : "mujeres"}</div>
+    <div class="stack" style="gap:10px">${f.tests.map(t => { const b = fisBest(t.id), mg = b ? fisMargin(t, b.last.v) : null;
+      const cls = mg == null ? "" : mg >= 3 ? "good" : mg >= 0 ? "warn" : "bad";
+      return `<button class="card ftest" data-ft="${t.id}"><div class="ihead"><b>${esc(t.n)}</b><span class="fst ${cls}">${mg == null ? "Sin marca" : mg >= 3 ? "Apto con margen" : mg >= 0 ? "Apto justo" : "No llegas"}</span></div>
+        <div class="fgrid"><div><span>Mínimo</span><b>${fmtT(fisMin(t), t.u)}</b></div><div><span>Última</span><b>${b ? fmtT(b.last.v, t.u) : "—"}</b></div><div><span>Mejor</span><b>${b ? fmtT(b.best.v, t.u) : "—"}</b></div><div><span>Margen</span><b class="${cls}">${mg == null ? "—" : (mg >= 0 ? "+" : "") + mg.toFixed(1).replace(".", ",") + " %"}</b></div></div>
+        ${fisSpark(t)}</button>`; }).join("")}</div>
+    <button class="btn primary block" id="f-add">Apuntar marcas</button>
+    <button class="btn block" id="f-plan">Ver mi plan de entrenamiento</button>
+    <p class="small muted" style="margin:0">Pruebas y mínimos del Decreto 179/2021 (anexo V) para agente; algunas bases cambian pruebas o marcas: ajústalas en el engranaje de arriba. Se guarda con tu progreso y entra en la copia de seguridad.</p>
+  </div>`;
+  if($("#f-sug")) $("#f-sug").onclick = () => { f.fecha = sug.toISOString().slice(0, 10); fisSave(); render(); };
+  $("#f-date").onclick = () => { openSheet("Fecha de las físicas", `<form class="stack iform" id="fdf"><label class="ifield"><span>Fecha</span><input type="date" name="d" value="${f.fecha || ""}"></label><label class="ifield"><span>Días de entreno por semana</span><select name="n">${[3,4,5,6].map(n => `<option ${f.dias === n ? "selected" : ""}>${n}</option>`).join("")}</select></label><button class="btn primary">Guardar</button></form>`);
+    $("#fdf").onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target); f.fecha = fd.get("d"); f.dias = +fd.get("n"); fisSave(); closeSheet(); render(); }; };
+  $("#f-add").onclick = () => fisAdd();
+  $("#f-plan").onclick = () => go({ name:"fisplan" });
+  document.querySelectorAll("[data-ft]").forEach(b => b.onclick = () => fisHistory(b.dataset.ft));
+};
+function fisSpark(t){
+  const ms = fisData().marks.filter(m => m.t === t.id).sort((a, b) => a.d.localeCompare(b.d)); if(ms.length < 2) return "";
+  const vals = ms.map(m => m.v).concat([fisMin(t)]), lo = Math.min(...vals), hi = Math.max(...vals), W = 300, H = 46, pad = 4;
+  const x = i => pad + i * (W - 2 * pad) / (ms.length - 1), y = v => { const r = hi === lo ? .5 : (v - lo) / (hi - lo); return pad + (t.low ? r : 1 - r) * (H - 2 * pad); };
+  return `<svg viewBox="0 0 ${W} ${H}" class="fspark" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${y(fisMin(t))}" y2="${y(fisMin(t))}" stroke="var(--ko)" stroke-dasharray="4 4" stroke-width="1.2"/><polyline fill="none" stroke="var(--accent)" stroke-width="2.2" points="${ms.map((m, i) => x(i) + "," + y(m.v)).join(" ")}"/>${ms.map((m, i) => `<circle cx="${x(i)}" cy="${y(m.v)}" r="3" fill="var(--accent)"/>`).join("")}</svg>`;
+}
+function fisAdd(){
+  const f = fisData(), today = new Date().toISOString().slice(0, 10);
+  openSheet("Apuntar marcas", `<form class="stack iform" id="fmf"><label class="ifield"><span>Fecha</span><input type="date" name="d" value="${today}"></label>
+    ${f.tests.map(t => `<label class="ifield"><span>${esc(t.n)} · mínimo ${fmtT(fisMin(t), t.u)}</span><input name="${t.id}" inputmode="decimal" placeholder="${t.u === "m" ? "Ej.: 6,20" : fisMin(t) >= 60 ? "Ej.: 3:45" : "Ej.: 8,4"}"></label>`).join("")}
+    <p class="small muted" style="margin:0">Rellena solo las que hayas hecho. Tiempos en segundos (8,4) o minutos:segundos (3:45).</p>
+    <button class="btn primary">Guardar</button></form>`);
+  $("#fmf").onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target), d = fd.get("d") || today; let n = 0;
+    f.tests.forEach(t => { const v = parseT(fd.get(t.id) || "", t.u); if(v != null && v > 0){ f.marks.push({ t:t.id, d, v }); n++; } });
+    if(!n) return toast("No has escrito ninguna marca"); fisSave(); closeSheet(); render(); toast("Marcas guardadas: el plan se ha ajustado"); };
+}
+function fisHistory(id){
+  const f = fisData(), t = f.tests.find(x => x.id === id), ms = f.marks.map((m, i) => ({ ...m, i })).filter(m => m.t === id).sort((a, b) => b.d.localeCompare(a.d));
+  openSheet(t.n, `<div class="stack"><p class="small muted" style="margin:0">${esc(t.tip || "")} Mínimo: <b>${fmtT(fisMin(t), t.u)}</b>.</p>
+    ${ms.length ? `<div class="list">${ms.map(m => { const mg = fisMargin(t, m.v); return `<div class="row" style="cursor:default"><div class="txt"><b>${fmtT(m.v, t.u)}</b><small>${new Date(m.d).toLocaleDateString("es-ES", { day:"numeric", month:"short", year:"numeric" })} · ${mg >= 0 ? "apto" : "no apto"} (${(mg >= 0 ? "+" : "") + mg.toFixed(1).replace(".", ",")} %)</small></div><button class="iconbtn" data-del="${m.i}" aria-label="Borrar">${ICON.close}</button></div>`; }).join("")}</div>` : `<div class="empty">Aún no has apuntado marcas de esta prueba.</div>`}</div>`);
+  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { f.marks.splice(+b.dataset.del, 1); fisSave(); closeSheet(); render(); });
+}
+function fisConfig(){
+  const f = fisData();
+  openSheet("Ajustes de las pruebas", `<form class="stack iform" id="fcf">
+    <label class="ifield"><span>Marcas de</span><select name="sx"><option value="h" ${f.sexo === "h" ? "selected" : ""}>Hombres</option><option value="m" ${f.sexo === "m" ? "selected" : ""}>Mujeres</option></select></label>
+    <div class="eyebrow">Mínimos (cámbialos si tus bases dicen otra cosa)</div>
+    ${f.tests.map(t => `<label class="ifield"><span>${esc(t.n)} · ${t.low ? "tiempo máximo" : "distancia mínima"}</span><div class="igrid"><input name="h_${t.id}" value="${fmtT(t.min.h, t.u).replace(/ (s|m)$/, "")}" aria-label="Hombres"><input name="m_${t.id}" value="${fmtT(t.min.m, t.u).replace(/ (s|m)$/, "")}" aria-label="Mujeres"></div><small class="muted">Hombres · Mujeres</small></label>`).join("")}
+    <label class="ifield"><span>Días de entreno por semana</span><select name="n">${[3,4,5,6].map(n => `<option ${f.dias === n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+    <div class="btns"><button type="button" class="btn" id="f-reset">Volver a los mínimos del decreto</button><button class="btn primary">Guardar</button></div></form>`);
+  $("#fcf").onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target); f.sexo = fd.get("sx"); f.dias = +fd.get("n");
+    f.tests.forEach(t => ["h", "m"].forEach(s => { const v = parseT(fd.get(s + "_" + t.id) || "", t.u); if(v) t.min[s] = v; })); fisSave(); closeSheet(); render(); };
+  $("#f-reset").onclick = () => { f.tests = FIS_DEF.map(t => ({ ...t, min:{ ...t.min } })); fisSave(); closeSheet(); render(); toast("Mínimos restaurados"); };
+}
+// ---- plan ----
+function fisPlan(){
+  const f = fisData(), today = new Date(new Date().toDateString());
+  const ex = fisExamDate(); let weeks = ex ? Math.ceil((ex - today) / 864e5 / 7) : 8; weeks = Math.max(1, Math.min(weeks, 20));
+  const T = {}; f.tests.forEach(t => { const b = fisBest(t.id); const cur = b ? b.last.v : null; const mg = cur == null ? null : fisMargin(t, cur);
+    // objetivo: un 4 % mejor que el mínimo
+    const goal = t.low ? fisMin(t) * 0.96 : fisMin(t) * 1.04;
+    T[t.id] = { t, cur, mg, goal, w: mg == null ? 2 : mg < 0 ? 3 + Math.min(3, -mg / 3) : mg < 4 ? 2 : 1 }; });
+  const has = id => T[id];
+  const r1k = has("r1k"), v60 = has("v60"), n50 = has("n50"), bal = has("bal");
+  const pace400 = r1k ? r1k.goal * 0.4 : null, pace200 = r1k ? r1k.goal * 0.2 : null;
+  const sec = v => fmtT(Math.round(v), "s");
+  const S = {
+    R: (ph) => ({ k:"R", n:"Resistencia · 1000 m", c: ph === 0 ? [`Calentamiento 10 min suave + movilidad`, `Carrera continua ${25 + Math.min(10, weeks)} min a ritmo cómodo (puedes hablar)`, `4 × 80 m progresivos, vuelta andando`]
+      : ph === 1 ? [`Calentamiento 15 min + 4 progresivos`, `${r1k && r1k.w >= 3 ? 8 : 6} × 200 m en ${sec(pace200 - 2)} · recuperación 1:30 andando`, `10 min suave`]
+      : ph === 2 ? [`Calentamiento 15 min + 4 progresivos`, `3 × 400 m en ${sec(pace400)} · rec. 3 min`, `1 × 300 m lo más rápido posible`, `10 min suave`]
+      : [`Calentamiento 12 min`, `2 × 400 m a ritmo de examen (${sec(pace400)}) · rec. 3 min`, `Estiramientos suaves`] }),
+    V: (ph) => ({ k:"V", n:"Velocidad · 60 m", c: ph === 0 ? [`Calentamiento 12 min + técnica: skipping, talones, zancadas (2 × 30 m cada uno)`, `6 × 30 m al 90 % desde salida de pie · rec. 2 min`, `Core: 3 × 30 s plancha frontal y lateral`]
+      : ph === 1 ? [`Calentamiento + técnica de carrera`, `6 × 20 m salida a la voz «listos-ya» · rec. 90 s`, `4 × 60 m al 95 % · rec. 3-4 min`]
+      : ph === 2 ? [`Calentamiento + 4 aceleraciones`, `3 × 60 m cronometrados como en el examen (anota el mejor) · rec. 5 min`, `2 × 40 m lanzados`]
+      : [`Calentamiento`, `4 × 30 m salidas a la voz al 90 %`, `Nada de fatiga: sal con ganas de más`] }),
+    N: (ph) => ({ k:"N", n:"Natación · 50 m libre", c: ph === 0 ? [`400 m suave variando estilos`, `8 × 25 m técnica de crol (respiración cada 3, brazada larga) · rec. 30 s`, `4 × 50 m cómodos · rec. 45 s`]
+      : ph === 1 ? [`300 m calentamiento`, `${n50 && n50.w >= 3 ? 10 : 8} × 25 m rápido (${n50 ? sec(n50.goal / 2 - 1) : "fuerte"}) · rec. 40 s`, `4 × 50 m con salida y viraje · rec. 1 min`, `200 m suave`]
+      : ph === 2 ? [`300 m calentamiento + 4 × 15 m salidas`, `3 × 50 m a ritmo de examen (${n50 ? sec(n50.goal) : "objetivo"}) · rec. 3 min`, `200 m suave`]
+      : [`300 m suave`, `2 × 25 m rápidos con salida`, `1 × 50 m al 90 %`] }),
+    F: (ph) => ({ k:"F", n:"Fuerza + balón medicinal", c: ph === 3 ? [`Movilidad de hombros y cadera`, `2 × 5 lanzamientos técnicos de balón (${fisData().sexo === "m" ? "3" : "4"} kg) sin llegar a fatiga`]
+      : [`Calentamiento: movilidad de hombros, 2 × 10 lanzamientos ligeros`, `Balón ${fisData().sexo === "m" ? "3" : "4"} kg: ${ph === 2 ? "4 × 3 lanzamientos máximos (mide el mejor)" : "4 × 6 lanzamientos técnicos (pies paralelos, extensión de cadera, brazos por detrás de la cabeza)"}`, `Fuerza ${ph === 0 ? "3 × 12" : "4 × 6"}: sentadilla, press de hombros, dominadas o remo, puente de glúteo`, `Pliometría: ${ph === 0 ? "3 × 6" : "4 × 5"} saltos al cajón o de longitud a pies juntos`, `Core: 3 × 10 rotaciones con balón + 3 × 30 s plancha`] })
+  };
+  // reparto semanal según prioridad
+  const order = Object.values(T).sort((a, b) => b.w - a.w).map(x => x.t.id);
+  const map = { r1k:"R", v60:"V", n50:"N", bal:"F" };
+  const types = order.map(id => map[id]).filter(Boolean);
+  const n = f.dias || 4; let slots = types.slice(0, n);
+  while(slots.length < n) slots.push(map[order[(slots.length - types.length) % Math.max(1, Math.min(2, order.length))]]);
+  const seq = ["R", "V", "N", "F"].flatMap(k => slots.filter(x => x === k)); // agrupa por tipo y luego intercala
+  const inter = []; const pool = seq.slice(); let last = null; while(pool.length){ let i = pool.findIndex(x => x !== last); if(i < 0) i = 0; last = pool.splice(i, 1)[0]; inter.push(last); }
+  if(n === 3 && types.includes("V") && types.includes("F")){ /* con 3 días, velocidad y fuerza van juntas */ }
+  const plan = [];
+  for(let w = 0; w < weeks; w++){
+    const left = weeks - w; const ph = left === 1 ? 3 : left <= 3 ? 2 : (w < Math.max(1, Math.floor(weeks / 3)) ? 0 : 1);
+    let sess = inter.map(k => S[k](ph));
+    if(n === 3){ const vi = sess.findIndex(s => s.k === "V"), fi = sess.findIndex(s => s.k === "F"); if(vi >= 0 && fi >= 0){ sess[vi] = { k:"VF", n:"Velocidad + fuerza", c: sess[vi].c.concat(sess[fi].c.slice(1, 3)) }; sess.splice(fi, 1); sess.push(S[T.r1k && T.r1k.w >= T.n50?.w ? "R" : "N"](ph)); } }
+    if(ph === 3){ sess = sess.slice(0, Math.min(3, sess.length)); sess.push({ k:"D", n:"Descanso", c:["Los 2 días antes del examen: descanso o 20 min de paseo. Duerme bien, hidrátate y prepara gorro, gafas y certificado médico."] }); }
+    if(ph === 2 && left === 2) sess[sess.length - 1] = { k:"SIM", n:"Simulacro de las pruebas", c:["Hazlas en el orden del examen y con descansos reales: 60 m (2 intentos), balón (1), 1000 m (1) y 50 m libre (1).", "Apunta las marcas en la app: el plan de la última semana se ajusta solo."] };
+    const st = new Date(today); st.setDate(st.getDate() + w * 7);
+    plan.push({ w, ph, start: st, sess });
+  }
+  return { weeks, plan, T };
+}
+const PHN = ["Base", "Desarrollo", "Específica", "Puesta a punto"];
+VIEWS.fisplan = () => {
+  const f = fisData(); const { plan, T } = fisPlan();
+  topbar("Mi plan de entrenamiento");
+  const pr = Object.values(T).sort((a, b) => b.w - a.w);
+  const key = (w, i) => `${f.fecha || "x"}:${w}:${i}`;
+  $("#app").innerHTML = `<div class="stack">
+    <div class="card stack small" style="gap:6px">
+      <div><b>${plan.length} semanas · ${f.dias} días por semana</b>${fisExamDate() ? "" : " (sin fecha de examen: plan de 8 semanas)"}</div>
+      <div>Prioridad: ${pr.map(x => `<b>${esc(x.t.n)}</b> ${x.mg == null ? "(sin marca)" : x.mg < 0 ? "(no llegas)" : x.mg < 4 ? "(justo)" : "(con margen)"}`).join(" › ")}</div>
+      <div class="muted">Objetivo de cada prueba: un 4 % mejor que el mínimo para ir con margen. Al apuntar marcas nuevas el plan se recalcula.</div>
+    </div>
+    ${plan.map(wk => `<details class="card fweek" ${wk.w === 0 ? "open" : ""}><summary><b>Semana ${wk.w + 1}</b> · ${PHN[wk.ph]} <span class="small muted">desde ${wk.start.toLocaleDateString("es-ES", { day:"numeric", month:"short" })}</span><span class="small muted" style="margin-left:auto">${wk.sess.filter((s, i) => f.done[key(wk.w, i)]).length}/${wk.sess.length}</span></summary>
+      ${wk.sess.map((s, i) => `<div class="fsess ${f.done[key(wk.w, i)] ? "done" : ""}"><label><input type="checkbox" data-k="${key(wk.w, i)}" ${f.done[key(wk.w, i)] ? "checked" : ""}> <b>Día ${i + 1} · ${esc(s.n)}</b></label><ul>${s.c.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("")}
+    </details>`).join("")}
+    <p class="small muted" style="margin:0">Plan orientativo. Si tienes molestias o alguna lesión, baja la carga y consulta con un profesional. Calienta siempre 10-15 minutos y deja al menos un día de descanso completo a la semana.</p>
+  </div>`;
+  document.querySelectorAll("[data-k]").forEach(c => c.onchange = () => { if(c.checked) f.done[c.dataset.k] = 1; else delete f.done[c.dataset.k]; fisSave(); c.closest(".fsess").classList.toggle("done", c.checked); });
+};
 
 /* ---------- guía de instancias ---------- */
 const IF = [["bases","Bases"],["instancia","Instancia"],["medicion","Medición"],["fisicas","Físicas"],["psicos","Psicos"],["test","Test"],["sp","Supuesto"],["valenciano","Valenciano"],["entrevista","Entrevista"]];
@@ -928,7 +1104,7 @@ VIEWS.stats = () => {
     try{ const d = JSON.parse(await f.text()); if(!d || !d.q) throw 0; merge(d); scheduleSave(); toast("Copia importada"); render(); }
     catch(err){ toast("Ese archivo no es una copia válida"); }
   };
-  $("#reset").onclick = () => openSheet("¿Borrar el progreso?", `<div class="stack"><p style="margin:0">Se borrarán tus respuestas, fallos y notas de simulacros de este dispositivo. No se puede deshacer.</p><div class="btns"><button class="btn" id="r-no">Cancelar</button><button class="btn primary" id="r-yes">Borrar</button></div></div>`) || ($("#r-no").onclick = closeSheet, $("#r-yes").onclick = () => { P = { q:{}, exams:[], v:1, inst:P.inst }; dirty = true; scheduleSave(); flush(); closeSheet(); toast("Progreso borrado"); render(); });
+  $("#reset").onclick = () => openSheet("¿Borrar el progreso?", `<div class="stack"><p style="margin:0">Se borrarán tus respuestas, fallos y notas de simulacros de este dispositivo. No se puede deshacer.</p><div class="btns"><button class="btn" id="r-no">Cancelar</button><button class="btn primary" id="r-yes">Borrar</button></div></div>`) || ($("#r-no").onclick = closeSheet, $("#r-yes").onclick = () => { P = { q:{}, exams:[], v:1, inst:P.inst, fis:P.fis }; dirty = true; scheduleSave(); flush(); closeSheet(); toast("Progreso borrado"); render(); });
 };
 
 /* ---------- arranque ---------- */
