@@ -142,6 +142,19 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .grid-nav button.flg{border-color:var(--warn);color:var(--warn)}
 .grid-nav button.cur{outline:2px solid var(--accent)}
 .grid-nav button sup{font-size:10px;margin-left:1px}
+.icard{display:block;text-align:left;width:100%;cursor:pointer;padding:14px}
+.ihead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}.ihead b{font-size:17px}
+.ibadge{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.ires{margin-left:auto;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--sunken)}
+.r-apto{background:var(--ok-soft);color:var(--ok)}.r-noapto{background:var(--ko-soft);color:var(--ko)}.r-nopres{background:var(--sunken);color:var(--muted)}
+.ichips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ichip{font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:3px 7px;background:var(--surface)}
+.ichip b{font-weight:700;color:var(--muted);margin-right:2px}.ichip.date{border-color:var(--accent)}.ichip.past{opacity:.6}
+.itbl table{font-size:13px;white-space:nowrap}.itbl tr[data-iid]{cursor:pointer}.itbl td,.itbl th{padding:6px 8px;text-align:center}
+.iform .ifield{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.iform input,.iform select,.iform textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-weight:400;width:100%;box-sizing:border-box}
+.iform .igrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.iform .chk{flex-direction:row;align-items:center;gap:8px;align-self:end;padding-bottom:10px}.iform .chk input{width:20px;height:20px}
 .mm-wrap{overflow:auto;height:calc(100dvh - 190px);min-height:360px;border:1px solid var(--line);border-radius:var(--r);background:var(--sunken);touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;cursor:grab}
 .mm-wrap svg{display:block}
 .mm-c{cursor:pointer}
@@ -215,6 +228,7 @@ const ICON = {
   back: '<svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>',
   close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>',
+  plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   stats: '<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
   grid: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>'
@@ -245,6 +259,7 @@ function merge(remote){
   const seen = new Set(P.exams.map(e => e.at));
   (remote.exams||[]).forEach(e => { if(!seen.has(e.at)) P.exams.push(e); });
   P.exams.sort((a,b) => a.at - b.at); P.exams = P.exams.slice(-60);
+  if(remote.inst && (!P.inst || (remote.inst.at||0) > (P.inst.at||0))) P.inst = remote.inst;
 }
 async function initStore(){
   try{
@@ -330,6 +345,7 @@ VIEWS.home = () => {
       <button class="mode" id="m-fails"><span class="tag">${fails} pendientes</span><h3>Repasar fallos</h3><p>Las preguntas que fallaste la última vez que salieron.</p></button>
       <button class="mode" id="m-mix"><span class="tag">${casos} casos</span><h3>Supuestos prácticos</h3><p>20 casos aplicados de todo el temario, con corrección al momento.</p></button>
     </div>
+    ${instHomeCard()}
     ${[...new Set(D.topics.map(t=>t.grupo))].map(g => { const ts = D.topics.filter(t=>t.grupo===g); return `<div class="eyebrow">Grupo ${g} · ${esc(ts[0].grupo_title)}</div><div class="list">${ts.map(topicRow).join("")}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas sobre los ${D.topics.length} temas del Decreto 179/2021 (anexo III). Apuntes redactados a partir de las leyes consolidadas y vigentes del BOE (octubre de 2026); comprueba siempre las bases de tu convocatoria.</p>
@@ -338,6 +354,7 @@ VIEWS.home = () => {
   $("#m-hard").onclick = () => go({ name:"examsetup", kind:"hard" });
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>q.k).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("No hay supuestos prácticos"); startSession({ title:"Supuestos prácticos", ids, mode:"study", kind:"casos" }); };
+  $("#m-inst").onclick = () => go({ name:"inst" });
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
   const rb = $("#resume"); if(rb) rb.onclick = () => { session = resume; go({ name:"test" }); };
   document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => go({ name:"topic", id:b.dataset.topic }));
@@ -412,6 +429,122 @@ function md(src, hl){
   if(hl){ hl.forEach(w => { if(w.length < 4) return; const re = new RegExp("(>[^<]*?)(" + w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "gi"); out = out.replace(re, "$1<mark>$2</mark>"); }); }
   return out;
 }
+
+
+/* ---------- guía de instancias ---------- */
+const IF = [["bases","Bases"],["instancia","Instancia"],["medicion","Medición"],["fisicas","Físicas"],["psicos","Psicos"],["test","Test"],["sp","Supuesto"],["valenciano","Valenciano"],["entrevista","Entrevista"]];
+const IRES = { pend:"Pendiente", apto:"Apto", noapto:"No apto", nopres:"No presentado" };
+const INST_SEED = [
+  { mun:"Buñol", tipo:"Bolsa", precio:80, psicos:"03/04", test:"25/05", res:"apto" },
+  { mun:"Cheste", tipo:"Bolsa", precio:100, test:"4/06", res:"noapto" },
+  { mun:"Alzira", tipo:"Plaza", precio:65, res:"nopres" },
+  { mun:"Torrevieja", tipo:"Bolsa", precio:65, bases:"13/06", instancia:"30/07", medicion:"11/12", fisicas:"11/12", res:"noapto" },
+  { mun:"Navarrés", tipo:"Bolsa", precio:50, bases:"180 BOP", instancia:"03/10", psicos:"convalidado", test:"17/12", res:"apto" },
+  { mun:"Alicante", tipo:"Plaza", precio:15, instancia:"10/05", medicion:"02/02", fisicas:"02/02", res:"pend" },
+  { mun:"Alberic", tipo:"Plaza", precio:59, bases:"4/10", instancia:"11/11", res:"pend" }
+];
+function instRows(){
+  if(!P.inst){ P.inst = { at: 0, rows: INST_SEED.map((r, i) => ({ id: "i" + Date.now().toString(36) + i, ...r })) }; }
+  return P.inst.rows;
+}
+function instSave(){ P.inst.at = Date.now(); scheduleSave(); }
+function instDates(r){
+  // Las fases van en orden: la primera fecha sin año se toma como la más reciente que no pase de 90 días en el futuro,
+  // y cada fecha siguiente, la primera que no sea anterior a la fase previa.
+  const now = new Date(); now.setHours(0,0,0,0);
+  const out = {}; let prev = null;
+  IF.forEach(([k]) => {
+    const m = String(r[k]||"").match(/\b(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\b/); if(!m) return;
+    const d = +m[1], mo = +m[2] - 1; if(d < 1 || d > 31 || mo < 0 || mo > 11) return;
+    let dt;
+    if(m[3]) dt = new Date(+m[3] < 100 ? 2000 + +m[3] : +m[3], mo, d);
+    else if(prev){ let y = prev.getFullYear(); dt = new Date(y, mo, d); if(dt < prev) dt = new Date(y + 1, mo, d); }
+    else { let y = now.getFullYear() + 1; dt = new Date(y, mo, d); while((dt - now) / 864e5 > 90) dt = new Date(--y, mo, d); }
+    out[k] = dt; prev = dt;
+  });
+  return out;
+}
+function instUpcoming(){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const ev = [];
+  instRows().forEach(r => { if(r.res && r.res !== "pend") return; const D2 = instDates(r); IF.forEach(([k, l]) => { const dt = D2[k]; if(dt && dt >= today) ev.push({ r, k, l, dt, days: Math.round((dt - today) / 864e5) }); }); });
+  return ev.sort((a, b) => a.dt - b.dt);
+}
+const fmtDay = dt => dt.toLocaleDateString("es-ES", { weekday:"short", day:"numeric", month:"short" });
+const inDays = n => n === 0 ? "hoy" : n === 1 ? "mañana" : `en ${n} días`;
+function instHomeCard(){
+  const rows = instRows(), up = instUpcoming()[0];
+  const gasto = rows.reduce((s, r) => s + (+r.precio || 0), 0);
+  return `<button class="card row" id="m-inst" style="border-radius:var(--r)"><div class="txt"><b>Guía de instancias</b><small>${rows.length} convocatorias · ${fmtEur(gasto)} en tasas${up ? ` · Próximo: ${esc(up.l.toLowerCase())} ${esc(up.r.mun)} ${inDays(up.days)}` : ""}</small></div>${chev}</button>`;
+}
+const fmtEur = n => (Math.round(n * 100) / 100).toLocaleString("es-ES") + " €";
+VIEWS.inst = () => {
+  topbar("Guía de instancias", { right:[{ id:"tb-add", icon:"plus", label:"Añadir convocatoria", on:() => instEdit(null) }] });
+  const rows = instRows(), f = view.f || "all", asTable = view.table;
+  const gasto = rows.reduce((s, r) => s + (+r.precio || 0), 0), cnt = k => rows.filter(r => (r.res || "pend") === k).length;
+  const list = rows.filter(r => f === "all" || (r.res || "pend") === f);
+  const up = instUpcoming();
+  const chips = r => { const D2 = instDates(r); return IF.filter(([k]) => r[k]).map(([k, l]) => { const dt = D2[k]; const past = dt && dt < new Date(new Date().toDateString()); return `<span class="ichip ${past ? "past" : dt ? "date" : ""}"><b>${l}</b> ${esc(r[k])}</span>`; }).join(""); };
+  $("#app").innerHTML = `<div class="stack">
+    <div class="hero">
+      <div class="stat"><b>${rows.length}</b><span>convocatorias</span></div>
+      <div class="stat"><b>${fmtEur(gasto)}</b><span>en tasas</span></div>
+      <div class="stat"><b>${cnt("apto")}<small style="font-size:.5em"> / ${cnt("noapto")}</small></b><span>aptos / no aptos</span></div>
+    </div>
+    <div class="eyebrow">Próximas fechas</div>
+    ${up.length ? `<div class="list">${up.slice(0, 6).map(e => `<button class="row" data-iid="${e.r.id}"><div class="num" style="width:auto;min-width:58px;font-size:15px">${e.days <= 7 ? `<span style="color:var(--ko)">${inDays(e.days)}</span>` : inDays(e.days)}</div><div class="txt"><b>${esc(e.r.mun)} · ${esc(e.l)}</b><small>${fmtDay(e.dt)}${e.r.tipo ? " · " + esc(e.r.tipo) : ""}</small></div>${chev}</button>`).join("")}</div>` : `<p class="small muted" style="margin:0">No hay fechas próximas. Escribe las fechas como 30/07 o 30/07/2027 y aparecerán aquí.</p>`}
+    <div class="seg" id="if">${[["all","Todas"],["pend","En curso"],["apto","Apto"],["noapto","No apto"]].map(([k, l]) => `<button aria-pressed="${k === f}" data-f="${k}">${l}</button>`).join("")}</div>
+    ${asTable ? `<div class="tbl itbl"><table><tr><th>Municipio</th><th>Tipo</th><th>Precio</th>${IF.map(([, l]) => `<th>${l}</th>`).join("")}<th>Resultado</th></tr>
+      ${list.map(r => `<tr data-iid="${r.id}"><td class="r-${r.res || "pend"}"><b>${esc(r.mun)}</b></td><td>${esc(r.tipo || "")}</td><td>${r.precio !== undefined && r.precio !== "" ? fmtEur(+r.precio) : ""}</td>${IF.map(([k]) => `<td>${esc(r[k] || "—")}</td>`).join("")}<td class="r-${r.res || "pend"}">${IRES[r.res || "pend"]}</td></tr>`).join("")}</table></div>`
+    : `<div class="stack" style="gap:10px">${list.map(r => `<button class="card icard" data-iid="${r.id}">
+        <div class="ihead"><b>${esc(r.mun)}</b><span class="ibadge">${esc(r.tipo || "")}${r.plazas ? " · " + esc(r.plazas) + " plazas" : ""}</span><span class="ires r-${r.res || "pend"}">${IRES[r.res || "pend"]}</span></div>
+        <div class="small muted">${r.precio !== undefined && r.precio !== "" ? "Tasa " + fmtEur(+r.precio) : "Tasa sin indicar"}${r.pagado ? " · pagada" : ""}${r.notas ? " · " + esc(r.notas.slice(0, 60)) : ""}</div>
+        <div class="ichips">${chips(r) || `<span class="small muted">Sin fechas todavía</span>`}</div></button>`).join("") || `<div class="card empty">Nada en esta lista.</div>`}</div>`}
+    <div class="btns"><button class="btn primary" id="i-add">Añadir convocatoria</button><button class="btn" id="i-view">${asTable ? "Ver como fichas" : "Ver como tabla"}</button><button class="btn" id="i-csv">Exportar a Excel (CSV)</button></div>
+    <p class="small muted" style="margin:0">Se guarda en este dispositivo junto con tu progreso y entra en la copia de seguridad (Estadísticas → Exportar). Escribe en cada fase una fecha (30/07) o un texto («convalidado», «180 BOP»).</p>
+  </div>`;
+  document.querySelectorAll("#if button").forEach(b => b.onclick = () => { view.f = b.dataset.f; render(); });
+  document.querySelectorAll("[data-iid]").forEach(b => b.onclick = () => instEdit(b.dataset.iid));
+  $("#i-add").onclick = () => instEdit(null);
+  $("#i-view").onclick = () => { view.table = !asTable; render(); };
+  $("#i-csv").onclick = () => {
+    const head = ["Municipio","Tipo","Plazas","Precio","Pagada",...IF.map(x => x[1]),"Resultado","Enlace","Notas"];
+    const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const csv = "﻿" + [head, ...rows.map(r => [r.mun, r.tipo, r.plazas, r.precio, r.pagado ? "sí" : "no", ...IF.map(([k]) => r[k]), IRES[r.res || "pend"], r.link, r.notas])].map(l => l.map(q).join(";")).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type:"text/csv" })); a.download = "guia-instancias.csv"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  };
+};
+function instEdit(id){
+  const rows = instRows(), r = id ? rows.find(x => x.id === id) : { tipo:"Plaza", res:"pend" };
+  if(!r) return;
+  const inp = (k, l, ph = "", type = "text") => `<label class="ifield"><span>${l}</span><input name="${k}" type="${type}" value="${esc(r[k] ?? "")}" placeholder="${ph}" ${type === "number" ? 'inputmode="decimal" step="0.01"' : ""}></label>`;
+  openSheet(id ? r.mun : "Nueva convocatoria", `<form class="stack iform" id="iform" autocomplete="off">
+    ${inp("mun", "Municipio", "Ej.: Gandia")}
+    <div class="igrid">
+      <label class="ifield"><span>Tipo</span><select name="tipo">${["Plaza","Bolsa","Plaza + bolsa","Movilidad"].map(o => `<option ${r.tipo === o ? "selected" : ""}>${o}</option>`).join("")}</select></label>
+      ${inp("plazas", "Plazas", "Nº", "number")}
+      ${inp("precio", "Tasa (€)", "0", "number")}
+      <label class="ifield chk"><input name="pagado" type="checkbox" ${r.pagado ? "checked" : ""}><span>Tasa pagada</span></label>
+    </div>
+    <div class="eyebrow">Fases · fecha (30/07) o texto</div>
+    <div class="igrid">${IF.map(([k, l]) => inp(k, l, "—")).join("")}</div>
+    <label class="ifield"><span>Resultado</span><select name="res">${Object.entries(IRES).map(([k, l]) => `<option value="${k}" ${(r.res || "pend") === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+    ${inp("link", "Enlace a las bases / BOP", "https://…", "url")}
+    <label class="ifield"><span>Notas</span><textarea name="notas" rows="3" placeholder="Requisitos, lugar del examen, temario…">${esc(r.notas || "")}</textarea></label>
+    ${r.link ? `<a class="btn" href="${esc(r.link)}" target="_blank" rel="noopener">Abrir enlace</a>` : ""}
+    <div class="btns">${id ? `<button type="button" class="btn" id="i-del" style="color:var(--ko)">Borrar</button>` : ""}<button type="submit" class="btn primary">Guardar</button></div>
+  </form>`);
+  $("#iform").onsubmit = e => {
+    e.preventDefault(); const fd = new FormData(e.target), o = {};
+    for(const [k, v] of fd.entries()) o[k] = typeof v === "string" ? v.trim() : v;
+    if(!o.mun) return toast("Escribe el municipio");
+    o.pagado = !!fd.get("pagado"); o.precio = o.precio === "" ? "" : +String(o.precio).replace(",", ".");
+    if(id) Object.assign(r, o); else rows.push({ id: "i" + Date.now().toString(36), ...o });
+    instSave(); closeSheet(); render(); toast("Guardado");
+  };
+  if($("#i-del")) $("#i-del").onclick = () => { if(!confirmDel()) return; P.inst.rows = rows.filter(x => x.id !== id); instSave(); closeSheet(); render(); toast("Convocatoria borrada"); };
+}
+function confirmDel(){ const b = $("#i-del"); if(b.dataset.sure) return true; b.dataset.sure = 1; b.textContent = "Pulsa otra vez para borrar"; return false; }
 
 /* ---------- resumen y mapa mental ---------- */
 VIEWS.resumen = () => {
@@ -795,7 +928,7 @@ VIEWS.stats = () => {
     try{ const d = JSON.parse(await f.text()); if(!d || !d.q) throw 0; merge(d); scheduleSave(); toast("Copia importada"); render(); }
     catch(err){ toast("Ese archivo no es una copia válida"); }
   };
-  $("#reset").onclick = () => openSheet("¿Borrar el progreso?", `<div class="stack"><p style="margin:0">Se borrarán tus respuestas, fallos y notas de simulacros de este dispositivo. No se puede deshacer.</p><div class="btns"><button class="btn" id="r-no">Cancelar</button><button class="btn primary" id="r-yes">Borrar</button></div></div>`) || ($("#r-no").onclick = closeSheet, $("#r-yes").onclick = () => { P = { q:{}, exams:[], v:1 }; dirty = true; scheduleSave(); flush(); closeSheet(); toast("Progreso borrado"); render(); });
+  $("#reset").onclick = () => openSheet("¿Borrar el progreso?", `<div class="stack"><p style="margin:0">Se borrarán tus respuestas, fallos y notas de simulacros de este dispositivo. No se puede deshacer.</p><div class="btns"><button class="btn" id="r-no">Cancelar</button><button class="btn primary" id="r-yes">Borrar</button></div></div>`) || ($("#r-no").onclick = closeSheet, $("#r-yes").onclick = () => { P = { q:{}, exams:[], v:1, inst:P.inst }; dirty = true; scheduleSave(); flush(); closeSheet(); toast("Progreso borrado"); render(); });
 };
 
 /* ---------- arranque ---------- */
