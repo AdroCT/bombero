@@ -137,6 +137,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .quote small{display:block;font-style:normal;color:var(--muted);margin-top:6px;font-size:13px}
 .bottombar{position:sticky;bottom:0;background:linear-gradient(to bottom,transparent,var(--bg) 30%);padding-top:16px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
 .flag[aria-pressed="true"]{background:var(--warn-soft);color:var(--warn);border-color:var(--warn)}
+.row.blockex{background:var(--accent-soft)}.row.blockex b{color:var(--accent)}
 .grid-nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
 .grid-nav button{border:1px solid var(--line);background:var(--surface);border-radius:8px;height:38px;font-weight:700;font-variant-numeric:tabular-nums;cursor:pointer;font-size:14px}
 .grid-nav button.ans{background:var(--sunken)}
@@ -323,11 +324,13 @@ VIEWS.home = () => {
       <button class="mode" id="m-mix"><span class="tag">Repaso</span><h3>No vistas</h3><p>20 preguntas que aún no te han salido, de todo el temario.</p></button>
     </div>
     <div class="eyebrow">Temario</div>
-    ${[...new Set(D.topics.map(t=>t.block))].map(b => `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${D.topics.filter(t=>t.block===b).map(topicRow).join("")}</div>`).join("")}
+    ${[...new Set(D.topics.map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
+      return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Examen de todo el bloque</b><small>Preguntas de los ${ts.length} temas · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas en ${D.topics.length} temas, sacadas del temario oficial de la OPE 2026 del Grupo Renfe (Operador/a de Entrada de Centros de Gestión de Incidencias y Operaciones).</p>
   </div>`;
   $("#m-sim").onclick = () => go({ name:"examsetup", kind:"sim" });
+  document.querySelectorAll("[data-bex]").forEach(b => b.onclick = () => go({ name:"examsetup", kind:"block", b:+b.dataset.bex }));
   $("#m-hard").onclick = () => go({ name:"examsetup", kind:"hard" });
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>!P.q[q.id]).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("Ya has visto todas las preguntas"); startSession({ title:"No vistas", ids, mode:"study", kind:"mix" }); };
@@ -362,6 +365,7 @@ VIEWS.topic = () => {
     <button class="btn" id="t-fail" ${fails ? "" : "disabled"}>Repasar fallos del tema (${fails})</button>
     ${(QBY[t.id]||[]).some(q=>q.k) ? `<button class="btn" id="t-casos">Supuestos prácticos del tema (${QBY[t.id].filter(q=>q.k).length})</button>` : ""}
     <button class="btn primary" id="t-exam">Examen del tema con tiempo</button>
+    ${D.topics.filter(x=>x.bn===t.bn).length > 1 ? `<button class="btn" id="t-bex">Examen de todo el ${esc(t.block.split("·")[0].trim().toLowerCase())}</button>` : ""}
     <div class="eyebrow">Apuntes del tema</div>
     <div class="list">${t.sections.map(s => `<button class="row" data-sec="${s.id}"><div class="txt"><b>${esc(s.title)}</b><small>${s.pages ? "Págs. " + esc(s.pages) + " · " : ""}${(QBY[t.id]||[]).filter(q=>q.s===s.id).length} preguntas</small></div>${chev}</button>`).join("")}</div>
   </div>`;
@@ -373,6 +377,7 @@ VIEWS.topic = () => {
   $("#t-new").onclick = () => { const qs = QBY[t.id].filter(q => !P.q[q.id]); if(!qs.length) return toast("Ya has visto todas las preguntas del tema"); startSession({ title:`${t.lab} · No vistas`, ids: sortByLevel(pick(qs)), mode:"study", kind:"topic" }); };
   $("#t-fail").onclick = () => startSession({ title:`${t.lab} · Fallos`, ids: shuffle(QBY[t.id].filter(q=>isFailed(q.id)).map(q=>q.id)), mode:"study", kind:"fails" });
   if($("#t-casos")) $("#t-casos").onclick = () => startSession({ title:`${t.lab} · Supuestos`, ids: shuffle(QBY[t.id].filter(q=>q.k).map(q=>q.id)), mode:"study", kind:"casos" });
+  if($("#t-bex")) $("#t-bex").onclick = () => go({ name:"examsetup", kind:"block", b:t.bn });
   $("#t-exam").onclick = () => { const ids = shuffle(QBY[t.id].filter(q=>q.l>=2).map(q=>q.id)).slice(0,30); startSession({ title:`Examen · ${t.lab}`, ids, mode:"exam", kind:"custom", minutes:Math.round(ids.length*1.5) }); };
   document.querySelectorAll("[data-sec]").forEach(b => b.onclick = () => go({ name:"notes", id:t.id, sec:b.dataset.sec }));
 };
@@ -415,6 +420,7 @@ VIEWS.notes = () => {
 
 /* ---------- configuración de simulacro ---------- */
 VIEWS.examsetup = () => {
+  if(view.kind === "block") return blockSetup();
   const hard = view.kind === "hard";
   topbar(hard ? "Simulacro muy difícil" : "Simulacro");
   const n = ls("renfe-exlen-" + view.kind) || 80;
@@ -437,6 +443,38 @@ VIEWS.examsetup = () => {
   document.querySelectorAll("#exlen button").forEach(b => b.onclick = () => { sel = +b.dataset.n; ls("renfe-exlen-" + view.kind, sel); document.querySelectorAll("#exlen button").forEach(x => x.setAttribute("aria-pressed", x === b)); upd(); });
   $("#ex-go").onclick = () => { const ids = buildExam(sel, hard); startSession({ title: hard ? "Simulacro muy difícil" : "Simulacro", ids, mode:"exam", kind: view.kind, minutes: sel }); };
 };
+
+function blockSetup(){
+  const ts = D.topics.filter(t => t.bn === view.b), name = ts[0].block;
+  const pool = D.questions.filter(q => TOP[q.t].bn === view.b);
+  topbar("Examen del bloque");
+  let sel = Math.min(ls("renfe-bexlen") || 40, pool.length), hard = !!ls("renfe-bexhard");
+  const lens = [20, 40, 60, 80].filter(k => k <= pool.length);
+  $("#app").innerHTML = `<div class="stack">
+    <div><div class="eyebrow">${esc(name)}</div><h2 style="font-size:28px;margin-top:4px">Examen de todo el bloque</h2></div>
+    <div class="card stack small">
+      <div>Preguntas de los <b>${ts.length} temas</b> del bloque, repartidas según el tamaño de cada tema (${ts.map(t => `${t.lab}: ${QBY[t.id].length}`).join(" · ")}).</div>
+      <div>4 opciones; <b>acierto +1</b>, <b>fallo −0,44</b>, en blanco 0. Apto con la mitad de los puntos. Tiempo: 1 minuto por pregunta. No ves si aciertas hasta entregar.</div>
+    </div>
+    <div class="eyebrow">Número de preguntas</div>
+    <div class="seg" id="exlen">${lens.map(k => `<button aria-pressed="${k === sel}" data-n="${k}">${k}</button>`).join("")}</div>
+    <div class="eyebrow">Dificultad</div>
+    <div class="seg" id="exdif"><button aria-pressed="${!hard}" data-h="0">Normal</button><button aria-pressed="${hard}" data-h="1">Solo difícil</button></div>
+    <p class="muted small" id="extime" style="margin:0"></p>
+    <button class="btn primary block" id="ex-go">Empezar</button>
+  </div>`;
+  const upd = () => $("#extime").textContent = `${sel} preguntas · ${sel} minutos.`; upd();
+  document.querySelectorAll("#exlen button").forEach(b => b.onclick = () => { sel = +b.dataset.n; ls("renfe-bexlen", sel); document.querySelectorAll("#exlen button").forEach(x => x.setAttribute("aria-pressed", x === b)); upd(); });
+  document.querySelectorAll("#exdif button").forEach(b => b.onclick = () => { hard = b.dataset.h === "1"; ls("renfe-bexhard", hard); document.querySelectorAll("#exdif button").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+  $("#ex-go").onclick = () => {
+    const W = hard ? {1:0,2:0,3:4,4:6} : {1:1,2:3.5,3:3.5,4:2}, chosen = [], used = new Set();
+    let left = sel; const tot = pool.length;
+    ts.forEach((t, i) => { const k = i === ts.length - 1 ? left : Math.round(sel * QBY[t.id].length / tot); left -= k;
+      weightedPick(QBY[t.id], k, W).forEach(q => { chosen.push(q); used.add(q.id); }); });
+    if(chosen.length < sel) weightedPick(pool.filter(q => !used.has(q.id)), sel - chosen.length, hard ? {1:1,2:2,3:4,4:6} : W).forEach(q => chosen.push(q));
+    startSession({ title:`Examen · ${name.split("·")[0].trim()}`, ids: shuffle(chosen).map(q => q.id), mode:"exam", kind:"block", minutes: sel });
+  };
+}
 function weightedPick(pool, n, weights){
   // pool: preguntas; weights por nivel
   const by = {1:[],2:[],3:[],4:[]}; shuffle(pool).forEach(q => by[q.l].push(q));
