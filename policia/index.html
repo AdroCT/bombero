@@ -142,6 +142,9 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .grid-nav button.flg{border-color:var(--warn);color:var(--warn)}
 .grid-nav button.cur{outline:2px solid var(--accent)}
 .grid-nav button sup{font-size:10px;margin-left:1px}
+.flvl{display:flex;flex-direction:column;gap:4px}.flvl span{padding-left:10px;border-left:3px solid var(--line)}
+.lv-lejos{border-color:var(--ko)!important}.lv-cerca{border-color:var(--warn)!important}.lv-justo{border-color:var(--accent)!important}.lv-margen{border-color:var(--ok)!important}
+.fnotes{margin:0 0 0 18px;padding:0;line-height:1.45}
 .ftest{display:block;text-align:left;width:100%;cursor:pointer;padding:14px}
 .fst{margin-left:auto;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--sunken)}
 .fst.good,.fgrid b.good{color:var(--ok)}.fst.good{background:var(--ok-soft)}.fst.bad,.fgrid b.bad{color:var(--ko)}.fst.bad{background:var(--ko-soft)}.fst.warn,.fgrid b.warn{color:var(--warn)}
@@ -538,73 +541,142 @@ function fisConfig(){
     f.tests.forEach(t => ["h", "m"].forEach(s => { const v = parseT(fd.get(s + "_" + t.id) || "", t.u); if(v) t.min[s] = v; })); fisSave(); closeSheet(); render(); };
   $("#f-reset").onclick = () => { f.tests = FIS_DEF.map(t => ({ ...t, min:{ ...t.min } })); fisSave(); closeSheet(); render(); toast("Mínimos restaurados"); };
 }
-// ---- plan ----
+// ---- plan adaptativo ----
+// Se recalcula cada vez que lo abres: parte de tu última marca, mira tu tendencia (cuánto mejoras por semana),
+// proyecta dónde llegarás el día del examen y reparte sesiones, volumen e intensidad según lo lejos que estés.
+const WEEK = 7 * 864e5;
+const monday = d => { const x = new Date(d); x.setHours(0,0,0,0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };
+const iso = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+function fisStatus(t){
+  const f = fisData(), ms = f.marks.filter(m => m.t === t.id).sort((a, b) => a.d.localeCompare(b.d));
+  const min = fisMin(t), goal = t.low ? min * 0.96 : min * 1.04;
+  if(!ms.length) return { t, min, goal, cur:null, mg:null, lvl:"sin", w:2.5, rate:null, proj:null, n:0 };
+  const last = ms[ms.length - 1], cur = last.v, mg = fisMargin(t, cur);
+  // tendencia: mejora por semana entre la primera marca de las últimas 6 semanas y la última
+  let rate = null; const recent = ms.filter(m => new Date(last.d) - new Date(m.d) <= 6 * WEEK);
+  if(recent.length >= 2){ const dw = (new Date(last.d) - new Date(recent[0].d)) / WEEK; if(dw >= 0.5) rate = (t.low ? recent[0].v - cur : cur - recent[0].v) / dw; }
+  const ex = fisExamDate(), wl = ex ? Math.max(0, (ex - new Date()) / WEEK) : 8;
+  const proj = rate == null ? null : (t.low ? cur - Math.max(0, rate) * Math.min(wl, 12) * 0.7 : cur + Math.max(0, rate) * Math.min(wl, 12) * 0.7);
+  const projOk = proj == null ? null : (t.low ? proj <= min : proj >= min);
+  const lvl = mg < -8 ? "lejos" : mg < 0 ? "cerca" : mg < 4 ? "justo" : "margen";
+  let w = { lejos:3.2, cerca:2.4, justo:1.5, margen:0.8 }[lvl];
+  if(projOk === false) w += 0.8;            // a este ritmo no llegas: refuerzo
+  if(rate != null && rate <= 0 && mg < 4) w += 0.5; // estancado o empeorando
+  if(projOk === true && lvl === "cerca") w -= 0.3;
+  return { t, min, goal, cur, mg, lvl, w, rate, proj, projOk, n: ms.length, lastDate: last.d };
+}
 function fisPlan(){
-  const f = fisData(), today = new Date(new Date().toDateString());
-  const ex = fisExamDate(); let weeks = ex ? Math.ceil((ex - today) / 864e5 / 7) : 8; weeks = Math.max(1, Math.min(weeks, 20));
-  const T = {}; f.tests.forEach(t => { const b = fisBest(t.id); const cur = b ? b.last.v : null; const mg = cur == null ? null : fisMargin(t, cur);
-    // objetivo: un 4 % mejor que el mínimo
-    const goal = t.low ? fisMin(t) * 0.96 : fisMin(t) * 1.04;
-    T[t.id] = { t, cur, mg, goal, w: mg == null ? 2 : mg < 0 ? 3 + Math.min(3, -mg / 3) : mg < 4 ? 2 : 1 }; });
-  const has = id => T[id];
-  const r1k = has("r1k"), v60 = has("v60"), n50 = has("n50"), bal = has("bal");
-  const pace400 = r1k ? r1k.goal * 0.4 : null, pace200 = r1k ? r1k.goal * 0.2 : null;
-  const sec = v => fmtT(Math.round(v), "s");
-  const S = {
-    R: (ph) => ({ k:"R", n:"Resistencia · 1000 m", c: ph === 0 ? [`Calentamiento 10 min suave + movilidad`, `Carrera continua ${25 + Math.min(10, weeks)} min a ritmo cómodo (puedes hablar)`, `4 × 80 m progresivos, vuelta andando`]
-      : ph === 1 ? [`Calentamiento 15 min + 4 progresivos`, `${r1k && r1k.w >= 3 ? 8 : 6} × 200 m en ${sec(pace200 - 2)} · recuperación 1:30 andando`, `10 min suave`]
-      : ph === 2 ? [`Calentamiento 15 min + 4 progresivos`, `3 × 400 m en ${sec(pace400)} · rec. 3 min`, `1 × 300 m lo más rápido posible`, `10 min suave`]
-      : [`Calentamiento 12 min`, `2 × 400 m a ritmo de examen (${sec(pace400)}) · rec. 3 min`, `Estiramientos suaves`] }),
-    V: (ph) => ({ k:"V", n:"Velocidad · 60 m", c: ph === 0 ? [`Calentamiento 12 min + técnica: skipping, talones, zancadas (2 × 30 m cada uno)`, `6 × 30 m al 90 % desde salida de pie · rec. 2 min`, `Core: 3 × 30 s plancha frontal y lateral`]
-      : ph === 1 ? [`Calentamiento + técnica de carrera`, `6 × 20 m salida a la voz «listos-ya» · rec. 90 s`, `4 × 60 m al 95 % · rec. 3-4 min`]
-      : ph === 2 ? [`Calentamiento + 4 aceleraciones`, `3 × 60 m cronometrados como en el examen (anota el mejor) · rec. 5 min`, `2 × 40 m lanzados`]
-      : [`Calentamiento`, `4 × 30 m salidas a la voz al 90 %`, `Nada de fatiga: sal con ganas de más`] }),
-    N: (ph) => ({ k:"N", n:"Natación · 50 m libre", c: ph === 0 ? [`400 m suave variando estilos`, `8 × 25 m técnica de crol (respiración cada 3, brazada larga) · rec. 30 s`, `4 × 50 m cómodos · rec. 45 s`]
-      : ph === 1 ? [`300 m calentamiento`, `${n50 && n50.w >= 3 ? 10 : 8} × 25 m rápido (${n50 ? sec(n50.goal / 2 - 1) : "fuerte"}) · rec. 40 s`, `4 × 50 m con salida y viraje · rec. 1 min`, `200 m suave`]
-      : ph === 2 ? [`300 m calentamiento + 4 × 15 m salidas`, `3 × 50 m a ritmo de examen (${n50 ? sec(n50.goal) : "objetivo"}) · rec. 3 min`, `200 m suave`]
-      : [`300 m suave`, `2 × 25 m rápidos con salida`, `1 × 50 m al 90 %`] }),
-    F: (ph) => ({ k:"F", n:"Fuerza + balón medicinal", c: ph === 3 ? [`Movilidad de hombros y cadera`, `2 × 5 lanzamientos técnicos de balón (${fisData().sexo === "m" ? "3" : "4"} kg) sin llegar a fatiga`]
-      : [`Calentamiento: movilidad de hombros, 2 × 10 lanzamientos ligeros`, `Balón ${fisData().sexo === "m" ? "3" : "4"} kg: ${ph === 2 ? "4 × 3 lanzamientos máximos (mide el mejor)" : "4 × 6 lanzamientos técnicos (pies paralelos, extensión de cadera, brazos por detrás de la cabeza)"}`, `Fuerza ${ph === 0 ? "3 × 12" : "4 × 6"}: sentadilla, press de hombros, dominadas o remo, puente de glúteo`, `Pliometría: ${ph === 0 ? "3 × 6" : "4 × 5"} saltos al cajón o de longitud a pies juntos`, `Core: 3 × 10 rotaciones con balón + 3 × 30 s plancha`] })
+  const f = fisData(), today = new Date(new Date().toDateString()), m0 = monday(today);
+  const ex = fisExamDate();
+  let weeks = ex ? Math.ceil((monday(ex) - m0) / WEEK) + 1 : 8; weeks = Math.max(1, Math.min(weeks, 20));
+  const ST = {}; f.tests.forEach(t => ST[t.id] = fisStatus(t));
+  const sx = f.sexo === "m" ? "m" : "h", n = f.dias || 4, sec = v => fmtT(Math.round(v * 10) / 10, "s");
+  // objetivo intermedio de la semana w: avanza desde la marca actual hasta el objetivo final
+  const target = (st, w) => { if(st.cur == null) return null; const fr = weeks <= 1 ? 1 : Math.min(1, (w + 1) / Math.max(1, weeks - 1)); const from = st.cur, to = st.t.low ? Math.min(st.goal, st.cur) : Math.max(st.goal, st.cur); return from + (to - from) * fr; };
+  const notes = [];
+  Object.values(ST).forEach(st => {
+    if(st.cur == null) notes.push(`<b>${esc(st.t.n)}</b>: sin marca. La primera semana haz un test para saber de dónde partes.`);
+    else if(st.projOk === false) notes.push(`<b>${esc(st.t.n)}</b>: a tu ritmo actual (${st.rate > 0 ? "mejoras " + fmtT(Math.abs(st.rate), st.t.u).replace(" s", " s").replace(" m", " m") + " por semana" : "sin mejora reciente"}) no llegarías al mínimo: le doy más sesiones y más intensidad.`);
+    else if(st.rate != null && st.rate <= 0 && st.mg < 4) notes.push(`<b>${esc(st.t.n)}</b>: estancado en las últimas semanas: cambio el estímulo y añado volumen.`);
+    else if(st.lvl === "margen") notes.push(`<b>${esc(st.t.n)}</b>: vas con margen (${"+" + st.mg.toFixed(1).replace(".", ",")} %): solo mantenimiento para dar tiempo a las demás.`);
+    else if(st.projOk === true) notes.push(`<b>${esc(st.t.n)}</b>: vas bien encaminado; a este ritmo llegas al examen por encima del mínimo.`);
+  });
+  // reparto de sesiones semanales (mayores restos)
+  const ids = Object.keys(ST), tw = ids.reduce((s, id) => s + ST[id].w, 0);
+  const alloc = {}; let used = 0;
+  ids.forEach(id => { alloc[id] = Math.floor(n * ST[id].w / tw); used += alloc[id]; });
+  ids.slice().sort((a, b) => (n * ST[b].w / tw % 1) - (n * ST[a].w / tw % 1)).forEach(id => { if(used < n){ alloc[id]++; used++; } });
+  // ninguna prueba se queda sin tocar más de una semana: si tiene 0, alterna semanas (mantenimiento)
+  const zero = ids.filter(id => !alloc[id]);
+  const SES = {
+    r1k(st, ph, w, k){ const tg = target(st, w) ?? st.min * (st.t.low ? 1.05 : 1); const p400 = tg * 0.4, p200 = tg * 0.2, lejos = st.lvl === "lejos" || st.lvl === "sin";
+      const cont = Math.round((lejos ? 30 : 22) + Math.min(15, w * 2));
+      if(ph === 3) return [`Calentamiento 12 min`, `2 × 400 m a ritmo de examen (${sec(st.goal * 0.4)}) · rec. 3 min`, `Estira suave. Nada de fatiga`];
+      if(ph === 0 && k % 2 === 1) return [`Calentamiento 10 min`, `Fartlek ${Math.round(cont * 0.8)} min: alterna 2 min a ritmo vivo (${sec(p400 * 2.5 / 2 + 6)}/500 m aprox.) y 2 min suave`, `4 × 100 m en cuesta suave, bajada andando`];
+      if(ph === 0 || (lejos && k === 0)) return [`Calentamiento 10 min + movilidad`, `${cont} min de carrera continua cómoda${lejos ? " (base aeróbica: es lo que más te falta)" : ""}`, `${lejos ? 6 : 4} × 80 m progresivos, vuelta andando`];
+      if(ph === 1) return k % 2 ? [`Calentamiento 15 min + 4 progresivos`, `${lejos ? 5 : 4} × 400 m en ${sec(p400 + (lejos ? 3 : 1))} · rec. 2 min`, `10 min suave`] : [`Calentamiento 15 min + 4 progresivos`, `${lejos ? 10 : st.lvl === "cerca" ? 8 : 6} × 200 m en ${sec(p200 - 1)} · rec. 1:30 andando`, `10 min suave`];
+      return k % 2 ? [`Calentamiento 15 min`, `${lejos ? 3 : 2} × 600 m en ${sec(tg * 0.6)} · rec. 4 min`, `10 min suave`] : [`Calentamiento 15 min + 4 progresivos`, `3 × 400 m en ${sec(st.goal * 0.4 - 1)} · rec. 3 min`, `1 × 300 m a tope`, `10 min suave`];
+    },
+    v60(st, ph, w, k){ const tg = target(st, w), lejos = st.lvl === "lejos" || st.lvl === "sin";
+      if(ph === 3) return [`Calentamiento`, `4 × 30 m salidas a la voz al 90 %`, `Sal con ganas de más`];
+      if(ph === 0) return [`Calentamiento 12 min + técnica: skipping, talones, zancadas (2 × 30 m cada uno)`, `${lejos ? 8 : 6} × 30 m al 90 % desde salida de pie · rec. 2 min`, lejos ? `Fuerza de piernas: 3 × 8 sentadilla + 3 × 6 saltos a pies juntos` : `Core: 3 × 30 s plancha frontal y lateral`];
+      if(ph === 1) return [`Calentamiento + técnica de carrera`, `6 × 20 m salida a la voz «listos-ya» · rec. 90 s`, `${lejos ? 5 : 4} × 60 m al 95 %${tg ? ` (objetivo ${sec(tg)})` : ""} · rec. 3-4 min`];
+      return [`Calentamiento + 4 aceleraciones`, `3 × 60 m cronometrados como en el examen${tg ? ` (objetivo ${sec(tg)})` : ""} · rec. 5 min`, `2 × 40 m lanzados`];
+    },
+    n50(st, ph, w, k){ const tg = target(st, w), lejos = st.lvl === "lejos" || st.lvl === "sin";
+      if(ph === 3) return [`300 m suave`, `2 × 25 m rápidos con salida`, `1 × 50 m al 90 %`];
+      if(ph === 0 && k % 2 === 1) return [`300 m suave`, `${lejos ? 8 : 6} × 50 m: 25 m técnica + 25 m fuerte · rec. 40 s`, `4 × 25 m solo patada con tabla`, `200 m suave`];
+      if(ph === 0 || (lejos && k === 0)) return [`${lejos ? 600 : 400} m suave variando estilos`, `${lejos ? 12 : 8} × 25 m técnica de crol (respiración cada 3, brazada larga, patada continua) · rec. 30 s`, `${lejos ? 6 : 4} × 50 m cómodos · rec. 45 s`];
+      if(ph === 1) return [`300 m calentamiento`, `${lejos ? 12 : st.lvl === "cerca" ? 10 : 8} × 25 m rápido${tg ? ` (en ${sec(tg / 2 - 1)})` : ""} · rec. 40 s`, `4 × 50 m con salida y viraje · rec. 1 min`, `200 m suave`];
+      return [`300 m calentamiento + 4 × 15 m salidas`, `3 × 50 m a ritmo de examen${tg ? ` (${sec(tg)})` : ""} · rec. 3 min`, `200 m suave`];
+    },
+    bal(st, ph, w, k){ const tg = target(st, w), kg = sx === "m" ? 3 : 4, lejos = st.lvl === "lejos" || st.lvl === "sin";
+      if(ph === 3) return [`Movilidad de hombros y cadera`, `2 × 5 lanzamientos técnicos (${kg} kg) sin llegar a fatiga`];
+      return [`Calentamiento: movilidad de hombros, 2 × 10 lanzamientos ligeros`, `Balón ${kg} kg: ${ph === 2 ? `4 × 3 lanzamientos máximos${tg ? ` (objetivo ${fmtT(tg, "m")})` : ""}` : `${lejos ? 5 : 4} × 6 lanzamientos técnicos (pies paralelos, extensión de cadera, brazos por detrás de la cabeza)`}`,
+        `Fuerza ${ph === 0 || lejos && k === 0 ? "3 × 12" : "4 × 6"}: sentadilla, press de hombros, ${lejos ? "pull-over con mancuerna, " : ""}dominadas o remo, puente de glúteo`, `Pliometría: ${ph === 0 ? "3 × 6" : "4 × 5"} saltos al cajón o de longitud a pies juntos`, `Core: 3 × 10 rotaciones con balón${lejos ? " + 3 × 10 lanzamientos contra la pared" : ""} + 3 × 30 s plancha`];
+    }
   };
-  // reparto semanal según prioridad
-  const order = Object.values(T).sort((a, b) => b.w - a.w).map(x => x.t.id);
-  const map = { r1k:"R", v60:"V", n50:"N", bal:"F" };
-  const types = order.map(id => map[id]).filter(Boolean);
-  const n = f.dias || 4; let slots = types.slice(0, n);
-  while(slots.length < n) slots.push(map[order[(slots.length - types.length) % Math.max(1, Math.min(2, order.length))]]);
-  const seq = ["R", "V", "N", "F"].flatMap(k => slots.filter(x => x === k)); // agrupa por tipo y luego intercala
-  const inter = []; const pool = seq.slice(); let last = null; while(pool.length){ let i = pool.findIndex(x => x !== last); if(i < 0) i = 0; last = pool.splice(i, 1)[0]; inter.push(last); }
-  if(n === 3 && types.includes("V") && types.includes("F")){ /* con 3 días, velocidad y fuerza van juntas */ }
+  const NAME = { r1k:"Resistencia · 1000 m", v60:"Velocidad · 60 m", n50:"Natación · 50 m", bal:"Fuerza + balón medicinal" };
   const plan = [];
   for(let w = 0; w < weeks; w++){
-    const left = weeks - w; const ph = left === 1 ? 3 : left <= 3 ? 2 : (w < Math.max(1, Math.floor(weeks / 3)) ? 0 : 1);
-    let sess = inter.map(k => S[k](ph));
-    if(n === 3){ const vi = sess.findIndex(s => s.k === "V"), fi = sess.findIndex(s => s.k === "F"); if(vi >= 0 && fi >= 0){ sess[vi] = { k:"VF", n:"Velocidad + fuerza", c: sess[vi].c.concat(sess[fi].c.slice(1, 3)) }; sess.splice(fi, 1); sess.push(S[T.r1k && T.r1k.w >= T.n50?.w ? "R" : "N"](ph)); } }
-    if(ph === 3){ sess = sess.slice(0, Math.min(3, sess.length)); sess.push({ k:"D", n:"Descanso", c:["Los 2 días antes del examen: descanso o 20 min de paseo. Duerme bien, hidrátate y prepara gorro, gafas y certificado médico."] }); }
-    if(ph === 2 && left === 2) sess[sess.length - 1] = { k:"SIM", n:"Simulacro de las pruebas", c:["Hazlas en el orden del examen y con descansos reales: 60 m (2 intentos), balón (1), 1000 m (1) y 50 m libre (1).", "Apunta las marcas en la app: el plan de la última semana se ajusta solo."] };
-    const st = new Date(today); st.setDate(st.getDate() + w * 7);
-    plan.push({ w, ph, start: st, sess });
+    const left = weeks - w, ph = left === 1 ? 3 : left <= 3 ? 2 : (w < Math.max(1, Math.floor(weeks / 3)) ? 0 : 1);
+    const list = [];
+    ids.forEach(id => { for(let k = 0; k < alloc[id]; k++) list.push([id, k]); });
+    if(zero.length){ // mantenimiento alterno sin pasarse de los días disponibles
+      if(list.length >= n){ const top = ids.filter(id => alloc[id] > 1).sort((a, b) => alloc[b] - alloc[a])[0]; const i = top ? list.map(x => x[0]).lastIndexOf(top) : -1; if(i >= 0) list.splice(i, 1); }
+      if(list.length < n) list.push([zero[w % zero.length], 0]);
+    }
+    while(list.length > n) list.pop();
+    // intercala para no repetir el mismo tipo dos días seguidos
+    const pool = list.sort((a, b) => ST[b[0]].w - ST[a[0]].w), out = []; let last = null;
+    while(pool.length){ let i = pool.findIndex(x => x[0] !== last); if(i < 0) i = 0; const it = pool.splice(i, 1)[0]; out.push(it); last = it[0]; }
+    let sess = out.map(([id, k]) => ({ id, k:id, n: NAME[id] || id, c: SES[id] ? SES[id](ST[id], ph, w, k) : [] }));
+    if(w === 0) ids.filter(id => ST[id].cur == null).forEach(id => { const s = sess.find(x => x.id === id); if(s) s.c.unshift(`Primero: test de ${ST[id].t.n} y apunta la marca`); });
+    else if(ph < 3 && w % 3 === 2) sess.forEach(s => { if(ST[s.id] && ST[s.id].lvl !== "margen") s.c.push(`Test de control: hazte la prueba al final y apunta la marca para que ajuste el plan`); });
+    if(ph === 2 && left === 2 && sess.length) sess[sess.length - 1] = { id:"sim", n:"Simulacro de las pruebas", c:["En el orden del examen y con descansos reales: 60 m (2 intentos), balón (1), 1000 m (1) y 50 m libre (1).", "Apunta las marcas: la última semana se ajusta sola."] };
+    if(ph === 3){ sess = sess.slice(0, Math.min(3, sess.length)); sess.push({ id:"rest", n:"Descanso", c:["Los 2 días antes del examen: descanso o 20 min de paseo. Duerme bien, hidrátate y prepara gorro, gafas y certificado médico."] }); }
+    const st = new Date(m0.getTime() + w * WEEK);
+    const tg = ids.map(id => { const v = target(ST[id], w); return v == null || ST[id].lvl === "margen" ? null : `${ST[id].t.n.replace(/^(Carrera|Natación) /, "")} ${fmtT(v, ST[id].t.u)}`; }).filter(Boolean);
+    plan.push({ w, ph, start: st, sess, tg });
   }
-  return { weeks, plan, T };
+  return { weeks, plan, ST, notes, alloc };
 }
 const PHN = ["Base", "Desarrollo", "Específica", "Puesta a punto"];
+let COACH = undefined;
+async function loadCoach(){ if(COACH !== undefined) return COACH; try{ const r = await fetch("plan-fisico.json", { cache:"no-store" }); COACH = r.ok ? await r.json() : null; }catch(e){ COACH = null; } return COACH; }
+function fisSummary(){
+  const f = fisData(), { ST, plan } = fisPlan();
+  const lines = [`Preparación física · ${f.sexo === "m" ? "mujer" : "hombre"} · físicas: ${f.fecha || "sin fecha"} · ${f.dias} días/semana`];
+  f.tests.forEach(t => { const ms = f.marks.filter(m => m.t === t.id).sort((a, b) => a.d.localeCompare(b.d)); lines.push(`${t.n} (mín. ${fmtT(fisMin(t), t.u)}): ${ms.length ? ms.map(m => `${m.d} ${fmtT(m.v, t.u)}`).join(", ") : "sin marcas"}`); });
+  const wk0 = plan[0]; const done = wk0 ? wk0.sess.filter((s, i) => f.done[`${iso(wk0.start)}:${i}`]).length : 0;
+  const prev = iso(new Date(monday(new Date()).getTime() - WEEK)); const pd = Object.keys(f.done).filter(k => k.startsWith(prev)).length;
+  lines.push(`Sesiones hechas: semana pasada ${pd}, esta semana ${done}/${wk0 ? wk0.sess.length : 0}`);
+  return lines.join("\n");
+}
 VIEWS.fisplan = () => {
-  const f = fisData(); const { plan, T } = fisPlan();
+  const f = fisData(); const { plan, ST, notes, alloc } = fisPlan();
   topbar("Mi plan de entrenamiento");
-  const pr = Object.values(T).sort((a, b) => b.w - a.w);
-  const key = (w, i) => `${f.fecha || "x"}:${w}:${i}`;
+  const key = (wk, i) => `${iso(wk.start)}:${i}`;
+  const lvlTxt = { sin:"sin marca", lejos:"lejos del mínimo", cerca:"cerca del mínimo", justo:"apto justo", margen:"con margen" };
   $("#app").innerHTML = `<div class="stack">
-    <div class="card stack small" style="gap:6px">
+    <div id="coach"></div>
+    <div class="card stack small" style="gap:8px">
       <div><b>${plan.length} semanas · ${f.dias} días por semana</b>${fisExamDate() ? "" : " (sin fecha de examen: plan de 8 semanas)"}</div>
-      <div>Prioridad: ${pr.map(x => `<b>${esc(x.t.n)}</b> ${x.mg == null ? "(sin marca)" : x.mg < 0 ? "(no llegas)" : x.mg < 4 ? "(justo)" : "(con margen)"}`).join(" › ")}</div>
-      <div class="muted">Objetivo de cada prueba: un 4 % mejor que el mínimo para ir con margen. Al apuntar marcas nuevas el plan se recalcula.</div>
+      <div class="flvl">${Object.values(ST).sort((a, b) => b.w - a.w).map(st => `<span class="lv-${st.lvl}"><b>${esc(st.t.n)}</b> ${lvlTxt[st.lvl]}${st.cur != null ? ` · ${fmtT(st.cur, st.t.u)}` : ""} · ${alloc[st.t.id] || "½"} ses./sem.</span>`).join("")}</div>
+      ${notes.length ? `<div class="eyebrow" style="margin-top:4px">Por qué el plan es así</div><ul class="fnotes">${notes.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
+      <div class="muted">Se recalcula solo cada vez que apuntas marcas: según tu marca actual, lo que has mejorado en las últimas semanas y lo que queda hasta el examen.</div>
     </div>
-    ${plan.map(wk => `<details class="card fweek" ${wk.w === 0 ? "open" : ""}><summary><b>Semana ${wk.w + 1}</b> · ${PHN[wk.ph]} <span class="small muted">desde ${wk.start.toLocaleDateString("es-ES", { day:"numeric", month:"short" })}</span><span class="small muted" style="margin-left:auto">${wk.sess.filter((s, i) => f.done[key(wk.w, i)]).length}/${wk.sess.length}</span></summary>
-      ${wk.sess.map((s, i) => `<div class="fsess ${f.done[key(wk.w, i)] ? "done" : ""}"><label><input type="checkbox" data-k="${key(wk.w, i)}" ${f.done[key(wk.w, i)] ? "checked" : ""}> <b>Día ${i + 1} · ${esc(s.n)}</b></label><ul>${s.c.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("")}
+    ${plan.map(wk => `<details class="card fweek" ${wk.w === 0 ? "open" : ""}><summary><b>${wk.w === 0 ? "Esta semana" : "Semana " + (wk.w + 1)}</b> · ${PHN[wk.ph]} <span class="small muted">desde el lunes ${wk.start.toLocaleDateString("es-ES", { day:"numeric", month:"short" })}</span><span class="small muted" style="margin-left:auto">${wk.sess.filter((s, i) => f.done[key(wk, i)]).length}/${wk.sess.length}</span></summary>
+      ${wk.tg.length ? `<div class="small" style="margin-top:8px"><b>Objetivo de la semana:</b> ${wk.tg.map(esc).join(" · ")}</div>` : ""}
+      ${wk.sess.map((s, i) => `<div class="fsess ${f.done[key(wk, i)] ? "done" : ""}"><label><input type="checkbox" data-k="${key(wk, i)}" ${f.done[key(wk, i)] ? "checked" : ""}> <b>Día ${i + 1} · ${esc(s.n)}</b></label><ul>${s.c.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("")}
     </details>`).join("")}
+    <div class="card stack small" style="gap:8px"><b>Revisión semanal con Claude</b><div class="muted">Copia el resumen de tus marcas y sesiones y pégalo en el chat de Claude: revisará cómo vas y te dejará aquí arriba ajustes personalizados.</div><button class="btn" id="f-copy">Copiar resumen para Claude</button></div>
     <p class="small muted" style="margin:0">Plan orientativo. Si tienes molestias o alguna lesión, baja la carga y consulta con un profesional. Calienta siempre 10-15 minutos y deja al menos un día de descanso completo a la semana.</p>
   </div>`;
   document.querySelectorAll("[data-k]").forEach(c => c.onchange = () => { if(c.checked) f.done[c.dataset.k] = 1; else delete f.done[c.dataset.k]; fisSave(); c.closest(".fsess").classList.toggle("done", c.checked); });
+  $("#f-copy").onclick = async () => { const t = fisSummary(); try{ await navigator.clipboard.writeText(t); toast("Copiado: pégalo en el chat de Claude"); }catch(e){ openSheet("Resumen para Claude", `<textarea style="width:100%;height:260px;font-size:13px">${esc(t)}</textarea>`); } };
+  loadCoach().then(c => { const el = $("#coach"); if(!el || !c || !c.notas) return;
+    el.innerHTML = `<div class="card stack small" style="gap:6px;border-color:var(--accent)"><div class="eyebrow">Ajustes de Claude · ${esc(c.fecha || "")}</div>${md(c.notas)}</div>`; });
 };
 
 /* ---------- guía de instancias ---------- */
