@@ -184,5 +184,11 @@
   "hash": "9948abb1c936",
   "title": "La Policía Local de la Comunitat Valenciana, segunda parte",
   "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T30.mp3"
+ },
+ "T31": {
+  "dur": 844,
+  "hash": "916e71b54a77",
+  "title": "Régimen disciplinario de la Policía Local",
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T31.mp3"
  }
 }
