@@ -26,7 +26,7 @@ def synth(text, voice, path):
 
 def hsh(ep): return hashlib.sha1(json.dumps(ep, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 only = sys.argv[1:]
-for f in sorted(glob.glob(os.path.join(D, 'scripts', 'T*.json'))):
+for f in sorted(glob.glob(os.path.join(D, 'scripts', '*.json'))):
     ep = json.load(open(f)); tid = ep['id']; h = hsh(ep)
     if only and tid not in only: continue
     if not only and idx.get(tid, {}).get('hash') == h and idx.get(tid, {}).get('v') == 'google': continue
