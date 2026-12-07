@@ -1,0 +1,83 @@
+1
+00:00:00,300 --> 00:00:06,700
+Un choque dura menos que un parpadeo. ¿Cómo medimos qué le pasa al material?
+
+2
+00:00:07,000 --> 00:00:11,300
+En una máquina de ensayos normal, romper una probeta lleva minutos.
+
+3
+00:00:11,500 --> 00:00:15,300
+En un impacto, todo ocurre muchísimo más rápido…
+
+4
+00:00:15,500 --> 00:00:19,800
+…y el material no responde igual.
+
+5
+00:00:20,000 --> 00:00:23,800
+Para medirlo usamos la barra Hopkinson.
+
+6
+00:00:24,000 --> 00:00:29,800
+Son dos barras largas de acero, con la probeta colocada entre ambas.
+
+7
+00:00:30,000 --> 00:00:35,800
+Una galga en cada barra mide su deformación. Las barras no se dañan: son el sensor.
+
+8
+00:00:36,000 --> 00:00:41,800
+Disparamos un proyectil contra la primera barra.
+
+9
+00:00:42,000 --> 00:00:46,800
+El golpe genera una onda de compresión que viaja a unos cinco kilómetros por segundo.
+
+10
+00:00:47,000 --> 00:00:51,800
+Al pasar por la galga uno, registramos el pulso incidente.
+
+11
+00:00:52,000 --> 00:00:55,300
+Al llegar a la probeta, la onda se divide.
+
+12
+00:00:55,500 --> 00:00:59,800
+Una parte la atraviesa y la mide la galga dos: es el pulso transmitido.
+
+13
+00:01:00,000 --> 00:01:04,300
+La otra rebota y vuelve a la galga uno: es el pulso reflejado.
+
+14
+00:01:04,500 --> 00:01:09,800
+Tres pulsos, dos galgas y tres instantes distintos.
+
+15
+00:01:10,000 --> 00:01:14,800
+Como conocemos la velocidad de la onda en la barra…
+
+16
+00:01:15,000 --> 00:01:23,800
+…llevamos cada pulso al instante en que tocó la probeta.
+
+17
+00:01:24,000 --> 00:01:29,800
+El pulso transmitido nos da la fuerza que soporta la probeta.
+
+18
+00:01:30,000 --> 00:01:35,800
+Y el reflejado, la velocidad a la que se aplasta.
+
+19
+00:01:36,000 --> 00:01:43,800
+Juntos, nos dan la curva tensión–deformación del material.
+
+20
+00:01:44,000 --> 00:01:50,800
+Todo en dos décimas de milisegundo, deformando el material a mil por segundo.
+
+21
+00:01:51,000 --> 00:02:00,000
+Así sabemos cómo se comporta un material en un impacto. Esto es la barra Hopkinson.
