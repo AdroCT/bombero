@@ -145,6 +145,15 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .flvl{display:flex;flex-direction:column;gap:4px}.flvl span{padding-left:10px;border-left:3px solid var(--line)}
 .lv-lejos{border-color:var(--ko)!important}.lv-cerca{border-color:var(--warn)!important}.lv-justo{border-color:var(--accent)!important}.lv-margen{border-color:var(--ok)!important}
 .fnotes{margin:0 0 0 18px;padding:0;line-height:1.45}
+#podbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
+body.has-pod #app{padding-bottom:150px}
+.pp-top{display:flex;align-items:center;gap:8px}.pp-title{flex:1;min-width:0;text-align:left;background:none;border:0;color:var(--ink);padding:0;font:inherit;cursor:pointer}
+.pp-title b{display:block;font-size:14px}.pp-title span{display:block;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pp-bar{width:100%;margin:6px 0 2px;accent-color:var(--accent)}
+.pp-ctl{display:flex;align-items:center;gap:8px}.pp-ctl #pp-time{flex:1;font-variant-numeric:tabular-nums}
+.pp-btn{min-width:44px;height:40px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;font-size:14px;cursor:pointer;display:grid;place-items:center;padding:0 8px}
+.pp-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.pp-main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);min-width:52px;height:46px;font-size:16px}
+.pod-ep[disabled]{opacity:.5;cursor:default}.pod-ep.cur{background:var(--accent-soft)}.pod-ic{font-weight:700;color:var(--accent);padding:0 6px}
 .ftest{display:block;text-align:left;width:100%;cursor:pointer;padding:14px}
 .fst{margin-left:auto;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--sunken)}
 .fst.good,.fgrid b.good{color:var(--ok)}.fst.good{background:var(--ok-soft)}.fst.bad,.fgrid b.bad{color:var(--ko)}.fst.bad{background:var(--ko-soft)}.fst.warn,.fgrid b.warn{color:var(--warn)}
@@ -272,6 +281,7 @@ function merge(remote){
   (remote.exams||[]).forEach(e => { if(!seen.has(e.at)) P.exams.push(e); });
   P.exams.sort((a,b) => a.at - b.at); P.exams = P.exams.slice(-60);
   if(remote.inst && (!P.inst || (remote.inst.at||0) > (P.inst.at||0))) P.inst = remote.inst;
+  if(remote.pod){ P.pod = P.pod || { pos:{}, done:{} }; Object.assign(P.pod.done, remote.pod.done || {}); }
   if(remote.fis && (!P.fis || (remote.fis.at||0) > (P.fis.at||0))) P.fis = remote.fis;
 }
 async function initStore(){
@@ -359,6 +369,7 @@ VIEWS.home = () => {
       <button class="mode" id="m-mix"><span class="tag">${casos} casos</span><h3>Supuestos prácticos</h3><p>20 casos aplicados de todo el temario, con corrección al momento.</p></button>
     </div>
     ${instHomeCard()}
+    ${podHomeCard()}
     ${fisHomeCard()}
     ${[...new Set(D.topics.map(t=>t.grupo))].map(g => { const ts = D.topics.filter(t=>t.grupo===g); return `<div class="eyebrow">Grupo ${g} · ${esc(ts[0].grupo_title)}</div><div class="list">${ts.map(topicRow).join("")}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
@@ -370,6 +381,7 @@ VIEWS.home = () => {
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>q.k).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("No hay supuestos prácticos"); startSession({ title:"Supuestos prácticos", ids, mode:"study", kind:"casos" }); };
   $("#m-inst").onclick = () => go({ name:"inst" });
   $("#m-fis").onclick = () => go({ name:"fis" });
+  $("#m-pod").onclick = () => go({ name:"pod" });
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
   const rb = $("#resume"); if(rb) rb.onclick = () => { session = resume; go({ name:"test" }); };
   document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => go({ name:"topic", id:b.dataset.topic }));
@@ -402,6 +414,7 @@ VIEWS.topic = () => {
     <button class="btn" id="t-fail" ${fails ? "" : "disabled"}>Repasar fallos del tema (${fails})</button>
     ${(QBY[t.id]||[]).some(q=>q.k) ? `<button class="btn" id="t-casos">Supuestos prácticos del tema (${QBY[t.id].filter(q=>q.k).length})</button>` : ""}
     <button class="btn primary" id="t-exam">Examen del tema con tiempo</button>
+    <button class="btn" id="t-pod">🎧 Escuchar el tema (podcast)</button>
     <div class="eyebrow">Apuntes del tema</div>
     <div class="list">${t.sections.map(s => `<button class="row" data-sec="${s.id}"><div class="txt"><b>${esc(s.title)}</b><small>${s.pages ? "Págs. " + esc(s.pages) + " · " : ""}${(QBY[t.id]||[]).filter(q=>q.s===s.id).length} preguntas</small></div>${chev}</button>`).join("")}</div>
   </div>`;
@@ -413,6 +426,7 @@ VIEWS.topic = () => {
   $("#t-new").onclick = () => { const qs = QBY[t.id].filter(q => !P.q[q.id]); if(!qs.length) return toast("Ya has visto todas las preguntas del tema"); startSession({ title:`${t.lab} · No vistas`, ids: sortByLevel(pick(qs)), mode:"study", kind:"topic" }); };
   $("#t-fail").onclick = () => startSession({ title:`${t.lab} · Fallos`, ids: shuffle(QBY[t.id].filter(q=>isFailed(q.id)).map(q=>q.id)), mode:"study", kind:"fails" });
   if($("#t-casos")) $("#t-casos").onclick = () => startSession({ title:`${t.lab} · Supuestos`, ids: shuffle(QBY[t.id].filter(q=>q.k).map(q=>q.id)), mode:"study", kind:"casos" });
+  $("#t-pod").onclick = () => { go({ name:"pod" }); podPlay(t.id); };
   $("#t-exam").onclick = () => { const ids = shuffle(QBY[t.id].filter(q=>q.l>=2).map(q=>q.id)).slice(0,30); startSession({ title:`Examen · ${t.lab}`, ids, mode:"exam", kind:"custom", minutes:Math.round(ids.length*1.2) }); };
   document.querySelectorAll("[data-sec]").forEach(b => b.onclick = () => go({ name:"notes", id:t.id, sec:b.dataset.sec }));
   if($("#t-res")) $("#t-res").onclick = () => go({ name:"resumen", id:t.id });
@@ -446,6 +460,89 @@ function md(src, hl){
 }
 
 
+
+
+/* ---------- podcast ---------- */
+let POD = null; // índice de episodios
+const podState = () => (P.pod = P.pod || { pos:{}, done:{}, rate:1 });
+async function podIndex(){ if(POD) return POD; try{ const r = await fetch("podcast/index.json", { cache:"no-store" }); POD = r.ok ? await r.json() : {}; }catch(e){ POD = {}; } delete POD.T00; return POD; }
+const AUD = (() => { const a = document.createElement("audio"); a.preload = "metadata"; a.id = "podaudio"; document.body.appendChild(a); return a; })();
+let podCur = null, podSaveT = 0;
+const fmtMin = s => { s = Math.max(0, Math.round(s || 0)); const m = Math.floor(s / 60); return `${m}:${String(s % 60).padStart(2, "0")}`; };
+function podHomeCard(){
+  const st = podState(), n = Object.keys(st.done).length;
+  return `<button class="card row" id="m-pod" style="border-radius:var(--r)"><div class="txt"><b>🎧 Podcast del temario</b><small>${podCur ? "Escuchando: " + esc(TOP[podCur] ? TOP[podCur].lab : podCur) + " · " : ""}Los 40 temas explicados en audio · ${n} escuchados</small></div>${chev}</button>`;
+}
+async function podPlay(id, autoplay = true){
+  const idx = await podIndex(), ep = idx[id];
+  if(!ep){ toast("Este episodio aún no está listo"); return; }
+  const st = podState();
+  if(podCur !== id){ podCur = id; AUD.src = ep.url; AUD.playbackRate = st.rate || 1; const pos = st.pos[id] || 0;
+    AUD.addEventListener("loadedmetadata", () => { if(pos && pos < (AUD.duration || ep.dur) - 5) AUD.currentTime = pos; AUD.playbackRate = st.rate || 1; }, { once:true }); }
+  if(autoplay) AUD.play().catch(() => {});
+  if("mediaSession" in navigator){
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `${TOP[id] ? TOP[id].lab + " · " : ""}${ep.title}`, artist:"Opopodcast · Policía Local CV", album:"Temario Policía Local", artwork:[{ src:"icon-512.png", sizes:"512x512", type:"image/png" }] });
+    navigator.mediaSession.setActionHandler("play", () => AUD.play());
+    navigator.mediaSession.setActionHandler("pause", () => AUD.pause());
+    navigator.mediaSession.setActionHandler("seekbackward", () => AUD.currentTime = Math.max(0, AUD.currentTime - 15));
+    navigator.mediaSession.setActionHandler("seekforward", () => AUD.currentTime = AUD.currentTime + 30);
+    navigator.mediaSession.setActionHandler("nexttrack", () => podNext(1));
+    navigator.mediaSession.setActionHandler("previoustrack", () => podNext(-1));
+  }
+  podRenderPlayer();
+}
+async function podNext(d){ const ids = Object.keys(await podIndex()).sort(); const i = ids.indexOf(podCur); const n = ids[i + d]; if(n) podPlay(n); }
+AUD.addEventListener("timeupdate", () => {
+  if(!podCur) return; const st = podState(); st.pos[podCur] = AUD.currentTime;
+  if(AUD.duration && AUD.currentTime / AUD.duration > 0.95 && !st.done[podCur]){ st.done[podCur] = 1; scheduleSave(); }
+  if(Date.now() - podSaveT > 5000){ podSaveT = Date.now(); ls("pl-podpos", st.pos); }
+  const bar = $("#pp-bar"); if(bar && !bar.dragging){ bar.max = AUD.duration || 0; bar.value = AUD.currentTime; }
+  const tt = $("#pp-time"); if(tt) tt.textContent = `${fmtMin(AUD.currentTime)} / ${fmtMin(AUD.duration)}`;
+});
+AUD.addEventListener("play", () => podRenderPlayer()); AUD.addEventListener("pause", () => { ls("pl-podpos", podState().pos); scheduleSave(); podRenderPlayer(); });
+AUD.addEventListener("ended", () => { podState().done[podCur] = 1; podState().pos[podCur] = 0; scheduleSave(); podNext(1); });
+function podRenderPlayer(){
+  let el = $("#podbar");
+  if(!podCur){ if(el) el.remove(); return; }
+  if(!el){ el = document.createElement("div"); el.id = "podbar"; document.body.appendChild(el); }
+  const t = TOP[podCur], st = podState(), playing = !AUD.paused;
+  el.innerHTML = `<div class="pp-top"><button class="pp-title" id="pp-open"><b>${esc(t ? t.lab : podCur)}</b><span>${esc(POD && POD[podCur] ? POD[podCur].title : "")}</span></button>
+      <button class="pp-btn" id="pp-close" aria-label="Cerrar reproductor">${ICON.close}</button></div>
+    <input type="range" id="pp-bar" min="0" step="1" value="${AUD.currentTime || 0}" max="${AUD.duration || 0}" aria-label="Posición">
+    <div class="pp-ctl"><span id="pp-time" class="small muted">${fmtMin(AUD.currentTime)} / ${fmtMin(AUD.duration)}</span>
+      <button class="pp-btn" id="pp-back" aria-label="Atrás 15 segundos">−15</button>
+      <button class="pp-btn pp-main" id="pp-play" aria-label="${playing ? "Pausa" : "Reproducir"}">${playing ? "❚❚" : "▶"}</button>
+      <button class="pp-btn" id="pp-fwd" aria-label="Adelante 30 segundos">+30</button>
+      <button class="pp-btn" id="pp-rate" aria-label="Velocidad">${(st.rate || 1).toString().replace(".", ",")}×</button></div>`;
+  $("#pp-play").onclick = () => AUD.paused ? AUD.play() : AUD.pause();
+  $("#pp-back").onclick = () => AUD.currentTime = Math.max(0, AUD.currentTime - 15);
+  $("#pp-fwd").onclick = () => AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 30);
+  $("#pp-rate").onclick = () => { const R = [1, 1.15, 1.3, 1.5, 0.85]; st.rate = R[(R.indexOf(st.rate || 1) + 1) % R.length]; AUD.playbackRate = st.rate; scheduleSave(); podRenderPlayer(); };
+  $("#pp-close").onclick = () => { AUD.pause(); podCur = null; podRenderPlayer(); if(view.name === "pod") render(); };
+  $("#pp-open").onclick = () => { if(view.name !== "pod") go({ name:"pod" }); };
+  const bar = $("#pp-bar"); bar.oninput = () => { bar.dragging = true; $("#pp-time").textContent = `${fmtMin(bar.value)} / ${fmtMin(AUD.duration)}`; }; bar.onchange = () => { AUD.currentTime = +bar.value; bar.dragging = false; };
+  document.body.classList.add("has-pod");
+}
+VIEWS.pod = () => {
+  topbar("Podcast del temario");
+  $("#app").innerHTML = `<div class="stack"><p class="muted">Cargando episodios…</p></div>`;
+  podIndex().then(idx => {
+    if(view.name !== "pod") return;
+    const st = podState(); const ready = Object.keys(idx).length;
+    $("#app").innerHTML = `<div class="stack">
+      <div><h2 style="font-size:26px">Podcast del temario</h2><p class="muted" style="margin:6px 0 0">Laura y Marcos te explican cada tema en unos 15 minutos: la norma, ejemplos de servicio, trucos para memorizar, lo que cae en el examen y un mini test al final. Sigue sonando con la pantalla bloqueada.</p></div>
+      ${ready < D.topics.length ? `<p class="small muted" style="margin:0">${ready} de ${D.topics.length} episodios listos; el resto se están grabando.</p>` : ""}
+      ${[...new Set(D.topics.map(t => t.grupo))].map(g => `<div class="eyebrow">${esc("Grupo " + g + " · " + (D.topics.find(t => t.grupo === g).grupo_title || ""))}</div><div class="list">${D.topics.filter(t => t.grupo === g).map(t => { const ep = idx[t.id], pos = st.pos[t.id] || 0, done = st.done[t.id];
+        return `<button class="row pod-ep ${podCur === t.id ? "cur" : ""}" data-pod="${t.id}" ${ep ? "" : "disabled"}><div class="num">${done ? "✓" : t.num}</div><div class="txt"><b>${esc(t.title)}</b><small>${ep ? `${fmtMin(ep.dur)} min${pos > 10 && !done ? ` · vas por ${fmtMin(pos)}` : done ? " · escuchado" : ""}` : "Próximamente"}</small>${ep && pos > 10 && !done ? `<div class="bar"><i style="width:${Math.min(100, pos / ep.dur * 100)}%"></i></div>` : ""}</div><span class="pod-ic">${podCur === t.id && !AUD.paused ? "❚❚" : "▶"}</span></button>`; }).join("")}</div>`).join("")}
+      <div class="btns"><button class="btn" id="pod-tr" ${podCur ? "" : "disabled"}>Ver la transcripción del episodio</button></div>
+      <p class="small muted" style="margin:0">Voces sintéticas. Puedes cambiar la velocidad con el botón 1× del reproductor. Si un dato del audio no te cuadra, consulta los apuntes del tema.</p>
+    </div>`;
+    document.querySelectorAll("[data-pod]").forEach(b => b.onclick = () => { const id = b.dataset.pod; if(podCur === id){ AUD.paused ? AUD.play() : AUD.pause(); } else podPlay(id); setTimeout(() => view.name === "pod" && render(), 150); });
+    $("#pod-tr").onclick = async () => { if(!podCur) return; try{ const ep = await (await fetch(`podcast/scripts/${podCur}.json`)).json();
+      openSheet(ep.title, `<div class="stack small" style="gap:10px">${ep.lines.map(l => `<p style="margin:0"><b style="color:${l.s === "A" ? "var(--accent)" : "var(--warn)"}">${l.s === "A" ? "Laura" : "Marcos"}:</b> ${esc(l.t)}</p>`).join("")}</div>`); }catch(e){ toast("No se pudo cargar la transcripción"); } };
+  });
+};
+try{ const pp = ls("pl-podpos"); if(pp) podState().pos = Object.assign(podState().pos || {}, pp); }catch(e){}
 
 /* ---------- preparación física ---------- */
 // Pruebas de agente (Decreto 179/2021, anexo V, tal como las recogen las bases de 2025). Editables: cada ayuntamiento puede variar.
