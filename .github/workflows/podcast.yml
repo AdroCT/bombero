@@ -1,7 +1,5 @@
 name: Podcast Policía Local
 on:
-  push:
-    paths: ['policia/podcast/scripts/**']
   workflow_dispatch:
     inputs:
       only: { description: 'Temas a regrabar separados por espacios (vacío = los que han cambiado)', required: false }

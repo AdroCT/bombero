@@ -16,8 +16,8 @@ chunks = []
 prev = None
 for i, l in enumerate(ep['lines']):
     t = l['t'].strip()
-    a = np.asarray(tts.tts(text=t, speaker=VOZ[l['s']], language='es', temperature=0.7, repetition_penalty=5.0,
-                           top_p=0.85, speed=1.0, enable_text_splitting=True), dtype=np.float32)
+    a = np.asarray(tts.tts(text=t, speaker=VOZ[l['s']], language='es', temperature=0.9, repetition_penalty=4.0,
+                           top_p=0.92, speed=1.05, enable_text_splitting=True), dtype=np.float32)
     # recorta silencios del principio y del final para que el diálogo fluya
     nz = np.where(np.abs(a) > 0.01)[0]
     if len(nz): a = a[max(0, nz[0] - int(SR * .03)): nz[-1] + int(SR * .08)]

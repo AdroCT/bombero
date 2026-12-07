@@ -414,7 +414,7 @@ VIEWS.topic = () => {
     <button class="btn" id="t-fail" ${fails ? "" : "disabled"}>Repasar fallos del tema (${fails})</button>
     ${(QBY[t.id]||[]).some(q=>q.k) ? `<button class="btn" id="t-casos">Supuestos prácticos del tema (${QBY[t.id].filter(q=>q.k).length})</button>` : ""}
     <button class="btn primary" id="t-exam">Examen del tema con tiempo</button>
-    <button class="btn" id="t-pod">🎧 Escuchar el tema (podcast)</button>
+    <button class="btn" id="t-pod">🎧 Escuchar el tema (audio)</button>
     <div class="eyebrow">Apuntes del tema</div>
     <div class="list">${t.sections.map(s => `<button class="row" data-sec="${s.id}"><div class="txt"><b>${esc(s.title)}</b><small>${s.pages ? "Págs. " + esc(s.pages) + " · " : ""}${(QBY[t.id]||[]).filter(q=>q.s===s.id).length} preguntas</small></div>${chev}</button>`).join("")}</div>
   </div>`;
@@ -465,13 +465,13 @@ function md(src, hl){
 /* ---------- podcast ---------- */
 let POD = null; // índice de episodios
 const podState = () => (P.pod = P.pod || { pos:{}, done:{}, rate:1 });
-async function podIndex(){ if(POD) return POD; try{ const r = await fetch("podcast/index.json", { cache:"no-store" }); POD = r.ok ? await r.json() : {}; }catch(e){ POD = {}; } delete POD.T00; return POD; }
+async function podIndex(){ if(POD) return POD; try{ const r = await fetch("podcast/index.json", { cache:"no-store" }); const all = r.ok ? await r.json() : {}; POD = Object.fromEntries(Object.entries(all).filter(([k, v]) => v.v === "xtts" && k !== "T00")); }catch(e){ POD = {}; } return POD; }
 const AUD = (() => { const a = document.createElement("audio"); a.preload = "metadata"; a.id = "podaudio"; document.body.appendChild(a); return a; })();
 let podCur = null, podSaveT = 0;
 const fmtMin = s => { s = Math.max(0, Math.round(s || 0)); const m = Math.floor(s / 60); return `${m}:${String(s % 60).padStart(2, "0")}`; };
 function podHomeCard(){
   const st = podState(), n = Object.keys(st.done).length;
-  return `<button class="card row" id="m-pod" style="border-radius:var(--r)"><div class="txt"><b>🎧 Podcast del temario</b><small>${podCur ? "Escuchando: " + esc(TOP[podCur] ? TOP[podCur].lab : podCur) + " · " : ""}Los 40 temas explicados en audio · ${n} escuchados</small></div>${chev}</button>`;
+  return `<button class="card row" id="m-pod" style="border-radius:var(--r)"><div class="txt"><b>🎧 Audios</b><small>${podCur ? "Escuchando: " + esc(TOP[podCur] ? TOP[podCur].lab : podCur) + " · " : ""}Los 40 temas explicados en audio · ${n} escuchados</small></div>${chev}</button>`;
 }
 async function podPlay(id, autoplay = true){
   const idx = await podIndex(), ep = idx[id];
@@ -524,14 +524,14 @@ function podRenderPlayer(){
   document.body.classList.add("has-pod");
 }
 VIEWS.pod = () => {
-  topbar("Podcast del temario");
+  topbar("Audios");
   $("#app").innerHTML = `<div class="stack"><p class="muted">Cargando episodios…</p></div>`;
   podIndex().then(idx => {
     if(view.name !== "pod") return;
     const st = podState(); const ready = Object.keys(idx).length;
     $("#app").innerHTML = `<div class="stack">
-      <div><h2 style="font-size:26px">Podcast del temario</h2><p class="muted" style="margin:6px 0 0">Laura y Marcos te explican cada tema en unos 15 minutos: la norma, ejemplos de servicio, trucos para memorizar, lo que cae en el examen y un mini test al final. Sigue sonando con la pantalla bloqueada.</p></div>
-      ${ready < D.topics.length ? `<p class="small muted" style="margin:0">${ready} de ${D.topics.length} episodios listos; el resto se están grabando.</p>` : ""}
+      <div><h2 style="font-size:26px">Audios</h2><p class="muted" style="margin:6px 0 0">Javier y Marcos te explican cada tema en unos 15 minutos: la norma, ejemplos de servicio, trucos para memorizar, lo que cae en el examen y un mini test al final. Sigue sonando con la pantalla bloqueada.</p></div>
+      ${ready < D.topics.length ? `<p class="small muted" style="margin:0">${ready} de ${D.topics.length} episodios listos; el resto se irán añadiendo.</p>` : ""}
       ${[...new Set(D.topics.map(t => t.grupo))].map(g => `<div class="eyebrow">${esc("Grupo " + g + " · " + (D.topics.find(t => t.grupo === g).grupo_title || ""))}</div><div class="list">${D.topics.filter(t => t.grupo === g).map(t => { const ep = idx[t.id], pos = st.pos[t.id] || 0, done = st.done[t.id];
         return `<button class="row pod-ep ${podCur === t.id ? "cur" : ""}" data-pod="${t.id}" ${ep ? "" : "disabled"}><div class="num">${done ? "✓" : t.num}</div><div class="txt"><b>${esc(t.title)}</b><small>${ep ? `${fmtMin(ep.dur)} min${pos > 10 && !done ? ` · vas por ${fmtMin(pos)}` : done ? " · escuchado" : ""}` : "Próximamente"}</small>${ep && pos > 10 && !done ? `<div class="bar"><i style="width:${Math.min(100, pos / ep.dur * 100)}%"></i></div>` : ""}</div><span class="pod-ic">${podCur === t.id && !AUD.paused ? "❚❚" : "▶"}</span></button>`; }).join("")}</div>`).join("")}
       <div class="btns"><button class="btn" id="pod-tr" ${podCur ? "" : "disabled"}>Ver la transcripción del episodio</button></div>
@@ -539,7 +539,7 @@ VIEWS.pod = () => {
     </div>`;
     document.querySelectorAll("[data-pod]").forEach(b => b.onclick = () => { const id = b.dataset.pod; if(podCur === id){ AUD.paused ? AUD.play() : AUD.pause(); } else podPlay(id); setTimeout(() => view.name === "pod" && render(), 150); });
     $("#pod-tr").onclick = async () => { if(!podCur) return; try{ const ep = await (await fetch(`podcast/scripts/${podCur}.json`)).json();
-      openSheet(ep.title, `<div class="stack small" style="gap:10px">${ep.lines.map(l => `<p style="margin:0"><b style="color:${l.s === "A" ? "var(--accent)" : "var(--warn)"}">${l.s === "A" ? "Laura" : "Marcos"}:</b> ${esc(l.t)}</p>`).join("")}</div>`); }catch(e){ toast("No se pudo cargar la transcripción"); } };
+      openSheet(ep.title, `<div class="stack small" style="gap:10px">${ep.lines.map(l => `<p style="margin:0"><b style="color:${l.s === "A" ? "var(--accent)" : "var(--warn)"}">${l.s === "A" ? "Javier" : "Marcos"}:</b> ${esc(l.t)}</p>`).join("")}</div>`); }catch(e){ toast("No se pudo cargar la transcripción"); } };
   });
 };
 try{ const pp = ls("pl-podpos"); if(pp) podState().pos = Object.assign(podState().pos || {}, pp); }catch(e){}
