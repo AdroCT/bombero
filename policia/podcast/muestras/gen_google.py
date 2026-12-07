@@ -2,6 +2,8 @@
 import json, os, base64, subprocess, urllib.request, urllib.error, wave
 KEY = os.environ['GOOGLE_API_KEY']
 L = json.load(open(os.path.join(os.path.dirname(__file__), 'texto.json')))['lines']
+if os.environ.get('NOMBRE_A'):
+    for l in L: l['t'] = l['t'].replace('Javier', os.environ['NOMBRE_A'])
 def post(url, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', 'x-goog-api-key': KEY})
     try: return json.load(urllib.request.urlopen(req, timeout=300))
@@ -19,6 +21,10 @@ if vs and vs.get('voices'):
     males = [v['name'] for v in vs['voices'] if v['ssmlGender'] == 'MALE' and 'Chirp3-HD' in v['name']]
     print('Chirp3 HD hombres:', males)
     pairs = [(males[i], males[i + 1]) for i in range(0, min(len(males) - 1, 8), 2)][:4]
+    if os.environ.get('PAIRS'):  # p. ej. "Kore+Algieba,Aoede+Algieba"
+        pairs = [tuple(f'es-ES-Chirp3-HD-{v}' for v in pr.split('+')) for pr in os.environ['PAIRS'].split(',')]
+        fem = [v['name'].split('-')[-1] for v in vs['voices'] if v['ssmlGender'] == 'FEMALE' and 'Chirp3-HD' in v['name']]
+        print('Chirp3 HD mujeres:', fem)
     for n, (a, b) in enumerate(pairs, 1):
         parts = []
         for i, l in enumerate(L):

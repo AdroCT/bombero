@@ -1,5 +1,9 @@
 name: Podcast muestras Google
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      pairs: { description: 'Parejas de voces Chirp3 HD, p. ej. Kore+Algieba,Aoede+Algieba', required: false }
+      nombre_a: { description: 'Nombre del presentador A en la muestra', required: false }
 permissions: { contents: write }
 jobs:
   muestra:
@@ -7,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - env: { GOOGLE_API_KEY: '${{ secrets.GOOGLE_API_KEY }}' }
+      - env: { GOOGLE_API_KEY: '${{ secrets.GOOGLE_API_KEY }}', PAIRS: '${{ inputs.pairs }}', NOMBRE_A: '${{ inputs.nombre_a }}' }
         run: |
           [ -n "$GOOGLE_API_KEY" ] || { echo "Falta el secreto GOOGLE_API_KEY"; exit 1; }
           python3 policia/podcast/muestras/gen_google.py
