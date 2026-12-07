@@ -1,0 +1,702 @@
+{
+ "id": "U03",
+ "title": "Ley de Régimen Jurídico del Sector Público",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema tres: la Ley cuarenta de dos mil quince, de Régimen Jurídico del Sector Público."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos. Si la Ley treinta y nueve era el cómo, esta es el quién, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Muy bien visto, Laura. La treinta y nueve regula el procedimiento. La cuarenta regula la organización: órganos, competencias, órganos colegiados, sanciones, responsabilidad, convenios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa a un administrativo de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Porque trabajas en órganos colegiados, como el Consejo de Gobierno o una junta de facultad. Porque firmas por delegación. Porque gestionas convenios con empresas y otras universidades. Todo eso está aquí."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Qué regula la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Las bases del régimen jurídico de las Administraciones, los principios de la responsabilidad y de la potestad sancionadora, y la organización de la Administración General del Estado y su sector público institucional."
+  },
+  {
+   "s": "A",
+   "t": "Y las universidades…"
+  },
+  {
+   "s": "B",
+   "t": "Igual que en la treinta y nueve: las universidades públicas son sector público institucional. Se rigen por su normativa específica y, supletoriamente, por esta ley."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué principios tiene que respetar la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Los del artículo ciento tres de la Constitución: eficacia, jerarquía, descentralización, desconcentración y coordinación. Y muchos más, como servicio efectivo a los ciudadanos, transparencia, y buena fe, confianza legítima y lealtad institucional."
+  },
+  {
+   "s": "B",
+   "t": "Además, cada Administración actúa con personalidad jurídica única. Y se relacionan entre ellas por medios electrónicos."
+  },
+  {
+   "s": "A",
+   "t": "Órganos administrativos. ¿Qué es un órgano?"
+  },
+  {
+   "s": "B",
+   "t": "Una unidad administrativa a la que se atribuyen funciones con efectos jurídicos frente a terceros, o cuya actuación es preceptiva."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para crear uno?"
+  },
+  {
+   "s": "B",
+   "t": "Tres requisitos: su forma de integración y dependencia jerárquica, sus funciones y competencias, y los créditos necesarios. Y nada de duplicar órganos: si creas uno igual, tienes que suprimir o restringir el otro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las instrucciones y órdenes de servicio? En la universidad hay muchas circulares."
+  },
+  {
+   "s": "B",
+   "t": "Sirven para dirigir a los órganos dependientes. Y ojo: si se incumple una instrucción, eso por sí solo no invalida el acto. Pero puede haber responsabilidad disciplinaria."
+  },
+  {
+   "s": "A",
+   "t": "Competencia. Aquí hay mucha teoría."
+  },
+  {
+   "s": "B",
+   "t": "La idea base: la competencia es irrenunciable. La ejerce quien la tiene atribuida, salvo delegación o avocación."
+  },
+  {
+   "s": "B",
+   "t": "Y hay figuras que no cambian quién es el titular: la delegación de competencias, la encomienda de gestión, la delegación de firma y la suplencia."
+  },
+  {
+   "s": "A",
+   "t": "Empecemos por la delegación de competencias."
+  },
+  {
+   "s": "B",
+   "t": "Un órgano pasa a otro el ejercicio de una competencia. Puede ser a órganos de la misma Administración, aunque no dependan jerárquicamente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué no se puede delegar?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro cosas. Los asuntos de relación con la Jefatura del Estado, la Presidencia del Gobierno, las Cortes y los órganos de gobierno y parlamentos autonómicos. La adopción de disposiciones de carácter general. La resolución de recursos en el órgano que dictó el acto recurrido. Y lo que diga una ley."
+  },
+  {
+   "s": "A",
+   "t": "O sea, si un órgano dicta un acto, no se le puede delegar a él mismo la resolución del recurso contra ese acto."
+  },
+  {
+   "s": "B",
+   "t": "Esa es la idea. Si no, uno se revisaría a sí mismo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué más de la delegación?"
+  },
+  {
+   "s": "B",
+   "t": "Se publica en el boletín oficial que corresponda a la Administración del delegante. Las resoluciones dicen que se dictan por delegación, y se consideran dictadas por el delegante."
+  },
+  {
+   "s": "B",
+   "t": "No se puede delegar lo delegado, salvo que lo autorice una ley. Se puede revocar en cualquier momento. Y no se puede delegar después de emitido un dictamen o informe preceptivo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la avocación?"
+  },
+  {
+   "s": "B",
+   "t": "Es lo contrario: el superior se queda con un asunto que le correspondía a un órgano dependiente. Por razones técnicas, económicas, sociales, jurídicas o territoriales."
+  },
+  {
+   "s": "B",
+   "t": "Se hace por acuerdo motivado, notificado antes o a la vez que la resolución final. Y contra ese acuerdo no cabe recurso, aunque se puede alegar al recurrir la resolución."
+  },
+  {
+   "s": "A",
+   "t": "Encomienda de gestión."
+  },
+  {
+   "s": "B",
+   "t": "Encargas actividades materiales o técnicas a otro órgano o entidad, de la misma o de otra Administración. Por eficacia o porque no tienes los medios técnicos."
+  },
+  {
+   "s": "B",
+   "t": "Pero no cedes la titularidad. Y no puede tener por objeto prestaciones propias de un contrato."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "La universidad encomienda a un organismo que tiene ese cometido la gestión técnica de unas pruebas. Pero la resolución jurídica la sigue dictando la universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se formaliza?"
+  },
+  {
+   "s": "B",
+   "t": "Dentro de la misma Administración, por acuerdo expreso, y se publica para su eficacia. Entre Administraciones distintas, por convenio."
+  },
+  {
+   "s": "A",
+   "t": "Delegación de firma."
+  },
+  {
+   "s": "B",
+   "t": "El titular delega solo la firma en órganos que dependen de él. No altera la competencia y no requiere publicación. En la resolución se hace constar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la suplencia?"
+  },
+  {
+   "s": "B",
+   "t": "Para casos de vacante, ausencia o enfermedad, o cuando hay abstención o recusación. Si no se designa suplente, lo hace el órgano inmediato superior. Tampoco altera la competencia ni requiere publicación."
+  },
+  {
+   "s": "A",
+   "t": "Así que, publicación: la delegación de competencias sí, la de firma y la suplencia no."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y si un órgano se cree incompetente, remite directamente el asunto al que considere competente y lo notifica a los interesados."
+  },
+  {
+   "s": "A",
+   "t": "Órganos colegiados. Esto lo vivimos en la universidad todos los días."
+  },
+  {
+   "s": "B",
+   "t": "Pues atenta. Se pueden reunir presencialmente o a distancia, por correo electrónico, audioconferencia o videoconferencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el quórum?"
+  },
+  {
+   "s": "B",
+   "t": "Para constituirse válidamente: Presidente y Secretario, o quienes les sustituyan, y al menos la mitad de los miembros."
+  },
+  {
+   "s": "A",
+   "t": "¿Se puede reunir sin convocatoria?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, si están el Secretario y todos los miembros y lo deciden todos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien quiere meter un tema fuera del orden del día?"
+  },
+  {
+   "s": "B",
+   "t": "Solo si asisten todos los miembros y se declara la urgencia por mayoría. Ojo: todos presentes, pero urgencia por mayoría."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se aprueban los acuerdos?"
+  },
+  {
+   "s": "B",
+   "t": "Por mayoría de votos. Y quienes votan en contra o se abstienen quedan exentos de la responsabilidad que derive de los acuerdos."
+  },
+  {
+   "s": "A",
+   "t": "El Secretario, ¿qué hace?"
+  },
+  {
+   "s": "B",
+   "t": "Puede ser miembro o no. Vela por la legalidad formal y material, certifica las actuaciones y levanta las actas. Si no es miembro, tiene voz pero no voto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las actas?"
+  },
+  {
+   "s": "B",
+   "t": "Recogen asistentes, orden del día, lugar y tiempo, puntos principales de la deliberación y acuerdos. Se aprueban en la misma reunión o en la siguiente. Y se puede grabar la sesión: entonces no hace falta recoger las deliberaciones en el acta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Presidente?"
+  },
+  {
+   "s": "B",
+   "t": "Representa al órgano, convoca y fija el orden del día, modera y dirime los empates con su voto. Y vista las actas y certificaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los miembros?"
+  },
+  {
+   "s": "B",
+   "t": "Reciben la convocatoria con al menos dos días de antelación. Pueden formular voto particular, por escrito en dos días. Y los miembros natos por su cargo no pueden abstenerse."
+  },
+  {
+   "s": "A",
+   "t": "Dos días para la convocatoria, dos días para el voto particular. ¿Y cuántos miembros hacen un órgano colegiado?"
+  },
+  {
+   "s": "B",
+   "t": "Tres o más personas, creados formalmente."
+  },
+  {
+   "s": "A",
+   "t": "Abstención y recusación. Esto me interesa mucho, porque en un tribunal de oposición pasa."
+  },
+  {
+   "s": "B",
+   "t": "Totalmente. Hay cinco motivos de abstención. Uno: interés personal en el asunto, ser administrador de una entidad interesada o tener un litigio pendiente con un interesado."
+  },
+  {
+   "s": "B",
+   "t": "Dos: matrimonio o situación asimilable, y parentesco de consanguinidad hasta el cuarto grado o de afinidad hasta el segundo. O compartir despacho profesional."
+  },
+  {
+   "s": "B",
+   "t": "Tres: amistad íntima o enemistad manifiesta. Cuatro: haber sido perito o testigo en el procedimiento. Y cinco: relación de servicio con un interesado, o haberle prestado servicios profesionales en los dos últimos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo funciona la abstención?"
+  },
+  {
+   "s": "B",
+   "t": "El afectado se abstiene y se lo comunica a su superior inmediato. El superior también puede ordenarle que se abstenga. Y si no se abstiene, habrá responsabilidad, aunque el acto no es necesariamente inválido."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la recusación?"
+  },
+  {
+   "s": "B",
+   "t": "La promueven los interesados, por escrito, en cualquier momento. Al día siguiente, el recusado dice a su superior si concurre o no la causa."
+  },
+  {
+   "s": "B",
+   "t": "Si la reconoce, se le sustituye en el acto. Si la niega, el superior resuelve en tres días. Y contra eso no cabe recurso, aunque se puede alegar al recurrir la resolución final."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo de tribunal."
+  },
+  {
+   "s": "B",
+   "t": "Un aspirante descubre que un vocal es primo hermano de otro opositor. Primo hermano es cuarto grado de consanguinidad. Puede recusarlo."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la potestad sancionadora. ¿Cuáles son sus principios?"
+  },
+  {
+   "s": "B",
+   "t": "Legalidad: solo se puede sancionar si una norma con rango de ley reconoce esa potestad. Y abarca también la potestad disciplinaria sobre el personal."
+  },
+  {
+   "s": "B",
+   "t": "Irretroactividad: se aplican las normas vigentes cuando ocurrieron los hechos. Pero lo favorable sí es retroactivo, incluso para sanciones pendientes de cumplir."
+  },
+  {
+   "s": "B",
+   "t": "Tipicidad: solo son infracciones las que prevé una ley. Se clasifican en leves, graves y muy graves. Y está prohibida la analogía."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la responsabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "Solo a título de dolo o culpa. Y la sanción es compatible con reponer la situación y con indemnizar los daños."
+  },
+  {
+   "s": "A",
+   "t": "¿Proporcionalidad?"
+  },
+  {
+   "s": "B",
+   "t": "Las sanciones administrativas nunca pueden implicar privación de libertad. Y cometer la infracción no puede salir más rentable que cumplir la norma."
+  },
+  {
+   "s": "B",
+   "t": "Para graduar se mira la culpabilidad, la continuidad, los perjuicios y la reincidencia. Reincidencia es cometer en un año más de una infracción de la misma naturaleza, declarada por resolución firme en vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "La prescripción. Que esto cae seguro."
+  },
+  {
+   "s": "B",
+   "t": "Si las leyes no dicen otra cosa: las infracciones muy graves prescriben a los tres años, las graves a los dos y las leves a los seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Y las sanciones: muy graves, tres años. Graves, dos años. Leves, un año."
+  },
+  {
+   "s": "A",
+   "t": "O sea, solo cambia la leve: seis meses la infracción, un año la sanción."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. ¿Y qué interrumpe la prescripción? Iniciar el procedimiento con conocimiento del interesado. Pero si se paraliza más de un mes por causa no imputable a él, vuelve a correr."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el non bis in idem?"
+  },
+  {
+   "s": "B",
+   "t": "No se sanciona dos veces lo mismo, penal o administrativamente, cuando hay identidad de sujeto, hecho y fundamento. Tres identidades."
+  },
+  {
+   "s": "A",
+   "t": "Responsabilidad patrimonial."
+  },
+  {
+   "s": "B",
+   "t": "Derecho a ser indemnizado por toda lesión causada por el funcionamiento normal o anormal de los servicios públicos. Salvo fuerza mayor, o daños que el particular tenga el deber jurídico de soportar."
+  },
+  {
+   "s": "B",
+   "t": "Y el daño tiene que ser efectivo, evaluable económicamente e individualizado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y eso de la responsabilidad del Estado legislador?"
+  },
+  {
+   "s": "B",
+   "t": "Se indemnizan daños causados por una ley declarada inconstitucional, o por una norma contraria al Derecho de la Unión Europea."
+  },
+  {
+   "s": "B",
+   "t": "Pero hace falta que el particular haya obtenido una sentencia firme desestimatoria en la que alegó esa inconstitucionalidad o esa infracción. Y se indemnizan los daños de los cinco años anteriores a la publicación de la sentencia."
+  },
+  {
+   "s": "A",
+   "t": "Si anulan un acto, ¿me indemnizan automáticamente?"
+  },
+  {
+   "s": "B",
+   "t": "No. La anulación no presupone por sí misma el derecho a indemnización."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los riesgos del desarrollo?"
+  },
+  {
+   "s": "B",
+   "t": "No se indemnizan los daños que no se podían prever o evitar según el estado de la ciencia o la técnica en ese momento."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo en la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Un estudiante se cae por una baldosa rota en un pasillo del campus. Reclama a la universidad. No a la conserje ni al jefe de mantenimiento: a la Administración."
+  },
+  {
+   "s": "A",
+   "t": "¿Y luego la Administración puede ir contra el empleado?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, de oficio, pero solo si hubo dolo, o culpa o negligencia graves. Es la acción de regreso."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazos de ese procedimiento?"
+  },
+  {
+   "s": "B",
+   "t": "Alegaciones quince días, prueba quince días, audiencia diez, propuesta de resolución cinco y resolución cinco. Quince, quince, diez, cinco, cinco."
+  },
+  {
+   "s": "A",
+   "t": "Funcionamiento electrónico. Rápido."
+  },
+  {
+   "s": "B",
+   "t": "La sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración, y esta responde de la información. El portal de internet es el punto de acceso a la información publicada."
+  },
+  {
+   "s": "B",
+   "t": "La actuación administrativa automatizada es la que se hace íntegramente por medios electrónicos, sin intervención directa de un empleado público. Se firma con sello electrónico o con código seguro de verificación."
+  },
+  {
+   "s": "A",
+   "t": "Convenios. Esto en la universidad es pan de cada día."
+  },
+  {
+   "s": "B",
+   "t": "Totalmente. Un convenio es un acuerdo con efectos jurídicos para un fin común. Y fíjate: la ley nombra expresamente a las universidades públicas entre quienes los firman."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué no es un convenio?"
+  },
+  {
+   "s": "B",
+   "t": "Un protocolo general de actuación, que es una mera declaración de intenciones sin compromisos exigibles. Y un convenio no puede tener por objeto prestaciones propias de un contrato."
+  },
+  {
+   "s": "A",
+   "t": "¿Duración?"
+  },
+  {
+   "s": "B",
+   "t": "Determinada, no superior a cuatro años, salvo que una norma prevea más. Y se puede prorrogar por acuerdo unánime hasta cuatro años adicionales."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro más cuatro. ¿Qué tienen que llevar?"
+  },
+  {
+   "s": "B",
+   "t": "Entre otras cosas: las partes, la competencia, el objeto, los compromisos económicos, las consecuencias del incumplimiento, una comisión de seguimiento y el plazo de vigencia. Y hace falta una memoria justificativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo se extinguen?"
+  },
+  {
+   "s": "B",
+   "t": "Por cumplimiento o por resolución: fin del plazo sin prórroga, acuerdo unánime, incumplimiento, decisión judicial de nulidad u otras causas previstas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo del Tribunal de Cuentas?"
+  },
+  {
+   "s": "B",
+   "t": "Si los compromisos económicos superan seiscientos mil euros, se remiten al Tribunal de Cuentas en los tres meses siguientes a su firma."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo: la universidad firma un convenio de prácticas con un ayuntamiento."
+  },
+  {
+   "s": "B",
+   "t": "Perfecto. Fin común, formar estudiantes. Duración, por ejemplo, cuatro años. Y antes de que acabe, si las partes quieren, prórroga unánime."
+  },
+  {
+   "s": "A",
+   "t": "Administración General del Estado. ¿Qué me quedo?"
+  },
+  {
+   "s": "B",
+   "t": "Órganos superiores: Ministros y Secretarios de Estado. Órganos directivos: Subsecretarios y Secretarios generales, Secretarios generales técnicos y Directores generales, y Subdirectores generales."
+  },
+  {
+   "s": "B",
+   "t": "Todos son altos cargos, menos los Subdirectores generales y asimilados."
+  },
+  {
+   "s": "B",
+   "t": "Cada Ministerio tiene siempre una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en el territorio?"
+  },
+  {
+   "s": "B",
+   "t": "Hay un Delegado del Gobierno en cada comunidad autónoma, con rango de Subsecretario. Lo nombra el Consejo de Ministros por real decreto, a propuesta del Presidente del Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Y en las comunidades con varias provincias, un Subdelegado en cada provincia, con nivel de Subdirector general, nombrado por el Delegado por libre designación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Subsecretario qué hace? Suena a mucho poder."
+  },
+  {
+   "s": "B",
+   "t": "Tiene la representación ordinaria del Ministerio, dirige los servicios comunes y ostenta la jefatura superior de todo el personal. Convoca y resuelve las pruebas selectivas y los concursos."
+  },
+  {
+   "s": "B",
+   "t": "Y tiene la potestad disciplinaria por faltas graves y muy graves, salvo la separación del servicio, que corresponde al Ministro."
+  },
+  {
+   "s": "A",
+   "t": "Separación del servicio, el Ministro. Apuntado."
+  },
+  {
+   "s": "A",
+   "t": "Sector público institucional estatal. ¿Qué tipos de entes hay?"
+  },
+  {
+   "s": "B",
+   "t": "Organismos públicos, que son tres: organismos autónomos, entidades públicas empresariales y agencias estatales. Y además: autoridades administrativas independientes, sociedades mercantiles estatales, consorcios, fundaciones, fondos sin personalidad y universidades públicas no transferidas."
+  },
+  {
+   "s": "A",
+   "t": "¿Diferencia entre organismo autónomo y entidad pública empresarial?"
+  },
+  {
+   "s": "B",
+   "t": "El organismo autónomo hace actividades propias de la Administración y se rige sobre todo por normas administrativas. La entidad pública empresarial se financia mayoritariamente con ingresos de mercado y se rige por Derecho privado, salvo cuando ejerce potestades o forma la voluntad de sus órganos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la sociedad mercantil estatal?"
+  },
+  {
+   "s": "B",
+   "t": "Aquella en la que el Estado tiene más del cincuenta por ciento del capital. Y nunca puede ejercer autoridad pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Los organismos públicos se crean cómo?"
+  },
+  {
+   "s": "B",
+   "t": "Por ley. Y sus estatutos se aprueban por real decreto. Tienen las potestades administrativas que necesiten, salvo la expropiatoria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y consorcios y fundaciones?"
+  },
+  {
+   "s": "B",
+   "t": "El consorcio lo crean varias Administraciones, incluso con entidades privadas, para actividades de interés común. Se crea mediante convenio y su personal procede de las Administraciones participantes."
+  },
+  {
+   "s": "B",
+   "t": "La fundación del sector público realiza actividades sin ánimo de lucro de interés general. Y no puede ejercer potestades públicas."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: relaciones entre Administraciones."
+  },
+  {
+   "s": "B",
+   "t": "Tres conceptos que se confunden. Colaboración: el deber de actuar con las demás para fines comunes. Cooperación: voluntaria, cuando asumen compromisos concretos para una acción común. Y coordinación: una Administración tiene la obligación de garantizar la coherencia de las demás en una materia."
+  },
+  {
+   "s": "A",
+   "t": "Colaboración es deber, cooperación es voluntaria, coordinación es garantizar coherencia."
+  },
+  {
+   "s": "B",
+   "t": "Perfecto. Y órganos de cooperación: la Conferencia de Presidentes, presidida por el Presidente del Gobierno. Y las Conferencias Sectoriales, presididas por el ministro competente, que se reúnen al menos una vez al año."
+  },
+  {
+   "s": "B",
+   "t": "En la Conferencia Sectorial se vota por Administración, no por persona. Y sus decisiones son acuerdos, que obligan, o recomendaciones. Si una Administración se aparta de una recomendación, tiene que motivarlo."
+  },
+  {
+   "s": "A",
+   "t": "Momento trucos."
+  },
+  {
+   "s": "B",
+   "t": "Para la prescripción: tres, dos, seis meses. Y para las sanciones, tres, dos, uno. Piensa que la sanción leve aguanta un poquito más."
+  },
+  {
+   "s": "B",
+   "t": "Para los motivos de abstención: «Interés, Familia, Amigos, Perito y Servicio». Y parentesco: cuarto por sangre, segundo político."
+  },
+  {
+   "s": "B",
+   "t": "Para las figuras de competencia: solo la delegación de competencias se publica. La firma y la suplencia van sin publicar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para los colegiados?"
+  },
+  {
+   "s": "B",
+   "t": "Presidente, Secretario y la mitad. Fuera del orden del día: todos presentes y urgencia por mayoría."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Universidades: normativa propia y esta ley supletoria. Lo indelegable: relaciones con altas instituciones, disposiciones generales, resolver recursos del propio acto y lo que diga una ley."
+  },
+  {
+   "s": "B",
+   "t": "Quórum: Presidente, Secretario y mitad de miembros. Recusación: al día siguiente, tres días para resolver, sin recurso. Prescripción de infracciones: tres años, dos años, seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Convenios: cuatro años más cuatro de prórroga. Y responsabilidad patrimonial: se reclama a la Administración, no al empleado."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno: ¿cuál de estas competencias NO se puede delegar? A, la firma de resoluciones. B, la adopción de disposiciones de carácter general. C, la tramitación de expedientes."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Las disposiciones de carácter general son indelegables."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos: una infracción leve, si la ley no dice otra cosa, prescribe a los… A, seis meses. B, un año. C, dos años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A, seis meses. Un año es la prescripción de la sanción leve, no de la infracción."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres: para incluir en una sesión un asunto fuera del orden del día hace falta… A, mayoría absoluta de miembros. B, asistencia de todos y urgencia declarada por mayoría. C, autorización del Presidente."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Todos presentes y urgencia por mayoría."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro: la duración máxima general de un convenio es… A, dos años. B, cuatro años. C, seis años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, cuatro años, prorrogables por acuerdo unánime hasta cuatro más."
+  },
+  {
+   "s": "A",
+   "t": "¡Perfecto! Pues hasta aquí la Ley cuarenta. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias a ti, Laura. Y a quien escucha: el próximo órgano colegiado al que vayas, cuenta el quórum."
+  },
+  {
+   "s": "A",
+   "t": "¡Eso haré! ¡Hasta el próximo episodio!"
+  }
+ ]
+}

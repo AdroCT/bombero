@@ -1,0 +1,682 @@
+{
+ "id": "U01",
+ "title": "Fuentes del Derecho y la Constitución",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema uno: fuentes del Derecho, la Constitución y los tipos de normas."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos. ¿Qué tal, Marcos?"
+  },
+  {
+   "s": "B",
+   "t": "Muy bien, Laura. Y con ganas, porque este tema es la base de todo lo que viene después."
+  },
+  {
+   "s": "A",
+   "t": "A ver, vende el tema. ¿Por qué le importa esto a un administrativo de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Porque cada día aplicas normas. Una resolución de matrícula, una convocatoria de becas, un contrato. Todo descansa en una ley, en un reglamento o en la Constitución."
+  },
+  {
+   "s": "B",
+   "t": "Si sabes qué norma manda sobre cuál, sabes por qué un expediente está bien hecho. O por qué se cae en un recurso."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Pues empezamos por lo básico. ¿Qué es el ordenamiento jurídico?"
+  },
+  {
+   "s": "B",
+   "t": "Es el conjunto organizado y sistematizado de normas que se aplican a una colectividad para ordenar la vida en sociedad."
+  },
+  {
+   "s": "B",
+   "t": "Y una idea clave: es un sistema unitario, sin vacíos. Si hay una laguna, se cubre con los principios generales del Derecho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Derecho administrativo dónde encaja?"
+  },
+  {
+   "s": "B",
+   "t": "Es el conjunto de normas de derecho público interno que regulan la organización, el funcionamiento y la actividad de la Administración. También sus relaciones con otras Administraciones y con los ciudadanos."
+  },
+  {
+   "s": "B",
+   "t": "Legitima lo que hace la Administración y permite que un juez lo controle. Por eso se dice que es el Derecho común de las Administraciones Públicas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué tipos de Administraciones hay?"
+  },
+  {
+   "s": "B",
+   "t": "Territoriales: la del Estado, las comunidades autónomas y las entidades locales. E instrumentales o institucionales. Y aquí entramos nosotros, porque las universidades son Administraciones instrumentales."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la Constitución. El artículo ciento tres, que sé que cae seguro."
+  },
+  {
+   "s": "B",
+   "t": "Seguro. El ciento tres punto uno dice que la Administración sirve con objetividad los intereses generales."
+  },
+  {
+   "s": "B",
+   "t": "Y que actúa según cinco principios: eficacia, jerarquía, descentralización, desconcentración y coordinación. Con sometimiento pleno a la ley y al Derecho."
+  },
+  {
+   "s": "A",
+   "t": "Cinco principios. Vale. ¿Me los explicas rápido?"
+  },
+  {
+   "s": "B",
+   "t": "Eficacia es adecuar los medios a los fines. Jerarquía es la subordinación de los órganos inferiores a los superiores: instrucciones, órdenes, delegación, avocación."
+  },
+  {
+   "s": "B",
+   "t": "Descentralización puede ser territorial, repartiendo poder en vertical, o funcional, dando competencias a entes con personalidad jurídica propia. Otra vez, las universidades."
+  },
+  {
+   "s": "B",
+   "t": "Desconcentración es pasar competencias a órganos inferiores y periféricos, para descargar a los superiores y centrales. Y coordinación es la cohesión de poderes en un mismo territorio."
+  },
+  {
+   "s": "A",
+   "t": "Ojo con esto, que lo he visto en test: ¿coordinación implica jerarquía?"
+  },
+  {
+   "s": "B",
+   "t": "No. Coordinación no implica jerarquía. Es una trampa clásica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el ciento tres punto dos y el punto tres?"
+  },
+  {
+   "s": "B",
+   "t": "El punto dos: los órganos de la Administración del Estado se crean, se rigen y se coordinan de acuerdo con la ley."
+  },
+  {
+   "s": "B",
+   "t": "Y para crear un órgano, la Ley cuarenta de dos mil quince pide tres cosas: su forma de integración y dependencia jerárquica, sus funciones y competencias, y los créditos necesarios."
+  },
+  {
+   "s": "B",
+   "t": "El punto tres habla del personal: la ley regula el estatuto de los funcionarios, el acceso por mérito y capacidad, la sindicación, las incompatibilidades y las garantías de imparcialidad."
+  },
+  {
+   "s": "B",
+   "t": "Vamos al ciento cinco: la Administración democrática. La ley regulará tres cosas."
+  },
+  {
+   "s": "B",
+   "t": "Primero, la audiencia de los ciudadanos al elaborar disposiciones administrativas. Segundo, el acceso a archivos y registros. Y tercero, el procedimiento de los actos, garantizando la audiencia del interesado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el acceso a archivos tiene límites?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, tres: la seguridad y defensa del Estado, la averiguación de delitos y la intimidad de las personas."
+  },
+  {
+   "s": "A",
+   "t": "Un ejemplo de la vida real, porfa."
+  },
+  {
+   "s": "B",
+   "t": "Un estudiante pide ver su expediente de una reclamación de notas. Tiene derecho de acceso. Pero si en ese expediente hay datos íntimos de otro alumno, ahí opera el límite de la intimidad."
+  },
+  {
+   "s": "A",
+   "t": "Claro. ¿Y el ciento seis?"
+  },
+  {
+   "s": "B",
+   "t": "El ciento seis somete a la Administración al imperio de la ley. En su punto uno, los tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa."
+  },
+  {
+   "s": "B",
+   "t": "Y también que la Administración persiga los fines que la justifican. Si persigue otros, eso es desviación de poder."
+  },
+  {
+   "s": "B",
+   "t": "El punto dos da derecho a indemnización por toda lesión en bienes y derechos causada por el funcionamiento de los servicios públicos. Salvo fuerza mayor."
+  },
+  {
+   "s": "A",
+   "t": "¿Hace falta que haya culpa?"
+  },
+  {
+   "s": "B",
+   "t": "No. Es una responsabilidad objetiva. Y una novedad de la Ley cuarenta de dos mil quince: la responsabilidad del Estado legislador, en su artículo treinta y dos."
+  },
+  {
+   "s": "A",
+   "t": "Bien. Pasamos a las fuentes del Derecho propiamente dichas."
+  },
+  {
+   "s": "B",
+   "t": "Las fuentes son los centros donde se crean las normas. Y el artículo uno punto uno del Código Civil lo dice así: las fuentes son la ley, la costumbre y los principios generales del derecho."
+  },
+  {
+   "s": "A",
+   "t": "Ley, costumbre y principios. Tres."
+  },
+  {
+   "s": "B",
+   "t": "Ahora, la clasificación del temario. Fuentes primarias, que son Derecho directamente aplicable: la Constitución, la ley y el reglamento."
+  },
+  {
+   "s": "B",
+   "t": "Dentro de la ley entran los tratados internacionales, con rango de ley una vez publicados en el Boletín Oficial del Estado."
+  },
+  {
+   "s": "B",
+   "t": "Fuentes complementarias: la costumbre y los principios generales del Derecho. Y fuentes aclaratorias, que orientan sobre el sentido de la norma: la doctrina y la jurisprudencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se resuelven los choques entre normas?"
+  },
+  {
+   "s": "B",
+   "t": "Hay varios principios. Competencia: la norma que invade otro ámbito competencial es nula. Sucesión temporal: la posterior deroga a la anterior del mismo ámbito y de igual o inferior jerarquía."
+  },
+  {
+   "s": "B",
+   "t": "Reserva de ley, territorialidad, primacía del Derecho comunitario, prevalencia y supletoriedad del Derecho estatal. Y jerarquía normativa."
+  },
+  {
+   "s": "A",
+   "t": "Con la jerarquía hay algún matiz, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Uno muy preguntable. La jerarquía solo se aplica entre normas del mismo subsistema u ordenamiento. Entre una ley estatal y una autonómica no hay jerarquía, hay competencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el Gobierno no está de acuerdo con una norma autonómica?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo ciento sesenta y uno punto dos. El Gobierno la impugna ante el Tribunal Constitucional y la impugnación suspende la norma. El Tribunal tiene que ratificar o levantar la suspensión en no más de cinco meses."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la costumbre. ¿Cuándo se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "Solo en defecto de ley aplicable. Que no sea contraria a la moral ni al orden público. Y que resulte probada: una conducta reiterada, generalizada y uniforme."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el precedente administrativo? Eso de «siempre lo hemos hecho así»."
+  },
+  {
+   "s": "B",
+   "t": "Justo. El precedente es la forma reiterada de actuar de la Administración. Pero solo vincula dentro de la legalidad. Un precedente ilegal no te ata."
+  },
+  {
+   "s": "B",
+   "t": "Y si la Administración se aparta de su precedente, tiene que dar una justificación objetiva y razonable. Es decir, motivar. Lo exige el artículo treinta y cinco de la Ley treinta y nueve de dos mil quince."
+  },
+  {
+   "s": "A",
+   "t": "Ponme el caso."
+  },
+  {
+   "s": "B",
+   "t": "Si la universidad siempre ha admitido justificantes médicos escaneados para cambiar la fecha de un examen, y un día deja de hacerlo sin explicar por qué, eso vulnera la igualdad y la confianza legítima. Tiene que motivarlo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una norma puede morir por desuso?"
+  },
+  {
+   "s": "B",
+   "t": "No. Está prohibido el desuso como causa de derogación. Las normas se extinguen por el paso del tiempo o por derogación, expresa o tácita."
+  },
+  {
+   "s": "A",
+   "t": "Principios generales del Derecho."
+  },
+  {
+   "s": "B",
+   "t": "Son reglas permanentes de justicia. El artículo uno punto cuatro del Código Civil dice que se aplican en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento."
+  },
+  {
+   "s": "B",
+   "t": "Tienen tres funciones: fundamento del ordenamiento, guía para interpretar y fuente cuando la ley no llega."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la jurisprudencia?"
+  },
+  {
+   "s": "B",
+   "t": "Son las sentencias repetidas de jueces y tribunales. Ojo: las sentencias del Tribunal Constitucional sí crean Derecho, porque pueden expulsar una ley e imponer una interpretación con efectos para todos."
+  },
+  {
+   "s": "B",
+   "t": "El resto vincula solo en su proceso. Salvo el Tribunal Supremo, que crea jurisprudencia con dos o más sentencias reiteradas."
+  },
+  {
+   "s": "B",
+   "t": "El artículo uno punto seis del Código Civil dice que la jurisprudencia complementa el ordenamiento. Pero no es fuente en sentido estricto."
+  },
+  {
+   "s": "A",
+   "t": "Cambiamos de bloque. Tratados internacionales."
+  },
+  {
+   "s": "B",
+   "t": "Un tratado es un acuerdo entre dos Estados, o entre un Estado y una organización internacional, regido por el Derecho internacional. El consentimiento de España se presta a través del Rey."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué dice la Constitución?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo noventa y tres: mediante ley orgánica se puede autorizar un tratado que atribuya a una organización internacional competencias derivadas de la Constitución. Así entramos en la Comunidad Europea en mil novecientos ochenta y seis."
+  },
+  {
+   "s": "B",
+   "t": "Artículo noventa y cuatro punto uno: necesitan autorización previa de las Cortes Generales cinco tipos de tratados."
+  },
+  {
+   "s": "A",
+   "t": "A ver, que me los apunto."
+  },
+  {
+   "s": "B",
+   "t": "Los políticos. Los militares. Los que afecten a la integridad territorial o a los derechos y deberes fundamentales del Título primero. Los que impliquen obligaciones financieras para la Hacienda Pública. Y los que modifiquen o deroguen alguna ley, o exijan medidas legislativas."
+  },
+  {
+   "s": "B",
+   "t": "De los demás tratados, Congreso y Senado solo son inmediatamente informados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un tratado choca con la Constitución?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo noventa y cinco: hace falta la previa revisión constitucional. El Gobierno o cualquiera de las Cámaras pueden pedir al Tribunal Constitucional que diga si hay contradicción."
+  },
+  {
+   "s": "B",
+   "t": "Y el noventa y seis: una vez publicados oficialmente en España, forman parte del ordenamiento interno. Solo se derogan, modifican o suspenden como diga el propio tratado. Y su denuncia sigue el mismo procedimiento que su aprobación."
+  },
+  {
+   "s": "A",
+   "t": "Ahora la Unión Europea."
+  },
+  {
+   "s": "B",
+   "t": "Es un Derecho supranacional y autónomo. Hubo una cesión de soberanía limitada, de simple atribución. Y desplaza al Derecho interno que lo contradiga."
+  },
+  {
+   "s": "B",
+   "t": "Tres principios: autonomía, se aplica sin acto de recepción. Efecto directo: si la regla es clara, precisa y completa, cualquiera puede pedir al juez que la aplique. Y primacía: prioridad aplicativa sobre cualquier norma nacional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sus fuentes?"
+  },
+  {
+   "s": "B",
+   "t": "Derecho originario: los Tratados constitutivos y sus reformas, como Maastricht o Lisboa. Y Derecho derivado, que emana de las instituciones."
+  },
+  {
+   "s": "B",
+   "t": "El reglamento europeo es el acto más importante y eficaz. Alcance general, obligatorio en todos sus elementos y directamente aplicable desde su publicación en el Diario Oficial de la Unión Europea."
+  },
+  {
+   "s": "B",
+   "t": "La directiva obliga en cuanto al resultado. El Estado elige la forma y los medios, y tiene que transponerla en plazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no la transpone?"
+  },
+  {
+   "s": "B",
+   "t": "Si es clara y precisa, cabe efecto directo. Pero solo en relaciones verticales, Administración frente a particular. Y solo la puede invocar el particular."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos al artículo nueve punto tres. El de los principios."
+  },
+  {
+   "s": "B",
+   "t": "El más preguntado del tema. La Constitución garantiza siete principios: legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad."
+  },
+  {
+   "s": "A",
+   "t": "Siete. Explícame la legalidad, que tiene dos caras."
+  },
+  {
+   "s": "B",
+   "t": "Para la Administración es vinculación positiva: solo puede actuar si una norma se lo permite. Habilitación legal previa."
+  },
+  {
+   "s": "B",
+   "t": "Para el ciudadano es vinculación negativa: puede hacer todo lo que no esté prohibido."
+  },
+  {
+   "s": "A",
+   "t": "O sea, yo puedo hacer lo que no me prohíban, pero la universidad solo puede hacer lo que la ley le permita."
+  },
+  {
+   "s": "B",
+   "t": "Perfecto. Jerarquía normativa: artículo uno punto dos del Código Civil, carecen de validez las disposiciones que contradigan otra de rango superior. Y la infracción determina la nulidad absoluta."
+  },
+  {
+   "s": "B",
+   "t": "Interdicción de la arbitrariedad: los poderes públicos no pueden actuar por interés o capricho. Y seguridad jurídica es poder conocer las normas con precisión y confiar en su contenido."
+  },
+  {
+   "s": "A",
+   "t": "La Constitución como norma. ¿Qué tengo que saber?"
+  },
+  {
+   "s": "B",
+   "t": "Que es la norma suprema y vincula a ciudadanos, poderes públicos, jueces y tribunales. Con pleno valor normativo y aplicación directa."
+  },
+  {
+   "s": "B",
+   "t": "Las fechas: aprobada por las Cortes el treinta y uno de octubre de mil novecientos setenta y ocho. Ratificada en referéndum el seis de diciembre. Sancionada por el Rey el veintisiete de diciembre. Y publicada el veintinueve de diciembre."
+  },
+  {
+   "s": "A",
+   "t": "Treinta y uno de octubre, seis, veintisiete y veintinueve de diciembre."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Es extensa, escrita, incompleta porque remite a leyes orgánicas, y rígida en su reforma. España es un Estado social y democrático de Derecho, y su forma política es la monarquía parlamentaria."
+  },
+  {
+   "s": "A",
+   "t": "Derechos y libertades. El artículo cincuenta y tres."
+  },
+  {
+   "s": "B",
+   "t": "Hay tres niveles. El más protegido: el artículo catorce y la Sección primera del Capítulo segundo, artículos quince a veintinueve, más la objeción de conciencia. Se desarrollan por ley orgánica y tienen recurso de amparo."
+  },
+  {
+   "s": "B",
+   "t": "Segundo nivel: la Sección segunda, artículos treinta a treinta y ocho. Se regulan por ley, que debe respetar su contenido esencial. Sin amparo."
+  },
+  {
+   "s": "B",
+   "t": "Tercer nivel: los principios rectores, artículos treinta y nueve a cincuenta y dos. Solo se pueden alegar ante los jueces según las leyes que los desarrollen."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la protección del primer nivel cómo funciona?"
+  },
+  {
+   "s": "B",
+   "t": "Ante los tribunales ordinarios, por un procedimiento de preferencia y sumariedad. Y, en su caso, recurso de amparo ante el Tribunal Constitucional."
+  },
+  {
+   "s": "A",
+   "t": "Reforma constitucional. Esto siempre me lía."
+  },
+  {
+   "s": "B",
+   "t": "Tranquila. Iniciativa: Gobierno, Congreso, Senado y Asambleas de las comunidades. Nunca iniciativa popular."
+  },
+  {
+   "s": "B",
+   "t": "Reforma ordinaria, artículo ciento sesenta y siete: tres quintos de cada Cámara. Si no hay acuerdo, comisión paritaria. Y si tampoco, vale con mayoría absoluta del Senado y dos tercios del Congreso."
+  },
+  {
+   "s": "B",
+   "t": "Referéndum solo si lo pide una décima parte de los miembros de cualquier Cámara, dentro de los quince días siguientes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la agravada?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo ciento sesenta y ocho. Para la revisión total, o la que afecte al Título preliminar, a la Sección primera del Capítulo segundo del Título primero, o al Título segundo, de la Corona."
+  },
+  {
+   "s": "B",
+   "t": "Dos tercios de cada Cámara, disolución inmediata de las Cortes, las nuevas Cámaras ratifican por dos tercios. Y referéndum obligatorio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo no se puede reformar?"
+  },
+  {
+   "s": "B",
+   "t": "En tiempo de guerra ni durante los estados de alarma, excepción y sitio. Reformas hechas: mil novecientos noventa y dos, el artículo trece punto dos, y dos mil once, el artículo ciento treinta y cinco, de estabilidad presupuestaria."
+  },
+  {
+   "s": "A",
+   "t": "La ley. ¿Qué es?"
+  },
+  {
+   "s": "B",
+   "t": "La expresión máxima de la voluntad popular, emanada del Parlamento. Fases: aprobación, sanción, promulgación y publicación."
+  },
+  {
+   "s": "B",
+   "t": "El artículo noventa y uno: el Rey sanciona y promulga en quince días. Ojo: en las comunidades autónomas las leyes solo se promulgan, por el Presidente autonómico. No se sancionan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la ley no dice cuándo entra en vigor?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte días después de su publicación. Es la vacatio legis del Código Civil."
+  },
+  {
+   "s": "A",
+   "t": "Leyes orgánicas."
+  },
+  {
+   "s": "B",
+   "t": "Artículo ochenta y uno. Para desarrollar derechos fundamentales y libertades públicas, aprobar Estatutos de Autonomía, el régimen electoral general y lo demás previsto en la Constitución."
+  },
+  {
+   "s": "B",
+   "t": "Se aprueban, modifican o derogan por mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto. Las comunidades no pueden aprobar leyes orgánicas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las ordinarias?"
+  },
+  {
+   "s": "B",
+   "t": "Mayoría simple. Pueden aprobarse en Comisión por delegación del Pleno. Pero no cabe delegar en Comisión la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases, ni los Presupuestos Generales del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las normas del Gobierno con fuerza de ley."
+  },
+  {
+   "s": "B",
+   "t": "Dos: decretos leyes y decretos legislativos. El decreto ley, artículo ochenta y seis, exige extraordinaria y urgente necesidad. Es una disposición provisional."
+  },
+  {
+   "s": "B",
+   "t": "No puede afectar a las instituciones básicas del Estado, a los derechos, deberes y libertades del Título primero, al régimen de las comunidades autónomas ni al Derecho electoral general."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto dura esa provisionalidad?"
+  },
+  {
+   "s": "B",
+   "t": "El Congreso tiene que convalidarlo o derogarlo en los treinta días siguientes a su promulgación. Y en ese plazo, las Cortes pueden tramitarlo como proyecto de ley por urgencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el decreto legislativo?"
+  },
+  {
+   "s": "B",
+   "t": "Es delegación de las Cortes al Gobierno. Si la delegación va en una ley de bases, sale un texto articulado. Si va en una ley ordinaria, sale un texto refundido."
+  },
+  {
+   "s": "B",
+   "t": "La delegación debe ser expresa, para materia concreta y con plazo. Se agota por el uso. No puede ser implícita ni por tiempo indeterminado. Y no cabe subdelegar."
+  },
+  {
+   "s": "B",
+   "t": "Y la ley de bases nunca puede autorizar a modificar la propia ley de bases, ni dictar normas retroactivas."
+  },
+  {
+   "s": "A",
+   "t": "Último apartado: el reglamento."
+  },
+  {
+   "s": "B",
+   "t": "Norma escrita aprobada por el Gobierno y la Administración, en ejercicio de la potestad reglamentaria del artículo noventa y siete. Está subordinado a la ley. Y la potestad reglamentaria no se puede delegar."
+  },
+  {
+   "s": "A",
+   "t": "¿Diferencia con un acto administrativo?"
+  },
+  {
+   "s": "B",
+   "t": "El reglamento innova el ordenamiento y se aplica a casos futuros indefinidos. El acto aplica normas a un caso concreto. Por ejemplo, la normativa de permanencia de la universidad es una norma. La resolución que te deja fuera por no aprobar créditos es un acto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las universidades tienen potestad reglamentaria?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, a través de sus Estatutos y normas internas, gracias a la autonomía universitaria del artículo veintisiete punto diez de la Constitución."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un reglamento es ilegal?"
+  },
+  {
+   "s": "B",
+   "t": "Tres remedios: que el juez lo inaplique, que se declare su nulidad de oficio o a instancia del particular, o impugnarlo ante los tribunales. El recurso directo tiene un plazo de dos meses desde su publicación."
+  },
+  {
+   "s": "B",
+   "t": "Y un principio que cae mucho: la inderogabilidad singular, artículo treinta y siete de la Ley treinta y nueve de dos mil quince. Una resolución particular no puede vulnerar una disposición general, aunque venga de un órgano de igual o superior jerarquía. Si lo hace, es nula."
+  },
+  {
+   "s": "A",
+   "t": "O sea, el rector no puede saltarse en un caso concreto una norma que la propia universidad ha aprobado."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y los reglamentos que vulneren la Constitución o las leyes, o regulen materias reservadas a ley, son nulos de pleno derecho."
+  },
+  {
+   "s": "A",
+   "t": "Bueno, momento trucos. ¿Cómo me acuerdo de todo esto?"
+  },
+  {
+   "s": "B",
+   "t": "Para los siete principios del nueve punto tres: «Lo Justo Para Ir Seguros, Responsables y sin Arbitrariedad». Lo, legalidad. Justo, jerarquía. Para, publicidad. Ir, irretroactividad. Seguros, seguridad jurídica. Responsables, responsabilidad. Y Arbitrariedad, su interdicción."
+  },
+  {
+   "s": "A",
+   "t": "¡Me gusta! Lo justo para ir seguros."
+  },
+  {
+   "s": "B",
+   "t": "Para la reforma: el ciento sesenta y siete es el de los tres quintos, la «ordinaria». El ciento sesenta y ocho, la agravada, es todo dos tercios y referéndum obligatorio. Piensa: ocho, más alto que siete, más duro."
+  },
+  {
+   "s": "B",
+   "t": "Para los decretos: decreto ley, urgente, treinta días para convalidar. Decreto legislativo, delegado. Ley de bases da texto articulado; ley ordinaria da texto refundido. Bases con articulado, las dos con a."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la vacatio?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte días. Y el Rey sanciona en quince. Quince para firmar, veinte para entrar en vigor."
+  },
+  {
+   "s": "A",
+   "t": "Perfecto. Vamos con lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Las fuentes del artículo uno del Código Civil: ley, costumbre y principios generales. Los cinco principios del ciento tres. Coordinación sin jerarquía."
+  },
+  {
+   "s": "B",
+   "t": "Los siete principios del nueve punto tres. La jerarquía solo dentro de un mismo ordenamiento. Responsabilidad objetiva salvo fuerza mayor."
+  },
+  {
+   "s": "B",
+   "t": "Los cinco tratados que necesitan autorización de las Cortes. Ley orgánica por mayoría absoluta del Congreso en votación final. Decreto ley convalidado en treinta días."
+  },
+  {
+   "s": "B",
+   "t": "Y la inderogabilidad singular. Y el recurso directo contra reglamentos: dos meses."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno: ¿cuál de estos NO es un principio del artículo ciento tres punto uno? A, desconcentración. B, coordinación. C, seguridad jurídica."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. La seguridad jurídica está en el nueve punto tres. Los del ciento tres son eficacia, jerarquía, descentralización, desconcentración y coordinación."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos: ¿en qué plazo debe el Congreso pronunciarse sobre un decreto ley? A, quince días. B, treinta días. C, dos meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, treinta días siguientes a su promulgación."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres: la delegación legislativa para un texto refundido se hace mediante… A, ley de bases. B, ley ordinaria. C, ley orgánica."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, ley ordinaria. La ley de bases es para los textos articulados."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro: una resolución del rector que se salta un reglamento de la propia universidad es… A, válida, por venir de un órgano superior. B, anulable. C, nula."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, nula. Es la inderogabilidad singular del artículo treinta y siete: da igual que el órgano sea igual o superior."
+  },
+  {
+   "s": "A",
+   "t": "¡Cuatro de cuatro! Pues esto ha sido el tema uno. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias a ti, Laura. Y a quien nos escucha: repasa el nueve punto tres antes de dormir."
+  },
+  {
+   "s": "A",
+   "t": "Nos oímos en el próximo tema. ¡Ánimo con el estudio!"
+  }
+ ]
+}

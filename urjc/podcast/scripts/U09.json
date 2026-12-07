@@ -1,0 +1,678 @@
+{
+ "id": "U09",
+ "title": "Ley General de la Seguridad Social",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema nueve, que es el tema quince del programa: la Ley General de la Seguridad Social."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy toca un texto enorme, el Real Decreto Legislativo ocho de dos mil quince. Vamos a ir a lo que más se pregunta: principios, afiliación, cotización, recaudación y las prestaciones del Régimen General."
+  },
+  {
+   "s": "A",
+   "t": "¿Y esto en la universidad para qué?"
+  },
+  {
+   "s": "B",
+   "t": "En la URJC, la u-erre-jota-ce, la universidad es empresario. Da de alta a su personal, cotiza, gestiona bajas por enfermedad, permisos por nacimiento, jubilaciones. Si trabajas en nóminas o en personal, esta ley la tocas cada día."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Empezamos por los principios."
+  },
+  {
+   "s": "B",
+   "t": "La ley desarrolla el artículo cuarenta y uno de la Constitución. El sistema tiene modalidad contributiva y no contributiva, y se basa en cuatro principios: universalidad, unidad, solidaridad e igualdad."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede un trabajador renunciar a sus derechos?"
+  },
+  {
+   "s": "B",
+   "t": "No. Es nulo todo pacto, individual o colectivo, por el que el trabajador renuncie a sus derechos. Y al Estado le corresponde la ordenación, jurisdicción e inspección. Además, la Seguridad Social nunca puede servir para operaciones de lucro mercantil."
+  },
+  {
+   "s": "A",
+   "t": "¿Quiénes están incluidos en la modalidad contributiva?"
+  },
+  {
+   "s": "B",
+   "t": "Españoles residentes y extranjeros que residan o se encuentren legalmente en España, siempre que trabajen en territorio nacional. Y en cinco grupos: trabajadores por cuenta ajena, autónomos mayores de dieciocho años, socios de cooperativas de trabajo asociado, estudiantes y funcionarios públicos, civiles y militares."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la no contributiva?"
+  },
+  {
+   "s": "B",
+   "t": "Todos los españoles residentes en España y los extranjeros con residencia legal."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se estructura el sistema?"
+  },
+  {
+   "s": "B",
+   "t": "El Régimen General y los regímenes especiales: autónomos, trabajadores del mar, funcionarios públicos, estudiantes y los demás que determine el ministerio. Los del mar y los de funcionarios se rigen por leyes específicas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo de los familiares del empresario?"
+  },
+  {
+   "s": "B",
+   "t": "El cónyuge y los parientes hasta el segundo grado que trabajen con él, convivan en su hogar y estén a su cargo, no se consideran trabajadores por cuenta ajena, salvo prueba en contrario."
+  },
+  {
+   "s": "A",
+   "t": "Vamos a la afiliación."
+  },
+  {
+   "s": "B",
+   "t": "Es obligatoria, y es única para toda la vida y para todo el sistema. Luego habrá altas y bajas en los distintos regímenes, pero el número de afiliación es uno."
+  },
+  {
+   "s": "A",
+   "t": "Un número para toda la vida. ¿Y quién la solicita?"
+  },
+  {
+   "s": "B",
+   "t": "Puede hacerse a petición de los obligados, a instancia del interesado o de oficio. Si el empresario no cumple, el trabajador puede pedirla directamente, y el empresario responde, incluso pagando prestaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si una empresa subcontrata un servicio?"
+  },
+  {
+   "s": "B",
+   "t": "Si es de su propia actividad o se presta de forma continuada en sus centros, debe comprobar antes de empezar la afiliación y el alta de cada trabajador del contratista. Piensa en la limpieza de un campus."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la carta que te mandan sobre tu futura pensión?"
+  },
+  {
+   "s": "B",
+   "t": "Es meramente informativa. No origina derechos ni expectativas de derechos."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la cotización."
+  },
+  {
+   "s": "B",
+   "t": "Es obligatoria en todos los regímenes y nace con el inicio de la actividad. Las bases y tipos los fija cada año la Ley de Presupuestos Generales del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los topes?"
+  },
+  {
+   "s": "B",
+   "t": "El máximo lo fija la ley de presupuestos y se actualiza como las pensiones. El mínimo es el salario mínimo interprofesional incrementado en un sexto."
+  },
+  {
+   "s": "A",
+   "t": "Un sexto. Ojo con esto."
+  },
+  {
+   "s": "B",
+   "t": "Y hay una cotización adicional de solidaridad para lo que supere la base máxima. Hasta un diez por ciento por encima, cinco coma cinco por ciento. Entre el diez y el cincuenta, seis por ciento. Y lo que supere el cincuenta, siete por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para tener bonificaciones?"
+  },
+  {
+   "s": "B",
+   "t": "Hay que estar al corriente con la Seguridad Social en la fecha de concesión. Y si luego no pagas en plazo, pierdes la bonificación solo de esos períodos no ingresados."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién recauda?"
+  },
+  {
+   "s": "B",
+   "t": "La Tesorería General de la Seguridad Social, que es la caja única del sistema. Recauda en período voluntario y en vía ejecutiva."
+  },
+  {
+   "s": "A",
+   "t": "¿Se puede aplazar una deuda?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, lo concede la Tesorería a petición del deudor. Pero no puede incluir la aportación de los trabajadores ni las cuotas de accidentes de trabajo y enfermedades profesionales, que hay que pagar en un mes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto tarda en prescribir una deuda?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro años. Prescribe el derecho a determinar la deuda, la acción para exigir el pago y la acción para sancionar. Y la devolución de ingresos indebidos también prescribe a los cuatro años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los recargos si pagas tarde?"
+  },
+  {
+   "s": "B",
+   "t": "Depende de si presentaste las liquidaciones a tiempo. Si las presentaste, diez por ciento pagando en el primer mes, y veinte por ciento a partir del segundo."
+  },
+  {
+   "s": "B",
+   "t": "Si no las presentaste, veinte por ciento antes de que acabe el plazo de la reclamación de deuda, y treinta y cinco por ciento después."
+  },
+  {
+   "s": "A",
+   "t": "Diez, veinte, treinta y cinco. ¿Y el interés de demora?"
+  },
+  {
+   "s": "B",
+   "t": "El interés legal del dinero incrementado en un veinticinco por ciento. Se exige si no pagas en quince días desde la providencia de apremio."
+  },
+  {
+   "s": "A",
+   "t": "La providencia de apremio, ¿qué es?"
+  },
+  {
+   "s": "B",
+   "t": "El título ejecutivo, con la misma fuerza que una sentencia. Contra ella cabe alzada solo por motivos tasados: pago, prescripción, error material o aritmético, condonación o aplazamiento, y falta de notificación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los plazos de las reclamaciones de deuda?"
+  },
+  {
+   "s": "B",
+   "t": "Notificadas entre el uno y el quince, se pagan hasta el día cinco del mes siguiente. Entre el dieciséis y el último, hasta el veinte del mes siguiente."
+  },
+  {
+   "s": "A",
+   "t": "Vamos a la acción protectora."
+  },
+  {
+   "s": "B",
+   "t": "Incluye asistencia sanitaria, recuperación profesional, prestaciones económicas, prestaciones familiares y servicios sociales. Y como complemento, asistencia social."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden embargar las prestaciones?"
+  },
+  {
+   "s": "B",
+   "t": "No pueden ser objeto de retención, cesión, compensación o descuento. Salvo dos casos: las obligaciones de alimentos a favor del cónyuge e hijos, y las deudas del beneficiario con la propia Seguridad Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántas pagas tienen las pensiones?"
+  },
+  {
+   "s": "B",
+   "t": "Catorce: doce mensuales y dos extraordinarias, en junio y noviembre."
+  },
+  {
+   "s": "A",
+   "t": "Junio y noviembre, no diciembre. Fíjate."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Otro dato: se mantiene la residencia en España si las estancias fuera no superan noventa días naturales al año."
+  },
+  {
+   "s": "A",
+   "t": "Prescripción y caducidad."
+  },
+  {
+   "s": "B",
+   "t": "El derecho a reconocer una prestación prescribe a los cinco años desde el hecho causante. Y los efectos se retrotraen como máximo tres meses antes de la solicitud."
+  },
+  {
+   "s": "B",
+   "t": "Caducidad: las prestaciones a tanto alzado, al año de notificarse. Las periódicas, cada mensualidad al año de su vencimiento. Y el reintegro de lo cobrado indebidamente prescribe a los cuatro años."
+  },
+  {
+   "s": "A",
+   "t": "Cinco para reconocer, cuatro para devolver."
+  },
+  {
+   "s": "B",
+   "t": "Muy bien. Y las pensiones se revalorizan al comienzo de cada año según la media de la variación interanual del índice de precios de consumo de los doce meses previos a diciembre."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las entidades gestoras?"
+  },
+  {
+   "s": "B",
+   "t": "Tres. El Instituto Nacional de la Seguridad Social, para las prestaciones económicas. El Instituto Nacional de Gestión Sanitaria, para los servicios sanitarios. Y el Instituto de Mayores y Servicios Sociales, para las pensiones no contributivas de invalidez y jubilación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los servicios comunes?"
+  },
+  {
+   "s": "B",
+   "t": "La Tesorería General, con personalidad jurídica propia, que unifica todos los recursos financieros por solidaridad financiera y caja única. Y la Gerencia de Informática de la Seguridad Social."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos al Régimen General."
+  },
+  {
+   "s": "B",
+   "t": "Incluye a los trabajadores por cuenta ajena y asimilados. Y, para nosotros, dos cosas clave: el personal civil no funcionario de las administraciones públicas, y los funcionarios, incluidos los que están en prácticas, salvo que estén en Clases Pasivas u otro régimen especial."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién está excluido?"
+  },
+  {
+   "s": "B",
+   "t": "Los trabajos ocasionales amistosos, benévolos o de buena vecindad. Los incluidos en un régimen especial. Y, ojo, los profesores universitarios eméritos."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Eso es muy de nuestro examen."
+  },
+  {
+   "s": "B",
+   "t": "Muy de nuestro examen. Y el empresario debe inscribirse como requisito previo e indispensable antes de empezar la actividad, eligiendo entidad gestora o mutua para las contingencias profesionales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el alta se pide tarde?"
+  },
+  {
+   "s": "B",
+   "t": "Las altas pedidas fuera de plazo no tienen efecto retroactivo alguno."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién paga la cotización?"
+  },
+  {
+   "s": "B",
+   "t": "Empresario y trabajador. Pero la de accidentes de trabajo y enfermedades profesionales la paga exclusivamente el empresario."
+  },
+  {
+   "s": "B",
+   "t": "El empresario descuenta la parte del trabajador al pagar el salario. Si no lo hace en ese momento, no puede hacerlo después y la asume él."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo empieza la obligación de cotizar?"
+  },
+  {
+   "s": "B",
+   "t": "Con el inicio del trabajo, incluido el período de prueba. Continúa durante la baja por enfermedad o el permiso por nacimiento. Y se suspende durante la huelga y el cierre patronal."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué no cotiza en la base?"
+  },
+  {
+   "s": "B",
+   "t": "Las dietas y gastos de locomoción en sus límites, ciertas indemnizaciones por despido o traslado, las prestaciones de la Seguridad Social y las horas extraordinarias. Aunque estas sí cotizan para accidentes de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los contratos muy cortos?"
+  },
+  {
+   "s": "B",
+   "t": "Los de menos de treinta días tienen una cotización adicional del empresario al terminar. Salvo, entre otros, los contratos por sustitución."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las contingencias. ¿Qué es accidente de trabajo?"
+  },
+  {
+   "s": "B",
+   "t": "Toda lesión corporal que sufra el trabajador con ocasión o por consecuencia del trabajo por cuenta ajena."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuáles cuentan?"
+  },
+  {
+   "s": "B",
+   "t": "El accidente in itinere, al ir o volver del trabajo. El ocurrido en cargos sindicales electivos. Los actos de salvamento relacionados con el trabajo. Y se presume accidente de trabajo la lesión sufrida durante el tiempo y en el lugar de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuáles no?"
+  },
+  {
+   "s": "B",
+   "t": "La fuerza mayor extraña al trabajo. Pero nunca se considera fuerza mayor la insolación ni el rayo. Y tampoco es accidente de trabajo si hay dolo o imprudencia temeraria del trabajador."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la imprudencia profesional, la de confiarse?"
+  },
+  {
+   "s": "B",
+   "t": "Esa no impide que sea accidente de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el empresario no puso medidas de seguridad?"
+  },
+  {
+   "s": "B",
+   "t": "Hay un recargo de las prestaciones del treinta al cincuenta por ciento. Lo paga directamente el empresario y no se puede asegurar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los requisitos para cobrar una prestación?"
+  },
+  {
+   "s": "B",
+   "t": "Estar afiliado y en alta o situación asimilada. Y para accidente, laboral o no, o enfermedad profesional, no se exige período previo de cotización."
+  },
+  {
+   "s": "A",
+   "t": "Entramos en la incapacidad temporal, la baja."
+  },
+  {
+   "s": "B",
+   "t": "Por enfermedad o accidente dura como máximo trescientos sesenta y cinco días, prorrogables por otros ciento ochenta. En total, quinientos cuarenta y cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si vuelvo a enfermar de lo mismo?"
+  },
+  {
+   "s": "B",
+   "t": "Es recaída si la nueva baja es por la misma o similar patología dentro de los ciento ochenta días naturales siguientes al alta."
+  },
+  {
+   "s": "A",
+   "t": "¿Hace falta haber cotizado?"
+  },
+  {
+   "s": "B",
+   "t": "Por enfermedad común, ciento ochenta días en los cinco años anteriores. Por accidente o enfermedad profesional, nada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y desde cuándo se cobra?"
+  },
+  {
+   "s": "B",
+   "t": "Por accidente de trabajo o enfermedad profesional, desde el día siguiente a la baja, y el día de la baja lo paga el empresario."
+  },
+  {
+   "s": "B",
+   "t": "Por enfermedad común o accidente no laboral, desde el cuarto día. Y del día cuatro al quince, ambos inclusive, paga el empresario."
+  },
+  {
+   "s": "A",
+   "t": "Del cuatro al quince, la empresa. Claro."
+  },
+  {
+   "s": "B",
+   "t": "Hay también situaciones especiales, como la menstruación incapacitante secundaria, la interrupción del embarazo o la gestación desde la semana treinta y nueve."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no estoy de acuerdo con el alta que me da el Instituto Nacional de la Seguridad Social pasados los trescientos sesenta y cinco días?"
+  },
+  {
+   "s": "B",
+   "t": "Tienes cuatro días naturales para manifestar tu disconformidad ante la inspección del servicio público de salud."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el nacimiento y cuidado de menor."
+  },
+  {
+   "s": "B",
+   "t": "Protege el nacimiento, la adopción, la guarda con fines de adopción y el acogimiento. El subsidio es del cien por cien de la base reguladora."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el período de cotización?"
+  },
+  {
+   "s": "B",
+   "t": "Depende de la edad. Menos de veintiún años, ninguno. De veintiuno a veinticinco, noventa días en los siete años anteriores o ciento ochenta en toda la vida laboral. Con veintiséis o más, ciento ochenta en siete años o trescientos sesenta en la vida laboral."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quien no llega al mínimo?"
+  },
+  {
+   "s": "B",
+   "t": "Tiene el supuesto especial, no contributivo, del cien por cien del Indicador Público de Renta de Efectos Múltiples. Se amplía catorce días en familia numerosa, monoparental, parto múltiple o discapacidad."
+  },
+  {
+   "s": "A",
+   "t": "Y lo del lactante."
+  },
+  {
+   "s": "B",
+   "t": "La corresponsabilidad en el cuidado del lactante: los dos progenitores reducen media hora su jornada, desde los nueve hasta los doce meses del bebé. Ojo, no se aplica a funcionarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los riesgos durante el embarazo y la lactancia?"
+  },
+  {
+   "s": "B",
+   "t": "Se tratan como contingencias profesionales, con el cien por cien de la base reguladora. La de lactancia termina cuando el hijo cumple nueve meses."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cuidado de menores con cáncer?"
+  },
+  {
+   "s": "B",
+   "t": "Reducción de jornada de al menos el cincuenta por ciento para cuidar a menores de dieciocho años con cáncer o enfermedad grave con hospitalización larga. Se puede mantener hasta los veintitrés. Tampoco se aplica a funcionarios."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la incapacidad permanente."
+  },
+  {
+   "s": "B",
+   "t": "Son reducciones anatómicas o funcionales graves y previsiblemente definitivas que disminuyen o anulan la capacidad laboral. Hay cuatro grados: parcial, total, absoluta y gran incapacidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué cobra cada una?"
+  },
+  {
+   "s": "B",
+   "t": "La parcial, una cantidad a tanto alzado. La total y la absoluta, una pensión vitalicia. Y la gran incapacidad, la pensión más un complemento para pagar a la persona que le atiende."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la cotización exigida?"
+  },
+  {
+   "s": "B",
+   "t": "Para la parcial, mil ochocientos días en los diez años anteriores. Para las pensiones, si tienes menos de treinta y un años, un tercio del tiempo desde los dieciséis. Y desde los treinta y uno, un cuarto del tiempo desde los veinte, con un mínimo de cinco años."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién la declara?"
+  },
+  {
+   "s": "B",
+   "t": "El Instituto Nacional de la Seguridad Social. Y al cumplir sesenta y siete años, la pensión pasa a llamarse de jubilación, sin cambiar sus condiciones."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a la jubilación."
+  },
+  {
+   "s": "B",
+   "t": "Es una pensión vitalicia y única. La edad ordinaria: sesenta y siete años, o sesenta y cinco si tienes treinta y ocho años y seis meses cotizados."
+  },
+  {
+   "s": "A",
+   "t": "Sesenta y siete, o sesenta y cinco con treinta y ocho y medio."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y el período mínimo, quince años, de los que al menos dos deben estar en los quince años anteriores."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la anticipada?"
+  },
+  {
+   "s": "B",
+   "t": "Por causa no imputable al trabajador, como un despido colectivo: hasta cuatro años antes, con treinta y tres años cotizados y seis meses como demandante de empleo. Voluntaria: hasta dos años antes, con treinta y cinco años cotizados. Y por actividad penosa o por discapacidad, nunca por debajo de cincuenta y dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se calcula la base reguladora?"
+  },
+  {
+   "s": "B",
+   "t": "Se suman las trescientas veinticuatro bases más altas de los últimos trescientos cuarenta y ocho meses, elegidas de oficio, y se divide entre trescientos setenta y ocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el porcentaje?"
+  },
+  {
+   "s": "B",
+   "t": "Cincuenta por ciento por los primeros quince años. Y luego va subiendo por cada mes hasta el cien por cien."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si sigo trabajando después de la edad?"
+  },
+  {
+   "s": "B",
+   "t": "Jubilación demorada: un cuatro por ciento adicional por cada año completo, o una cantidad a tanto alzado, o una combinación. Y existe la jubilación activa, para compatibilizar pensión y trabajo, pero no se aplica en el sector público."
+  },
+  {
+   "s": "A",
+   "t": "¿Y es compatible con trabajar en la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "La pensión es incompatible con un puesto en el sector público, quedando en suspenso. Excepto, otra vez, los profesores universitarios eméritos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la jubilación parcial?"
+  },
+  {
+   "s": "B",
+   "t": "Reducción de jornada entre el veinticinco y el setenta y cinco por ciento. Anticipada, con contrato de relevo, hasta tres años antes, con treinta y tres cotizados y seis de antigüedad en la empresa."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: muerte y supervivencia."
+  },
+  {
+   "s": "B",
+   "t": "Prestaciones: auxilio por defunción, viudedad, prestación temporal de viudedad, orfandad y prestaciones en favor de familiares. Y si la muerte es por accidente de trabajo o enfermedad profesional, además, una indemnización a tanto alzado."
+  },
+  {
+   "s": "A",
+   "t": "¿Requisitos de la viudedad?"
+  },
+  {
+   "s": "B",
+   "t": "Si el causante estaba en alta, quinientos días cotizados en los cinco años anteriores. Si muere por accidente o enfermedad profesional, ninguno. Y sin alta, quince años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para parejas de hecho?"
+  },
+  {
+   "s": "B",
+   "t": "Convivencia estable de al menos cinco años, acreditada por empadronamiento, e inscripción con dos años de antelación. La viudedad es compatible con cualquier renta de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la orfandad?"
+  },
+  {
+   "s": "B",
+   "t": "Hijos menores de veintiún años o incapacitados. Hasta los veinticinco si no trabajan o ganan menos del salario mínimo."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Incapacidad temporal: trescientos sesenta y cinco más ciento ochenta, quinientos cuarenta y cinco. Y la empresa paga del cuatro al quince."
+  },
+  {
+   "s": "B",
+   "t": "Prescripciones: cuatro años para deudas y reintegros, cinco para reconocer prestaciones. Y la jubilación es imprescriptible."
+  },
+  {
+   "s": "A",
+   "t": "Y recargos: diez, veinte, treinta y cinco."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y la palabra mágica del tema: eméritos. Excluidos del Régimen General y compatibles con la pensión."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Afiliación única para toda la vida. Tope mínimo, salario mínimo más un sexto. Pagas extra en junio y noviembre. Accidentes de trabajo, solo cotiza la empresa. Insolación y rayo, nunca fuerza mayor. Jubilación a los sesenta y siete con quince años cotizados."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. En la baja por enfermedad común, el subsidio a cargo del empresario va: ¿a, del día uno al tres; b, del día cuatro al quince; c, del día dieciséis en adelante?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Del cuatro al quince, ambos inclusive. Desde el dieciséis paga la entidad gestora o colaboradora."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. Las pagas extraordinarias de las pensiones se abonan en: ¿a, junio y diciembre; b, julio y diciembre; c, junio y noviembre?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La c. Junio y noviembre."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. La duración máxima de la incapacidad temporal, prórroga incluida, es: ¿a, trescientos sesenta y cinco días; b, quinientos cuarenta y cinco días; c, setecientos treinta días?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Trescientos sesenta y cinco más ciento ochenta. Los setecientos treinta son el límite con la demora en calificar la incapacidad permanente."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. Queda excluido del Régimen General: ¿a, el funcionario en prácticas; b, el profesor universitario emérito; c, el personal laboral de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. El emérito está excluido. Los funcionarios en prácticas y el personal laboral están incluidos."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema nueve. Largo, pero ya lo tienes."
+  },
+  {
+   "s": "B",
+   "t": "Gracias por escuchar. ¡Nos oímos en el siguiente!"
+  }
+ ]
+}

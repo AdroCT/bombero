@@ -1,0 +1,718 @@
+{
+ "id": "U21",
+ "title": "Contratos de investigación de la URJC",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y cuatro: el Reglamento de contratos de investigación de la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy toca cómo contrata la universidad a personal para proyectos de investigación pagados con dinero de fuera."
+  },
+  {
+   "s": "A",
+   "t": "¿Y eso lo va a tocar un administrativo de verdad?"
+  },
+  {
+   "s": "B",
+   "t": "Muchísimo. Si acabas en la Vicegerencia de Investigación, vas a ver solicitudes de investigadores, convocatorias, listas de admitidos, adendas… Todo el día."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Pues empezamos por el principio. ¿Por qué hace falta este reglamento?"
+  },
+  {
+   "s": "B",
+   "t": "Por la reforma laboral. El Real Decreto-ley treinta y dos de dos mil veintiuno, de veintiocho de diciembre, tocó el artículo quince del Estatuto de los Trabajadores."
+  },
+  {
+   "s": "B",
+   "t": "Y suprimió el contrato por obra o servicio determinado. Que era justo el que se usaba para los proyectos de investigación."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! ¿Y qué quedó entonces?"
+  },
+  {
+   "s": "B",
+   "t": "Como temporales, solo dos cosas. El contrato por incremento de circunstancias de la producción. Y los ligados a la ejecución del Plan de Recuperación, Transformación y Resiliencia, o a programas temporales financiados con fondos no competitivos de la Unión Europea."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para el resto de proyectos?"
+  },
+  {
+   "s": "B",
+   "t": "Ahí entra la Ley catorce de dos mil once, de uno de junio, de la Ciencia, la Tecnología y la Innovación. La llamaremos ley de la ciencia. La modificó la Ley diecisiete de dos mil veintidós, de cinco de septiembre."
+  },
+  {
+   "s": "B",
+   "t": "Y creó dos contratos indefinidos. El del artículo veintitrés bis, para actividades científico-técnicas. Y el del artículo treinta y dos bis, para proyectos y planes o programas públicos de investigación."
+  },
+  {
+   "s": "A",
+   "t": "Indefinidos… en investigación. Suena raro."
+  },
+  {
+   "s": "B",
+   "t": "Fíjate: son indefinidos, pero vinculados a financiación externa o a ayudas públicas en concurrencia competitiva. Y no forman parte de la Oferta de Empleo Público."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué cubre exactamente cada uno?"
+  },
+  {
+   "s": "B",
+   "t": "El veintitrés bis, actividades ligadas a líneas de investigación o a servicios científico-técnicos, incluida su gestión. El treinta y dos bis permite a las universidades públicas contratar personal técnico de apoyo a la investigación y a la transferencia de conocimiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué requisitos piden?"
+  },
+  {
+   "s": "B",
+   "t": "Dos. Una titulación, que va desde Técnico hasta Doctor, pasando por Grado, Máster, Licenciado, Diplomado, Arquitecto o Ingeniero. Y selección siempre por convocatoria pública, con igualdad, mérito, capacidad, publicidad y concurrencia."
+  },
+  {
+   "s": "A",
+   "t": "La exposición de motivos habla también de un sello europeo, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Desde julio de dos mil veinte la universidad tiene el sello Human Resources Strategy for Researchers, la estrategia de recursos humanos para investigadores. Lo concede la Comisión Europea."
+  },
+  {
+   "s": "B",
+   "t": "Va en la línea de la Carta Europea del Personal Investigador y del Código de Conducta para su contratación. Y el reglamento quiere ser una herramienta básica de gestión para dar a conocer estas normas."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al articulado. Artículo uno, objeto."
+  },
+  {
+   "s": "B",
+   "t": "Regula la contratación de personal laboral para investigación, con cargo a financiación externa. Esa financiación viene de proyectos, de contratos del artículo sesenta de la Ley Orgánica del Sistema Universitario, o de convenios de investigación."
+  },
+  {
+   "s": "A",
+   "t": "La Ley Orgánica del Sistema Universitario es la LOSU, ¿verdad?"
+  },
+  {
+   "s": "B",
+   "t": "Eso es, la LOSU. Y el artículo sesenta es el de los contratos con empresas y entidades para trabajos científicos. Las convocatorias son públicas y las gestiona el servicio o unidad que la universidad determine."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué queda fuera?"
+  },
+  {
+   "s": "B",
+   "t": "Ojo con esto, que cae. Queda fuera lo financiado por convocatorias de personal con normativa específica, que ya fijan sus propias condiciones."
+  },
+  {
+   "s": "B",
+   "t": "Y quedan fuera las modalidades de los artículos veintiuno, veintidós y veintitrés de la ley de la ciencia, y el contrato formativo para la práctica profesional del artículo once del Estatuto de los Trabajadores."
+  },
+  {
+   "s": "A",
+   "t": "Pero sí se aplica al veintitrés bis y al treinta y dos bis."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. El veintitrés a secas, fuera. El veintitrés bis, dentro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y de dónde sale el dinero?"
+  },
+  {
+   "s": "B",
+   "t": "Del Capítulo seis del presupuesto de gastos de la universidad. Con cinco orígenes: proyectos específicos de investigación, contratos del artículo sesenta, convenios con entidades públicas o privadas, ayudas a grupos, centros o institutos, y convocatorias propias de la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Artículo dos. Tipos de personal."
+  },
+  {
+   "s": "B",
+   "t": "Dos tipos. Primero, el personal investigador doctor. Tiene el título de doctor y se dedica exclusivamente a investigar: trabajo creativo para aumentar el conocimiento, crear aplicaciones nuevas, transferirlas y divulgarlas."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, el personal científico-técnico o gestor, que trabaja en líneas de investigación o en servicios científico-técnicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es exactamente una línea de investigación? Porque sale todo el rato."
+  },
+  {
+   "s": "B",
+   "t": "Un conjunto de conocimiento y proyectos construidos alrededor de un eje temático. En él confluyen uno o más grupos de investigación, y se desarrolla en forma de proyectos o contratos de investigación, desarrollo e innovación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la diferencia entre científico-técnico y gestor?"
+  },
+  {
+   "s": "B",
+   "t": "El científico-técnico aplica conocimientos y métodos técnicos bajo la dirección del investigador. El gestor lleva la gestión: planificación, apoyo financiero, divulgación, comunicación científica, servicios legales y gestión del conocimiento."
+  },
+  {
+   "s": "A",
+   "t": "Luego hay categorías según el título."
+  },
+  {
+   "s": "B",
+   "t": "Cuatro. Uno, Técnico Auxiliar: Formación Profesional de Grado Medio o la Secundaria Obligatoria. Dos, Técnico Especialista: Grado Superior o Bachillerato."
+  },
+  {
+   "s": "B",
+   "t": "Tres, Técnico de Grado Medio: Diplomatura, Ingeniería o Arquitectura Técnica, o un Grado de menos de doscientos cuarenta créditos europeos. Y cuatro, Titulado Superior: Licenciatura, Grado, Arquitecto o Ingeniero."
+  },
+  {
+   "s": "A",
+   "t": "Artículo tres. Régimen jurídico."
+  },
+  {
+   "s": "B",
+   "t": "Las modalidades son las del veintitrés bis y treinta y dos bis. Y se mantienen las temporales de la reforma laboral y de la disposición adicional décima de la Ley diecisiete de dos mil veintidós. Un dato: la duración mínima de estos contratos es de un mes."
+  },
+  {
+   "s": "A",
+   "t": "Un mes. Apuntado. ¿Y las modalidades concretas?"
+  },
+  {
+   "s": "B",
+   "t": "Primera, duración determinada, para el Plan de Recuperación y para fondos europeos no competitivos. Solo el tiempo necesario para ejecutar el proyecto."
+  },
+  {
+   "s": "B",
+   "t": "Segunda, duración indefinida. Y dentro hay dos: el contrato de actividades científico-técnicas del veintitrés bis, y el de proyectos y planes públicos del treinta y dos bis, que es de naturaleza técnica."
+  },
+  {
+   "s": "A",
+   "t": "Has dicho antes algo de financiar sucesivamente. ¿Cómo es eso?"
+  },
+  {
+   "s": "B",
+   "t": "Es lo más bonito del veintitrés bis. Se puede ir pagando con distintas fuentes, una detrás de otra, dentro de la misma línea. Sin contrato nuevo y sin nuevo proceso selectivo."
+  },
+  {
+   "s": "B",
+   "t": "Con una condición: que no haya interrupción en los fondos. Y que todo el dinero sea externo o de ayudas competitivas."
+  },
+  {
+   "s": "A",
+   "t": "Ponme un ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Una técnica de laboratorio entra con un proyecto nacional de tres años. Acaba el proyecto y la investigadora consigue un contrato con una empresa, en la misma línea. La técnica sigue con el mismo contrato. Solo se cambia la fuente de financiación."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué fuentes valen como externas?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco: proyectos de investigación, contratos del artículo sesenta, convenios, los recursos liberados disponibles durante la ejecución, y cualquier otra financiación externa finalista."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las disposiciones comunes?"
+  },
+  {
+   "s": "B",
+   "t": "Varias. La firma no supone entrar en la plantilla estructural. No forman parte de la Oferta de Empleo Público. Y si se pagan del todo con fondos externos, no necesitan autorización previa."
+  },
+  {
+   "s": "B",
+   "t": "Duran mientras haya crédito y mientras dure el proyecto. Pueden ser a tiempo completo o parcial, según el investigador principal. A tiempo parcial, el sueldo es proporcional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el coste total del contrato?"
+  },
+  {
+   "s": "B",
+   "t": "Suma tres cosas: salario bruto, cuota patronal y los días de indemnización final."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se acaba un indefinido de estos?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando terminan las tareas o el dinero, se extingue pagando la indemnización legal. Por el artículo cuarenta y nueve del Estatuto de los Trabajadores. Y por causas objetivas del cincuenta y dos, sobre todo la letra e: insuficiencia de la dotación económica."
+  },
+  {
+   "s": "A",
+   "t": "Cincuenta y dos e. Vale."
+  },
+  {
+   "s": "B",
+   "t": "Y dos detalles más. Se aplica el régimen de incompatibilidades. Y la propiedad industrial e intelectual de los resultados es única y exclusivamente de la universidad, con confidencialidad."
+  },
+  {
+   "s": "A",
+   "t": "Hablemos de dinero. Artículo cuatro, retribuciones."
+  },
+  {
+   "s": "B",
+   "t": "Están en el Anexo dos y se corresponden con las bases de cotización mínima y máxima de la Seguridad Social. Se actualizan cada año, salvo que la convocatoria del proyecto diga otra cosa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si cambia una norma y sube el coste?"
+  },
+  {
+   "s": "B",
+   "t": "O se paga con cargo al proyecto, o se reduce la duración del contrato en proporción. Y todo queda condicionado a la reserva de crédito, incluida la indemnización por extinción."
+  },
+  {
+   "s": "A",
+   "t": "¿Las cifras de la tabla?"
+  },
+  {
+   "s": "B",
+   "t": "Base mínima: mil doscientos sesenta y nueve euros al mes para Técnico Auxiliar y Técnico Especialista, que van en el grupo de cotización tres."
+  },
+  {
+   "s": "B",
+   "t": "Mil cuatrocientos cincuenta y nueve euros con veinte para Grado Medio, grupo dos. Y mil setecientos cincuenta y nueve euros con cincuenta para Titulado Superior y doctor, grupo uno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la máxima?"
+  },
+  {
+   "s": "B",
+   "t": "La misma para todos: cuatro mil cuatrocientos noventa y cinco euros con cincuenta. Eso es lo que más se pregunta."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el procedimiento. ¿Quién mueve ficha primero?"
+  },
+  {
+   "s": "B",
+   "t": "El investigador principal. Si necesita contratar con sus fondos, lo propone al Órgano Gestor con una solicitud en la aplicación telemática. El modelo es el Anexo tres."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tiene que poner?"
+  },
+  {
+   "s": "B",
+   "t": "La línea de investigación, el nivel formativo y las titulaciones, el perfil, las fechas, la jornada, las funciones, los requisitos y méritos, la retribución bruta mensual y la formación en riesgos laborales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hace la unidad cuando la recibe?"
+  },
+  {
+   "s": "B",
+   "t": "Un control técnico, para ver que encaja en la norma. Comprueba que hay dinero y hace la retención de crédito como garantía. Esa retención acompaña a la propuesta de convocatoria."
+  },
+  {
+   "s": "A",
+   "t": "Imagino que las tareas no pueden ser genéricas."
+  },
+  {
+   "s": "B",
+   "t": "Claro. Tienen que ser explícitas y propias del proyecto. Y si hay memoria técnica, tienen que poder identificarse en ella. Nada de «apoyo general al grupo»."
+  },
+  {
+   "s": "A",
+   "t": "Artículo seis. Bases y publicidad."
+  },
+  {
+   "s": "B",
+   "t": "Las bases son comunes, según el Anexo cuatro. Y aquí viene un dato clave: una vez al mes se publica una convocatoria única con todas las solicitudes recibidas el mes anterior."
+  },
+  {
+   "s": "A",
+   "t": "¿Según un calendario?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, el calendario del Anexo cinco. Se aprueba y se publica a principios de cada año natural. Recoge fechas límite de propuestas, publicación y resolución."
+  },
+  {
+   "s": "A",
+   "t": "¿Dónde se publica la convocatoria?"
+  },
+  {
+   "s": "B",
+   "t": "En cuatro sitios. El Tablón de la Sede Electrónica, la web de la universidad, el portal europeo Euraxess y el Portal de Empleo madri más de."
+  },
+  {
+   "s": "B",
+   "t": "En español y en inglés cuando lo pida el financiador. Pero la versión inglesa es solo informativa. Prevalece la castellana, y si hay conflicto, deciden los tribunales españoles."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Y la valoración? Artículo siete."
+  },
+  {
+   "s": "B",
+   "t": "La hace la Comisión de Valoración, sobre un máximo de diez puntos. Con cuatro apartados y sus horquillas."
+  },
+  {
+   "s": "B",
+   "t": "Experiencia investigadora o profesional, entre el treinta y el ochenta por ciento. Formación académica, entre el diez y el treinta. Otros méritos, entre cero y diez. Y entrevista u otras pruebas, entre cero y treinta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay empate?"
+  },
+  {
+   "s": "B",
+   "t": "Se desempata por este orden: primero experiencia, luego formación, luego otros méritos. Y para ser seleccionado o entrar en la lista de suplentes hacen falta como mínimo cinco puntos."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién fija esos criterios?"
+  },
+  {
+   "s": "B",
+   "t": "El investigador principal, siempre antes de la selección. Y tienen que guardar relación objetiva y proporcionada con las tareas. Otros méritos, en cambio, son los que la Comisión considere relacionados con la plaza."
+  },
+  {
+   "s": "A",
+   "t": "Requisitos de los candidatos. Artículo ocho."
+  },
+  {
+   "s": "B",
+   "t": "Nacionalidad española o de la Unión Europea. Pero también pueden participar extranjeros no comunitarios. Eso sí, el contrato no se firma hasta que tengan permiso de trabajo y visado."
+  },
+  {
+   "s": "B",
+   "t": "También cónyuges no separados de derecho, y sus descendientes menores de veintiún años o mayores a su cargo. Y residentes legales con acceso sin limitaciones al mercado laboral."
+  },
+  {
+   "s": "A",
+   "t": "¿La edad?"
+  },
+  {
+   "s": "B",
+   "t": "Dieciséis años cumplidos y no superar la edad de jubilación forzosa. Ni separado por expediente disciplinario ni inhabilitado. Y capacidad funcional para las tareas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los títulos extranjeros?"
+  },
+  {
+   "s": "B",
+   "t": "Con traducción oficial al español, salvo si están en inglés o francés. Para participar no se exige homologación, porque no es profesión regulada. Pero al firmar el contrato sí hay que presentar homologación, equivalencia o el resguardo de haberla pedido."
+  },
+  {
+   "s": "A",
+   "t": "¿En qué momento hay que cumplir los requisitos?"
+  },
+  {
+   "s": "B",
+   "t": "El día que acaba el plazo de solicitudes. Y mantenerlos hasta la firma del contrato. Además, sin incurrir en incompatibilidad de la Ley cincuenta y tres de mil novecientos ochenta y cuatro."
+  },
+  {
+   "s": "A",
+   "t": "Artículo nueve. ¿Cuánto plazo para presentar solicitud?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco días hábiles. Desde el día siguiente a la publicación en la web y en el tablón electrónico."
+  },
+  {
+   "s": "A",
+   "t": "Cinco hábiles. ¿Dónde se presenta?"
+  },
+  {
+   "s": "B",
+   "t": "Electrónicamente, por la sede, o en las oficinas de asistencia en materia de registro del artículo dieciséis punto cuatro de la Ley de Procedimiento Administrativo Común."
+  },
+  {
+   "s": "B",
+   "t": "Con documento de identidad, copia del título, currículum y los justificantes de méritos. Ojo: solo se valoran méritos acreditados documentalmente. Y no se admiten méritos nuevos tras el plazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se notifica al candidato?"
+  },
+  {
+   "s": "B",
+   "t": "Por el correo electrónico que él indica. Luego sale la lista provisional de admitidos y excluidos, con las causas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el plazo de subsanación?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí hay trampa. El artículo nueve dice cinco días naturales. Pero las bases del Anexo cuatro hablan de cinco días hábiles."
+  },
+  {
+   "s": "A",
+   "t": "¡Qué lío!"
+  },
+  {
+   "s": "B",
+   "t": "Por eso hay que recordarlo. Reglamento, cinco naturales. Bases, cinco hábiles. Y en subsanación no se pueden alegar méritos no invocados. Si los invocaste, sí puedes aportar el papel."
+  },
+  {
+   "s": "A",
+   "t": "Y después, la lista definitiva."
+  },
+  {
+   "s": "B",
+   "t": "Que sirve de notificación, por el artículo cuarenta y cinco de la Ley de Procedimiento Administrativo Común."
+  },
+  {
+   "s": "A",
+   "t": "Artículo diez. La Comisión de Valoración. ¿Quién la nombra?"
+  },
+  {
+   "s": "B",
+   "t": "El rector. Y es estable durante seis meses. Presidente: el vicerrector con competencias en investigación, o en quien delegue. Suplente: un funcionario del Vicerrectorado."
+  },
+  {
+   "s": "B",
+   "t": "Dos vocales investigadores, con dos suplentes. Y un secretario, funcionario de la Vicegerencia de Investigación e Innovación, con voz pero sin voto."
+  },
+  {
+   "s": "A",
+   "t": "¿Abstención y recusación?"
+  },
+  {
+   "s": "B",
+   "t": "Por los artículos veintitrés y veinticuatro de la Ley de Régimen Jurídico del Sector Público, la cuarenta de dos mil quince. Y la Comisión tiene autonomía funcional."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué pasa si nadie vale?"
+  },
+  {
+   "s": "B",
+   "t": "La Comisión propone declarar desierta la plaza cuando todas las candidaturas sean no idóneas. Los no seleccionados forman la bolsa de suplentes. Y ojo, la propuesta no genera derecho mientras no se publique la resolución."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién resuelve?"
+  },
+  {
+   "s": "B",
+   "t": "El rector, o quien delegue. La resolución se publica donde la convocatoria y sirve de notificación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el elegido qué hace?"
+  },
+  {
+   "s": "B",
+   "t": "Tiene tres días hábiles para aceptar o renunciar. Si acepta, queda excluido de inmediato de las demás bolsas. Si pasan tres días hábiles sin decir nada… se entiende que desiste."
+  },
+  {
+   "s": "A",
+   "t": "¿Recursos?"
+  },
+  {
+   "s": "B",
+   "t": "Reposición potestativa ante el rector en un mes, o contencioso-administrativo en dos meses. Y por la disposición adicional primera, el recurso no suspende la adjudicación, salvo los casos del artículo ciento diecisiete. Se puede firmar el contrato."
+  },
+  {
+   "s": "A",
+   "t": "Formalización. Artículo trece."
+  },
+  {
+   "s": "B",
+   "t": "El contrato se perfecciona con la firma del interesado y del rector. La incorporación no puede ser anterior a la fecha de inicio. Si alguien empieza antes, eso es nulo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay una reclamación pendiente?"
+  },
+  {
+   "s": "B",
+   "t": "Se contrata al propuesto con una cláusula extintiva condicionada. Si la reclamación le da la razón a otro, el contrato se extingue el día anterior a que se incorpore el nuevo candidato."
+  },
+  {
+   "s": "A",
+   "t": "Renuncias, artículo catorce."
+  },
+  {
+   "s": "B",
+   "t": "Se presentan por la Sede Electrónica. El investigador principal puede pedir que entre el suplente. Y ese suplente es nuevo adjudicatario, con otros tres días hábiles."
+  },
+  {
+   "s": "A",
+   "t": "¿Se puede modificar un contrato ya firmado?"
+  },
+  {
+   "s": "B",
+   "t": "En general, ni la jornada ni el sueldo. Excepcionalmente, por causa motivada y con acuerdo expreso del trabajador."
+  },
+  {
+   "s": "B",
+   "t": "Pero si el cambio es sustancial, nuevo contrato y nueva convocatoria. Sustancial es cambiar la línea, la categoría, la jornada semanal, o subir el sueldo más de un diez por ciento."
+  },
+  {
+   "s": "A",
+   "t": "Ahora adendas y prórrogas. Que siempre se confunden."
+  },
+  {
+   "s": "B",
+   "t": "Fácil. Adenda, para el indefinido. Prórroga, para el temporal."
+  },
+  {
+   "s": "B",
+   "t": "La adenda, artículo dieciséis: acaba el proyecto, pero hay otra actividad financiada en la misma línea y con tareas nuevas. El investigador la pide antes de que acabe, con el Anexo seis y una memoria justificativa. Se autoriza con reserva de crédito."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si cambia el investigador principal?"
+  },
+  {
+   "s": "B",
+   "t": "El nuevo firma un escrito de conformidad, certificando que el proyecto es de la misma línea."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la prórroga?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo diecisiete, Anexo siete. Tiene que estar prevista en la convocatoria. Mismo proyecto, mismas condiciones económicas y de jornada, e informe del investigador."
+  },
+  {
+   "s": "B",
+   "t": "Y el periodo inicial más las prórrogas no puede pasar de la vigencia del proyecto. Con dinero suficiente en la partida de personal."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque. Protección de datos e impugnación."
+  },
+  {
+   "s": "B",
+   "t": "Presentar la solicitud supone consentimiento expreso para tratar los datos. Se aplica la Ley Orgánica tres de dos mil dieciocho, de cinco de diciembre. Los derechos se ejercen escribiendo a protección de datos arroba urjc punto es."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el reglamento en sí se puede recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "Pone fin a la vía administrativa. Reposición en un mes o contencioso en dos."
+  },
+  {
+   "s": "A",
+   "t": "¿Disposiciones finales?"
+  },
+  {
+   "s": "B",
+   "t": "La adicional segunda pide planificar para evitar periodos sin financiación en las líneas. La tercera dice que el masculino es género no marcado. Entra en vigor el uno de enero de dos mil veinticuatro, tras publicarse en el Boletín Oficial de la universidad. Y deroga las resoluciones rectorales previas de igual o inferior rango."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Anexo uno?"
+  },
+  {
+   "s": "B",
+   "t": "Fondos europeos no competitivos y Plan de Recuperación: duración determinada, el tiempo necesario. Todo lo demás: actividades científico-técnicas, indefinido, que se extingue por el cincuenta y dos e."
+  },
+  {
+   "s": "A",
+   "t": "En la solicitud del Anexo tres salía la jornada."
+  },
+  {
+   "s": "B",
+   "t": "Sí. Tiempo completo son treinta y siete horas y media semanales. Y el sueldo puede ir en doce o catorce pagas."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, la tabla de puntos. Piensa en «ochenta, treinta, diez, treinta». Son los máximos de experiencia, formación, otros méritos y entrevista. Y el corte, cinco sobre diez, como un aprobado del instituto."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, la secuencia de días. «Cinco, cinco, tres». Cinco hábiles para solicitar. Cinco para subsanar. Tres hábiles para aceptar."
+  },
+  {
+   "s": "A",
+   "t": "Con el matiz de los naturales en el reglamento."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Tercero, «uno, seis, uno». Un mes de duración mínima. Seis meses dura la Comisión. Una convocatoria única al mes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para distinguir adenda y prórroga?"
+  },
+  {
+   "s": "B",
+   "t": "«Adenda, indefinida». Las dos con a y con de. Prórroga, para el temporal."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "La reforma laboral de dos mil veintiuno suprimió la obra o servicio. Los indefinidos son los del veintitrés bis y treinta y dos bis de la ley de la ciencia, y no van a la Oferta de Empleo Público."
+  },
+  {
+   "s": "B",
+   "t": "Excluidos los artículos veintiuno, veintidós y veintitrés y el contrato formativo. Financiación del Capítulo seis. Cuatro categorías. Base máxima igual para todos, cuatro mil cuatrocientos noventa y cinco con cincuenta."
+  },
+  {
+   "s": "B",
+   "t": "Máximo diez puntos, mínimo cinco. Comisión nombrada por el rector, estable seis meses, secretario sin voto. Cambio de sueldo de más del diez por ciento, nuevo contrato. Y en vigor el uno de enero de dos mil veinticuatro."
+  },
+  {
+   "s": "A",
+   "t": "Pues al mini test. Primera. ¿Cuál es la duración mínima de estos contratos? A, un mes. B, tres meses. C, seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A, un mes. Seis meses es lo que dura la Comisión de Valoración, no el contrato."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. ¿Qué puntuación mínima se necesita para entrar en la lista de suplentes? A, tres puntos. B, cinco puntos. C, seis puntos."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, cinco puntos sobre diez. Es el mismo mínimo que para ser seleccionado."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. ¿Cuántos días tiene el adjudicatario para aceptar el contrato? A, tres días hábiles. B, cinco días naturales. C, diez días hábiles."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. Tres días hábiles. Y si calla, se entiende que desiste."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿Qué modificación exige un nuevo contrato con nueva convocatoria? A, subir el sueldo un cinco por ciento. B, cambiar de línea de investigación. C, cambiar de investigador principal."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Cambiar de línea es sustancial. El sueldo, solo si sube más del diez por ciento. Y el cambio de investigador se resuelve en la adenda, con un escrito de conformidad."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema treinta y cuatro. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "A ti, Laura. Repasa los números y nos oímos en el próximo episodio."
+  }
+ ]
+}

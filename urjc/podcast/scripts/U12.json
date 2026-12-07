@@ -1,0 +1,702 @@
+{
+ "id": "U12",
+ "title": "Ley General Presupuestaria",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema doce, que agrupa cuatro temas del programa: la Ley General Presupuestaria. Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "¡Hola, Laura! Hoy toca la Ley cuarenta y siete de dos mil tres, General Presupuestaria. Mucha materia, así que vamos al grano."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué le sirve esto a un administrativo de la URJC, la u-erre-jota-ce?"
+  },
+  {
+   "s": "B",
+   "t": "Porque cada factura, cada contrato menor y cada pago a un proveedor pasa por las fases del gasto. Y si no sabes qué es un crédito, un reparo o un anticipo de caja fija, te pierdes en cualquier unidad de gestión económica."
+  },
+  {
+   "s": "A",
+   "t": "Pues empezamos. ¿Qué regula la ley?"
+  },
+  {
+   "s": "B",
+   "t": "El régimen presupuestario, económico-financiero, de contabilidad, intervención y control financiero del sector público estatal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién forma ese sector público estatal?"
+  },
+  {
+   "s": "B",
+   "t": "Dos bloques. La Administración General del Estado y el sector público institucional estatal. En el segundo están los organismos públicos, que son tres: organismos autónomos, entidades públicas empresariales y agencias estatales."
+  },
+  {
+   "s": "B",
+   "t": "Y además las autoridades administrativas independientes, las sociedades mercantiles estatales, los consorcios, las fundaciones, los fondos sin personalidad jurídica, las entidades de la Seguridad Social y, ojo, las universidades públicas no transferidas."
+  },
+  {
+   "s": "A",
+   "t": "¿No transferidas? La URJC es de la Comunidad de Madrid…"
+  },
+  {
+   "s": "B",
+   "t": "Exacto, por eso es transferida y tiene su propia normativa autonómica. Pero la lógica del presupuesto es la misma, así que lo que aprendas hoy te sirve igual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a las Cortes Generales se les aplica?"
+  },
+  {
+   "s": "B",
+   "t": "No. Tienen autonomía presupuestaria, artículo setenta y dos de la Constitución."
+  },
+  {
+   "s": "A",
+   "t": "La ley divide el sector público en tres sectores, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Administrativo, empresarial y fundacional. La clave del administrativo es que no produce en régimen de mercado o no se financia mayoritariamente con ingresos comerciales. Ingresos comerciales son los que cobras por vender bienes o prestar servicios."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las obligaciones de la Hacienda Pública. ¿De dónde nacen?"
+  },
+  {
+   "s": "B",
+   "t": "De la ley, de los negocios jurídicos y de los actos o hechos que las generen. Pero solo son exigibles en tres casos: si resultan de la ejecución de los presupuestos, de sentencia judicial firme o de operaciones no presupuestarias autorizadas."
+  },
+  {
+   "s": "A",
+   "t": "Pongamos que un proveedor nos factura un servicio que aún no ha prestado. ¿Se le paga?"
+  },
+  {
+   "s": "B",
+   "t": "No. Si el acreedor no ha cumplido su obligación, no se paga. Y tampoco cabe adelantar las aportaciones de convenios antes de su ejecución. Excepción: un anticipo de hasta el diez por ciento por operaciones preparatorias, con garantía."
+  },
+  {
+   "s": "A",
+   "t": "Diez por ciento. ¿Y se pueden embargar bienes públicos?"
+  },
+  {
+   "s": "B",
+   "t": "No. Inembargabilidad: ningún tribunal puede embargar bienes afectados a un servicio público. Y si una sentencia obliga a pagar y hace falta modificación presupuestaria, debe concluirse en tres meses desde la notificación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la Administración paga tarde?"
+  },
+  {
+   "s": "B",
+   "t": "Si no paga en tres meses desde la notificación de la sentencia o del reconocimiento de la obligación, paga intereses. Pero solo desde que el acreedor, pasado ese plazo, reclame por escrito."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo prescriben las obligaciones?"
+  },
+  {
+   "s": "B",
+   "t": "A los cuatro años. Dos supuestos. El derecho a que te reconozcan la obligación, desde que terminó el servicio. Y el derecho a exigir el pago de algo ya reconocido, desde la notificación del reconocimiento."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro años. Apuntado."
+  },
+  {
+   "s": "B",
+   "t": "Pasamos al Título segundo, los presupuestos. Primero, los principios de programación: estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia, responsabilidad y lealtad institucional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los de gestión?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco. Anualidad: presupuesto anual aprobado por las Cortes. Especialidad: cada crédito, a su finalidad. Unidad de caja o no afectación: los ingresos pagan el conjunto de gastos. Presupuesto bruto: todo por su importe íntegro, sin restar. Y transparencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los escenarios plurianuales?"
+  },
+  {
+   "s": "B",
+   "t": "Fijan límites para los tres ejercicios siguientes. Los hace el Ministerio de Hacienda, que da cuenta al Consejo de Ministros. Tienen un escenario de ingresos y otro de gastos. Los programas plurianuales de cada ministerio, también a tres años, los aprueba el Ministro."
+  },
+  {
+   "s": "A",
+   "t": "Definición de Presupuestos Generales del Estado. Esa cae seguro."
+  },
+  {
+   "s": "B",
+   "t": "La expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio. Cifrada, conjunta y sistemática. Apréndela tal cual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué tipos de presupuestos los integran?"
+  },
+  {
+   "s": "B",
+   "t": "Limitativos, para la Administración y organismos con régimen de especificación de créditos. Y estimativos, para los sectores empresarial y fundacional, consorcios y universidades no transferidas, entre otros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el ejercicio presupuestario?"
+  },
+  {
+   "s": "B",
+   "t": "Coincide con el año natural. Se imputan los derechos liquidados en el ejercicio, vengan del periodo que vengan, y las obligaciones reconocidas hasta fin de diciembre por gastos del ejercicio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los atrasos de personal o las sentencias?"
+  },
+  {
+   "s": "B",
+   "t": "Se aplican al presupuesto vigente cuando se expide la orden de pago. El resto de obligaciones de años anteriores necesita norma con rango de ley, salvo que se anulara crédito en su año o haya crédito específico."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es un crédito presupuestario?"
+  },
+  {
+   "s": "B",
+   "t": "Cada asignación individualizada de gasto puesta a disposición de los centros gestores. Y el programa presupuestario es plurianual y responsabilidad del titular del centro gestor."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se elaboran los presupuestos?"
+  },
+  {
+   "s": "B",
+   "t": "El Ministro de Hacienda fija las directrices y se constituye la Comisión de Políticas de Gasto. Los ministerios mandan sus propuestas con una memoria de objetivos. El presupuesto de ingresos lo hace Hacienda. Y el Ministro de Hacienda eleva el anteproyecto al Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo llegan a las Cortes?"
+  },
+  {
+   "s": "B",
+   "t": "Antes del uno de octubre del año anterior. Con mucha documentación: informes de impacto de género, de infancia y familia, de alineamiento con la Agenda dos mil treinta, la liquidación del año anterior y la memoria de beneficios fiscales, entre otros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el uno de enero no hay presupuestos?"
+  },
+  {
+   "s": "B",
+   "t": "Se prorrogan automáticamente los presupuestos iniciales del año anterior hasta que se aprueben los nuevos. Pero no se prorrogan los créditos de programas que terminaban ese año."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las clasificaciones. Que eso lo vemos a diario."
+  },
+  {
+   "s": "B",
+   "t": "En gastos, tres: orgánica, que agrupa por secciones y servicios. Por programas, según objetivos. Y económica, por capítulos."
+  },
+  {
+   "s": "A",
+   "t": "Recítame los capítulos de gasto."
+  },
+  {
+   "s": "B",
+   "t": "Operaciones corrientes: gastos de personal, gastos corrientes en bienes y servicios, gastos financieros y transferencias corrientes. Luego el Fondo de Contingencia. De capital: inversiones reales y transferencias de capital. Y financieras: activos y pasivos financieros."
+  },
+  {
+   "s": "B",
+   "t": "Y se desglosan en capítulos, artículos, conceptos y subconceptos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en ingresos?"
+  },
+  {
+   "s": "B",
+   "t": "Orgánica y económica. Corrientes: impuestos directos y cotizaciones, impuestos indirectos, tasas y precios públicos, transferencias corrientes e ingresos patrimoniales. De capital: enajenación de inversiones reales y transferencias de capital. Y financieras."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los créditos. ¿A qué nivel vinculan?"
+  },
+  {
+   "s": "B",
+   "t": "En el Estado, regla general: concepto. Pero personal y bienes corrientes, a nivel de artículo, e inversiones reales, a nivel de capítulo. En organismos autónomos: concepto, salvo personal, bienes corrientes e inversiones, que vinculan a nivel de capítulo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si gasto más de lo que hay?"
+  },
+  {
+   "s": "B",
+   "t": "Los créditos son limitativos. No se pueden adquirir compromisos por encima. Y los actos de rango inferior a ley que lo incumplan son nulos de pleno derecho."
+  },
+  {
+   "s": "A",
+   "t": "Nulos. Fuerte. ¿Y los gastos plurianuales, como un contrato de limpieza de tres años?"
+  },
+  {
+   "s": "B",
+   "t": "Se permiten si la ejecución empieza en el propio ejercicio. Máximo cuatro ejercicios. Y con límites sobre el crédito inicial: setenta por ciento el año siguiente, sesenta el segundo, cincuenta el tercero y cincuenta el cuarto."
+  },
+  {
+   "s": "A",
+   "t": "Setenta, sesenta, cincuenta, cincuenta."
+  },
+  {
+   "s": "B",
+   "t": "En obras, además, se retiene un diez por ciento adicional del importe de adjudicación. Y no hay límites para la carga financiera de la deuda ni para arrendamientos de inmuebles. El Gobierno puede modificar los porcentajes en casos justificados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para comprar un edificio?"
+  },
+  {
+   "s": "B",
+   "t": "Si supera seis millones de euros, puede pagarse aplazado. Al menos el veinticinco por ciento a la firma y el resto en los cuatro ejercicios siguientes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué pasa con el crédito que sobra a fin de año?"
+  },
+  {
+   "s": "B",
+   "t": "Temporalidad. Los créditos no afectados a obligaciones reconocidas el último día del ejercicio quedan anulados de pleno derecho. Salvo incorporaciones."
+  },
+  {
+   "s": "A",
+   "t": "Y el Fondo de Contingencia. ¿Qué es?"
+  },
+  {
+   "s": "B",
+   "t": "Un colchón para necesidades inaplazables y no discrecionales. Es el dos por ciento del gasto no financiero. Solo financia ampliaciones, créditos extraordinarios y suplementos, e incorporaciones. Lo aprueba el Consejo de Ministros. Y el Gobierno informa trimestralmente a las Cortes."
+  },
+  {
+   "s": "A",
+   "t": "Modificaciones de crédito. Dame las clases."
+  },
+  {
+   "s": "B",
+   "t": "Cinco. Transferencias, generaciones, ampliaciones, créditos extraordinarios y suplementos, e incorporaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es una transferencia?"
+  },
+  {
+   "s": "B",
+   "t": "Un traspaso de dotaciones entre créditos. Con límites. No se puede pasar de operaciones financieras al resto, ni de capital a corriente. Ni entre distintas secciones. Ni minorar créditos extraordinarios o créditos ya suplementados o ampliados."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay excepciones?"
+  },
+  {
+   "s": "B",
+   "t": "Sí: reorganizaciones administrativas, traspaso de competencias a comunidades autónomas, convenios, patrimonio histórico y el programa de imprevistos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una generación de crédito?"
+  },
+  {
+   "s": "B",
+   "t": "Aumenta créditos por ingresos no previstos. Por ejemplo: aportaciones para financiar gastos, ventas de bienes y servicios, enajenación de inmovilizado, reembolso de préstamos, ingresos afectados y reintegros de pagos indebidos del ejercicio corriente."
+  },
+  {
+   "s": "A",
+   "t": "Pongamos que un departamento vende publicaciones y gana más de lo previsto."
+  },
+  {
+   "s": "B",
+   "t": "Eso genera crédito, pero solo cuando el ingreso se haya efectuado. Y se destina a créditos de la misma naturaleza."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las ampliaciones?"
+  },
+  {
+   "s": "B",
+   "t": "Excepcionales. Pensiones de clases pasivas, deuda del Estado y obligaciones que la ley enumera taxativamente. En la Seguridad Social, pensiones, incapacidad temporal o ingreso mínimo vital, entre otras."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la diferencia entre crédito extraordinario y suplemento?"
+  },
+  {
+   "s": "B",
+   "t": "Proceden cuando un gasto no puede esperar al año siguiente. El extraordinario, cuando no hay crédito. El suplemento, cuando es insuficiente y no ampliable. En el Estado se financian con el Fondo de Contingencia o con baja en otros créditos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién los aprueba?"
+  },
+  {
+   "s": "B",
+   "t": "Si se financian con el Fondo de Contingencia, el Consejo de Ministros. Pero va a las Cortes un proyecto de ley, con dictamen del Consejo de Estado, si son obligaciones de años anteriores sin crédito anulado, si se financian con baja en otros créditos, o si son operaciones financieras."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en un organismo autónomo?"
+  },
+  {
+   "s": "B",
+   "t": "Se financian solo con remanente de tesorería o mayores ingresos. El presidente o director, hasta el diez por ciento del capítulo y quinientos mil euros. El Ministro de Hacienda, por debajo del veinte por ciento y un millón. El resto, el Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la Seguridad Social?"
+  },
+  {
+   "s": "B",
+   "t": "El Gobierno, si supera el dos por ciento del presupuesto inicial de la entidad. Si no, el Ministro de Trabajo."
+  },
+  {
+   "s": "A",
+   "t": "Quedan las incorporaciones."
+  },
+  {
+   "s": "B",
+   "t": "Llevan remanentes del año anterior al siguiente. Por ejemplo, si lo dice una ley, o créditos extraordinarios concedidos en el último mes del ejercicio anterior."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los anticipos de Tesorería?"
+  },
+  {
+   "s": "B",
+   "t": "Los concede el Gobierno, excepcionalmente, para gastos inaplazables. Límite anual: el uno por ciento de los créditos del Estado. Hace falta dictamen favorable del Consejo de Estado o una ley promulgada."
+  },
+  {
+   "s": "A",
+   "t": "Vale, competencias. Resúmemelo, que es un lío."
+  },
+  {
+   "s": "B",
+   "t": "Gobierno: transferencias entre secciones por reorganización y lo que supera al Ministro de Hacienda. Ministro de Hacienda: transferencias que no puedan hacer los ministros, generaciones por enajenación de inmovilizado, incorporaciones y ampliaciones."
+  },
+  {
+   "s": "B",
+   "t": "Y cada ministro, con informe favorable de su Intervención Delegada: transferencias dentro de un mismo programa o servicio, sin tocar personal, y generaciones por aportaciones, reembolso de préstamos y reintegros."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la gestión del gasto. Las famosas fases."
+  },
+  {
+   "s": "B",
+   "t": "Cinco. Aprobación del gasto: reserva crédito, sin relación con terceros. Compromiso: relevancia jurídica frente a terceros, por importe determinado. Reconocimiento de la obligación: declara un crédito exigible, previa acreditación documental. Ordenación del pago. Y pago material."
+  },
+  {
+   "s": "A",
+   "t": "Pon un ejemplo de la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Compras ordenadores. Aprobación: apartas el dinero. Compromiso: adjudicas a una empresa. Reconocimiento: llega el material, se recibe la factura conforme. Ordenación: se expide la orden de pago. Y pago material: sale el dinero."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden juntar fases?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, en un solo acto, si la naturaleza del gasto lo permite. Típico en un contrato menor."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién es el ordenador general de pagos del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "El Director General del Tesoro y Política Financiera. En la Seguridad Social, el Director General de la Tesorería General de la Seguridad Social."
+  },
+  {
+   "s": "B",
+   "t": "Un dato más: los convenios de gasto superior a doce millones de euros necesitan autorización del Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si pagamos por error a quien no debíamos?"
+  },
+  {
+   "s": "B",
+   "t": "Pago indebido: por error material, aritmético o de hecho. El perceptor tiene que devolverlo, y el órgano que se equivocó dispone de inmediato y de oficio la restitución. Con intereses desde el pago."
+  },
+  {
+   "s": "A",
+   "t": "Anticipo de caja fija. Lo oigo mucho en la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Son provisiones de fondos extrapresupuestarias y permanentes a cajas pagadoras, para gastos periódicos o repetitivos de bienes corrientes y servicios. Material de oficina, por ejemplo. Límite: el siete por ciento de ese capítulo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los pagos a justificar?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando, excepcionalmente, no se pueden aportar los justificantes al reconocer la obligación. Hay que rendir cuentas en tres meses. Seis meses en expropiaciones y pagos en el extranjero. Ampliables a seis y doce respectivamente."
+  },
+  {
+   "s": "B",
+   "t": "Y la cuenta se aprueba o se repara en los dos meses siguientes a aportar los justificantes."
+  },
+  {
+   "s": "A",
+   "t": "Título quinto: contabilidad. ¿Qué es la contabilidad pública?"
+  },
+  {
+   "s": "B",
+   "t": "Un sistema de información económico-financiera y presupuestaria que muestra la imagen fiel del patrimonio, la situación financiera, los resultados y la ejecución del presupuesto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué normas aplica cada sector?"
+  },
+  {
+   "s": "B",
+   "t": "El administrativo, el Plan General de Contabilidad Pública. El empresarial, el Código de Comercio y el plan de la empresa. El fundacional, la adaptación para entidades sin fines lucrativos."
+  },
+  {
+   "s": "A",
+   "t": "Los principios contables públicos. ¿Cuántos?"
+  },
+  {
+   "s": "B",
+   "t": "Seis. Gestión continuada, devengo, uniformidad, prudencia, no compensación e importancia relativa. Y si chocan, prevalece el que lleve mejor a la imagen fiel."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién manda en la contabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "El Ministro de Hacienda aprueba el Plan General de Contabilidad Pública, a propuesta de la Intervención General de la Administración del Estado. Esa Intervención General es el centro directivo y gestor de la contabilidad, y forma la Cuenta General del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las cuentas anuales?"
+  },
+  {
+   "s": "B",
+   "t": "Se formulan en tres meses desde el cierre. Incluyen balance, cuenta del resultado económico-patrimonial, estado de cambios en el patrimonio neto, estado de flujos de efectivo, estado de liquidación del presupuesto y memoria. Forman una unidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Cuenta General del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "La forma la Intervención General por consolidación, y el Gobierno la remite al Tribunal de Cuentas antes del treinta y uno de octubre del año siguiente. El Tribunal la examina en seis meses y su Pleno, oído el Fiscal, dicta la declaración definitiva."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la rendición de cuentas de cada entidad?"
+  },
+  {
+   "s": "B",
+   "t": "Al Tribunal de Cuentas por conducto de la Intervención General. Se mandan las cuentas aprobadas con el informe de auditoría en los siete meses siguientes al cierre. Y la Intervención las remite al Tribunal en un mes."
+  },
+  {
+   "s": "A",
+   "t": "Tres meses formular, siete rendir, uno remitir. Vale."
+  },
+  {
+   "s": "A",
+   "t": "Título sexto, el control. ¿Quién controla a quién?"
+  },
+  {
+   "s": "B",
+   "t": "Control externo: el Tribunal de Cuentas, supremo órgano fiscalizador. Control interno: la Intervención General de la Administración del Estado, con plena autonomía. Sus funcionarios tienen independencia funcional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué modalidades de control interno hay?"
+  },
+  {
+   "s": "B",
+   "t": "Tres. Función interventora, control financiero permanente y auditoría pública."
+  },
+  {
+   "s": "A",
+   "t": "Empecemos por la función interventora."
+  },
+  {
+   "s": "B",
+   "t": "Controla antes de que se aprueben los actos que reconocen derechos o generan gastos. Es control previo. Puede ser formal, mirando documentos, o material, comprobando la aplicación real de los fondos."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay gastos que no se fiscalizan antes?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Contratos menores. Gastos periódicos, una vez fiscalizado el periodo inicial. Gastos de menos de cinco mil euros por anticipo de caja fija. Procesos electorales. Subvenciones nominativas. Suscripciones a bases de datos. Y emergencias."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el interventor no está de acuerdo?"
+  },
+  {
+   "s": "B",
+   "t": "Formula un reparo, por escrito, que suspende la tramitación. Por ejemplo, por falta de crédito, órgano incompetente, graves irregularidades o falta de requisitos que puedan causar nulidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el órgano gestor discrepa del reparo?"
+  },
+  {
+   "s": "B",
+   "t": "Si el reparo es de una Intervención Delegada, resuelve la Intervención General. Si lo hizo o confirmó la Intervención General y la discrepancia sigue, decide el Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien se salta la fiscalización?"
+  },
+  {
+   "s": "B",
+   "t": "Omisión de fiscalización. No se puede reconocer la obligación ni pagar hasta subsanar. El titular del departamento, de forma indelegable, decide si lo eleva al Consejo de Ministros. Y aunque el acuerdo sea favorable, no exime de responsabilidades."
+  },
+  {
+   "s": "A",
+   "t": "Control financiero permanente."
+  },
+  {
+   "s": "B",
+   "t": "Verificación continua, a través de la intervención delegada, del funcionamiento económico-financiero de las entidades. Si hay deficiencias, el ministerio hace un plan de acción en tres meses. Si no vale, tiene un mes para modificarlo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la auditoría pública?"
+  },
+  {
+   "s": "B",
+   "t": "Es posterior y sistemática, con técnicas selectivas. Tres modalidades: de regularidad contable, de cumplimiento y operativa. Se rige por el plan anual de auditorías de la Intervención General."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué fundaciones se auditan?"
+  },
+  {
+   "s": "B",
+   "t": "Las que cumplan dos de tres circunstancias: activo de más de once millones cuatrocientos mil euros, ingresos de más de veintidós millones ochocientos mil, o más de doscientos cincuenta trabajadores."
+  },
+  {
+   "s": "A",
+   "t": "Último título: responsabilidades."
+  },
+  {
+   "s": "B",
+   "t": "Autoridades y personal que, con dolo o culpa grave, infrinjan la ley, deben indemnizar a la Hacienda Pública los daños causados. Con independencia de la responsabilidad penal o disciplinaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Infracciones típicas?"
+  },
+  {
+   "s": "B",
+   "t": "Alcance o malversación. Comprometer gastos y ordenar pagos sin crédito suficiente. Dar lugar a pagos indebidos. No justificar anticipos de caja fija o pagos a justificar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué diferencia hay entre dolo y culpa grave?"
+  },
+  {
+   "s": "B",
+   "t": "Con dolo respondes de todos los daños, y de forma solidaria. Con culpa grave, solo de los que sean consecuencia necesaria, de forma mancomunada, y la Administración va antes contra los particulares."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el interventor responde?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, salvo que salvara su actuación con observación escrita. Igual los ordenadores de pago."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién exige la responsabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "El alcance o malversación, el Tribunal de Cuentas, por reintegro por alcance. El resto, expediente administrativo: lo resuelve el Gobierno si el responsable es autoridad, y el Ministro de Hacienda en los demás casos. Recurso ante la Sala de Justicia del Tribunal de Cuentas en dos meses."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar. Que hay mucho número."
+  },
+  {
+   "s": "B",
+   "t": "Las fases del gasto, con las letras de la jerga: A, D, O, P. Aprobación, compromiso, que en la práctica se llama disposición, obligación y pago. Fíjate que A va sin terceros y D ya con terceros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los plazos de cuentas?"
+  },
+  {
+   "s": "B",
+   "t": "Tres, siete y uno. Tres meses formular, siete rendir con auditoría, uno para que la Intervención la lleve al Tribunal. Y la Cuenta General, al Tribunal antes del treinta y uno de octubre."
+  },
+  {
+   "s": "B",
+   "t": "Y responsabilidad: dolo, solidaria. Culpa, mancomunada. Piensa que el que actúa con dolo carga con todo el grupo."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Presupuestos: expresión cifrada, conjunta y sistemática. A las Cortes antes del uno de octubre. Prórroga automática. Fondo de Contingencia del dos por ciento. Cinco clases de modificaciones. Prescripción a cuatro años."
+  },
+  {
+   "s": "B",
+   "t": "Caja fija, siete por ciento. Pagos a justificar, tres meses. Exentos de fiscalización previa, contratos menores y caja fija menor de cinco mil euros. Reparo suspende. Discrepancia final, Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Cuál es el límite de compromiso para el segundo ejercicio siguiente en un gasto plurianual? A, setenta por ciento. B, sesenta por ciento. C, cincuenta por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, sesenta por ciento. Setenta el inmediato siguiente, sesenta el segundo, y cincuenta el tercero y el cuarto."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Qué fase del gasto tiene ya relevancia jurídica frente a terceros? A, la aprobación. B, el compromiso. C, ninguna hasta el pago."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el compromiso. La aprobación solo reserva crédito, sin relación con terceros."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿En qué plazo prescribe el derecho a exigir el pago de una obligación ya reconocida? A, cinco años. B, cuatro años. C, un año."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Cuatro años desde la notificación del reconocimiento o liquidación."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. Si la discrepancia con un reparo de la Intervención General subsiste, ¿quién resuelve? A, el Ministro de Hacienda. B, el Tribunal de Cuentas. C, el Consejo de Ministros."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, el Consejo de Ministros, de forma definitiva. El Tribunal de Cuentas es control externo y no resuelve discrepancias."
+  },
+  {
+   "s": "A",
+   "t": "Muy bien. Hasta aquí la Ley General Presupuestaria. Mucho dato, pero muy de oficina."
+  },
+  {
+   "s": "B",
+   "t": "Repasa las fases y los porcentajes, y lo tienes. ¡Hasta el próximo episodio!"
+  }
+ ]
+}

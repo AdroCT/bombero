@@ -1,0 +1,714 @@
+{
+ "id": "U27",
+ "title": "Protección de datos y derechos digitales",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema cuarenta: la Ley Orgánica tres de dos mil dieciocho, de Protección de Datos Personales y garantía de los derechos digitales."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Cerramos con un tema enorme, pero que tocas cada día. Expedientes de alumnos, listas de admitidos, datos del personal… Todo son datos personales."
+  },
+  {
+   "s": "A",
+   "t": "Ficha de la ley."
+  },
+  {
+   "s": "B",
+   "t": "Ley Orgánica tres de dos mil dieciocho, de cinco de diciembre. Publicada el seis de diciembre. Diez títulos y noventa y siete artículos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué objeto tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Dos. Adaptar el derecho español al Reglamento General de Protección de Datos de la Unión Europea, de veintisiete de abril de dos mil dieciséis. Lo llamaremos el Reglamento europeo. Y garantizar los derechos digitales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué artículo de la Constitución está detrás?"
+  },
+  {
+   "s": "B",
+   "t": "El dieciocho punto cuatro. El derecho fundamental a la protección de datos."
+  },
+  {
+   "s": "A",
+   "t": "¿A qué tratamientos se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "A los total o parcialmente automatizados. Y a los no automatizados si los datos están o van a estar en un fichero."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a cuáles no?"
+  },
+  {
+   "s": "B",
+   "t": "A los excluidos por el Reglamento europeo. A las materias clasificadas. Y a los datos de personas fallecidas, salvo lo que dice el artículo tres."
+  },
+  {
+   "s": "A",
+   "t": "Eso de los fallecidos me interesa."
+  },
+  {
+   "s": "B",
+   "t": "Los familiares, las personas vinculadas de hecho y los herederos pueden pedir acceso, rectificación o supresión. Salvo que el fallecido lo hubiera prohibido expresamente o lo diga una ley."
+  },
+  {
+   "s": "B",
+   "t": "Pero ojo: esa prohibición no impide a los herederos acceder a los datos patrimoniales. Y en menores fallecidos, también pueden pedirlo sus representantes o el Ministerio Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "Título dos. Principios."
+  },
+  {
+   "s": "B",
+   "t": "Exactitud. Si un dato es inexacto, no es culpa del responsable cuando lo dio el propio afectado, un intermediario, otro responsable por portabilidad o un registro público. Siempre que lo corrija sin dilación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la confidencialidad?"
+  },
+  {
+   "s": "B",
+   "t": "Obliga a todos los que intervienen en cualquier fase del tratamiento. Es complementaria del secreto profesional. Y se mantiene aunque haya terminado la relación con el responsable."
+  },
+  {
+   "s": "A",
+   "t": "O sea, si dejo la universidad, sigo sin poder contar nada."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y vulnerarla es infracción muy grave."
+  },
+  {
+   "s": "A",
+   "t": "Consentimiento."
+  },
+  {
+   "s": "B",
+   "t": "Manifestación de voluntad libre, específica, informada e inequívoca. Por declaración o por una clara acción afirmativa. Si hay varias finalidades, tiene que constar para todas."
+  },
+  {
+   "s": "B",
+   "t": "Y no se puede condicionar un contrato a que aceptes tratamientos que no tienen nada que ver con él."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los menores?"
+  },
+  {
+   "s": "B",
+   "t": "Esto cae seguro. Desde los catorce años, el menor puede consentir. Por debajo de catorce, hace falta el consentimiento de quien tenga la patria potestad o tutela."
+  },
+  {
+   "s": "A",
+   "t": "Catorce. ¿Y las categorías especiales?"
+  },
+  {
+   "s": "B",
+   "t": "Para datos cuya finalidad principal sea identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial, el solo consentimiento no basta. Para evitar discriminaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los datos penales?"
+  },
+  {
+   "s": "B",
+   "t": "Para fines no penales, solo con una norma de rango legal. Y fuera de esos casos, solo abogados y procuradores, para la información de sus clientes."
+  },
+  {
+   "s": "A",
+   "t": "Título tres. Información y derechos."
+  },
+  {
+   "s": "B",
+   "t": "La información por capas. Cuando recoges datos del propio afectado, puedes dar una información básica y una dirección electrónica donde ver el resto."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tiene que tener esa información básica?"
+  },
+  {
+   "s": "B",
+   "t": "Tres cosas. Identidad del responsable. Finalidad. Y la posibilidad de ejercer los derechos. Si hay perfiles, también hay que decirlo. Y si los datos no vienen del afectado, se añaden las categorías de datos y las fuentes."
+  },
+  {
+   "s": "A",
+   "t": "Un ejemplo de universidad."
+  },
+  {
+   "s": "B",
+   "t": "El formulario de matrícula. Abajo, un recuadro: «Responsable: la universidad. Finalidad: gestión académica. Puedes ejercer tus derechos…». Y un enlace a la política de privacidad completa. Eso es la información por capas."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se ejercen los derechos?"
+  },
+  {
+   "s": "B",
+   "t": "Directamente o con representante. Los medios deben ser fácilmente accesibles. Y es gratuito."
+  },
+  {
+   "s": "B",
+   "t": "La prueba de haber respondido le toca al responsable. Y los padres pueden ejercerlos por los menores de catorce años."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo especial del derecho de acceso?"
+  },
+  {
+   "s": "B",
+   "t": "Se considera repetitivo pedirlo más de una vez en seis meses, salvo causa legítima. Y si el responsable da un acceso remoto, directo y seguro a todos tus datos, se entiende atendido."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los otros derechos?"
+  },
+  {
+   "s": "B",
+   "t": "Rectificación, supresión, limitación, portabilidad y oposición, según el Reglamento europeo. En la limitación, tiene que constar claramente en los sistemas. Y si te opones a la publicidad, pueden guardar tus datos identificativos solo para no volver a enviártela."
+  },
+  {
+   "s": "A",
+   "t": "Título cuatro. Tratamientos concretos."
+  },
+  {
+   "s": "B",
+   "t": "Varios. Datos de contacto profesionales: se presume el interés legítimo si son solo para localizar a la persona en su trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los ficheros de morosos?"
+  },
+  {
+   "s": "B",
+   "t": "Sistemas de información crediticia. Deuda cierta, vencida y exigible. El acreedor debe haber avisado. Se notifica la inclusión en treinta días. Permanencia máxima de cinco años desde el vencimiento. Y no se incluyen deudas de menos de cincuenta euros."
+  },
+  {
+   "s": "A",
+   "t": "Videovigilancia."
+  },
+  {
+   "s": "B",
+   "t": "Para la seguridad de personas, bienes e instalaciones. En la vía pública, solo lo imprescindible. Nunca el interior de un domicilio privado."
+  },
+  {
+   "s": "B",
+   "t": "Las imágenes se borran en un mes como máximo. Salvo que graben un acto contra personas o bienes: entonces se entregan a la autoridad en setenta y dos horas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cartel?"
+  },
+  {
+   "s": "B",
+   "t": "Un dispositivo informativo en lugar suficientemente visible. Con la existencia del tratamiento, el responsable y cómo ejercer los derechos."
+  },
+  {
+   "s": "A",
+   "t": "Las cámaras del aparcamiento de un campus, por ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Justo. Cartel visible y borrado al mes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la publicidad?"
+  },
+  {
+   "s": "B",
+   "t": "Quien vaya a hacer mercadotecnia directa debe consultar antes los sistemas de exclusión publicitaria. Salvo que el afectado haya consentido."
+  },
+  {
+   "s": "A",
+   "t": "Título cinco. Responsable y encargado."
+  },
+  {
+   "s": "B",
+   "t": "Deben aplicar medidas técnicas y organizativas, y valorar si hace falta evaluación de impacto. La ley enumera supuestos de mayor riesgo: categorías especiales, perfiles, grupos vulnerables como menores, tratamientos masivos o transferencias a países sin protección adecuada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el registro de actividades?"
+  },
+  {
+   "s": "B",
+   "t": "Obligatorio. Y ojo, porque nos afecta: las universidades públicas deben publicar un inventario de actividades de tratamiento, accesible por medios electrónicos, con su base legal."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es el bloqueo?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando rectificas o suprimes datos, primero los bloqueas. Es decir, los reservas para que nadie los trate ni los vea. Solo se ponen a disposición de jueces, Ministerio Fiscal o Administraciones competentes, durante el plazo de prescripción. Después, se destruyen."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se puede bloquear?"
+  },
+  {
+   "s": "B",
+   "t": "Copiado seguro, con evidencia de autenticidad y fecha. Y no hay bloqueo en videovigilancia ni en operaciones mercantiles que no se cierran."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el encargado?"
+  },
+  {
+   "s": "B",
+   "t": "El que trata datos por cuenta del responsable. Su acceso no se considera comunicación de datos. Pero si los usa para sus propios fines, pasa a ser responsable."
+  },
+  {
+   "s": "B",
+   "t": "Al acabar el servicio, el responsable decide si los datos se destruyen, se devuelven o pasan a otro encargado."
+  },
+  {
+   "s": "A",
+   "t": "Delegado de protección de datos. Artículo treinta y cuatro."
+  },
+  {
+   "s": "B",
+   "t": "Obligatorio en muchos casos. Los que más interesan: colegios profesionales, centros docentes de cualquier nivel y universidades públicas y privadas. También bancos, aseguradoras, compañías eléctricas, centros sanitarios, seguridad privada y federaciones deportivas que traten datos de menores."
+  },
+  {
+   "s": "A",
+   "t": "Universidades, siempre."
+  },
+  {
+   "s": "B",
+   "t": "Siempre. Y el nombramiento o cese se comunica a la Agencia en diez días."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué garantías tiene?"
+  },
+  {
+   "s": "B",
+   "t": "No puede ser removido ni sancionado por hacer su trabajo, salvo dolo o negligencia grave. Tiene acceso a todos los datos y procesos. Y no está sujeto al régimen sancionador de la ley."
+  },
+  {
+   "s": "A",
+   "t": "¿Y puedo reclamarle a él directamente?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, antes de ir a la Agencia. Y tiene dos meses para responder. Si la Agencia le remite una reclamación, tiene un mes."
+  },
+  {
+   "s": "A",
+   "t": "¿Códigos de conducta y certificación?"
+  },
+  {
+   "s": "B",
+   "t": "Los códigos son vinculantes para quienes se adhieren, y los aprueba la Agencia o la autoridad autonómica. La acreditación de certificadores puede hacerla la Entidad Nacional de Acreditación."
+  },
+  {
+   "s": "A",
+   "t": "Título seis. Transferencias internacionales."
+  },
+  {
+   "s": "B",
+   "t": "Dos plazos para recordar. Normas corporativas vinculantes: procedimiento de nueve meses como máximo. Autorización previa de transferencias: seis meses como máximo."
+  },
+  {
+   "s": "A",
+   "t": "Título siete. La Agencia Española de Protección de Datos."
+  },
+  {
+   "s": "B",
+   "t": "Autoridad administrativa independiente de ámbito estatal. Con personalidad jurídica y plena independencia. Se relaciona con el Gobierno a través del Ministerio de Justicia. Y representa a las autoridades españolas en el Comité Europeo de Protección de Datos."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién la dirige?"
+  },
+  {
+   "s": "B",
+   "t": "La Presidencia, auxiliada por un Adjunto. Los nombra el Gobierno, a propuesta del Ministerio de Justicia, tras una convocatoria pública dos meses antes de que acabe el mandato."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Congreso?"
+  },
+  {
+   "s": "B",
+   "t": "La Comisión de Justicia ratifica la propuesta. Por tres quintos en primera votación, o por mayoría absoluta en segunda, con votos de al menos dos grupos parlamentarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura el mandato?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco años, renovable por otro periodo igual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sus actos?"
+  },
+  {
+   "s": "B",
+   "t": "Ponen fin a la vía administrativa. Se recurren directamente ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+  },
+  {
+   "s": "A",
+   "t": "¿Tiene un órgano asesor?"
+  },
+  {
+   "s": "B",
+   "t": "El Consejo Consultivo. Con representantes muy variados: un diputado, un senador, comunidades autónomas, empresarios, sindicatos… y uno propuesto por la Conferencia de Rectores. Se reúne al menos una vez al semestre. Y sus decisiones no son vinculantes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los inspectores?"
+  },
+  {
+   "s": "B",
+   "t": "Son agentes de la autoridad, con deber de secreto incluso después de cesar. Para entrar en un domicilio protegido necesitan consentimiento o autorización judicial."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo más?"
+  },
+  {
+   "s": "B",
+   "t": "Las circulares de la Agencia son obligatorias una vez publicadas en el Boletín Oficial del Estado. Y con las autoridades autonómicas hay reuniones de cooperación, al menos semestrales."
+  },
+  {
+   "s": "A",
+   "t": "Título ocho. Procedimientos. Aquí hay plazos, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Muchos. Hay tres procedimientos. Primero, por falta de atención de un derecho. Empieza con la admisión a trámite y dura seis meses como máximo. Si vence, el interesado puede considerar estimada su reclamación."
+  },
+  {
+   "s": "A",
+   "t": "Estimada. Qué raro."
+  },
+  {
+   "s": "B",
+   "t": "Sí, es silencio positivo. Segundo, el sancionador. Dura doce meses desde el acuerdo de inicio. Si vence, caducidad y archivo."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, el de apercibimiento o medidas correctivas: seis meses, y también caduca."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la admisión a trámite?"
+  },
+  {
+   "s": "B",
+   "t": "La Agencia inadmite lo que no trate de protección de datos, lo que carezca de fundamento, lo abusivo o lo que no aporte indicios racionales de infracción."
+  },
+  {
+   "s": "B",
+   "t": "Puede remitir la reclamación al delegado de protección de datos o al responsable, que contesta en un mes. Y debe decidir la admisión en tres meses. Si no, la tramitación sigue adelante."
+  },
+  {
+   "s": "A",
+   "t": "¿Y antes del sancionador?"
+  },
+  {
+   "s": "B",
+   "t": "Puede haber actuaciones previas de investigación, de dieciocho meses como máximo. Y el acuerdo de inicio lo dicta la Presidencia de la Agencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Medidas provisionales?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Bloqueo cautelar de datos. Y si el tratamiento causa un menoscabo grave, orden de cesación y, si no se cumple, inmovilización."
+  },
+  {
+   "s": "A",
+   "t": "Título nueve. Régimen sancionador."
+  },
+  {
+   "s": "B",
+   "t": "Responden los responsables, los encargados, sus representantes, las entidades de certificación y las de supervisión de códigos. Recuerda: el delegado de protección de datos no."
+  },
+  {
+   "s": "A",
+   "t": "Las infracciones."
+  },
+  {
+   "s": "B",
+   "t": "Tres niveles, con su prescripción: muy graves, tres años. Graves, dos. Leves, uno."
+  },
+  {
+   "s": "A",
+   "t": "¿Ejemplos de muy graves?"
+  },
+  {
+   "s": "B",
+   "t": "Tratar datos sin base legal. Omitir el deber de informar. Vulnerar la confidencialidad. Impedir u obstaculizar los derechos, o no atenderlos de forma reiterada. Transferencias sin garantías. Incumplir el bloqueo. Obstruir la inspección."
+  },
+  {
+   "s": "A",
+   "t": "¿Y graves?"
+  },
+  {
+   "s": "B",
+   "t": "Tratar datos de menores sin consentimiento. No tener el registro de actividades. No hacer la evaluación de impacto exigible. No designar delegado cuando es obligatorio. O no notificar a la autoridad una violación de seguridad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y leves?"
+  },
+  {
+   "s": "B",
+   "t": "Información incompleta. No atender una solicitud de derechos, si no es reiterado. No suprimir datos de un fallecido. Y no publicar los datos de contacto del delegado."
+  },
+  {
+   "s": "A",
+   "t": "Ojo: no atender un derecho es leve, pero hacerlo de forma reiterada es muy grave."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Eso es pregunta segura."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las sanciones de las universidades?"
+  },
+  {
+   "s": "B",
+   "t": "Esto es clave para nosotros. El artículo setenta y siete. Se aplica a las Administraciones, organismos públicos, fundaciones del sector público, consorcios… y universidades públicas."
+  },
+  {
+   "s": "B",
+   "t": "Si cometen una infracción, la autoridad dicta resolución declarando la infracción y las medidas para corregirla. Pero no les impone la multa del Reglamento europeo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y entonces?"
+  },
+  {
+   "s": "B",
+   "t": "Se notifica al responsable, a su superior y a los afectados. Se pueden proponer actuaciones disciplinarias. Y se comunica al Defensor del Pueblo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la prescripción de las sanciones?"
+  },
+  {
+   "s": "B",
+   "t": "Por importe. Hasta cuarenta mil euros, un año. De cuarenta mil uno a trescientos mil, dos años. Más de trescientos mil, tres años."
+  },
+  {
+   "s": "B",
+   "t": "Y cuando la Agencia multa con más de un millón de euros a una persona jurídica, se publica en el Boletín Oficial del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Título diez. Derechos digitales."
+  },
+  {
+   "s": "B",
+   "t": "Los derechos de la Constitución son plenamente aplicables en Internet. Y se reconocen la neutralidad de la red, el acceso universal, superando las brechas de género, generacional y rural, la seguridad digital y la educación digital."
+  },
+  {
+   "s": "A",
+   "t": "Hay algo de los temarios de oposiciones, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "¡Sí! Las Administraciones incluirán en los temarios de los cuerpos superiores, y de aquellos con acceso a datos personales, materias de derechos digitales y protección de datos. Justo lo que estás haciendo ahora."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Qué apropiado."
+  },
+  {
+   "s": "B",
+   "t": "Pues sí. Sigamos: también hay un derecho a pedir un aviso de actualización en noticias que ya no reflejan la realidad."
+  },
+  {
+   "s": "A",
+   "t": "Derechos en el trabajo. Que nos afectan como empleados."
+  },
+  {
+   "s": "B",
+   "t": "Cuatro. Primero, intimidad en el uso de dispositivos del empleador. El empleador solo accede para controlar las obligaciones laborales y la integridad de los dispositivos. Y debe fijar criterios de uso con participación de los representantes."
+  },
+  {
+   "s": "A",
+   "t": "Segundo."
+  },
+  {
+   "s": "B",
+   "t": "Desconexión digital. Fuera del horario, a respetar el descanso, los permisos y las vacaciones. El empleador hace una política interna, oyendo a los representantes, con formación para evitar la fatiga informática."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las cámaras en el trabajo?"
+  },
+  {
+   "s": "B",
+   "t": "Se pueden usar para control laboral, informando antes de forma expresa, clara y concisa. Si graban un acto ilícito flagrante, basta con el cartel informativo. Y nunca en vestuarios, aseos, comedores o lugares de descanso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cuarto?"
+  },
+  {
+   "s": "B",
+   "t": "Geolocalización, también con información previa expresa, clara e inequívoca. Y todo esto se añadió como derecho de los empleados públicos al Estatuto Básico del Empleado Público."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el derecho al olvido?"
+  },
+  {
+   "s": "B",
+   "t": "En buscadores: se eliminan los enlaces que aparecen al buscar por tu nombre si la información es inadecuada, inexacta o no actualizada. Aunque la publicación original sea lícita."
+  },
+  {
+   "s": "B",
+   "t": "En redes sociales: lo que subiste tú, se suprime a simple solicitud. Y lo que se publicó cuando eras menor, se suprime sin dilación a simple solicitud."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el testamento digital?"
+  },
+  {
+   "s": "B",
+   "t": "Los familiares y herederos pueden acceder a los contenidos del fallecido en Internet, salvo prohibición expresa. Y decidir si mantienen o eliminan sus perfiles."
+  },
+  {
+   "s": "A",
+   "t": "Disposiciones adicionales. Hay dos muy de oficina."
+  },
+  {
+   "s": "B",
+   "t": "La tercera, cómputo de plazos. Los días son hábiles, excluidos sábados, domingos y festivos. Las semanas acaban el mismo día de la semana. Y los meses, el mismo día del mes; si no existe, el último día del mes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la séptima?"
+  },
+  {
+   "s": "B",
+   "t": "La más práctica de todas. Cuando publiques un acto con datos personales, por ejemplo una lista de admitidos: nombre y apellidos más cuatro cifras aleatorias del documento de identidad."
+  },
+  {
+   "s": "B",
+   "t": "Si notificas por anuncios, solo el número completo del documento, sin nombre. Y nunca, nunca, nombre y apellidos junto con el número completo."
+  },
+  {
+   "s": "A",
+   "t": "Eso lo vamos a hacer mil veces."
+  },
+  {
+   "s": "B",
+   "t": "Literalmente. Las listas de admitidos de cualquier convocatoria de la universidad siguen esta regla."
+  },
+  {
+   "s": "A",
+   "t": "¿Derogaciones y entrada en vigor?"
+  },
+  {
+   "s": "B",
+   "t": "Deroga la Ley Orgánica quince de mil novecientos noventa y nueve. Y entra en vigor al día siguiente de publicarse. Ojo, no toda la ley es orgánica: varios títulos, como el siete en su mayor parte, el ocho y el nueve, son ley ordinaria."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, «catorce para consentir». A partir de catorce años, el menor consiente solo."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, las prescripciones de infracciones: «tres, dos, uno». Y las de sanciones por importe: «cuarenta mil y trescientos mil» son las fronteras."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los procedimientos?"
+  },
+  {
+   "s": "B",
+   "t": "«Seis, doce, dieciocho». Seis meses el de derechos, doce el sancionador, dieciocho las actuaciones previas. Van de seis en seis."
+  },
+  {
+   "s": "A",
+   "t": "¡Qué bueno! ¿Y la publicación?"
+  },
+  {
+   "s": "B",
+   "t": "«Nombre más cuatro cifras». Y por anuncios, «número completo sin nombre»."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Ley Orgánica de cinco de diciembre de dos mil dieciocho. Consentimiento desde catorce años. Confidencialidad incluso tras acabar la relación. Información básica: responsable, finalidad y derechos."
+  },
+  {
+   "s": "B",
+   "t": "Acceso repetitivo: más de una vez en seis meses. Videovigilancia: borrado en un mes, setenta y dos horas para la autoridad. Delegado obligatorio en universidades, comunicado en diez días. Presidencia de la Agencia, cinco años renovables."
+  },
+  {
+   "s": "B",
+   "t": "Infracciones: tres, dos y un año. Las universidades no reciben multa, sino declaración de infracción. Y en las publicaciones, nombre y cuatro cifras aleatorias."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Primera. ¿Desde qué edad puede un menor consentir el tratamiento de sus datos? A, doce años. B, catorce años. C, dieciséis años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, catorce años. Por debajo, consienten los padres o tutores."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. ¿En qué plazo máximo deben borrarse las imágenes de videovigilancia? A, setenta y dos horas. B, un mes. C, tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, un mes. Las setenta y dos horas son para poner a disposición de la autoridad las que graban un delito."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. Vas a publicar una lista de admitidos. ¿Cómo identificas a cada persona? A, nombre, apellidos y documento completo. B, nombre, apellidos y cuatro cifras aleatorias del documento. C, solo el documento completo."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Nombre y apellidos con cuatro cifras aleatorias. Lo del documento completo sin nombre es solo para notificaciones por anuncios."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿Cuándo prescribe una infracción grave? A, al año. B, a los dos años. C, a los tres años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, dos años. Las muy graves, tres, y las leves, uno."
+  },
+  {
+   "s": "A",
+   "t": "Y con esto terminamos el tema cuarenta. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias a ti, Laura. Y a quien nos ha escuchado hasta aquí: mucho ánimo con el examen. ¡Ya lo tienes!"
+  }
+ ]
+}

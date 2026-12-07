@@ -1,0 +1,718 @@
+{
+ "id": "U15",
+ "title": "Ley de Contratos del Sector Público",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema quince, que agrupa dos temas del programa: la Ley de Contratos del Sector Público. Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "¡Hola, Laura! Hoy, la Ley nueve de dos mil diecisiete, de Contratos del Sector Público. La ley estrella de cualquier oposición administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la URJC, la u-erre-jota-ce, para qué la usamos?"
+  },
+  {
+   "s": "B",
+   "t": "Para todo lo que compramos o encargamos. La limpieza de un campus, el suministro de ordenadores, una obra en una facultad, o un contrato menor de material. Si estás en un servicio de contratación, esta ley es tu biblia."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos. ¿Qué principios persigue?"
+  },
+  {
+   "s": "B",
+   "t": "Libertad de acceso a las licitaciones, publicidad y transparencia, y no discriminación e igualdad de trato. Además, integridad, control del gasto y elegir la oferta económicamente más ventajosa."
+  },
+  {
+   "s": "B",
+   "t": "Y una novedad importante: hay que incorporar de manera transversal y preceptiva criterios sociales y medioambientales, y facilitar el acceso de las pymes."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es un contrato del sector público?"
+  },
+  {
+   "s": "B",
+   "t": "Un contrato oneroso que celebra una entidad del sector público. Y es oneroso cuando el contratista obtiene algún beneficio económico, directo o indirecto."
+  },
+  {
+   "s": "A",
+   "t": "El ámbito subjetivo. Me han dicho que son tres círculos."
+  },
+  {
+   "s": "B",
+   "t": "Así es. El más grande, el sector público: Administración del Estado, comunidades autónomas, entidades locales, organismos autónomos, universidades públicas, fundaciones públicas, sociedades con más del cincuenta por ciento de capital público…"
+  },
+  {
+   "s": "B",
+   "t": "Dentro, un círculo más pequeño: las Administraciones Públicas. Y ojo, las universidades públicas son Administración Pública a efectos de esta ley. Por eso la URJC hace contratos administrativos."
+  },
+  {
+   "s": "B",
+   "t": "Y el tercer círculo son los poderes adjudicadores: las Administraciones Públicas, las fundaciones públicas, las mutuas y otras entidades de interés general controladas o financiadas por el sector público."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué negocios quedan fuera de la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Varios. Los convenios sin vocación de mercado y las encomiendas de gestión. La compraventa, donación, permuta y arrendamiento de inmuebles. La relación de servicio de los funcionarios y los contratos laborales. Y el arbitraje y la conciliación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los encargos a medios propios?"
+  },
+  {
+   "s": "B",
+   "t": "No son contratos. Para que un ente sea medio propio, la Administración debe tener sobre él un control análogo al de sus propios servicios, y más del ochenta por ciento de su actividad tiene que ser para ella. Si es de derecho privado, capital cien por cien público."
+  },
+  {
+   "s": "A",
+   "t": "Tipos de contratos. ¿Cuántos?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco típicos: obras, concesión de obras, concesión de servicios, suministro y servicios."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es una obra?"
+  },
+  {
+   "s": "B",
+   "t": "Un conjunto de trabajos de construcción o ingeniería civil que cumple por sí mismo una función económica o técnica, y que tiene por objeto un bien inmueble. Y el contrato debe referirse a una obra completa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la diferencia entre una obra y una concesión de obra?"
+  },
+  {
+   "s": "B",
+   "t": "En la concesión, el contratista cobra explotando la obra, a veces con un precio añadido. Y asume el riesgo operacional: no tiene garantizado recuperar lo invertido. Lo mismo en la concesión de servicios, pero gestionando un servicio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y suministro?"
+  },
+  {
+   "s": "B",
+   "t": "Comprar o arrendar productos o bienes muebles. Ojo con la informática: comprar equipos y programas es suministro, pero un programa desarrollado a medida es servicio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y servicios?"
+  },
+  {
+   "s": "B",
+   "t": "Prestaciones de hacer. Y nunca pueden implicar ejercicio de la autoridad inherente a los poderes públicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un contrato mezcla cosas?"
+  },
+  {
+   "s": "B",
+   "t": "Contrato mixto. Se atiende a la prestación principal. Y si es en parte servicio y en parte suministro, manda el de mayor valor estimado."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a la regulación armonizada. Los umbrales europeos."
+  },
+  {
+   "s": "B",
+   "t": "Son los contratos de mayor importe, sujetos a las directivas europeas. Obras y concesiones: cinco millones cuatrocientos cuatro mil euros o más."
+  },
+  {
+   "s": "B",
+   "t": "Suministros y servicios: ciento cuarenta mil euros para la Administración General del Estado y sus organismos. Y doscientos dieciséis mil para el resto de entidades. Y los servicios sociales y específicos, setecientos cincuenta mil."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la universidad, cuál aplica?"
+  },
+  {
+   "s": "B",
+   "t": "Doscientos dieciséis mil euros, porque no es Administración General del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Apuntado: ciento cuarenta mil para el Estado, doscientos dieciséis mil para nosotros."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y en lotes, si el valor acumulado supera el umbral, se aplica la regulación armonizada a cada lote. Salvo lotes pequeños, que no superen en conjunto el veinte por ciento."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, contratos administrativos y privados."
+  },
+  {
+   "s": "B",
+   "t": "Si los celebra una Administración Pública, los cinco contratos típicos son administrativos. Salvo excepciones, que son privados: servicios financieros, creación artística y espectáculos, y la suscripción a revistas, publicaciones y bases de datos."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Las revistas de la biblioteca son contratos privados."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y hay contratos administrativos especiales, vinculados al giro o tráfico de la Administración."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué jurisdicción conoce?"
+  },
+  {
+   "s": "B",
+   "t": "La contencioso-administrativa: todo en los contratos administrativos, y la preparación y adjudicación de los privados de las Administraciones. La civil: efectos y extinción de los contratos privados."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Necesidad y duración."
+  },
+  {
+   "s": "B",
+   "t": "Solo se pueden celebrar contratos necesarios para los fines institucionales. Y hay que programar la contratación y publicar el plan de contratación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las prórrogas?"
+  },
+  {
+   "s": "B",
+   "t": "Las acuerda el órgano de contratación y son obligatorias para el empresario si se le avisa al menos con dos meses de antelación. Y en ningún caso por consentimiento tácito."
+  },
+  {
+   "s": "A",
+   "t": "¿Duración máxima de un contrato de servicios?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco años, prórrogas incluidas, en suministros y servicios de prestación sucesiva. Concesiones de obras, hasta cuarenta años. De servicios, veinticinco. De servicios sanitarios, diez."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el contrato vence y el nuevo no está listo?"
+  },
+  {
+   "s": "B",
+   "t": "Prórroga excepcional, de máximo nueve meses, si el anuncio del nuevo se publicó al menos tres meses antes del final. Y los contratos menores, como mucho un año y sin prórroga."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se perfecciona un contrato?"
+  },
+  {
+   "s": "B",
+   "t": "Con su formalización. Salvo los menores y los basados en acuerdos marco, que se perfeccionan con la adjudicación. Y la contratación verbal está prohibida, salvo emergencia."
+  },
+  {
+   "s": "A",
+   "t": "Invalidez. ¿Causas de nulidad?"
+  },
+  {
+   "s": "B",
+   "t": "Las de la Ley de Procedimiento Administrativo Común, y además, entre otras: falta de capacidad o de solvencia, o estar en prohibición de contratar. Falta de crédito, salvo emergencia. Falta de publicación del anuncio de licitación. O formalizar sin respetar la suspensión del recurso especial."
+  },
+  {
+   "s": "A",
+   "t": "¿Y anulabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "Las demás infracciones, como modificar el contrato sin cumplir los requisitos o encargar a un medio propio que no lo es."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si declarar nulo un contrato deja sin servicio a la gente?"
+  },
+  {
+   "s": "B",
+   "t": "Si causa grave trastorno al servicio público, puede continuar con sus mismas cláusulas hasta que se adopten medidas urgentes. Ejemplo: la limpieza de un campus."
+  },
+  {
+   "s": "A",
+   "t": "El recurso especial en materia de contratación. Este cae seguro."
+  },
+  {
+   "s": "B",
+   "t": "Seguro. Procede en obras de más de tres millones, en suministros y servicios de más de cien mil euros, y en concesiones de más de tres millones."
+  },
+  {
+   "s": "A",
+   "t": "Tres millones y cien mil. ¿Contra qué actos?"
+  },
+  {
+   "s": "B",
+   "t": "Anuncios y pliegos, actos de trámite cualificados, adjudicaciones, modificaciones que debieron ser nueva adjudicación, encargos ilegales y rescate de concesiones. Es potestativo y gratuito. Y no cabe en emergencias."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo resuelve?"
+  },
+  {
+   "s": "B",
+   "t": "En el Estado, el Tribunal Administrativo Central de Recursos Contractuales. Presidente y al menos cinco vocales, con mandato de seis años no prorrogable. Las comunidades autónomas pueden tener su propio órgano o convenir con el Tribunal Central."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el plazo para recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "Quince días hábiles. Por ejemplo, desde la notificación de la adjudicación. Y fíjate: si ya presentaste oferta, no puedes recurrir los pliegos, salvo nulidad de pleno derecho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si recurro la adjudicación se para todo?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Suspensión automática. Luego, el órgano de contratación manda el expediente en dos días hábiles, los interesados alegan en cinco, y se resuelve en cinco días hábiles. Si pasan dos meses sin notificar, se entiende desestimado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien recurre por fastidiar?"
+  },
+  {
+   "s": "B",
+   "t": "Multa por temeridad o mala fe, de mil a treinta mil euros. Y contra la resolución, solo cabe contencioso-administrativo."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a las partes del contrato. ¿Quién contrata en nombre de la entidad?"
+  },
+  {
+   "s": "B",
+   "t": "El órgano de contratación. Y debe designar un responsable del contrato, que supervisa la ejecución. Puede ser de la casa o externo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el perfil de contratante?"
+  },
+  {
+   "s": "B",
+   "t": "Se difunde exclusivamente por internet, con acceso libre. Ahí se publica todo: pliegos, anuncios, actas de la mesa, adjudicación… Y los contratos menores, al menos trimestralmente, salvo los de menos de cinco mil euros pagados por caja fija."
+  },
+  {
+   "s": "A",
+   "t": "La mesa de contratación. ¿Cuándo es obligatoria?"
+  },
+  {
+   "s": "B",
+   "t": "En el abierto, el restringido, el diálogo competitivo y otros. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia. Y en el supersimplificado, también potestativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién la forma?"
+  },
+  {
+   "s": "B",
+   "t": "Presidente, vocales y secretario. Entre los vocales, necesariamente alguien de asesoramiento jurídico y un interventor. Y no pueden estar los cargos públicos representativos ni el personal eventual."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién puede contratar con la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Personas con plena capacidad de obrar, que no estén en prohibición de contratar y que acrediten solvencia, o clasificación cuando se exija."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una unión temporal de empresas?"
+  },
+  {
+   "s": "B",
+   "t": "No necesita escritura pública hasta que se le adjudica el contrato. Y sus miembros responden solidariamente."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué prohibiciones de contratar caen más?"
+  },
+  {
+   "s": "B",
+   "t": "Condena firme por delitos como corrupción, cohecho o fraude. Estar en concurso. No estar al corriente con Hacienda o la Seguridad Social. Falsear la declaración responsable. Y, del segundo bloque, retirar indebidamente la oferta o no formalizar el contrato por tu culpa."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura una prohibición?"
+  },
+  {
+   "s": "B",
+   "t": "Lo que diga la sentencia. Si no lo dice, máximo cinco años desde la condena firme. En el resto de casos, máximo tres años."
+  },
+  {
+   "s": "A",
+   "t": "Solvencia y clasificación."
+  },
+  {
+   "s": "B",
+   "t": "La clasificación es obligatoria en obras de quinientos mil euros o más. En servicios no es exigible, pero sirve para acreditar solvencia. Y tiene vigencia indefinida, aunque hay que justificar la solvencia económica cada año y la técnica cada tres."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto volumen de negocio se pide?"
+  },
+  {
+   "s": "B",
+   "t": "Supletoriamente, una vez y media el valor estimado. Y las relaciones de trabajos son de los cinco últimos años en obras y de los tres últimos en suministros y servicios."
+  },
+  {
+   "s": "A",
+   "t": "Hablemos de dinero. Presupuesto base y valor estimado, que siempre los confundo."
+  },
+  {
+   "s": "B",
+   "t": "El presupuesto base de licitación es el límite máximo de gasto, con IVA, el impuesto sobre el valor añadido. El valor estimado es el importe total sin IVA, sumando prórrogas y modificaciones previstas."
+  },
+  {
+   "s": "A",
+   "t": "Presupuesto base con IVA. Valor estimado sin IVA y con prórrogas."
+  },
+  {
+   "s": "B",
+   "t": "Perfecto. El valor estimado es el que decide umbrales y procedimientos. Y está prohibido fraccionar el contrato para eludir la publicidad o el procedimiento. Además, siempre que se pueda, hay que dividir en lotes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la revisión de precios?"
+  },
+  {
+   "s": "B",
+   "t": "Solo periódica y predeterminada. Y cuando se haya ejecutado al menos el veinte por ciento y haya pasado un año desde la formalización."
+  },
+  {
+   "s": "A",
+   "t": "Garantías."
+  },
+  {
+   "s": "B",
+   "t": "La provisional, por regla general, no procede. Si se exige, no más del tres por ciento del presupuesto base. La definitiva, el cinco por ciento del precio final ofertado, sin IVA. Y puede haber una complementaria de hasta otro cinco, hasta el diez por ciento en total."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se constituye?"
+  },
+  {
+   "s": "B",
+   "t": "En efectivo o valores de deuda pública, con aval o con seguro de caución. Se devuelve al acabar el plazo de garantía, y el acuerdo se toma en dos meses."
+  },
+  {
+   "s": "A",
+   "t": "Preparación. ¿Qué lleva el expediente?"
+  },
+  {
+   "s": "B",
+   "t": "Lo inicia el órgano de contratación motivando la necesidad. Lleva el pliego de cláusulas administrativas particulares, el de prescripciones técnicas, el certificado de existencia de crédito y la fiscalización previa."
+  },
+  {
+   "s": "B",
+   "t": "Y tiene que justificar la elección del procedimiento, los criterios, el valor estimado y, en servicios, la insuficiencia de medios propios. Su aprobación implica la aprobación del gasto."
+  },
+  {
+   "s": "A",
+   "t": "Contrato menor. Los números, por favor."
+  },
+  {
+   "s": "B",
+   "t": "Obras, por debajo de cuarenta mil euros. Suministros y servicios, por debajo de quince mil. Valor estimado, siempre."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hace falta?"
+  },
+  {
+   "s": "B",
+   "t": "Un informe del órgano de contratación justificando la necesidad y que no se altera el objeto para eludir los umbrales. Aprobación del gasto y factura. Ese informe no se exige si se paga por caja fija y no pasa de cinco mil euros."
+  },
+  {
+   "s": "B",
+   "t": "Se adjudica directamente, dura como máximo un año y sin prórroga."
+  },
+  {
+   "s": "A",
+   "t": "¿Tramitación urgente?"
+  },
+  {
+   "s": "B",
+   "t": "Por necesidad inaplazable. Los plazos de licitación, adjudicación y formalización se reducen a la mitad, con excepciones. Y la ejecución empieza en un mes como máximo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la emergencia?"
+  },
+  {
+   "s": "B",
+   "t": "Para catástrofes, grave peligro o defensa nacional. Se contrata sin expediente, incluso sin crédito suficiente. En el Estado se da cuenta al Consejo de Ministros en treinta días. Y la ejecución empieza en un mes."
+  },
+  {
+   "s": "A",
+   "t": "Adjudicación. ¿Cuál es el procedimiento ordinario?"
+  },
+  {
+   "s": "B",
+   "t": "El abierto o el restringido, con varios criterios basados en la mejor relación calidad-precio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los criterios de calidad cuánto pesan?"
+  },
+  {
+   "s": "B",
+   "t": "En servicios intelectuales y en los sociales del anexo cuarto, al menos el cincuenta y uno por ciento. Las mejoras, no más del dos coma cinco por ciento. Y si los criterios de juicio de valor pesan más que las fórmulas, los valora un comité de expertos de al menos tres miembros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay empate?"
+  },
+  {
+   "s": "B",
+   "t": "Lo que diga el pliego. Si no, por orden: más trabajadores con discapacidad, menos temporales, más mujeres. Y al final, sorteo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las ofertas anormalmente bajas?"
+  },
+  {
+   "s": "B",
+   "t": "No se pueden excluir sin más. Hay que pedir al licitador que justifique la oferta, con asesoramiento técnico, y decidir motivadamente."
+  },
+  {
+   "s": "A",
+   "t": "Ya tengo la mejor oferta. ¿Y ahora?"
+  },
+  {
+   "s": "B",
+   "t": "Se le requiere que en diez días hábiles presente la documentación y la garantía definitiva. Si no lo hace, se entiende retirada la oferta, paga una penalidad del tres por ciento del presupuesto base y se pasa al siguiente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la adjudicación?"
+  },
+  {
+   "s": "B",
+   "t": "En los cinco días hábiles siguientes a recibir la documentación. Motivada, notificada y publicada en el perfil en quince días. Y no puede declararse desierta si hay alguna oferta admisible."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se formaliza?"
+  },
+  {
+   "s": "B",
+   "t": "Si cabe recurso especial, no antes de quince días hábiles desde la notificación de la adjudicación. Y en el resto de casos, no más tarde de quince días hábiles. Y nunca se ejecuta antes de formalizar, salvo emergencia."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los procedimientos uno a uno. El abierto."
+  },
+  {
+   "s": "B",
+   "t": "Cualquier empresario puede presentar oferta, y no se negocia nada. Plazos: en armonizados, treinta y cinco días. En no armonizados, quince días, o veintiséis en obras y concesiones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el abierto simplificado?"
+  },
+  {
+   "s": "B",
+   "t": "Para obras de hasta dos millones de euros, y suministros y servicios por debajo de ciento cuarenta mil. Los criterios de juicio de valor no pueden pasar del veinticinco por ciento. Los licitadores deben estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas. Y no hay garantía provisional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el supersimplificado?"
+  },
+  {
+   "s": "B",
+   "t": "Obras de menos de ochenta mil euros y suministros y servicios de menos de sesenta mil. Plazo de al menos diez días hábiles. No se acredita solvencia, no hay garantía definitiva, un único sobre con fórmulas, y se formaliza firmando la aceptación de la adjudicación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el restringido?"
+  },
+  {
+   "s": "B",
+   "t": "Cualquiera pide participar, pero solo ofertan los seleccionados por su solvencia. Mínimo cinco invitados. Y está prohibida la negociación. Va bien para servicios intelectuales complejos, como arquitectura."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el negociado sin publicidad?"
+  },
+  {
+   "s": "B",
+   "t": "Solo en casos tasados. Por ejemplo, si en un abierto no hubo ofertas adecuadas, si solo hay un empresario posible, o por imperiosa urgencia imprevisible. Se invita al menos a tres candidatos, si es posible."
+  },
+  {
+   "s": "A",
+   "t": "Ejecución. ¿Qué prerrogativas tiene la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Interpretar el contrato, resolver dudas, modificarlo por interés público, suspenderlo y resolverlo. Siempre con audiencia al contratista. Y estos acuerdos ponen fin a la vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo hace falta el Consejo de Estado?"
+  },
+  {
+   "s": "B",
+   "t": "En interpretación, nulidad y resolución si el contratista se opone. En modificaciones no previstas de más del veinte por ciento con precio de seis millones o más. Y en reclamaciones de responsabilidad de cincuenta mil euros o más."
+  },
+  {
+   "s": "A",
+   "t": "Penalidades."
+  },
+  {
+   "s": "B",
+   "t": "Cada una, no más del diez por ciento del precio. Y en total, no más del cincuenta por ciento. Por demora, cero coma sesenta euros diarios por cada mil euros de precio. Y cada vez que lleguen a un múltiplo del cinco por ciento, se puede resolver."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la que paga tarde es la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Debe pagar en treinta días desde la aprobación de la factura o certificación. Si se retrasa más de cuatro meses, el contratista puede suspender el contrato, avisando con un mes. Y si pasa de seis meses, puede resolverlo."
+  },
+  {
+   "s": "A",
+   "t": "Modificación de contratos. Muy preguntada."
+  },
+  {
+   "s": "B",
+   "t": "Solo por interés público y durante la vigencia. Dos vías. Prevista en el pliego, hasta el veinte por ciento del precio inicial. Y no prevista, solo en supuestos tasados y por lo estrictamente indispensable."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué supuestos?"
+  },
+  {
+   "s": "B",
+   "t": "Prestaciones adicionales, o circunstancias imprevisibles, con un límite del cincuenta por ciento. Y modificaciones no sustanciales. Es sustancial, por ejemplo, superar el quince por ciento en obras o el diez por ciento en los demás contratos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el contratista está obligado a aceptarla?"
+  },
+  {
+   "s": "B",
+   "t": "Si no supera el veinte por ciento del precio inicial, sí. Si lo supera, necesita su conformidad por escrito. Si no, se resuelve el contrato. Y toda modificación se publica en el perfil en cinco días."
+  },
+  {
+   "s": "A",
+   "t": "Extinción. ¿Cómo se extingue un contrato?"
+  },
+  {
+   "s": "B",
+   "t": "Por cumplimiento o por resolución. El cumplimiento se constata con un acto formal de recepción en el mes siguiente a la entrega. Y la liquidación, en treinta días desde el acta."
+  },
+  {
+   "s": "A",
+   "t": "¿Causas de resolución?"
+  },
+  {
+   "s": "B",
+   "t": "Muerte del contratista o extinción de la sociedad, concurso, mutuo acuerdo, demora, impago de la Administración de más de seis meses, incumplimiento de obligaciones esenciales, imposibilidad de ejecutar o impago de salarios. Si hay varias, cuenta la primera en el tiempo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los efectos?"
+  },
+  {
+   "s": "B",
+   "t": "Si el contratista incumple con culpa, se le incauta la garantía. Y el expediente de resolución se tramita en ocho meses como máximo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y ceder el contrato?"
+  },
+  {
+   "s": "B",
+   "t": "Si el pliego lo prevé, con autorización previa del órgano de contratación y habiendo ejecutado al menos el veinte por ciento. En escritura pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Y subcontratar?"
+  },
+  {
+   "s": "B",
+   "t": "Se puede subcontratar parcialmente, salvo tareas críticas, comunicándolo por escrito. Si se infringen las reglas, penalidad de hasta el cincuenta por ciento del subcontrato."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar, que hay mucha cifra."
+  },
+  {
+   "s": "B",
+   "t": "Contrato menor: cuarenta y quince. Piensa en un partido de tenis: quince, cuarenta. Al revés, pero con los mismos números. Obras, cuarenta. Servicios y suministros, quince."
+  },
+  {
+   "s": "B",
+   "t": "Supersimplificado: ochenta y sesenta. Simplificado: dos millones y ciento cuarenta mil. Recurso especial: tres millones y cien mil."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los porcentajes?"
+  },
+  {
+   "s": "B",
+   "t": "Garantías: tres, cinco y diez. Provisional tres, definitiva cinco, con complementaria diez. Modificación prevista, veinte. Penalidades: diez cada una, cincuenta en total. Y la cesión, cuando hayas hecho el veinte."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Las universidades públicas son Administración Pública. Umbral armonizado de suministros y servicios para nosotros, doscientos dieciséis mil. Menores, cuarenta mil y quince mil, un año sin prórroga."
+  },
+  {
+   "s": "B",
+   "t": "Recurso especial, quince días hábiles, potestativo y gratuito. Formalización, quince días hábiles. Requerimiento al mejor licitador, diez días hábiles. Garantía definitiva, cinco por ciento. Pago en treinta días."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Por debajo de qué valor estimado es menor un contrato de servicios? A, cuarenta mil euros. B, quince mil euros. C, sesenta mil euros."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, quince mil euros, sin IVA. Cuarenta mil es para obras, y sesenta mil es del supersimplificado."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Cuál es el importe de la garantía definitiva? A, el tres por ciento del presupuesto base. B, el cinco por ciento del precio final ofertado, sin IVA. C, el diez por ciento del valor estimado."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. El tres por ciento es el máximo de la provisional, y el diez, el tope con la complementaria."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿Qué plazo hay para interponer el recurso especial? A, quince días hábiles. B, un mes. C, diez días naturales."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A, quince días hábiles. Y si se recurre la adjudicación, se suspende automáticamente la tramitación."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Hasta qué porcentaje del precio inicial puede llegar una modificación prevista en el pliego? A, diez por ciento. B, veinte por ciento. C, cincuenta por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el veinte por ciento. El cincuenta es el límite de las no previstas por prestaciones adicionales o circunstancias imprevisibles."
+  },
+  {
+   "s": "A",
+   "t": "Hasta aquí la Ley de Contratos. Tema largo, pero de los que más puntos dan."
+  },
+  {
+   "s": "B",
+   "t": "Repasa cifras y plazos, y lo tienes. ¡Hasta el próximo episodio!"
+  }
+ ]
+}

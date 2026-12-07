@@ -1,0 +1,666 @@
+{
+ "id": "U11",
+ "title": "Acreditación del profesorado y concursos de acceso",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema once: acreditación estatal del profesorado universitario y concursos de acceso. Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "¡Hola, Laura! Hoy toca un real decreto muy concreto. El Real Decreto seiscientos setenta y ocho de dos mil veintitrés, de dieciocho de julio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa esto a un administrativo de la URJC, la u-erre-jota-ce?"
+  },
+  {
+   "s": "B",
+   "t": "Porque en la universidad se convocan plazas de profesorado todos los años. Y alguien tiene que comprobar requisitos, publicar convocatorias, contar plazos y tramitar reclamaciones. Ese alguien puedes ser tú."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Pues empezamos por el principio. ¿Qué regula exactamente este real decreto?"
+  },
+  {
+   "s": "B",
+   "t": "Dos cosas en una sola norma. Primero, la acreditación estatal para acceder a los cuerpos docentes universitarios, que son dos: Profesores Titulares y Catedráticos de Universidad. Y segundo, los concursos de acceso a esas plazas."
+  },
+  {
+   "s": "B",
+   "t": "Desarrolla dos artículos de la Ley Orgánica del Sistema Universitario, la LOSU, que es la Ley Orgánica dos de dos mil veintitrés, de veintidós de marzo. Son el artículo sesenta y nueve, acreditación, y el setenta y uno, concursos."
+  },
+  {
+   "s": "A",
+   "t": "Sesenta y nueve, acreditación. Setenta y uno, concursos. Apuntado."
+  },
+  {
+   "s": "B",
+   "t": "Se publicó en el Boletín Oficial del Estado el seis de septiembre de dos mil veintitrés. Y deroga dos reales decretos de dos mil siete: el mil trescientos doce, de acreditación nacional, y el mil trescientos trece, de concursos de acceso."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que mantiene el modelo de dos etapas."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Primera etapa: la Agencia Nacional de Evaluación de la Calidad y Acreditación, la Aneca, mira si tus méritos superan un umbral. Segunda etapa: cada universidad convoca su concurso y pondera los méritos y la adecuación al perfil de la plaza."
+  },
+  {
+   "s": "A",
+   "t": "Entonces, si tengo la acreditación, ¿tengo plaza?"
+  },
+  {
+   "s": "B",
+   "t": "No. Ojo con esto. La acreditación más el título de Doctor o Doctora es el requisito para concurrir. Pero no garantiza obtener plaza."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué novedades trae respecto al sistema anterior?"
+  },
+  {
+   "s": "B",
+   "t": "Varias. La primera: el certificado de acreditación deja de estar vinculado a una rama de conocimiento. Ahora tiene carácter universal."
+  },
+  {
+   "s": "B",
+   "t": "La segunda: se exige movilidad. Nueve meses de actividad en instituciones distintas de aquella en la que hiciste la tesis."
+  },
+  {
+   "s": "A",
+   "t": "Nueve meses fuera. ¿Para todos?"
+  },
+  {
+   "s": "B",
+   "t": "Para Titular sí. Para promocionar de Titular a Catedrático, no se exige."
+  },
+  {
+   "s": "B",
+   "t": "Tercera novedad: los miembros de las comisiones salen mitad y mitad. El cincuenta por ciento lo elige la Aneca y el otro cincuenta por ciento sale por sorteo público. Y si te toca en el sorteo, es irrenunciable, salvo causa justificada."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Como una mesa electoral."
+  },
+  {
+   "s": "B",
+   "t": "Algo así. Más novedades: se pide un currículo breve, con contribuciones relevantes y una explicación narrativa. Y puede haber informes de expertos externos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la tramitación? ¿Papel o electrónica?"
+  },
+  {
+   "s": "B",
+   "t": "Electrónica obligatoria. La base es el artículo catorce punto tres de la Ley treinta y nueve de dos mil quince, de Procedimiento Administrativo Común, y el Real Decreto doscientos tres de dos mil veintiuno."
+  },
+  {
+   "s": "B",
+   "t": "¿Y por qué se puede obligar? Porque todos los solicitantes son doctores. Nivel cuatro del Marco Español de Cualificaciones y nivel ocho del Marco Europeo. Se presume que tienen capacidad técnica."
+  },
+  {
+   "s": "B",
+   "t": "Y en los concursos, las plazas se adscriben a especialidades de conocimiento, para evitar la hiperespecialización. Además, se registran en Euraxess Jobs, que gestiona la Fundación Española para la Ciencia y la Tecnología, con al menos un mes de antelación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la estructura de la norma? Eso cae mucho."
+  },
+  {
+   "s": "B",
+   "t": "Diez disposiciones adicionales, dos transitorias, una derogatoria única, cuatro finales y un anexo."
+  },
+  {
+   "s": "A",
+   "t": "Diez, dos, una, cuatro y anexo."
+  },
+  {
+   "s": "B",
+   "t": "El título competencial es el artículo ciento cuarenta y nueve punto uno de la Constitución, reglas primera, decimoctava y trigésima. Lo propuso el Ministro de Universidades, de acuerdo con el Consejo de Estado."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al articulado. Título Preliminar y Título primero. ¿Qué dice el artículo dos?"
+  },
+  {
+   "s": "B",
+   "t": "Que la acreditación es requisito imprescindible para concurrir a los concursos. Se basa en una valoración cuantitativa y cualitativa de méritos y competencias."
+  },
+  {
+   "s": "B",
+   "t": "Se formaliza mediante un certificado, que surte efectos en todo el territorio del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las agencias autonómicas pintan algo?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. La Aneca puede acordar, mediante convenio, que la evaluación la desarrollen las agencias de calidad de las comunidades autónomas que lo soliciten. Eso sí, con los mismos principios, reglas, criterios y requisitos mínimos."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los requisitos. ¿Qué necesito para pedir la acreditación a Titular?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo cuatro. Uno: título de Doctor o Doctora. Se admiten títulos extranjeros con declaración de equivalencia."
+  },
+  {
+   "s": "B",
+   "t": "Dos: la movilidad. Al menos nueve meses acumulados de investigación o docencia en universidades o centros distintos de aquel en que presentaste la tesis."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si participé en un proyecto conjunto con otra universidad? ¿Cuenta?"
+  },
+  {
+   "s": "B",
+   "t": "No. La mera participación en proyectos de investigación conjuntos está excluida. Hay que acreditar que la estancia se hizo y cuánto duró."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien no ha podido moverse? Por cuidar a sus hijos, por ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Ahí está la dispensa. La concede la Aneca por resolución motivada. Causas: discapacidad, enfermedad, conciliación o cuidado de menores, familiares o dependientes, y excedencias por cuidado de hijo o familiar o por violencia de género."
+  },
+  {
+   "s": "A",
+   "t": "Perfecto. ¿Y para Catedrático?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo cinco. Pueden optar tres grupos. Uno, los Profesores Titulares de Universidad. Dos, los Profesores Permanentes Laborales."
+  },
+  {
+   "s": "B",
+   "t": "Y tres, doctores con al menos ocho años de antigüedad, siempre que hayan justificado una trayectoria investigadora excelente en una acreditación positiva a Titular o a Permanente Laboral, o que sean funcionarios de cuerpos de personal investigador que exijan el doctorado."
+  },
+  {
+   "s": "A",
+   "t": "Ocho años de doctor. Ocho."
+  },
+  {
+   "s": "B",
+   "t": "También el profesorado de universidades de otros Estados de la Unión Europea con posición comparable, al menos, a la de Titular."
+  },
+  {
+   "s": "B",
+   "t": "Y una cosa curiosa: se puede pedir la evaluación simultánea a Titular y a Catedrático. Puedes obtener Catedrático sin pertenecer al cuerpo de Titulares, con al menos ocho años de doctorado. La comisión puede darte solo Titular, o las dos a la vez."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a las comisiones de acreditación. ¿Quién las crea?"
+  },
+  {
+   "s": "B",
+   "t": "La dirección de la Aneca puede proponer cada año al Ministro de Universidades un máximo de treinta comisiones. La creación, la supresión y la asignación de especialidades corresponden a la dirección de la Aneca. Y todo se publica en el Boletín Oficial del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Treinta como máximo. ¿Y cuántos miembros tiene cada una?"
+  },
+  {
+   "s": "B",
+   "t": "Entre siete y veintiún miembros titulares. Y los suplentes son la mitad de los titulares. La mayoría tienen que ser Catedráticos o equivalentes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué requisitos de investigación se piden a los miembros?"
+  },
+  {
+   "s": "B",
+   "t": "Se miden en sexenios, periodos de actividad investigadora. Catedráticos: al menos tres. Titulares: al menos dos. Y el último reconocido, dentro de los últimos seis años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien ha tenido un permiso de maternidad?"
+  },
+  {
+   "s": "B",
+   "t": "Ese plazo de seis años se prorroga un año por cada permiso de maternidad o paternidad, o excedencia por cuidado de familiares o por violencia de género. Y además, a los funcionarios se les exige una antigüedad mínima de dos años en su cuerpo."
+  },
+  {
+   "s": "A",
+   "t": "Me has dicho antes que los Catedráticos son mayoría. ¿Eso tiene consecuencias?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Esos Catedráticos forman una subcomisión con competencia exclusiva para evaluar y resolver la acreditación a Catedrático."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Ahora el famoso sorteo."
+  },
+  {
+   "s": "B",
+   "t": "Artículo ocho. El cincuenta por ciento se propone al Consejo de Universidades a partir de un sorteo público que hace la Aneca entre el personal en activo de los cuerpos docentes. La participación es obligatoria."
+  },
+  {
+   "s": "B",
+   "t": "El otro cincuenta por ciento lo selecciona la Aneca, previa consulta no vinculante. Ahí entran los extranjeros y los expertos. Y si el número es impar, la mayoría la tienen los propuestos por la Aneca."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la composición tiene que ser equilibrada?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Paritaria entre mujeres y hombres, y con equilibrio de instituciones y comunidades autónomas. Además, al menos un miembro con contribuciones interdisciplinares y otro con experiencia en análisis de género."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo de Universidades qué hace con la propuesta?"
+  },
+  {
+   "s": "B",
+   "t": "Puede aprobarla o rechazarla motivadamente. Pero nunca proponer otros candidatos. Fíjate en esta frase, que es muy de examen."
+  },
+  {
+   "s": "A",
+   "t": "Nunca proponer. Entendido. ¿Y quién los designa al final?"
+  },
+  {
+   "s": "B",
+   "t": "El titular de la dirección de la Aneca, previa aprobación del Consejo de Universidades. Por dos años, prorrogables una sola vez por igual periodo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un miembro se porta mal?"
+  },
+  {
+   "s": "B",
+   "t": "Puede ser separado por incumplir el Código Ético. Expediente de oficio, de naturaleza disciplinaria, por el título cuarto de la Ley de Procedimiento Administrativo Común. La Aneca propone, de forma motivada y no vinculante. Y resuelve el Consejo de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "Has dicho que el sorteo es irrenunciable salvo causa. ¿Qué causas?"
+  },
+  {
+   "s": "B",
+   "t": "Estar en servicios especiales, excedencia o permiso largo. Tener cargo en el consejo de gobierno de una universidad o de dirección en un organismo de investigación. O dirigir una agencia autonómica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el plazo para renunciar?"
+  },
+  {
+   "s": "B",
+   "t": "Diez días desde que te comunican el sorteo. Y la Aneca resuelve en otros diez días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la abstención y la recusación?"
+  },
+  {
+   "s": "B",
+   "t": "Abstención por los motivos del artículo veintitrés de la Ley cuarenta de dos mil quince, de Régimen Jurídico del Sector Público. Y además, siempre que el solicitante sea de la misma institución."
+  },
+  {
+   "s": "B",
+   "t": "La recusación se puede plantear en cualquier momento. El recusado dice al día siguiente si concurre la causa. Si lo niega, el presidente resuelve en tres días. Y contra eso no cabe reclamación."
+  },
+  {
+   "s": "A",
+   "t": "Al día siguiente, y tres días. Ok. ¿Y cómo funcionan las comisiones?"
+  },
+  {
+   "s": "B",
+   "t": "Son permanentes. Se pueden reunir por medios electrónicos, incluso por correo electrónico o videoconferencia. El quórum es presidencia, secretaría y la mitad de sus miembros."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el procedimiento. ¿Cómo empieza?"
+  },
+  {
+   "s": "B",
+   "t": "Siempre a instancia del interesado. Todo por la sede electrónica de la Aneca, incluidas reclamaciones y recursos. Si mandas papel, se digitaliza y se te devuelve."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la solicitud qué pongo?"
+  },
+  {
+   "s": "B",
+   "t": "El cuerpo docente y la comisión. Y una justificación abreviada y significativa de tus méritos. Puedes presentar documentación en inglés. Y se pagan tasas, las que fijen cada año los Presupuestos Generales del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los plazos. Aquí me pongo las pilas."
+  },
+  {
+   "s": "B",
+   "t": "Subsanación: diez días. Si no subsanas, desistimiento. Aclaraciones adicionales: diez días. Si no las aportas, esos méritos no se valoran."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien miente en la solicitud?"
+  },
+  {
+   "s": "B",
+   "t": "Se presume la veracidad, pero hay comprobaciones aleatorias. Si hay inexactitud o falsedad esencial: resolución negativa, y no puedes volver a pedirla hasta doce meses desde la presentación."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se evalúa?"
+  },
+  {
+   "s": "B",
+   "t": "Cada solicitud la informan al menos dos miembros, los ponentes. La comisión decide de forma colegiada. Si los ponentes discrepan, se pide informe no vinculante a un experto externo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué méritos se miran?"
+  },
+  {
+   "s": "B",
+   "t": "Un currículo breve con pocas contribuciones relevantes. Cuatro bloques: investigación, docencia, liderazgo y actividad profesional. El liderazgo solo se exige para Catedrático."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si alguien es un investigador brillante pero apenas ha dado clase?"
+  },
+  {
+   "s": "B",
+   "t": "Excepción: con resultados de investigación excepcionales y carrera en una institución no universitaria o en universidad extranjera, se puede acreditar sin cumplir el conjunto de méritos docentes."
+  },
+  {
+   "s": "B",
+   "t": "Y otra: quien haya superado el Programa I tres o tenga el certificado R tres tiene reconocidos automáticamente los méritos de investigación y transferencia para Titular."
+  },
+  {
+   "s": "A",
+   "t": "¿Cada cuánto se revisan los criterios?"
+  },
+  {
+   "s": "B",
+   "t": "Con periodicidad mínima de tres años."
+  },
+  {
+   "s": "A",
+   "t": "Llega la propuesta. ¿Hay audiencia?"
+  },
+  {
+   "s": "B",
+   "t": "Si es negativa, sí. Diez días para alegaciones, con vista del expediente. Se puede prescindir si solo constan hechos aportados por el solicitante."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el plazo para resolver?"
+  },
+  {
+   "s": "B",
+   "t": "Seis meses desde el registro de la solicitud. Si pasan sin resolución, silencio desestimatorio."
+  },
+  {
+   "s": "A",
+   "t": "Desestimatorio. Ojo, que en casi todo es al revés."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y la resolución se notifica en los diez días siguientes. Si es positiva, la Aneca emite el certificado. Si es negativa, no puedes volver a solicitar hasta doce meses desde la solicitud evaluada."
+  },
+  {
+   "s": "B",
+   "t": "Y si el expediente se paraliza por culpa del solicitante, a los tres meses se le advierte de caducidad."
+  },
+  {
+   "s": "A",
+   "t": "Y si me deniegan, ¿qué hago?"
+  },
+  {
+   "s": "B",
+   "t": "Reclamación en el plazo de un mes, ante el Consejo de Universidades, por la sede electrónica del Ministerio. La resuelve su Comisión de Reclamaciones."
+  },
+  {
+   "s": "B",
+   "t": "Tiene seis meses para resolver. Si no, desestimación. Puede resolver directamente o devolver el expediente a la Aneca."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay comisiones de revisión?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, cinco. De siete a once titulares y tres suplentes, designados por dos años prorrogables por otros dos. Elevan un informe vinculante a la Comisión de Reclamaciones. Y su resolución pone fin a la vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "Y el seguimiento del sistema: evaluación al menos cada cuatro años."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y la Aneca publica en su web los tiempos de resolución de cada comisión."
+  },
+  {
+   "s": "A",
+   "t": "Segunda gran parte: los concursos de acceso. Esto es lo que vamos a tramitar en la URJC."
+  },
+  {
+   "s": "B",
+   "t": "Así es. Las universidades convocan plazas dotadas en el estado de gastos de su presupuesto. Se publican en el Boletín Oficial del Estado y en el diario oficial de la comunidad autónoma, en nuestro caso el de la Comunidad de Madrid."
+  },
+  {
+   "s": "A",
+   "t": "¿Y desde cuándo cuentan los plazos?"
+  },
+  {
+   "s": "B",
+   "t": "Desde el día siguiente a la publicación en el Boletín Oficial del Estado. No en el autonómico."
+  },
+  {
+   "s": "A",
+   "t": "Imagina que tengo que preparar la convocatoria de una plaza de Titular de Derecho Administrativo. ¿Puedo perfilarla mucho?"
+  },
+  {
+   "s": "B",
+   "t": "No. Se adscribe a una o más especialidades de conocimiento y no puede perfilarse más allá. Y además hay que comunicarla a Euraxess Jobs con al menos un mes de antelación a la celebración del concurso."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién puede presentarse?"
+  },
+  {
+   "s": "B",
+   "t": "Quienes estén acreditados. Y los juzgan las comisiones de selección."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se componen?"
+  },
+  {
+   "s": "B",
+   "t": "Con mayoría de miembros externos a la universidad convocante. Se eligen por sorteo público entre profesorado de igual o superior categoría, a partir de una lista cualificada que hace la universidad. Composición equilibrada entre mujeres y hombres."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un miembro conoce mucho a un candidato?"
+  },
+  {
+   "s": "B",
+   "t": "Hay conflicto de interés, y debe renunciar, en tres casos. Coautoría de publicaciones o patentes en los últimos seis años. Relación contractual o pertenencia al mismo equipo de investigación. O haber dirigido su tesis defendida en los últimos seis años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en las plazas vinculadas de medicina?"
+  },
+  {
+   "s": "B",
+   "t": "Dos miembros doctores especialistas, elegidos por sorteo por la institución sanitaria. Y se valora la actividad asistencial."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué se valora en todo caso en el concurso?"
+  },
+  {
+   "s": "B",
+   "t": "La experiencia docente e investigadora, con consideración análoga. El proyecto docente e investigador. Y la capacidad de exposición y debate ante la comisión, en sesión pública."
+  },
+  {
+   "s": "B",
+   "t": "El concurso puede terminar con propuesta de no proveer la plaza. Y se permiten medidas de acción positiva a favor del sexo menos representado, en igualdad de idoneidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se garantiza la transparencia?"
+  },
+  {
+   "s": "B",
+   "t": "Se publica la composición de las comisiones y sus currículos, los criterios de adjudicación y, al final, los resultados de cada candidato, de forma motivada y desglosada. Para la discapacidad, adaptaciones y reserva de cupo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién nombra?"
+  },
+  {
+   "s": "B",
+   "t": "La comisión propone al Rector, motivadamente y con carácter vinculante, una relación por orden de puntuación, sin superar el número de plazas. El Rector nombra y ordena publicarlo en el Boletín Oficial del Estado y en el diario autonómico."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto tiempo tengo para tomar posesión?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte días como máximo, desde el día siguiente a la publicación en el Boletín Oficial del Estado. Al tomar posesión, adquieres la condición de funcionario. Y hay que estar al menos dos años en la plaza antes de concursar a otra universidad."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el caso típico de la ventanilla. Un candidato no está de acuerdo con la propuesta. ¿Qué le digo?"
+  },
+  {
+   "s": "B",
+   "t": "Que puede reclamar ante el Rector en diez días. Y ojo, si se admite a trámite, se suspenden los nombramientos."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién la estudia?"
+  },
+  {
+   "s": "B",
+   "t": "Una comisión de Catedráticos de diversos ámbitos, según los Estatutos. Oye a la comisión y a los candidatos, y ratifica o no la propuesta en un máximo de tres meses. Si no se notifica en plazo, se entiende desestimada."
+  },
+  {
+   "s": "B",
+   "t": "Y las resoluciones del Rector ponen fin a la vía administrativa. Cabe reposición potestativa o contencioso-administrativo."
+  },
+  {
+   "s": "A",
+   "t": "Último artículo: el reingreso de excedentes."
+  },
+  {
+   "s": "B",
+   "t": "Quien esté en excedencia voluntaria puede reingresar ganando un concurso en cualquier universidad. O pedir al Rector adscripción provisional en su universidad de origen, con obligación de concursar."
+  },
+  {
+   "s": "B",
+   "t": "Y el reingreso es automático y definitivo si han pasado al menos dos años de excedencia y no más de cinco, y hay plaza vacante de su cuerpo y especialidad."
+  },
+  {
+   "s": "A",
+   "t": "Entre dos y cinco años. Vale. Repasamos las disposiciones."
+  },
+  {
+   "s": "B",
+   "t": "Rápido. Adicional primera: las nuevas comisiones se constituyen el uno de enero de dos mil veinticuatro. A los dos años se renueva la mitad."
+  },
+  {
+   "s": "B",
+   "t": "Adicional tercera: Titulares de Escuela Universitaria doctores. Se valora sobre todo la docencia. Se acreditan en todo caso con dos periodos de docencia y uno de investigación, o dos de docencia y seis años en cargos unipersonales, o dos de investigación. Y no se les exige movilidad."
+  },
+  {
+   "s": "B",
+   "t": "Adicional cuarta: los Catedráticos de Escuela Universitaria doctores pueden estar en las subcomisiones y pedir Catedrático de Universidad como los Titulares. Quinta: profesorado de los Institutos Nacionales de Educación Física. Y décima: no aumenta el gasto de personal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las transitorias?"
+  },
+  {
+   "s": "B",
+   "t": "La primera: las solicitudes presentadas hasta el uno de abril de dos mil veinticuatro se resuelven con la norma de dos mil siete. Las nuevas reglas se aplican a partir del uno de abril de dos mil veinticuatro."
+  },
+  {
+   "s": "B",
+   "t": "La segunda: mientras no haya listado de especialidades, valen las áreas de conocimiento del anexo primero del Real Decreto mil trescientos doce de dos mil siete. Por eso la derogatoria salva ese anexo."
+  },
+  {
+   "s": "A",
+   "t": "Hora de los trucos para memorizar. ¿Cómo me quedo con tanto número?"
+  },
+  {
+   "s": "B",
+   "t": "Truco del diez: casi todo lo que hace el ciudadano son diez días. Subsanar, aclarar, alegar, renunciar al sorteo y reclamar ante el Rector. Diez, diez, diez."
+  },
+  {
+   "s": "B",
+   "t": "Truco del seis y el doce: seis meses para resolver la acreditación y seis para la reclamación. Y doce meses de castigo si te la deniegan."
+  },
+  {
+   "s": "A",
+   "t": "Seis, seis y doce. ¿Y la comisión?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en un equipo de fútbol con banquillo: entre siete y veintiuno. Suplentes, la mitad. Máximo treinta comisiones. Y mandato de dos años, más otros dos."
+  },
+  {
+   "s": "A",
+   "t": "¡Qué imagen! Bueno, vamos con lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Real Decreto seiscientos setenta y ocho de dos mil veintitrés, de dieciocho de julio. Desarrolla los artículos sesenta y nueve y setenta y uno de la LOSU. Acreditación con efectos en todo el Estado, sin rama de conocimiento."
+  },
+  {
+   "s": "B",
+   "t": "Movilidad de nueve meses. Comisiones de siete a veintiún miembros, mitad sorteo, mitad Aneca. Seis meses y silencio desestimatorio. Reclamación en un mes ante el Consejo de Universidades."
+  },
+  {
+   "s": "B",
+   "t": "En concursos: mayoría de externos, Euraxess un mes antes, toma de posesión en veinte días y reclamación ante el Rector en diez días, que suspende nombramientos."
+  },
+  {
+   "s": "A",
+   "t": "Perfecto. Mini test. Pregunta uno. Si la Aneca no notifica la acreditación en plazo, ¿qué pasa? A, se entiende estimada. B, se entiende desestimada. C, caduca el procedimiento."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La respuesta es la B, desestimada. Seis meses desde el registro de la solicitud, y el silencio es desestimatorio, como dice el artículo sesenta y nueve punto tres de la LOSU."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Cuántos miembros titulares tiene una comisión de acreditación? A, entre cinco y quince. B, entre siete y veintiuno. C, entre siete y once."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, entre siete y veintiuno. Cuidado con la C: de siete a once son las comisiones de revisión de las reclamaciones."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿En qué plazo se toma posesión tras el nombramiento? A, un mes. B, quince días. C, veinte días."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. Veinte días como máximo, desde el día siguiente a la publicación en el Boletín Oficial del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Qué puede hacer el Consejo de Universidades con la propuesta de miembros de las comisiones? A, aprobarla o rechazarla motivadamente. B, sustituir a los candidatos. C, solo tomar conocimiento."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. Aprobar o rechazar motivadamente, pero nunca proponer otros candidatos."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro de cuatro, espero. Pues hasta aquí el tema once. Repasa los plazos, que son los que caen."
+  },
+  {
+   "s": "B",
+   "t": "Y no confundas acreditación con plaza. ¡Mucho ánimo y hasta el próximo episodio!"
+  }
+ ]
+}

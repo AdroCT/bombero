@@ -1,0 +1,754 @@
+{
+ "id": "U18",
+ "title": "Ley Orgánica del Sistema Universitario",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y uno: la Ley Orgánica del Sistema Universitario."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy vemos la ley que está por encima de todo lo universitario. La Ley Orgánica dos de dos mil veintitrés, de veintidós de marzo. La conocerás como LOSU."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa a un administrativo de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Porque de ella salen nuestros Estatutos, nuestros órganos de gobierno, el presupuesto y hasta nuestra carrera profesional. Hay un capítulo entero sobre el personal técnico, de gestión y de administración y servicios."
+  },
+  {
+   "s": "A",
+   "t": "O sea, sobre nosotros."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Empezamos. ¿Qué regula? El sistema universitario y la coordinación entre Administraciones con competencias en universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es el sistema universitario?"
+  },
+  {
+   "s": "B",
+   "t": "El conjunto de universidades, públicas y privadas, con sus centros y estructuras. Y una universidad es la que hace docencia, investigación y transferencia, y oferta grado, máster y doctorado en la mayoría de ramas de conocimiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Funciones de las universidades?"
+  },
+  {
+   "s": "B",
+   "t": "Formar al estudiantado, preparar para la profesión, generar y transferir conocimiento, innovar, crear pensamiento crítico, formar en valores democráticos y fomentar el voluntariado, entre otras."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la autonomía universitaria. Eso siempre cae."
+  },
+  {
+   "s": "B",
+   "t": "Siempre. Las universidades actúan con autonomía en virtud del derecho fundamental del artículo veintisiete punto diez de la Constitución."
+  },
+  {
+   "s": "A",
+   "t": "Veintisiete punto diez. ¿Y qué incluye esa autonomía?"
+  },
+  {
+   "s": "B",
+   "t": "Elaborar sus Estatutos, si es pública, o sus normas de organización, si es privada. Elegir a sus órganos. Autonomía económica y financiera. Aprobar planes de estudio y expedir títulos. Seleccionar a su personal. Y admitir al estudiantado y fijar su permanencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la libertad de cátedra?"
+  },
+  {
+   "s": "B",
+   "t": "La garantiza la autonomía. Se manifiesta en la libertad de docencia, de investigación y de estudio."
+  },
+  {
+   "s": "A",
+   "t": "Título segundo. ¿Cómo se crea una universidad pública?"
+  },
+  {
+   "s": "B",
+   "t": "Dos vías. La normal: por ley de la Asamblea Legislativa de la comunidad autónoma, previo informe preceptivo de la Conferencia General de Política Universitaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la otra?"
+  },
+  {
+   "s": "B",
+   "t": "Por ley de las Cortes Generales, a propuesta del Gobierno y de acuerdo con la comunidad autónoma. Es para universidades de especiales características."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién autoriza que empiece a funcionar?"
+  },
+  {
+   "s": "B",
+   "t": "Los órganos competentes de la comunidad autónoma, una vez comprobados los requisitos. Los requisitos básicos los fija el Gobierno por real decreto. Y el incumplimiento grave es causa de revocación."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay requisitos obligatorios?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro: planes de igualdad de género, medidas contra la brecha salarial, accesibilidad para personas con discapacidad, y medidas frente a la violencia, la discriminación o el acoso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la calidad?"
+  },
+  {
+   "s": "B",
+   "t": "Es responsabilidad compartida entre universidades, agencias y Administraciones. La evaluación la hacen la Agencia Nacional de Evaluación de la Calidad y Acreditación y las agencias autonómicas inscritas en el registro europeo. Y cada universidad tiene sistemas internos de garantía de calidad."
+  },
+  {
+   "s": "A",
+   "t": "Título tercero: enseñanzas. ¿La docencia tiene que ser presencial?"
+  },
+  {
+   "s": "B",
+   "t": "Preferentemente presencial, pero puede ser también virtual o híbrida. Y es un derecho y un deber del profesorado."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tipos de títulos hay?"
+  },
+  {
+   "s": "B",
+   "t": "Oficiales, con validez en todo el Estado: grado, máster universitario y doctorado. Y títulos propios. Los oficiales se inscriben en el Registro de Universidades, Centros y Títulos, y esa inscripción tiene efectos constitutivos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la formación a lo largo de la vida?"
+  },
+  {
+   "s": "B",
+   "t": "Puede hacerse con microcredenciales y micromódulos. Programas cortos."
+  },
+  {
+   "s": "A",
+   "t": "Pongamos un caso. Mi universidad quiere un grado nuevo. ¿Qué pasos sigue?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro. Primero, informe preceptivo y favorable de la comunidad autónoma sobre necesidad y viabilidad. Segundo, informe favorable de la agencia de calidad sobre la memoria. Tercero, verificación del plan por el Consejo de Universidades. Y cuarto, autorización de la implantación por la comunidad autónoma."
+  },
+  {
+   "s": "A",
+   "t": "¿Y después?"
+  },
+  {
+   "s": "B",
+   "t": "El Gobierno establece el carácter oficial y lo inscribe en el registro. Y el rector ordena publicar el plan de estudios en el Boletín Oficial del Estado y en el diario oficial de la comunidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién expide los títulos?"
+  },
+  {
+   "s": "B",
+   "t": "El rector o rectora, en nombre del Rey."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la estructura?"
+  },
+  {
+   "s": "B",
+   "t": "Tres ciclos. Grado, formación básica y generalista. Máster, formación avanzada. Y doctorado, competencias de investigación. Además, las prácticas externas tienen naturaleza plenamente formativa."
+  },
+  {
+   "s": "A",
+   "t": "Título cuarto: investigación."
+  },
+  {
+   "s": "B",
+   "t": "Es una de las funciones fundamentales. Y, como la docencia, un derecho y un deber del profesorado, que puede desarrollarlas con intensidades distintas a lo largo de su carrera."
+  },
+  {
+   "s": "A",
+   "t": "¿Lo de la ciencia abierta?"
+  },
+  {
+   "s": "B",
+   "t": "El conocimiento científico es un bien común. Y el profesorado debe depositar la versión final aceptada de sus publicaciones en repositorios de acceso abierto, a la vez que se publica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los datos?"
+  },
+  {
+   "s": "B",
+   "t": "Deben ser fáciles de encontrar, accesibles, interoperables y reutilizables."
+  },
+  {
+   "s": "A",
+   "t": "Título quinto: coordinación. ¿Qué órganos hay?"
+  },
+  {
+   "s": "B",
+   "t": "Dos órganos de cooperación y coordinación: la Conferencia General de Política Universitaria y el Consejo de Universidades. Y además, el Consejo de Estudiantes Universitario del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién preside la Conferencia?"
+  },
+  {
+   "s": "B",
+   "t": "El ministro o ministra de Universidades. La forman los responsables de universidades de los gobiernos autonómicos. Coordina la política universitaria entre Administraciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Funciones importantes?"
+  },
+  {
+   "s": "B",
+   "t": "Informa con carácter preceptivo la creación y reconocimiento de universidades. Y aprueba, para cada curso, la oferta general de enseñanzas y plazas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo de Universidades?"
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano de coordinación académica. Está adscrito al Ministerio, con plena autonomía funcional. Lo preside también el ministro. Lo forman los rectores y cinco miembros que designa el presidente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hace?"
+  },
+  {
+   "s": "B",
+   "t": "Lo más preguntado: verifica los planes de estudio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo de Estudiantes del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "Participación, deliberación y consulta del estudiantado ante el Ministerio. Mínimo un cuarenta por ciento de cada sexo, y todas las universidades representadas. La vicepresidencia segunda corresponde al estudiantado."
+  },
+  {
+   "s": "A",
+   "t": "Los títulos sexto y séptimo, ¿qué traen?"
+  },
+  {
+   "s": "B",
+   "t": "Universidad y sociedad. Por ejemplo, campus sostenibles con una Estrategia de Mitigación y Adaptación al Cambio Climático. Fomento del voluntariado y de las lenguas oficiales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la internacionalización?"
+  },
+  {
+   "s": "B",
+   "t": "El Gobierno aprueba una Estrategia de Internacionalización, con las comunidades y las universidades. Y las universidades incentivan los doctorados en cotutela internacional y difunden programas como Erasmus plus."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los centros en el extranjero?"
+  },
+  {
+   "s": "B",
+   "t": "Los propone el Consejo de Gobierno de la universidad. Y los aprueba la comunidad autónoma, previo informe favorable de los Ministerios de Universidades y de Asuntos Exteriores."
+  },
+  {
+   "s": "A",
+   "t": "Título octavo: el estudiantado. Esto me interesa para la ventanilla."
+  },
+  {
+   "s": "B",
+   "t": "El acceso es un derecho. Las normas básicas las fija el Gobierno por real decreto. Y hay una reserva de al menos el cinco por ciento de las plazas de grado, máster y doctorado para estudiantes con discapacidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las becas?"
+  },
+  {
+   "s": "B",
+   "t": "Se reconoce el derecho subjetivo a la beca si se cumplen los requisitos. Y la concesión responde prioritaria y fundamentalmente a criterios socioeconómicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay alguna bonificación total?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Bonificación total de los servicios académicos de matrícula para estudiantes con discapacidad y para víctimas de violencia de género, con acreditación formal."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué derechos del estudiante destacarías?"
+  },
+  {
+   "s": "B",
+   "t": "Saber, antes de matricularse, si la modalidad es presencial, virtual o híbrida, y la lengua de impartición. Evaluación objetiva. Atención a la salud mental. Y el paro académico, que declara el órgano de representación estudiantil."
+  },
+  {
+   "s": "A",
+   "t": "¿Y deberes?"
+  },
+  {
+   "s": "B",
+   "t": "Participar con responsabilidad, respetar la normativa, incluida la de convivencia, seguir las directrices del profesorado y respetar a la comunidad."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos al título noveno, las universidades públicas. El más largo."
+  },
+  {
+   "s": "B",
+   "t": "Y el más preguntado. Las universidades públicas se rigen por la ley, por su ley de creación y por sus Estatutos. Los Estatutos los elabora la universidad y los aprueba la comunidad autónoma, previo control de legalidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Con algún plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro meses para el informe de legalidad. Y se publican en el diario oficial de la comunidad y en el Boletín Oficial del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Una pregunta de trámite. ¿Qué actos ponen fin a la vía administrativa?"
+  },
+  {
+   "s": "B",
+   "t": "Las resoluciones del rector y los acuerdos del Consejo Social, del Consejo de Gobierno y del Claustro."
+  },
+  {
+   "s": "A",
+   "t": "Rector, Consejo Social, Consejo de Gobierno y Claustro. Apuntado. ¿Y los centros?"
+  },
+  {
+   "s": "B",
+   "t": "Las facultades y escuelas las crea la comunidad autónoma, a iniciativa de la universidad. Los departamentos, institutos y escuelas de doctorado, la propia universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y un centro adscrito puede estarlo a dos universidades?"
+  },
+  {
+   "s": "B",
+   "t": "No. Solo a una única universidad, salvo dispensa excepcional."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué son las unidades básicas?"
+  },
+  {
+   "s": "B",
+   "t": "Las que toda universidad pública debe tener sí o sí. Unidades de igualdad y de diversidad. Defensoría universitaria. Inspección de servicios. Y servicios de salud y acompañamiento psicológico, y de orientación profesional."
+  },
+  {
+   "s": "A",
+   "t": "¿La Defensoría puede ser un órgano colegiado?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, puede ser unipersonal o colegiado. La elige el Claustro. Y actúa con independencia, autonomía y confidencialidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la inspección de servicios?"
+  },
+  {
+   "s": "B",
+   "t": "Vela por el funcionamiento de los servicios e instruye los expedientes disciplinarios. Y fíjate en esto: su dirección se atribuye a personal técnico y de gestión con la titulación necesaria."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Eso es de los nuestros."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Vamos con los órganos. Colegiados obligatorios: Claustro, Consejo de Gobierno y Consejo de Estudiantes. Y además, el Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los unipersonales?"
+  },
+  {
+   "s": "B",
+   "t": "Rector, vicerrectores, secretario general y gerente. Y en su caso, decanos y directores. Su mandato, si son electos: seis años, improrrogables y no renovables. Con dedicación a tiempo completo, y sin acumular cargos."
+  },
+  {
+   "s": "A",
+   "t": "El Claustro."
+  },
+  {
+   "s": "B",
+   "t": "Máximo órgano de representación y participación. Elabora y aprueba los Estatutos. Lo preside el rector. Al menos un veinticinco por ciento de estudiantes, y el profesorado de cuerpos docentes y permanente laboral tiene el cincuenta y uno por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede echar al rector?"
+  },
+  {
+   "s": "B",
+   "t": "Puede convocar elecciones extraordinarias. Lo inicia un tercio del Claustro, con al menos un treinta por ciento de profesorado permanente. Y si se aprueba por dos tercios, se disuelve el Claustro y cesa el rector, que sigue en funciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se aprueba?"
+  },
+  {
+   "s": "B",
+   "t": "Los solicitantes no pueden promover otra hasta pasado un año."
+  },
+  {
+   "s": "A",
+   "t": "El Consejo de Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Máximo órgano de gobierno. Aprueba los planes estratégicos, la oferta docente, las convocatorias de plazas y la relación de puestos de trabajo. Y propone al Consejo Social los presupuestos, las cuentas y el Plan Plurianual de Financiación."
+  },
+  {
+   "s": "A",
+   "t": "¿Su composición?"
+  },
+  {
+   "s": "B",
+   "t": "Mínimo un diez por ciento de estudiantes y un diez por ciento de personal técnico y de gestión. Y un tercio lo elige el rector, incluidos los natos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo Social?"
+  },
+  {
+   "s": "B",
+   "t": "Representa a la sociedad. Aprueba los presupuestos, las cuentas anuales y el Plan Plurianual de Financiación. También las asignaciones de complementos retributivos. Su composición la regula una ley autonómica."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos al rector."
+  },
+  {
+   "s": "B",
+   "t": "Dirige, gobierna y gestiona la universidad. Es el máximo órgano académico y tiene la competencia residual. Preside el Equipo de Gobierno: vicerrectores, gerente y secretario general."
+  },
+  {
+   "s": "A",
+   "t": "¿Del secretario general qué hay que saber?"
+  },
+  {
+   "s": "B",
+   "t": "Se nombra entre profesorado funcionario doctor o entre personal técnico y de gestión funcionario con titulación universitaria. Es fedatario y preside la Comisión Electoral."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el gerente?"
+  },
+  {
+   "s": "B",
+   "t": "Se nombra de acuerdo con el Consejo Social. Gestiona los servicios administrativos y económicos y los recursos humanos. Y una vez en el cargo, no puede dar clase ni investigar."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se elige al rector?"
+  },
+  {
+   "s": "B",
+   "t": "Elección directa por sufragio universal ponderado, con mandato de seis años, improrrogable y no renovable. El profesorado permanente pesa al menos el cincuenta y uno por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuántas vueltas?"
+  },
+  {
+   "s": "B",
+   "t": "En primera, gana quien obtenga más de la mitad de los votos válidos ponderados. Si nadie lo logra, segunda vuelta entre los dos más votados, con mayoría simple. Lo nombra la comunidad autónoma."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una curiosidad sobre el rector?"
+  },
+  {
+   "s": "B",
+   "t": "Durante su mandato no puede presentarse a ningún proceso de promoción académica."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, el dinero."
+  },
+  {
+   "s": "B",
+   "t": "Primero, un objetivo: destinar como mínimo el uno por ciento del producto interior bruto a la universidad pública, con horizonte dos mil treinta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se financia cada universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Con tres ejes. Estructural basal, para el servicio público. Estructural por necesidades singulares, como la insularidad o la pluralidad lingüística. Y por objetivos, que evalúa la comunidad autónoma."
+  },
+  {
+   "s": "A",
+   "t": "¿El presupuesto?"
+  },
+  {
+   "s": "B",
+   "t": "Público, único y equilibrado, con todos los ingresos y gastos. Con informes de impacto de género y medioambiental. Y al menos el cinco por ciento para programas propios de investigación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si una universidad cierra con remanente de tesorería negativo?"
+  },
+  {
+   "s": "B",
+   "t": "El Consejo Social reduce los gastos del nuevo presupuesto en la misma cuantía que el déficit. Y las operaciones de crédito las debe autorizar siempre la comunidad autónoma."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para vender un edificio?"
+  },
+  {
+   "s": "B",
+   "t": "La disposición de inmuebles y de muebles de extraordinario valor necesita aprobación del Consejo Social. Igual que crear fundaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el control?"
+  },
+  {
+   "s": "B",
+   "t": "Rendición de cuentas ante el órgano de control externo de la comunidad, sin perjuicio del Tribunal de Cuentas. Y una auditoría interna con autonomía funcional, que no puede depender de los órganos unipersonales."
+  },
+  {
+   "s": "A",
+   "t": "Un dato que me interesa: las empresas basadas en el conocimiento."
+  },
+  {
+   "s": "B",
+   "t": "El personal permanente, incluido el técnico y de gestión, puede pedir una excedencia temporal para incorporarse a ellas. Máximo cinco años, con reserva de puesto y cómputo de antigüedad."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el profesorado."
+  },
+  {
+   "s": "B",
+   "t": "Dos grandes grupos: los cuerpos docentes, que son catedráticos y titulares de universidad, y el profesorado laboral. El funcionario debe ser mayoritario. Y el laboral temporal no puede superar el ocho por ciento de la plantilla."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se llega a catedrático o titular?"
+  },
+  {
+   "s": "B",
+   "t": "Con el doctorado y la acreditación de la agencia nacional. Después, concurso, con comisiones de mayoría externa por sorteo. Y hay una reserva mínima del quince por ciento de plazas para investigadores doctores con evaluación i tres o certificado erre tres."
+  },
+  {
+   "s": "A",
+   "t": "¿Horas de clase?"
+  },
+  {
+   "s": "B",
+   "t": "Un funcionario a tiempo completo: máximo doscientas cuarenta y mínimo ciento veinte horas lectivas por curso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las figuras laborales?"
+  },
+  {
+   "s": "B",
+   "t": "Ayudante doctor: temporal, seis años, sin necesidad de acreditación. Asociado: indefinido y a tiempo parcial, con su actividad principal fuera de la universidad. Y permanente laboral: fijo, con acreditación. Además, sustituto, emérito, visitante y distinguido."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el visitante cuánto dura?"
+  },
+  {
+   "s": "B",
+   "t": "Máximo dos años, improrrogable y no renovable."
+  },
+  {
+   "s": "A",
+   "t": "Y ahora nosotros: el personal técnico, de gestión y de administración y servicios."
+  },
+  {
+   "s": "B",
+   "t": "Funcionario y laboral. El funcionario se rige por esta ley, por el Estatuto Básico del Empleado Público y por los pactos y acuerdos. El laboral, además, por el Estatuto de los Trabajadores y los convenios colectivos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la carrera profesional?"
+  },
+  {
+   "s": "B",
+   "t": "Las universidades crean escalas según los grupos de titulación. Hay carrera horizontal, que es progresar de grado o nivel sin cambiar de puesto. Y carrera vertical, que es ascender en la estructura de puestos."
+  },
+  {
+   "s": "A",
+   "t": "Horizontal, sin moverte. Vertical, subiendo. ¿Y el acceso?"
+  },
+  {
+   "s": "B",
+   "t": "Por pruebas selectivas, con igualdad, mérito, capacidad, transparencia, publicidad y concurrencia. Convocatorias en el Boletín Oficial del Estado y en el diario autonómico. Y recurso ante la propia universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la provisión?"
+  },
+  {
+   "s": "B",
+   "t": "Sistema ordinario, el concurso. La libre designación, solo para puestos de personal funcionario, por la naturaleza de sus funciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las retribuciones?"
+  },
+  {
+   "s": "B",
+   "t": "Con cargo al presupuesto de cada universidad, dentro de los límites máximos que fije la comunidad autónoma, y por negociación colectiva."
+  },
+  {
+   "s": "A",
+   "t": "Último título, el décimo: universidades privadas."
+  },
+  {
+   "s": "B",
+   "t": "Pueden tener ánimo de lucro o carácter social, pero su objeto social es exclusivo: educación superior e investigación. No pueden crearlas quienes trabajen en una Administración educativa o tengan antecedentes por delitos dolosos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y su profesorado?"
+  },
+  {
+   "s": "B",
+   "t": "Se rige por el Estatuto de los Trabajadores. Y al menos el sesenta por ciento de los doctores debe tener evaluación positiva."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las disposiciones finales?"
+  },
+  {
+   "s": "B",
+   "t": "La ley derogó la Ley Orgánica de Universidades de dos mil uno. Entró en vigor a los veinte días de su publicación. Y dio tres años para aprobar los nuevos Estatutos."
+  },
+  {
+   "s": "A",
+   "t": "Marcos, ¿trucos para no mezclar órganos?"
+  },
+  {
+   "s": "B",
+   "t": "Uno muy útil. La Conferencia coordina políticas entre Administraciones: crea universidades y fija la oferta de plazas. El Consejo de Universidades es lo académico: verifica planes. Conferencia, política. Consejo, académico."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los porcentajes?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en el número cinco. Cinco por ciento de plazas para discapacidad. Cinco por ciento del presupuesto para investigación. Y cinco años de excedencia para empresas de conocimiento."
+  },
+  {
+   "s": "A",
+   "t": "¡Qué bueno! ¿Y el cincuenta y uno?"
+  },
+  {
+   "s": "B",
+   "t": "El profesorado permanente siempre manda: cincuenta y uno por ciento en el Claustro y al menos cincuenta y uno en el voto a rector. Y los estudiantes, al menos un veinticinco en el Claustro y un diez en el Consejo de Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los cuatro pasos de un título?"
+  },
+  {
+   "s": "B",
+   "t": "Comunidad, agencia, Consejo, comunidad. Informe de la comunidad, informe de la agencia, verificación del Consejo de Universidades y autorización de la comunidad. La comunidad abre y cierra."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Ley Orgánica dos de dos mil veintitrés, de veintidós de marzo. En vigor a los veinte días de su publicación."
+  },
+  {
+   "s": "A",
+   "t": "Autonomía universitaria: artículo veintisiete punto diez de la Constitución."
+  },
+  {
+   "s": "B",
+   "t": "Creación de universidades públicas: ley autonómica, con informe preceptivo de la Conferencia General de Política Universitaria."
+  },
+  {
+   "s": "A",
+   "t": "Ponen fin a la vía administrativa: rector, Consejo Social, Consejo de Gobierno y Claustro."
+  },
+  {
+   "s": "B",
+   "t": "Mandato de los unipersonales electos: seis años, improrrogables y no renovables."
+  },
+  {
+   "s": "A",
+   "t": "Rector: más de la mitad en primera vuelta; mayoría simple en segunda. Lo nombra la comunidad autónoma."
+  },
+  {
+   "s": "B",
+   "t": "Gerente: de acuerdo con el Consejo Social, y sin docencia ni investigación."
+  },
+  {
+   "s": "A",
+   "t": "Laboral temporal: máximo ocho por ciento. Horas lectivas: entre ciento veinte y doscientas cuarenta."
+  },
+  {
+   "s": "B",
+   "t": "Y para nosotros: carrera horizontal sin cambiar de puesto, vertical ascendiendo. Concurso como sistema ordinario de provisión."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Qué órgano verifica los planes de estudio de los títulos oficiales? A, la Conferencia General de Política Universitaria. B, el Consejo de Universidades. C, la comunidad autónoma."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el Consejo de Universidades. La comunidad autónoma informa al principio y autoriza la implantación al final. Y la Conferencia aprueba la oferta de plazas."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Qué mayoría hace falta para ser elegido rector en primera vuelta? A, mayoría simple. B, más de la mitad de los votos válidamente emitidos, ponderados. C, dos tercios."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Más de la mitad de los votos válidos ponderados. Si nadie lo consigue, segunda vuelta entre los dos más votados, y ahí basta mayoría simple."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿Quién puede dirigir la inspección de servicios según la ley? A, un catedrático de universidad. B, el gerente. C, personal técnico y de gestión con la titulación necesaria."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. La ley atribuye su dirección a personal técnico, de gestión y de administración y servicios con la titulación necesaria."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Cuál es el sistema ordinario de provisión de puestos de ese personal? A, la libre designación. B, el concurso. C, la comisión de servicios."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el concurso. La libre designación queda solo para puestos de personal funcionario que lo justifiquen por la naturaleza de sus funciones."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí la Ley Orgánica del Sistema Universitario. Gracias por escucharnos en Opopodcast."
+  },
+  {
+   "s": "B",
+   "t": "¡Ánimo, que vas muy bien! Hasta el próximo tema."
+  }
+ ]
+}

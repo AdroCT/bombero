@@ -1,0 +1,526 @@
+{
+ "id": "U14",
+ "title": "Anticipos de caja fija",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema catorce: los anticipos de caja fija. Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "¡Hola, Laura! Hoy vemos una norma cortita pero muy preguntada. El Real Decreto setecientos veinticinco de mil novecientos ochenta y nueve, de dieciséis de junio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa a un administrativo de la URJC, la u-erre-jota-ce?"
+  },
+  {
+   "s": "B",
+   "t": "Porque en cualquier campus hay una caja pagadora. Con ella se pagan las dietas de un viaje, un taxi, material de oficina pequeño… Si trabajas en gestión económica, vas a manejar la caja fija casi a diario."
+  },
+  {
+   "s": "A",
+   "t": "Pues vamos con el origen. ¿Por qué nace esta norma?"
+  },
+  {
+   "s": "B",
+   "t": "Por un cambio legal. La Ley treinta y siete de mil novecientos ochenta y ocho, de Presupuestos Generales del Estado para mil novecientos ochenta y nueve, modificó el artículo setenta y nueve del texto refundido de la Ley General Presupuestaria."
+  },
+  {
+   "s": "B",
+   "t": "¿Y qué cambió? Que los anticipos de caja fija dejaron de ser pagos a justificar. Pasaron a ser operaciones extrapresupuestarias."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que antes eran pagos a justificar."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y por eso este real decreto sustituye las normas del Real Decreto seiscientos cuarenta de mil novecientos ochenta y siete, de ocho de mayo, sobre pagos a justificar, en lo que afectaba a la caja fija."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo propuso?"
+  },
+  {
+   "s": "B",
+   "t": "El Ministro de Economía y Hacienda, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Artículo uno. Definición. Esta hay que saberla de memoria, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Casi palabra por palabra. Son anticipos de caja fija las provisiones de fondos de carácter extrapresupuestario y permanente que se hacen a pagadurías, cajas y habilitaciones."
+  },
+  {
+   "s": "B",
+   "t": "¿Para qué? Para la atención inmediata, y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del año en que se realicen, de gastos periódicos o repetitivos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué gastos son esos?"
+  },
+  {
+   "s": "B",
+   "t": "Dietas, gastos de locomoción, material no inventariable, conservación, tracto sucesivo, y otros de características similares."
+  },
+  {
+   "s": "A",
+   "t": "Material no inventariable. Un paquete de folios, sí. Un ordenador, no."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. El ordenador es inventariable, va por otra vía. Y el artículo uno cierra con una frase clave: estos anticipos no tienen la consideración de pagos a justificar."
+  },
+  {
+   "s": "A",
+   "t": "Explícame las dos palabras mágicas: extrapresupuestario y permanente."
+  },
+  {
+   "s": "B",
+   "t": "Extrapresupuestario: cuando te dan el dinero, no se aplica todavía al presupuesto. Se aplica después, cuando justificas. Permanente: el fondo se repone y se mantiene. Gastas, justificas, te lo reponen, y vuelves a tener la caja llena."
+  },
+  {
+   "s": "A",
+   "t": "Como un monedero que te van rellenando."
+  },
+  {
+   "s": "B",
+   "t": "Justo así. Y el gasto siempre se imputa al capítulo de gastos corrientes en bienes y servicios. Ni personal, ni inversiones, ni transferencias."
+  },
+  {
+   "s": "A",
+   "t": "Artículo dos. ¿Quién puede establecer el sistema?"
+  },
+  {
+   "s": "B",
+   "t": "Los departamentos ministeriales y los organismos autónomos, tanto administrativos como comerciales, industriales, financieros o análogos. Y se establece por acuerdo de sus titulares."
+  },
+  {
+   "s": "A",
+   "t": "¿Y hay límites de dinero?"
+  },
+  {
+   "s": "B",
+   "t": "Tres límites, y caen los tres. El primero, el global. La cuantía total de los anticipos no puede superar el siete por ciento de los créditos del capítulo de gastos corrientes en bienes y servicios."
+  },
+  {
+   "s": "A",
+   "t": "¿Del presupuesto inicial?"
+  },
+  {
+   "s": "B",
+   "t": "No. De los presupuestos de gastos vigentes en cada momento. Fíjate en eso: vigentes en cada momento. Y solo de ese capítulo, no del total del presupuesto."
+  },
+  {
+   "s": "A",
+   "t": "Siete por ciento del capítulo de bienes corrientes, vigente. Vale. ¿El segundo?"
+  },
+  {
+   "s": "B",
+   "t": "El de los libramientos a perceptores directos. Si el sistema está implantado, no se pueden tramitar libramientos aplicados al presupuesto a favor de perceptores directos por importe inferior a seiscientos euros, en esos conceptos del artículo uno."
+  },
+  {
+   "s": "A",
+   "t": "Uf. ¿Y eso qué significa en la práctica?"
+  },
+  {
+   "s": "B",
+   "t": "Que si un gasto de esos tipos es menor de seiscientos euros, no lo pagas por la vía presupuestaria normal. Lo pagas por la caja fija. Es para no saturar la tramitación con facturas pequeñitas."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay excepción?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, una: los libramientos para reponer el propio anticipo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el tercero?"
+  },
+  {
+   "s": "B",
+   "t": "El de los pagos individualizados. Con cargo a la caja fija no se pueden hacer pagos de más de cinco mil euros."
+  },
+  {
+   "s": "A",
+   "t": "Cinco mil. ¿Y sin excepciones?"
+  },
+  {
+   "s": "B",
+   "t": "Con cuatro excepciones: teléfono, energía eléctrica, combustibles e indemnizaciones por razón del servicio. Esos pueden superar los cinco mil."
+  },
+  {
+   "s": "A",
+   "t": "Así que tengo un suelo y un techo. Por debajo de seiscientos, caja fija obligatoria. Por encima de cinco mil, caja fija prohibida, salvo las excepciones."
+  },
+  {
+   "s": "B",
+   "t": "¡Muy bien resumido! Y una regla anti trampas. No se pueden acumular en un solo justificante pagos de gastos diversos. Ni fraccionar un único gasto en varios pagos."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo, por favor."
+  },
+  {
+   "s": "B",
+   "t": "Imagina una reparación de siete mil euros. No puedes partirla en dos facturas de tres mil quinientos para pagarla por caja fija. Eso es fraccionar, y está prohibido."
+  },
+  {
+   "s": "A",
+   "t": "Clarísimo. Pasamos a la concesión, artículo tres."
+  },
+  {
+   "s": "B",
+   "t": "Las mismas autoridades que pueden establecer el sistema acuerdan la distribución territorial y por cajas pagadoras, y las modificaciones de los importes. Siempre dentro del siete por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Intervención?"
+  },
+  {
+   "s": "B",
+   "t": "Hace falta informe favorable del Interventor delegado. Pero ojo, ese informe se circunscribe a que se respete el límite del siete por ciento. No entra en más."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién ordena el pago del anticipo a la caja?"
+  },
+  {
+   "s": "B",
+   "t": "En los ministerios, se le pide al Director general del Tesoro y Política Financiera. Los pagos van a los cajeros o habilitados centrales, si son cajas centrales, o a los Delegados de Hacienda de cada provincia, si son cajas periféricas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en los organismos autónomos?"
+  },
+  {
+   "s": "B",
+   "t": "Los ordenan sus Presidentes o Directores."
+  },
+  {
+   "s": "A",
+   "t": "¿Una caja central puede tener cajas más pequeñas?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, una red de subcajas periféricas. Y si las autoridades fijan además un gasto máximo por cajas para ciertos conceptos y periodos, los interventores también controlan esos límites."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si se suprime una caja pagadora?"
+  },
+  {
+   "s": "B",
+   "t": "El cajero tiene que reintegrar el anticipo a la Dirección General del Tesoro, a la Delegación de Hacienda o al organismo autónomo del que dependa. Y no cabe traspaso directo a la caja que asuma sus funciones."
+  },
+  {
+   "s": "A",
+   "t": "No se pasa el dinero de mano en mano. Primero se devuelve."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Muy de examen."
+  },
+  {
+   "s": "A",
+   "t": "Artículo cuatro. ¿Dónde está físicamente el dinero?"
+  },
+  {
+   "s": "B",
+   "t": "Regla general: en cuentas corrientes de las cajas pagadoras abiertas en el Banco de España, dentro de la agrupación «Tesoro Público. Provisión de Fondos». El dinero llega por transferencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en un banco normal?"
+  },
+  {
+   "s": "B",
+   "t": "Excepcionalmente, cuando haya causas que lo justifiquen, en entidades de crédito. Con la autorización del artículo ciento diecinueve del texto refundido de la Ley General Presupuestaria. Y esas entidades tienen que informar al Tesoro y a la Intervención General de la Administración del Estado cuando lo pidan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y de quién es ese dinero? ¿Del cajero?"
+  },
+  {
+   "s": "B",
+   "t": "¡Nada de eso! Los fondos tienen en todo caso carácter de fondos públicos y forman parte integrante del Tesoro Público."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede entrar cualquier ingreso en esas cuentas?"
+  },
+  {
+   "s": "B",
+   "t": "No. Solo ingresos de la Dirección General del Tesoro y Política Financiera, de las Delegaciones de Hacienda, del organismo autónomo, o transferencias entre cuentas de la misma agrupación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la cuenta da intereses?"
+  },
+  {
+   "s": "B",
+   "t": "Si está en una entidad de crédito, el cajero ingresa los intereses en el Tesoro o en la Tesorería del organismo, como ingreso del presupuesto."
+  },
+  {
+   "s": "B",
+   "t": "Y la disposición adicional añade algo: todos los fondos que recibe una caja para gastos sin justificación previa van a una única cuenta en el Banco de España. Salvo la excepción de las entidades de crédito."
+  },
+  {
+   "s": "A",
+   "t": "Una sola cuenta. Vale. Artículo cinco, la gestión."
+  },
+  {
+   "s": "B",
+   "t": "Los gastos pagados por caja fija siguen la tramitación que corresponda en cada caso, con constancia documental. Y como mínimo, en la factura o recibo, tiene que figurar el «Páguese» del órgano de gestión, dirigido al cajero."
+  },
+  {
+   "s": "A",
+   "t": "El «Páguese». Me lo apunto."
+  },
+  {
+   "s": "B",
+   "t": "Ese es el requisito mínimo del justificante."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo saca el cajero el dinero de la cuenta?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo seis. Con cheques nominativos o transferencias bancarias. Nunca cheques al portador."
+  },
+  {
+   "s": "A",
+   "t": "¿Con una sola firma?"
+  },
+  {
+   "s": "B",
+   "t": "No, con firmas mancomunadas. La del cajero pagador y la del funcionario que designe el jefe de la unidad administrativa de la que depende la caja. O sus sustitutos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si faltan los dos y los sustituye la misma persona?"
+  },
+  {
+   "s": "B",
+   "t": "Prohibido. En ningún caso una misma persona puede hacer ambas sustituciones. Si no, una sola persona controlaría todo el dinero."
+  },
+  {
+   "s": "A",
+   "t": "Tiene todo el sentido. ¿Y puede haber dinero en efectivo en la caja?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, si lo autorizan los jefes de los departamentos ministeriales o los presidentes o directores de los organismos autónomos. Es para necesidades imprevistas y gastos de menor cuantía."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién responde de ese efectivo?"
+  },
+  {
+   "s": "B",
+   "t": "Directamente el cajero pagador. Y esas mismas autoridades pueden autorizar subcajas dependientes de una caja central, si la estructura lo aconseja."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a la reposición, artículo siete. Ya he gastado parte del fondo. ¿Qué hago?"
+  },
+  {
+   "s": "B",
+   "t": "El cajero rinde cuentas de los gastos atendidos a medida que sus necesidades de tesorería aconsejen reponer fondos. Y necesariamente, en el mes de diciembre de cada año."
+  },
+  {
+   "s": "A",
+   "t": "Diciembre, obligatorio. ¿Quién decide el formato de esas cuentas?"
+  },
+  {
+   "s": "B",
+   "t": "La Intervención General de la Administración del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién las aprueba?"
+  },
+  {
+   "s": "B",
+   "t": "Los jefes de las unidades administrativas a las que están adscritas las cajas. Con las facturas y documentos originales. Y si la organización lo requiere, los órganos centrales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se pasa eso al presupuesto?"
+  },
+  {
+   "s": "B",
+   "t": "Con lo justificado, las oficinas gestoras expiden documentos contables de ejecución del presupuesto de gastos, a favor del cajero pagador. Ahí es cuando el gasto se imputa a su aplicación presupuestaria."
+  },
+  {
+   "s": "A",
+   "t": "¿La Intervención revisa algo en ese momento?"
+  },
+  {
+   "s": "B",
+   "t": "Comprueba que el total de las cuentas coincide con los documentos contables, y los autoriza. Y fíjate: con independencia del resultado del examen fiscal. O sea, la reposición no se bloquea por eso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y luego hay un examen más a fondo?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. La Intervención delegada, central o territorial examina las cuentas. Puede usar muestreo. Emite un informe y lo manda, con la cuenta, a los jefes que la aprobaron, para enviarla al Tribunal de Cuentas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si encuentra defectos?"
+  },
+  {
+   "s": "B",
+   "t": "El órgano gestor tiene quince días para alegar y subsanar, dejándolo reflejado en la cuenta antes de mandarla al Tribunal de Cuentas. Y da cuenta al Interventor en quince días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se corrige?"
+  },
+  {
+   "s": "B",
+   "t": "Se adoptan medidas legales para proteger la Hacienda Pública, proponiendo el reintegro."
+  },
+  {
+   "s": "B",
+   "t": "Un último detalle del artículo: las órdenes de pago se ajustan al plan de disposición de fondos del Tesoro que aprueba el Gobierno cada ejercicio."
+  },
+  {
+   "s": "A",
+   "t": "Contabilidad. Artículo ocho."
+  },
+  {
+   "s": "B",
+   "t": "Cada caja lleva contabilidad auxiliar detallada de todas sus operaciones, con separación de las de caja fija y de cualquier otro fondo que se le encomiende. Según las normas de la Intervención General. Y las oficinas de contabilidad controlan las órdenes de pago de reposición."
+  },
+  {
+   "s": "A",
+   "t": "Y el control, artículo nueve."
+  },
+  {
+   "s": "B",
+   "t": "Estados de situación de tesorería. Como mínimo, en las primeras quincenas de enero, abril, julio y octubre. Y referidos al último día del trimestre anterior."
+  },
+  {
+   "s": "A",
+   "t": "O sea, el de julio, a treinta de junio."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Se mandan copias al Interventor delegado y a la unidad central. Además, los jefes de las unidades pueden pedir estados extraordinarios en fechas concretas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el interventor puede presentarse sin avisar?"
+  },
+  {
+   "s": "B",
+   "t": "Puede hacer comprobaciones en cualquier momento, por sí o por funcionarios que designe."
+  },
+  {
+   "s": "A",
+   "t": "Repasamos las disposiciones finales."
+  },
+  {
+   "s": "B",
+   "t": "Entró en vigor el día siguiente a su publicación en el Boletín Oficial del Estado, el veinticuatro de junio de mil novecientos ochenta y nueve. Y deroga en especial los artículos dos y once del Real Decreto seiscientos cuarenta de mil novecientos ochenta y siete."
+  },
+  {
+   "s": "B",
+   "t": "Y las transitorias: lo no invertido de los anticipos de mil novecientos ochenta y ocho se compensa en los primeros mandamientos nuevos."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar. Empieza."
+  },
+  {
+   "s": "B",
+   "t": "El siete. Siete por ciento de tope global. Si te ayuda, piensa en los siete días de la semana: la caja es para el día a día."
+  },
+  {
+   "s": "B",
+   "t": "Luego, seiscientos y cinco mil. Seiscientos es el suelo: por debajo, caja fija obligatoria. Cinco mil es el techo: por encima, caja fija prohibida."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las excepciones del techo?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en un comercial de viaje: llama por teléfono, gasta luz en el hotel, echa gasolina y cobra dietas. Teléfono, electricidad, combustible e indemnizaciones."
+  },
+  {
+   "s": "A",
+   "t": "¡Me gusta! ¿Y los estados de tesorería?"
+  },
+  {
+   "s": "B",
+   "t": "Las primeras quincenas de enero, abril, julio y octubre. Cada tres meses, como las estaciones."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Definición: extrapresupuestario y permanente, gastos periódicos o repetitivos, capítulo de bienes corrientes y servicios. No son pagos a justificar."
+  },
+  {
+   "s": "B",
+   "t": "Límites: siete por ciento, seiscientos euros y cinco mil euros. Ni acumular ni fraccionar. Informe del Interventor solo sobre el siete por ciento. Supresión de caja: reintegro, sin traspaso directo."
+  },
+  {
+   "s": "B",
+   "t": "Fondos públicos del Tesoro, en el Banco de España. Cheque nominativo o transferencia, con dos firmas mancomunadas. Rendición necesariamente en diciembre. Quince días para subsanar defectos."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Cuál es el límite global de los anticipos de caja fija? A, el siete por ciento del total del presupuesto. B, el siete por ciento de los créditos del capítulo de gastos corrientes en bienes y servicios vigentes. C, el diez por ciento de ese capítulo."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Siete por ciento, pero solo del capítulo de gastos corrientes en bienes y servicios, y de los créditos vigentes en cada momento. La A es la trampa típica."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Qué pago puede superar los cinco mil euros con cargo a la caja fija? A, una factura de material no inventariable. B, una factura de energía eléctrica. C, ninguno."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. La energía eléctrica es una de las cuatro excepciones, junto con teléfono, combustibles e indemnizaciones por razón del servicio."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. Si se suprime una caja pagadora, ¿qué pasa con el anticipo? A, se traspasa a la caja que asume sus funciones. B, se reintegra al Tesoro, a la Delegación de Hacienda o al organismo. C, se aplica al presupuesto."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Hay que reintegrarlo. No cabe traspaso directo a la nueva caja."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Cuándo tiene que rendir cuentas el cajero necesariamente? A, en diciembre de cada año. B, cada trimestre. C, en enero del año siguiente."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. En diciembre necesariamente, y además cuando sus necesidades de tesorería aconsejen reponer fondos."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema catorce. Corto pero con mucho número."
+  },
+  {
+   "s": "B",
+   "t": "Siete, seiscientos y cinco mil. Con eso tienes medio tema. ¡Hasta el próximo episodio!"
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "id": "U08",
+ "title": "Planes de igualdad y su registro",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema ocho, que es el tema catorce del programa: los planes de igualdad y su registro."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy vemos el Real Decreto novecientos uno de dos mil veinte, de trece de octubre. Es corto, doce artículos, pero tiene muchos números que se preguntan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y esto en qué le toca a un administrativo de la URJC, la u-erre-jota-ce?"
+  },
+  {
+   "s": "B",
+   "t": "Una universidad es un gran centro de trabajo, con mucho personal. En las unidades de personal se manejan diagnósticos, comisiones paritarias, datos desagregados por sexo o protocolos frente al acoso. Entender cómo se construye un plan de igualdad te ayuda a tramitar todo eso."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿De dónde viene este real decreto?"
+  },
+  {
+   "s": "B",
+   "t": "Del Real Decreto-ley seis de dos mil diecinueve, de uno de marzo, de medidas urgentes para la igualdad de trato y de oportunidades en el empleo. Ese decreto-ley modificó la Ley Orgánica tres de dos mil siete, para la igualdad efectiva de mujeres y hombres."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué cambió?"
+  },
+  {
+   "s": "B",
+   "t": "Lo más importante: la obligación de tener plan de igualdad pasó a todas las empresas con cincuenta o más personas trabajadoras. Antes solo estaban obligadas las de más de doscientas cincuenta."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! De doscientas cincuenta a cincuenta. Un salto grande."
+  },
+  {
+   "s": "B",
+   "t": "Sí, y se hizo de forma paulatina, con una disposición transitoria de la ley orgánica. Además, ese decreto-ley enumeró las materias del diagnóstico, creó un registro para todos los planes y encargó al Gobierno desarrollarlo por reglamento."
+  },
+  {
+   "s": "A",
+   "t": "Y ese reglamento es el de hoy."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Cumple el mandato del artículo cuarenta y seis punto seis de la ley orgánica. Y un dato útil: las auditorías retributivas no están aquí. Van en otro real decreto, el novecientos dos de dos mil veinte, de la misma fecha, sobre igualdad retributiva."
+  },
+  {
+   "s": "A",
+   "t": "Novecientos uno, planes. Novecientos dos, retribución. Mismo día."
+  },
+  {
+   "s": "B",
+   "t": "Muy bien. Estructura: cuatro capítulos, doce artículos, cuatro disposiciones adicionales, una transitoria única, tres finales y un anexo."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo más del preámbulo?"
+  },
+  {
+   "s": "B",
+   "t": "Que contribuye a dos Objetivos de Desarrollo Sostenible: el cinco, igualdad de género, y el ocho, trabajo decente y crecimiento económico."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo entró en vigor?"
+  },
+  {
+   "s": "B",
+   "t": "A los tres meses de publicarse en el Boletín Oficial del Estado, que fue el catorce de octubre de dos mil veinte. Y se dicta con base en la competencia exclusiva del Estado en legislación laboral."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al ámbito. ¿Todas las empresas tienen que tener plan?"
+  },
+  {
+   "s": "B",
+   "t": "No, y aquí hay que distinguir. Todas las empresas, tengan las personas que tengan, deben respetar la igualdad y adoptar, previa negociación, medidas contra la discriminación y contra el acoso sexual y por razón de sexo."
+  },
+  {
+   "s": "B",
+   "t": "Pero solo las de cincuenta o más personas trabajadoras están obligadas a elaborar y aplicar un plan de igualdad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y hay empresas obligadas por otros motivos?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Las obligadas por convenio colectivo, y las obligadas por un acuerdo sancionador de la autoridad laboral. Y el resto puede hacerlo voluntariamente, previa consulta o negociación con la representación de los trabajadores."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los grupos de empresas?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden tener un plan único para todas o parte de las empresas del grupo. Pero deben incluir el diagnóstico de cada una y justificar por qué conviene un único plan. Y las empresas que queden fuera siguen necesitando su propio plan."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el cómputo de plantilla, que tiene trampa."
+  },
+  {
+   "s": "B",
+   "t": "Se cuenta la plantilla total de la empresa, con todos sus centros y cualquier forma de contrato. Incluidos fijos discontinuos, temporales y personas puestas a disposición por empresas de trabajo temporal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los de media jornada cuentan la mitad?"
+  },
+  {
+   "s": "B",
+   "t": "No. Ojo con esto. Cada persona a tiempo parcial cuenta como una persona más, tenga las horas que tenga."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Y los temporales que ya se fueron?"
+  },
+  {
+   "s": "B",
+   "t": "Se suman los contratos temporales que estuvieron vigentes en los seis meses anteriores y ya se han extinguido. Y aquí cada cien días trabajados, o fracción, cuentan como una persona más."
+  },
+  {
+   "s": "A",
+   "t": "Cien días, una persona. ¿Y cuándo se hace la cuenta?"
+  },
+  {
+   "s": "B",
+   "t": "Al menos el último día de junio y el último día de diciembre de cada año."
+  },
+  {
+   "s": "A",
+   "t": "Junio y diciembre. ¿Y si la plantilla luego baja de cincuenta?"
+  },
+  {
+   "s": "B",
+   "t": "La obligación nace en cuanto se alcanza el umbral, en cualquier momento. Y se mantiene aunque baje de cincuenta, una vez constituida la comisión negociadora, hasta que acabe la vigencia del plan o, en su caso, durante cuatro años."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los plazos."
+  },
+  {
+   "s": "B",
+   "t": "La negociación empieza con la constitución de la comisión negociadora. Si la empresa está obligada por ley, tiene tres meses desde que alcanzó la plantilla."
+  },
+  {
+   "s": "B",
+   "t": "Si está obligada por convenio, el plazo del convenio o, si no dice nada, tres meses desde su publicación. Y si es por acuerdo sancionador, el plazo que fije ese acuerdo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para terminar?"
+  },
+  {
+   "s": "B",
+   "t": "Un año como máximo para tenerlo negociado, aprobado y con la solicitud de registro presentada. Contado desde el día siguiente a que acabe el plazo para iniciar la negociación."
+  },
+  {
+   "s": "A",
+   "t": "Ponme un ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Si los tres meses para constituir la comisión vencen el treinta de septiembre, el año empieza a contar el uno de octubre."
+  },
+  {
+   "s": "A",
+   "t": "O sea, tres meses para empezar y un año para acabar."
+  },
+  {
+   "s": "B",
+   "t": "Eso es."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la comisión negociadora."
+  },
+  {
+   "s": "B",
+   "t": "Los planes, incluidos los diagnósticos, se negocian con la representación legal de los trabajadores. La comisión es paritaria: misma representación de la empresa y de la plantilla."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién va por la parte social?"
+  },
+  {
+   "s": "B",
+   "t": "El comité de empresa, los delegados y delegadas de personal, o las secciones sindicales si lo acuerdan y suman la mayoría del comité. Su composición es proporcional a su representatividad. Y si hay varios centros, negocia el comité intercentros, si existe y tiene competencias."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la empresa no tiene representantes?"
+  },
+  {
+   "s": "B",
+   "t": "Entonces la parte social la forman los sindicatos más representativos y los representativos del sector. Con un máximo de seis miembros por cada parte."
+  },
+  {
+   "s": "B",
+   "t": "La comisión queda válidamente formada con los sindicatos que respondan a la convocatoria de la empresa en diez días."
+  },
+  {
+   "s": "A",
+   "t": "Seis por parte. ¿Y si hay centros con representación y otros sin ella?"
+  },
+  {
+   "s": "B",
+   "t": "El supuesto mixto. Se juntan los representantes de los centros que los tienen y la comisión sindical de los que no. Máximo trece miembros por cada parte."
+  },
+  {
+   "s": "A",
+   "t": "Seis sin representación, trece en el mixto."
+  },
+  {
+   "s": "B",
+   "t": "Y puede haber asesoramiento externo en igualdad, con voz pero sin voto."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo funciona la comisión?"
+  },
+  {
+   "s": "B",
+   "t": "Se busca composición equilibrada entre mujeres y hombres, y que sus miembros tengan formación o experiencia en igualdad. Se levanta acta de cada reunión. Y se negocia de buena fe."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se aprueba el plan?"
+  },
+  {
+   "s": "B",
+   "t": "Con la conformidad de la empresa y de la mayoría de la representación de las personas trabajadoras de la comisión."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no hay acuerdo?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden acudir, si así lo acuerdan, a los procedimientos de solución autónoma de conflictos, con intervención previa de la comisión paritaria del convenio si está prevista."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la información que maneja la comisión?"
+  },
+  {
+   "s": "B",
+   "t": "La empresa debe facilitar la documentación para el diagnóstico. Y los miembros tienen deber de sigilo sobre lo reservado: nada puede usarse fuera de la comisión."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué competencias tiene la comisión?"
+  },
+  {
+   "s": "B",
+   "t": "Negociar y elaborar el diagnóstico y las medidas. Elaborar el informe de resultados del diagnóstico. Identificar las medidas prioritarias, con un cronograma de actuaciones."
+  },
+  {
+   "s": "B",
+   "t": "Impulsar la implantación del plan. Definir los indicadores de medición. Y remitir el plan aprobado a la autoridad laboral. También impulsa las primeras acciones de información y sensibilización a la plantilla."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al diagnóstico."
+  },
+  {
+   "s": "B",
+   "t": "Es la primera fase del plan. Mide con indicadores cuantitativos y cualitativos las desigualdades y obstáculos. Y un resumen de sus conclusiones va en un informe que forma parte del plan."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué materias tiene que tratar?"
+  },
+  {
+   "s": "B",
+   "t": "Nueve como mínimo. Selección y contratación. Clasificación profesional. Formación. Promoción profesional. Condiciones de trabajo, incluida la auditoría salarial. Ejercicio corresponsable de la vida personal, familiar y laboral. Infrarrepresentación femenina. Retribuciones. Y prevención del acoso sexual y por razón de sexo."
+  },
+  {
+   "s": "A",
+   "t": "Nueve. Uf. ¿Algún truco?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en la vida de un trabajador. Te seleccionan, te clasifican, te forman y te promocionan. Eso son cuatro. Luego, cómo trabajas, cómo concilias, si hay pocas mujeres, cuánto cobras y si te acosan. Otras cinco."
+  },
+  {
+   "s": "A",
+   "t": "Entrar, crecer, y luego el día a día. Vale."
+  },
+  {
+   "s": "B",
+   "t": "El diagnóstico abarca todos los puestos, centros y niveles jerárquicos, con datos desagregados por sexo. Y si detecta infrarrepresentación de un sexo, el plan deberá incluir medidas para corregirla, incluso de acción positiva."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es exactamente un plan de igualdad?"
+  },
+  {
+   "s": "B",
+   "t": "Un conjunto ordenado de medidas, adoptadas después de un diagnóstico, para lograr la igualdad de trato y eliminar la discriminación por razón de sexo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué contenido mínimo tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Once apartados. Las partes que lo conciertan. El ámbito personal, territorial y temporal. El informe del diagnóstico. Los resultados de la auditoría retributiva. Y los objetivos cualitativos y cuantitativos."
+  },
+  {
+   "s": "B",
+   "t": "Después: las medidas concretas, con plazos e indicadores. Los medios y recursos. El calendario de actuaciones. El sistema de seguimiento y evaluación. La comisión de seguimiento. Y el procedimiento de modificación."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede incluir cosas que no estén en la lista?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Por ejemplo, violencia de género o lenguaje y comunicación no sexista."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto dura un plan?"
+  },
+  {
+   "s": "B",
+   "t": "Lo deciden las partes, pero no más de cuatro años."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro años. ¿Cuándo hay que revisarlo?"
+  },
+  {
+   "s": "B",
+   "t": "En cinco casos. Por el resultado del seguimiento y evaluación. Cuando la Inspección de Trabajo y Seguridad Social vea que no es adecuado. En fusiones, absorciones o cambios del estatus jurídico de la empresa. Ante cambios sustanciales de plantilla u organización. Y cuando una sentencia condene a la empresa por discriminación por razón de sexo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las medidas sueltas?"
+  },
+  {
+   "s": "B",
+   "t": "Esas se pueden revisar en cualquier momento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el seguimiento?"
+  },
+  {
+   "s": "B",
+   "t": "Una comisión de vigilancia paritaria. Y al menos una evaluación intermedia y otra final."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién se aplica el plan?"
+  },
+  {
+   "s": "B",
+   "t": "A toda la plantilla. Y también a las personas cedidas por empresas de trabajo temporal mientras prestan servicios en la empresa usuaria."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos al registro."
+  },
+  {
+   "s": "B",
+   "t": "La inscripción es obligatoria para todos los planes, sean obligatorios o voluntarios, y hayan sido acordados o no. Es el registro de convenios colectivos del Real Decreto setecientos trece de dos mil diez. Y permite el acceso público a los planes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el depósito?"
+  },
+  {
+   "s": "B",
+   "t": "Es voluntario. Para las medidas contra la discriminación y los protocolos frente al acoso."
+  },
+  {
+   "s": "A",
+   "t": "Inscripción obligatoria, depósito voluntario."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y la solicitud de inscripción se hace en quince días desde la firma, por medios electrónicos, por la persona que designe la comisión negociadora. Con la hoja estadística y las actas de las reuniones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los planes que ya existían?"
+  },
+  {
+   "s": "B",
+   "t": "La disposición transitoria les dio un máximo de doce meses desde la entrada en vigor para adaptarse."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo de las disposiciones adicionales?"
+  },
+  {
+   "s": "B",
+   "t": "Que para el distintivo Igualdad en la Empresa se tiene en cuenta si el plan fue negociado y, en su caso, acordado."
+  },
+  {
+   "s": "A",
+   "t": "Y el anexo sobre el acoso."
+  },
+  {
+   "s": "B",
+   "t": "El procedimiento frente al acoso se negocia dentro del plan. Sus principios: confidencialidad, presunción de inocencia de la persona supuestamente acosadora, prohibición de represalias, y diligencia y celeridad."
+  },
+  {
+   "s": "A",
+   "t": "Y en el anexo salía lo de la segregación."
+  },
+  {
+   "s": "B",
+   "t": "Sí. Vertical: pocas mujeres en puestos intermedios o superiores. Horizontal: departamentos masculinizados o feminizados."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "El cincuenta y el cuatro. Cincuenta trabajadores para estar obligado. Cuatro años de vigencia máxima, y cuatro años de obligación si baja la plantilla."
+  },
+  {
+   "s": "B",
+   "t": "Luego, tres y uno: tres meses para empezar a negociar y un año para terminar."
+  },
+  {
+   "s": "A",
+   "t": "Y seis y trece para las comisiones sin representación y mixtas."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y junio y diciembre para contar plantilla."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Obligación desde cincuenta personas, antes más de doscientas cincuenta. Tiempo parcial cuenta como una persona. Cien días de temporal, una persona. Vigencia máxima, cuatro años. Inscripción obligatoria en quince días desde la firma. Y evaluación intermedia y final."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. Una persona con contrato a tiempo parcial computa: ¿a, en proporción a sus horas; b, como una persona más; c, como media persona?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Como una persona más, con independencia de las horas."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. La vigencia de un plan de igualdad: ¿a, no puede superar dos años; b, no puede superar cuatro años; c, es indefinida?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Cuatro años como máximo."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. En una empresa sin representación legal, la comisión negociadora tiene como máximo: ¿a, seis miembros por cada parte; b, trece por cada parte; c, doce en total?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La a. Seis por parte. Trece es el supuesto mixto."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. El plazo máximo para tener el plan negociado, aprobado y con la solicitud de registro presentada es: ¿a, tres meses; b, seis meses; c, un año?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La c. Un año desde que acaba el plazo para iniciar la negociación."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema ocho. Cincuenta, cuatro, tres y uno."
+  },
+  {
+   "s": "B",
+   "t": "Gracias por escuchar. ¡Nos oímos pronto!"
+  }
+ ]
+}

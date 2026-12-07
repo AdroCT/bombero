@@ -1,0 +1,678 @@
+{
+ "id": "U19",
+ "title": "Organización de las enseñanzas universitarias",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y dos: la organización de las enseñanzas universitarias."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy toca el Real Decreto ochocientos veintidós de dos mil veintiuno, de veintiocho de septiembre. Es el que dice cómo se diseña un grado, un máster o un título propio, y cómo se controla su calidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y eso le toca a un administrativo?"
+  },
+  {
+   "s": "B",
+   "t": "Mucho. Si trabajas en un centro, en ordenación académica o en posgrado, vas a tramitar memorias, modificaciones de planes y renovaciones de acreditación. Y en ventanilla te preguntarán por créditos, prácticas y reconocimientos."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Qué regula exactamente?"
+  },
+  {
+   "s": "B",
+   "t": "La organización de las enseñanzas según los principios del Espacio Europeo de Educación Superior. Y el aseguramiento de la calidad: verificación, seguimiento, modificación y renovación de la acreditación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a qué enseñanzas se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "A las oficiales de grado, máster universitario y doctorado. Y a la formación permanente, que serán títulos propios."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos ciclos hay?"
+  },
+  {
+   "s": "B",
+   "t": "Tres: grado, máster y doctorado. Y todos los títulos oficiales se inscriben en el Registro de Universidades, Centros y Títulos del Ministerio de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo de los niveles?"
+  },
+  {
+   "s": "B",
+   "t": "El Marco Español de Cualificaciones para la Educación Superior. Grado, nivel dos. Máster, nivel tres. Doctorado, nivel cuatro."
+  },
+  {
+   "s": "A",
+   "t": "Dos, tres, cuatro. Fácil. ¿Hay excepción?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Un grado de al menos trescientos créditos, con sesenta de nivel de máster, puede obtener el nivel tres. Se pide al Consejo de Universidades, a través de la Secretaría General de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué principios guían el diseño de un plan?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro: rigor académico, concordancia con el carácter generalista o especializado del ciclo, coherencia entre objetivos, competencias y evaluación, y comprensibilidad social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los valores?"
+  },
+  {
+   "s": "B",
+   "t": "Derechos humanos y valores democráticos, igualdad de género, accesibilidad universal y sostenibilidad. Se incorporan como contenidos o competencias transversales, en el formato que decida la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Hablemos de los planes de estudios."
+  },
+  {
+   "s": "B",
+   "t": "Cada curso tiene sesenta créditos europeos. Con una excepción: en los másteres de noventa créditos, uno de los cursos puede ser de treinta."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién los elabora?"
+  },
+  {
+   "s": "B",
+   "t": "Las universidades, y los aprueban sus órganos de gobierno. Forman parte de la memoria que se presenta a verificación. Y para tener carácter oficial, esa memoria la tiene que verificar el Consejo de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en un plan conjunto entre universidades?"
+  },
+  {
+   "s": "B",
+   "t": "Se firma un convenio, que fija cuál es la universidad coordinadora. Y si la coordinadora es extranjera, la española debe tener copia de los expedientes."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién expide los títulos?"
+  },
+  {
+   "s": "B",
+   "t": "La rectora o el rector de la universidad donde se terminaron los estudios, en nombre del Rey."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los créditos."
+  },
+  {
+   "s": "B",
+   "t": "Se miden en créditos europeos. Las actividades pueden ser presenciales, virtuales o autónomas. La calificación es numérica. Y la guía docente de cada asignatura debe estar accesible antes del periodo oficial de matrícula."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el reconocimiento. Que en ventanilla sale todos los días."
+  },
+  {
+   "s": "B",
+   "t": "Reconocer es aceptar créditos de otros estudios oficiales para obtener un título oficial distinto. Ojo con esto: no se reconocen los créditos del Trabajo de Fin de Grado o de Fin de Máster. Salvo que se hicieran en un programa de movilidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la experiencia laboral?"
+  },
+  {
+   "s": "B",
+   "t": "Se puede reconocer si está muy relacionada con el título. Pero hay un límite: experiencia profesional más estudios no oficiales no pueden superar, en conjunto, el quince por ciento del plan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y esos créditos llevan nota?"
+  },
+  {
+   "s": "B",
+   "t": "No. No tienen calificación numérica y no cuentan para baremar el expediente."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay excepción al quince?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Si un título propio se extingue y lo sustituye el nuevo título oficial, se puede superar el quince, e incluso reconocer todo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y desde la formación profesional?"
+  },
+  {
+   "s": "B",
+   "t": "Con convenio con un centro de formación profesional de grado superior, se puede reconocer en un grado hasta el veinticinco por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la transferencia?"
+  },
+  {
+   "s": "B",
+   "t": "Es incluir en el expediente todos los créditos de estudios oficiales previos que no terminaron en un título. Constan en el expediente y en el Suplemento Europeo al Título."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las actividades culturales, deportivas o de representación?"
+  },
+  {
+   "s": "B",
+   "t": "Se reconocen en el grado. Conjuntamente, como mínimo seis créditos. Y nunca más del diez por ciento del total del plan."
+  },
+  {
+   "s": "A",
+   "t": "Seis como mínimo, diez por ciento como máximo. Apuntado."
+  },
+  {
+   "s": "A",
+   "t": "Prácticas externas. ¿Qué son?"
+  },
+  {
+   "s": "B",
+   "t": "Una actividad de naturaleza formativa, supervisada por la universidad. Pueden ser curriculares, si forman parte del plan, o extracurriculares."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un estudiante en prácticas hace el trabajo de un empleado?"
+  },
+  {
+   "s": "B",
+   "t": "No puede. Las prácticas no generan en ningún caso obligaciones de una relación laboral, ni pueden sustituir puestos de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué documento hace falta?"
+  },
+  {
+   "s": "B",
+   "t": "Un Convenio de Cooperación Educativa entre la universidad y la entidad. Y cada universidad aprueba su normativa de prácticas."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay límites de extensión?"
+  },
+  {
+   "s": "B",
+   "t": "En grado, máximo el veinticinco por ciento de los créditos. En máster, máximo un tercio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los precios públicos?"
+  },
+  {
+   "s": "B",
+   "t": "Los fijan las comunidades autónomas, dentro de los límites máximos de la Conferencia General de Política Universitaria. Y relacionados con el coste del servicio."
+  },
+  {
+   "s": "A",
+   "t": "Entramos en el grado."
+  },
+  {
+   "s": "B",
+   "t": "Es el ciclo inicial. Formación básica y generalista. Al terminar, eres graduada o graduado."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos créditos?"
+  },
+  {
+   "s": "B",
+   "t": "Doscientos cuarenta, salvo que una norma específica o el Derecho europeo exija trescientos o trescientos sesenta. Y sesenta por curso."
+  },
+  {
+   "s": "A",
+   "t": "¿Formación básica?"
+  },
+  {
+   "s": "B",
+   "t": "En un grado de doscientos cuarenta, mínimo sesenta créditos. Al menos la mitad, del mismo campo de estudio. En uno de trescientos, mínimo setenta y cinco. Y en uno de trescientos sesenta, mínimo noventa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Trabajo de Fin de Grado?"
+  },
+  {
+   "s": "B",
+   "t": "Obligatorio. Mínimo seis créditos. Máximo veinticuatro en un grado de doscientos cuarenta, treinta en uno de trescientos y treinta y seis en uno de trescientos sesenta. Al final del plan y con defensa en acto público."
+  },
+  {
+   "s": "A",
+   "t": "Fíjate: el máximo es justo el diez por ciento del grado."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Buen truco. Veinticuatro de doscientos cuarenta, treinta de trescientos, treinta y seis de trescientos sesenta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las menciones?"
+  },
+  {
+   "s": "B",
+   "t": "Itinerarios o intensificaciones dentro del grado. Como mínimo, el veinte por ciento de la carga total. Y deben estar en la memoria."
+  },
+  {
+   "s": "A",
+   "t": "Modalidades de impartición."
+  },
+  {
+   "s": "B",
+   "t": "Presencial. Híbrida, cuando los créditos no presenciales están entre el cuarenta y el sesenta por ciento. Y virtual, cuando al menos el ochenta por ciento es virtual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la reserva para discapacidad?"
+  },
+  {
+   "s": "B",
+   "t": "Al menos el cinco por ciento de las plazas, para estudiantes con discapacidad igual o superior al treinta y tres por ciento. En grado, en máster y en doctorado."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el máster."
+  },
+  {
+   "s": "B",
+   "t": "Formación avanzada, especializada o multidisciplinar. Sesenta, noventa o ciento veinte créditos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Trabajo de Fin de Máster?"
+  },
+  {
+   "s": "B",
+   "t": "Obligatorio. Entre seis y treinta créditos. También con defensa pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las especialidades?"
+  },
+  {
+   "s": "B",
+   "t": "No pueden superar el cincuenta por ciento de los créditos del máster."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién puede acceder?"
+  },
+  {
+   "s": "B",
+   "t": "Quien tenga un grado español o equivalente, otro máster, o un título del Espacio Europeo que dé acceso al máster en su país. Si el título es de fuera del Espacio Europeo, no hace falta homologarlo, pero la universidad comprueba el nivel."
+  },
+  {
+   "s": "A",
+   "t": "Caso práctico. A un estudiante le falta el Trabajo de Fin de Grado y una asignatura. ¿Se puede matricular en el máster?"
+  },
+  {
+   "s": "B",
+   "t": "Puede tener una matrícula condicionada, de forma excepcional. Siempre que le quede el trabajo de fin de grado y, como máximo, nueve créditos. Pero no obtendrá el título de máster sin tener antes el de grado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los complementos formativos?"
+  },
+  {
+   "s": "B",
+   "t": "Hasta el veinte por ciento de la carga del máster."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el doctorado?"
+  },
+  {
+   "s": "B",
+   "t": "Tercer ciclo. Se organiza en programas y se rige por el Real Decreto noventa y nueve de dos mil once. Al aprobar la tesis, eres doctora o doctor, nivel cuatro."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las estructuras curriculares específicas."
+  },
+  {
+   "s": "B",
+   "t": "Son tres: la Mención Dual, los programas con itinerario académico abierto y los programas de simultaneidad de dobles titulaciones."
+  },
+  {
+   "s": "A",
+   "t": "Empecemos por la Mención Dual."
+  },
+  {
+   "s": "B",
+   "t": "Un proyecto formativo común entre el centro universitario y una entidad colaboradora, por ejemplo una empresa. Siempre con el liderazgo del centro universitario."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos créditos en la empresa?"
+  },
+  {
+   "s": "B",
+   "t": "En grado, entre el veinte y el cuarenta por ciento. En máster, entre el veinticinco y el cincuenta. Y dentro de esos porcentajes va el trabajo de fin de grado o de máster."
+  },
+  {
+   "s": "A",
+   "t": "¿El estudiante cobra?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Alterna con una actividad laboral retribuida, con un contrato para la formación dual universitaria. Y tiene dos tutores, uno de la universidad y otro de la entidad, bajo el liderazgo del universitario."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si quiere dejarlo?"
+  },
+  {
+   "s": "B",
+   "t": "Puede volver al itinerario general, siempre que no haya superado la mitad de los créditos de la mención."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el itinerario abierto?"
+  },
+  {
+   "s": "B",
+   "t": "Permite cursar asignaturas de dos o más grados afines durante los dos primeros años. Entre sesenta y ciento veinte créditos. Luego el estudiante sigue en uno de esos grados."
+  },
+  {
+   "s": "A",
+   "t": "¿Necesita verificación?"
+  },
+  {
+   "s": "B",
+   "t": "No. Basta comunicarlo a la agencia, al Consejo de Universidades y a la comunidad autónoma. Y el cupo no puede superar el diez por ciento del límite de plazas más bajo de los grados incluidos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las dobles titulaciones?"
+  },
+  {
+   "s": "B",
+   "t": "Dan lugar a cada uno de los títulos. Y no se pueden hacer con tres o más titulaciones."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a la calidad. ¿Quién evalúa?"
+  },
+  {
+   "s": "B",
+   "t": "La Agencia Nacional de Evaluación de la Calidad y Acreditación y, en su territorio, las agencias autonómicas inscritas en el registro europeo. Y la universidad se corresponsabiliza con sus sistemas internos de garantía de calidad."
+  },
+  {
+   "s": "A",
+   "t": "La verificación. Paso a paso, por favor."
+  },
+  {
+   "s": "B",
+   "t": "Primero, informe preceptivo de la comunidad autónoma sobre necesidad y viabilidad. Si es favorable, la universidad manda la memoria al Consejo de Universidades a través de la Secretaría General de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si falta algo?"
+  },
+  {
+   "s": "B",
+   "t": "Diez días hábiles para subsanar. Si no, se tiene por desistida. Luego, la agencia emite un informe provisional: favorable, favorable con condiciones o desfavorable. Y la universidad tiene quince días hábiles para alegar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el definitivo?"
+  },
+  {
+   "s": "B",
+   "t": "Solo favorable o desfavorable. Y resuelve el Consejo de Universidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura todo?"
+  },
+  {
+   "s": "B",
+   "t": "Máximo seis meses. Cuatro si el centro tiene acreditación institucional. Y si pasa el plazo, se entiende verificado. Silencio positivo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la universidad no está de acuerdo?"
+  },
+  {
+   "s": "B",
+   "t": "Reclamación ante la Presidencia del Consejo de Universidades, en diez días hábiles. Y si no se resuelve en plazo, se entiende desestimada."
+  },
+  {
+   "s": "A",
+   "t": "Ojo, ahí el silencio es negativo."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y después de verificar, la comunidad autónoma autoriza. El carácter oficial lo establece el Consejo de Ministros, y se publica en el Boletín Oficial del Estado. Luego, inscripción en el registro, con efectos constitutivos."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo puede empezar la docencia?"
+  },
+  {
+   "s": "B",
+   "t": "Después de todo eso. Y desde la publicación, la universidad tiene como máximo dos cursos para empezar. Si no empieza, el título pierde la acreditación inicial."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el seguimiento?"
+  },
+  {
+   "s": "B",
+   "t": "En los centros no acreditados institucionalmente, al menos un informe de seguimiento, preceptivo a los tres años de la implantación o de la renovación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si quiero cambiar un plan?"
+  },
+  {
+   "s": "B",
+   "t": "Depende. La modificación no sustancial no altera la naturaleza del título. En centros no acreditados, la acepta la agencia en dos meses. Y si no contesta, se considera aceptada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la sustancial?"
+  },
+  {
+   "s": "B",
+   "t": "La aprueba el Consejo de Universidades, con el mismo procedimiento que la verificación. Son sustanciales, por ejemplo, cambiar las menciones, la modalidad, los créditos del trabajo de fin de grado o el número de plazas."
+  },
+  {
+   "s": "A",
+   "t": "Renovación de la acreditación. ¿Cada cuánto?"
+  },
+  {
+   "s": "B",
+   "t": "Grado de doscientos cuarenta créditos, seis años. Grado de trescientos o trescientos sesenta, ocho años. Máster, seis. Doctorado, seis."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el procedimiento?"
+  },
+  {
+   "s": "B",
+   "t": "Máximo seis meses. Con visita de expertos externos, y al menos un estudiante. La universidad tiene veinte días hábiles para alegar. Y si no hay resolución en plazo, el silencio es estimatorio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se renueva?"
+  },
+  {
+   "s": "B",
+   "t": "El título se declara a extinguir. La reclamación, en quince días hábiles. Y la universidad no podrá presentar un título similar durante los dos años siguientes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en los centros con acreditación institucional?"
+  },
+  {
+   "s": "B",
+   "t": "Renuevan la acreditación de sus títulos mientras mantengan la acreditación institucional."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: formación permanente."
+  },
+  {
+   "s": "B",
+   "t": "Títulos propios, para formarse a lo largo de la vida. Sus precios, en las públicas, los aprueba el Consejo Social. Y ni su nombre ni su formato pueden confundirse con los oficiales."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué títulos hay?"
+  },
+  {
+   "s": "B",
+   "t": "Con titulación previa: Máster de Formación Permanente, de sesenta, noventa o ciento veinte créditos. Diploma de Especialización, entre treinta y cincuenta y nueve. Y Diploma de Experto, menos de treinta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sin titulación?"
+  },
+  {
+   "s": "B",
+   "t": "Un certificado. Y las microcredenciales son enseñanzas propias de menos de quince créditos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la entrada en vigor del real decreto?"
+  },
+  {
+   "s": "B",
+   "t": "A los veinte días de su publicación. Y derogó el Real Decreto mil trescientos noventa y tres de dos mil siete."
+  },
+  {
+   "s": "A",
+   "t": "Marcos, dame trucos para los porcentajes."
+  },
+  {
+   "s": "B",
+   "t": "El del Trabajo de Fin de Grado ya lo tienes: máximo, el diez por ciento del grado. Para las prácticas, piensa en «un cuarto y un tercio». Grado, un cuarto. Máster, un tercio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Mención Dual?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte a cuarenta en grado. Y en máster, súmale cinco abajo y diez arriba: veinticinco a cincuenta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las modalidades?"
+  },
+  {
+   "s": "B",
+   "t": "Cuarenta, sesenta, ochenta. Híbrida, entre cuarenta y sesenta no presencial. Virtual, ochenta o más."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los silencios? Que me lío."
+  },
+  {
+   "s": "B",
+   "t": "Regla sencilla. Cuando la universidad pide algo y la Administración calla, sale a favor: verificación, modificación no sustancial y renovación. Pero cuando la universidad reclama y nadie contesta, se desestima."
+  },
+  {
+   "s": "A",
+   "t": "¡Me encanta! Plazos de renovación."
+  },
+  {
+   "s": "B",
+   "t": "Seis para todo, menos los grados largos, que son ocho."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Real Decreto ochocientos veintidós de dos mil veintiuno. Deroga el mil trescientos noventa y tres de dos mil siete."
+  },
+  {
+   "s": "A",
+   "t": "Niveles: grado dos, máster tres, doctorado cuatro."
+  },
+  {
+   "s": "B",
+   "t": "Grado: doscientos cuarenta créditos, sesenta por curso, sesenta de formación básica."
+  },
+  {
+   "s": "A",
+   "t": "Trabajo de Fin de Grado: entre seis y veinticuatro, en un grado de doscientos cuarenta. Trabajo de Fin de Máster: entre seis y treinta."
+  },
+  {
+   "s": "B",
+   "t": "Reconocimiento por experiencia y estudios no oficiales: máximo quince por ciento, sin nota."
+  },
+  {
+   "s": "A",
+   "t": "Actividades culturales y de representación: mínimo seis créditos, máximo diez por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Verificación: seis meses, silencio positivo. Reclamación en diez días hábiles."
+  },
+  {
+   "s": "A",
+   "t": "Dos cursos para empezar a impartir. Informe de seguimiento a los tres años."
+  },
+  {
+   "s": "B",
+   "t": "Reserva del cinco por ciento para discapacidad."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Qué porcentaje máximo del plan puede reconocerse por experiencia profesional y estudios no oficiales? A, el diez por ciento. B, el quince por ciento. C, el veinticinco por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el quince por ciento, y sin calificación numérica. El veinticinco es el límite del convenio con formación profesional de grado superior."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Cuál es el máximo de créditos del Trabajo de Fin de Grado en un grado de doscientos cuarenta créditos? A, dieciocho. B, veinticuatro. C, treinta."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, veinticuatro. El diez por ciento del grado. Treinta es para los grados de trescientos."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. Pasan seis meses y no se ha resuelto la verificación de un plan. ¿Qué ocurre? A, se entiende desestimada. B, se entiende verificado. C, se amplía el plazo tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Transcurrido el plazo, la solicitud se entiende estimada y el plan verificado."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Cada cuánto hay que renovar la acreditación de un grado de doscientos cuarenta créditos? A, cada cuatro años. B, cada seis años. C, cada ocho años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, seis años. Ocho es para los grados de trescientos o trescientos sesenta créditos."
+  },
+  {
+   "s": "A",
+   "t": "Pues esto ha sido todo. Gracias por escucharnos en Opopodcast."
+  },
+  {
+   "s": "B",
+   "t": "¡Ánimo! Nos oímos en el próximo tema."
+  }
+ ]
+}

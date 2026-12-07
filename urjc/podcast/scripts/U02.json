@@ -1,0 +1,738 @@
+{
+ "id": "U02",
+ "title": "Ley del Procedimiento Administrativo Común",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema dos: la Ley treinta y nueve de dos mil quince, del Procedimiento Administrativo Común."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos. Este episodio es largo, ¿eh?"
+  },
+  {
+   "s": "B",
+   "t": "Largo y clave, Laura. Esta ley cubre los temas dos, tres y cuatro del programa. Y es la que más preguntas da."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué es tan importante para el día a día en la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Porque cada matrícula, cada solicitud de beca, cada reclamación de notas es un procedimiento administrativo. Plazos, notificaciones, silencio, recursos… Todo sale de aquí."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Empezamos. ¿Qué regula la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Tres cosas. Los requisitos de validez y eficacia de los actos administrativos. El procedimiento común a todas las Administraciones, incluidos el sancionador y el de responsabilidad patrimonial. Y los principios de la iniciativa legislativa y la potestad reglamentaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden añadir trámites distintos?"
+  },
+  {
+   "s": "B",
+   "t": "Solo mediante ley, y de forma motivada, cuando sea eficaz, proporcionado y necesario. Por reglamento solo caben especialidades: órganos competentes, plazos propios, formas de iniciación y terminación, publicación e informes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a quién se aplica? Lo pregunto porque nos toca."
+  },
+  {
+   "s": "B",
+   "t": "Al sector público. Y fíjate en esto: las universidades públicas forman parte del sector público institucional. Se rigen por su normativa específica y, supletoriamente, por esta ley."
+  },
+  {
+   "s": "A",
+   "t": "Supletoriamente. Me lo apunto. ¿Desde cuándo está en vigor?"
+  },
+  {
+   "s": "B",
+   "t": "Entró en vigor al año de su publicación. Es de uno de octubre de dos mil quince. Y derogó, entre otras, la vieja Ley treinta de mil novecientos noventa y dos."
+  },
+  {
+   "s": "A",
+   "t": "Interesados. ¿Quién tiene capacidad de obrar ante la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Las personas físicas o jurídicas con capacidad según las normas civiles. Los menores de edad, para los derechos que puedan ejercer sin sus padres o tutores. Y los grupos de afectados o entidades sin personalidad, cuando una ley lo declare expresamente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién es interesado?"
+  },
+  {
+   "s": "B",
+   "t": "Tres casos. Quien promueve el procedimiento. Quien, sin haberlo iniciado, tiene derechos que pueden resultar afectados. Y quien tiene intereses legítimos afectados y se persona mientras no haya resolución definitiva."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo universitario."
+  },
+  {
+   "s": "B",
+   "t": "En un concurso de plazas, el que se presenta es interesado porque lo promueve. Y otro aspirante al que le afecta la resolución puede personarse antes de que se resuelva."
+  },
+  {
+   "s": "A",
+   "t": "Representación. ¿Cuándo hay que acreditarla?"
+  },
+  {
+   "s": "B",
+   "t": "Para cinco cosas: formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para los actos de mero trámite se presume."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se acredita bien?"
+  },
+  {
+   "s": "B",
+   "t": "Se puede subsanar en diez días. Y se acredita, por ejemplo, con un apoderamiento apud acta o inscribiéndolo en el registro electrónico de apoderamientos."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura un poder inscrito?"
+  },
+  {
+   "s": "B",
+   "t": "Como máximo cinco años desde la inscripción. Se puede revocar o prorrogar, y cada prórroga, también máximo cinco años."
+  },
+  {
+   "s": "A",
+   "t": "Cinco años. Ojo. ¿Y si hay varios interesados?"
+  },
+  {
+   "s": "B",
+   "t": "Se actúa con el que hayan señalado. Y si no han señalado a nadie, con el que figure en primer término."
+  },
+  {
+   "s": "A",
+   "t": "Identificación y firma. Aquí me pierdo."
+  },
+  {
+   "s": "B",
+   "t": "Tranquila, la idea es sencilla. Con carácter general basta con identificarse. La firma solo es obligatoria para las mismas cinco cosas de la representación: solicitudes, declaraciones responsables o comunicaciones, recursos, desistir y renunciar."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Las mismas cinco. Eso ayuda."
+  },
+  {
+   "s": "B",
+   "t": "Y si alguien no tiene medios electrónicos, un funcionario habilitado puede identificarle o firmar por él. Siempre que la persona se identifique y dé su consentimiento expreso."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién está obligado a relacionarse electrónicamente con la Administración?"
+  },
+  {
+   "s": "B",
+   "t": "Las personas físicas pueden elegir, y cambiar cuando quieran. Pero están obligados: las personas jurídicas, las entidades sin personalidad jurídica, los profesionales con colegiación obligatoria en su actividad, quienes representen a un obligado y los empleados públicos en trámites por su condición de empleados."
+  },
+  {
+   "s": "A",
+   "t": "O sea, un estudiante puede ir en papel, pero una empresa que licita con la universidad no."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y un profesor que pide algo como empleado público, tampoco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y dónde se presentan los documentos?"
+  },
+  {
+   "s": "B",
+   "t": "En el registro electrónico de cualquier Administración. En las oficinas de Correos. En las embajadas y consulados de España. En las oficinas de asistencia en materia de registros. Y donde digan otras normas."
+  },
+  {
+   "s": "B",
+   "t": "Y en papel, la oficina digitaliza y devuelve los originales."
+  },
+  {
+   "s": "A",
+   "t": "Obligación de resolver. Esto es fundamental."
+  },
+  {
+   "s": "B",
+   "t": "Lo es. La Administración está obligada a dictar resolución expresa y notificarla en todos los procedimientos, se inicien como se inicien."
+  },
+  {
+   "s": "A",
+   "t": "¿Y plazos?"
+  },
+  {
+   "s": "B",
+   "t": "El que fije la norma. Pero no puede pasar de seis meses, salvo que lo diga una ley o el Derecho de la Unión Europea. Y si la norma no dice nada, tres meses."
+  },
+  {
+   "s": "A",
+   "t": "Seis como máximo, tres si no se dice nada. ¿Desde cuándo se cuentan?"
+  },
+  {
+   "s": "B",
+   "t": "Si se inicia de oficio, desde el acuerdo de iniciación. Si es a solicitud, desde que la solicitud entra en el registro electrónico del órgano competente."
+  },
+  {
+   "s": "A",
+   "t": "¿Se puede parar ese reloj?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, con la suspensión. Hay casos en que se puede suspender, como un requerimiento de subsanación o pedir un informe preceptivo. Ese informe, máximo tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Y hay casos en que se suspende obligatoriamente: las actuaciones complementarias, la recusación, y el requerimiento a otra Administración para que anule un acto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y ampliar el plazo para resolver?"
+  },
+  {
+   "s": "B",
+   "t": "Excepcionalmente, motivado, y nunca más allá del plazo establecido. Contra ese acuerdo no cabe recurso."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al silencio administrativo. El clásico."
+  },
+  {
+   "s": "B",
+   "t": "En procedimientos a solicitud del interesado, la regla general es el silencio estimatorio. Si la Administración no contesta, se entiende que dice que sí."
+  },
+  {
+   "s": "A",
+   "t": "Salvo…"
+  },
+  {
+   "s": "B",
+   "t": "Salvo que una ley o el Derecho europeo digan lo contrario. Y hay casos de silencio desestimatorio: el derecho de petición, el dominio público o servicio público, el medio ambiente, la responsabilidad patrimonial y los recursos y la revisión de oficio a solicitud."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el doble silencio?"
+  },
+  {
+   "s": "B",
+   "t": "Si recurres en alzada contra una desestimación por silencio, y la Administración vuelve a callar, ese recurso se entiende estimado. Salvo en esas materias que acabo de decir."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué valor tiene cada silencio?"
+  },
+  {
+   "s": "B",
+   "t": "El estimatorio es un auténtico acto administrativo que pone fin al procedimiento. El desestimatorio solo sirve para poder recurrir."
+  },
+  {
+   "s": "B",
+   "t": "Y si luego llega una resolución tardía: si hubo silencio estimatorio, solo puede ser confirmatoria. Si hubo desestimatorio, se resuelve sin estar atado al silencio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en los procedimientos de oficio?"
+  },
+  {
+   "s": "B",
+   "t": "Si podían reconocer derechos, el interesado entiende desestimadas sus pretensiones. Y si eran sancionadores o de gravamen, se produce la caducidad y se archivan."
+  },
+  {
+   "s": "A",
+   "t": "El certificado de silencio, ¿en cuánto se expide?"
+  },
+  {
+   "s": "B",
+   "t": "De oficio en quince días desde que expira el plazo para resolver. Y el interesado lo puede pedir en cualquier momento."
+  },
+  {
+   "s": "A",
+   "t": "Copias y documentos. ¿Qué tengo que saber?"
+  },
+  {
+   "s": "B",
+   "t": "Las copias auténticas tienen la misma validez que el original. Y el interesado puede pedirlas en cualquier momento al órgano que emitió el original, que las expide en quince días."
+  },
+  {
+   "s": "B",
+   "t": "Y muy importante: el derecho a no aportar documentos que ya tiene cualquier Administración. La universidad los puede consultar, salvo que el interesado se oponga."
+  },
+  {
+   "s": "A",
+   "t": "¿Siempre se puede oponer?"
+  },
+  {
+   "s": "B",
+   "t": "No. En las potestades sancionadoras o de inspección no cabe oposición. Y por regla general no se exigen originales."
+  },
+  {
+   "s": "A",
+   "t": "Términos y plazos. A ver cómo se cuentan."
+  },
+  {
+   "s": "B",
+   "t": "Por horas: son hábiles y no pueden pasar de veinticuatro. Si no, se expresan en días."
+  },
+  {
+   "s": "B",
+   "t": "Por días: hábiles, excluyendo sábados, domingos y festivos. Salvo que una ley o el Derecho europeo diga días naturales."
+  },
+  {
+   "s": "A",
+   "t": "Y se empieza a contar…"
+  },
+  {
+   "s": "B",
+   "t": "Desde el día siguiente a la notificación o publicación. Y por meses o años, se cuenta desde el día siguiente, y terminan el mismo día del mes o año de vencimiento. Si no existe ese día, el último del mes."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo práctico, que me lo quiero imaginar."
+  },
+  {
+   "s": "B",
+   "t": "Te notifican una resolución el treinta y uno de enero y tienes un mes para recurrir. Febrero no tiene treinta y uno, así que el plazo acaba el último día de febrero."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el último día es inhábil?"
+  },
+  {
+   "s": "B",
+   "t": "Pasa al primer día hábil siguiente. Y si un día es hábil donde vive el interesado e inhábil donde está el órgano, o al revés, se considera inhábil."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el registro electrónico?"
+  },
+  {
+   "s": "B",
+   "t": "Funciona todos los días del año, las veinticuatro horas. Si presentas en día inhábil, se entiende presentado en la primera hora del primer día hábil siguiente."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden ampliar los plazos?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, hasta la mitad, si no perjudica a terceros. La petición y la decisión, antes del vencimiento. Un plazo ya vencido nunca se amplía. Y no cabe recurso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la tramitación de urgencia?"
+  },
+  {
+   "s": "B",
+   "t": "Por razones de interés público. Los plazos se reducen a la mitad, salvo los de presentación de solicitudes y recursos. Tampoco cabe recurso contra ese acuerdo."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los actos administrativos. ¿Cuáles hay que motivar?"
+  },
+  {
+   "s": "B",
+   "t": "Con sucinta referencia de hechos y fundamentos de derecho. Entre otros: los que limitan derechos, los que resuelven recursos o revisión de oficio, los que se apartan del criterio anterior, los que rechazan pruebas, los sancionadores y los discrecionales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y desde cuándo produce efectos un acto?"
+  },
+  {
+   "s": "B",
+   "t": "Se presume válido y produce efectos desde que se dicta, salvo que diga otra cosa. Y solo excepcionalmente es retroactivo: si sustituye a un acto anulado o si es favorable al interesado, sin perjudicar a terceros."
+  },
+  {
+   "s": "A",
+   "t": "Notificación. Plazo para enviarla."
+  },
+  {
+   "s": "B",
+   "t": "Diez días desde que se dictó el acto. Y debe llevar el texto íntegro, si pone fin a la vía administrativa, los recursos, el órgano y el plazo para recurrir."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en papel? Lo del portero que recoge la carta."
+  },
+  {
+   "s": "B",
+   "t": "Si no estás, la puede recoger cualquier persona mayor de catorce años que esté en el domicilio y se identifique. Si nadie la recoge, se intenta una sola vez más, en los tres días siguientes y a otra hora."
+  },
+  {
+   "s": "B",
+   "t": "Si el primer intento fue antes de las tres de la tarde, el segundo después, y al revés. Con al menos tres horas de diferencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la notificación electrónica?"
+  },
+  {
+   "s": "B",
+   "t": "Se entiende practicada cuando accedes a su contenido. Y si en diez días naturales no accedes, se entiende rechazada y el procedimiento sigue."
+  },
+  {
+   "s": "A",
+   "t": "Diez días naturales, ojo, no hábiles. ¿Y si no se puede notificar?"
+  },
+  {
+   "s": "B",
+   "t": "Se publica un anuncio en el Boletín Oficial del Estado. Y en los procesos selectivos, como una convocatoria de plazas en la universidad, la publicación sustituye a la notificación."
+  },
+  {
+   "s": "A",
+   "t": "Nulidad y anulabilidad. El artículo cuarenta y siete."
+  },
+  {
+   "s": "B",
+   "t": "Son nulos de pleno derecho los actos que lesionan derechos susceptibles de amparo. Los dictados por órgano manifiestamente incompetente por materia o territorio. Los de contenido imposible. Los constitutivos de infracción penal."
+  },
+  {
+   "s": "B",
+   "t": "Los dictados prescindiendo total y absolutamente del procedimiento. Los que dan derechos a quien carece de requisitos esenciales. Y los que diga una ley."
+  },
+  {
+   "s": "A",
+   "t": "Siete. ¿Y la anulabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "Cualquier otra infracción del ordenamiento, incluida la desviación de poder. El defecto de forma solo anula si impide alcanzar el fin del acto o causa indefensión."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden salvar los actos?"
+  },
+  {
+   "s": "B",
+   "t": "Los anulables, sí: se convalidan subsanando el vicio. Los nulos, no. Y además hay conservación: se mantienen los trámites que habrían sido iguales sin la infracción."
+  },
+  {
+   "s": "A",
+   "t": "Iniciación del procedimiento."
+  },
+  {
+   "s": "B",
+   "t": "De oficio o a solicitud. De oficio puede ser por propia iniciativa, orden superior, petición razonada de otro órgano o denuncia. Y ojo: la denuncia no convierte al denunciante en interesado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los sancionadores?"
+  },
+  {
+   "s": "B",
+   "t": "Siempre de oficio. Y la fase instructora y la sancionadora van a órganos distintos."
+  },
+  {
+   "s": "A",
+   "t": "Medidas provisionales antes de iniciar, ¿cuánto margen hay?"
+  },
+  {
+   "s": "B",
+   "t": "El acuerdo de iniciación tiene que llegar en los quince días siguientes y confirmarlas, modificarlas o levantarlas. Si no, quedan sin efecto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si una solicitud viene incompleta?"
+  },
+  {
+   "s": "B",
+   "t": "Requerimiento de subsanación: diez días, con advertencia de que si no, se le tiene por desistido. Ampliable hasta cinco días más, salvo en procesos selectivos o de concurrencia competitiva."
+  },
+  {
+   "s": "A",
+   "t": "Por ejemplo, una solicitud de beca de la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Esa es de concurrencia competitiva. Así que nada de ampliar. Diez días y punto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la declaración responsable? Suena mucho últimamente."
+  },
+  {
+   "s": "B",
+   "t": "Es un documento en el que el interesado manifiesta, bajo su responsabilidad, que cumple los requisitos, que tiene la documentación y que se compromete a mantenerlos."
+  },
+  {
+   "s": "B",
+   "t": "Permite ejercer el derecho desde el día en que se presenta. Luego la Administración comprueba. Y si hay una falsedad u omisión esencial, no se puede continuar."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Primero actúas, luego te revisan."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y solo se pide una: o declaración responsable o comunicación. No las dos a la vez."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la responsabilidad patrimonial, en cuánto prescribe?"
+  },
+  {
+   "s": "B",
+   "t": "Al año del hecho o de manifestarse el daño. Si son daños físicos, desde la curación o la determinación de secuelas."
+  },
+  {
+   "s": "A",
+   "t": "Instrucción. Prueba."
+  },
+  {
+   "s": "B",
+   "t": "Periodo de prueba de no menos de diez días ni más de treinta. Y uno extraordinario de hasta diez. Las pruebas solo se rechazan si son manifiestamente improcedentes o innecesarias, con resolución motivada."
+  },
+  {
+   "s": "A",
+   "t": "¿Informes?"
+  },
+  {
+   "s": "B",
+   "t": "Salvo que se diga otra cosa, facultativos y no vinculantes. Se emiten en diez días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el trámite de audiencia?"
+  },
+  {
+   "s": "B",
+   "t": "Justo antes de redactar la propuesta de resolución. Entre diez y quince días. ¿Y la información pública? No menos de veinte días, y comparecer no te hace interesado."
+  },
+  {
+   "s": "A",
+   "t": "Finalización. ¿Cómo termina un procedimiento?"
+  },
+  {
+   "s": "B",
+   "t": "Por resolución, desistimiento, renuncia, caducidad o imposibilidad material sobrevenida."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la caducidad a solicitud del interesado?"
+  },
+  {
+   "s": "B",
+   "t": "Si se paraliza por culpa del interesado, se le avisa. Y a los tres meses caduca y se archiva. Ojo: la caducidad no produce por sí sola la prescripción."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el pago voluntario en un sancionador?"
+  },
+  {
+   "s": "B",
+   "t": "Si la sanción es solo económica, hay reducciones de, al menos, el veinte por ciento por reconocer la responsabilidad y por pagar voluntariamente. Y son acumulables."
+  },
+  {
+   "s": "B",
+   "t": "Eso sí, tienen que constar en la notificación de inicio. Y exigen desistir o renunciar a recursos en vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la tramitación simplificada?"
+  },
+  {
+   "s": "B",
+   "t": "Por interés público o falta de complejidad. Se resuelve en treinta días. Y en sancionadores se puede usar si la infracción es leve."
+  },
+  {
+   "s": "A",
+   "t": "Ejecución. ¿Los actos se ejecutan ya?"
+  },
+  {
+   "s": "B",
+   "t": "Son inmediatamente ejecutivos, salvo suspensión, o resolución sancionadora contra la que quepa recurso administrativo, aunque sea la reposición."
+  },
+  {
+   "s": "A",
+   "t": "¿Y medios de ejecución forzosa?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro: apremio sobre el patrimonio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas. Siempre el menos restrictivo de la libertad individual."
+  },
+  {
+   "s": "A",
+   "t": "Revisión de oficio."
+  },
+  {
+   "s": "B",
+   "t": "Los actos nulos se pueden revisar en cualquier momento, con dictamen favorable del Consejo de Estado u órgano consultivo autonómico. Si se inicia de oficio y pasan seis meses, caduca."
+  },
+  {
+   "s": "B",
+   "t": "Los actos favorables anulables no se revisan así: se declaran lesivos y se impugnan ante el juez. Y no después de cuatro años desde que se dictaron."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los errores de cálculo?"
+  },
+  {
+   "s": "B",
+   "t": "Rectificación de errores materiales, de hecho o aritméticos, en cualquier momento. Y los actos de gravamen se pueden revocar mientras no prescriban."
+  },
+  {
+   "s": "A",
+   "t": "Recursos administrativos. Lo más preguntado."
+  },
+  {
+   "s": "B",
+   "t": "Alzada: contra actos que no ponen fin a la vía administrativa, ante el superior jerárquico. Un mes para interponer si el acto es expreso. Tres meses para resolver. Si no se resuelve, desestimado."
+  },
+  {
+   "s": "B",
+   "t": "Reposición: es potestativo, contra actos que ponen fin a la vía, ante el mismo órgano. Un mes para interponer y un mes para resolver."
+  },
+  {
+   "s": "B",
+   "t": "Y extraordinario de revisión: contra actos firmes, ante el mismo órgano. Cuatro años si es un error de hecho que resulta del expediente. Tres meses en los demás casos. Y tres meses para resolver."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo en la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Si el acto lo dicta un órgano sin superior jerárquico, pone fin a la vía administrativa: reposición ante ese órgano o directamente contencioso. En cambio, contra la nota de un tribunal de selección cabe alzada, ante el órgano al que esté adscrito o el que nombró a su presidente."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué actos ponen fin a la vía administrativa, en general?"
+  },
+  {
+   "s": "B",
+   "t": "Las resoluciones de los recursos de alzada. Las de órganos sin superior jerárquico, salvo que una ley diga otra cosa. Los acuerdos y convenios finalizadores. Y las resoluciones de responsabilidad patrimonial, entre otros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y contra la resolución de una alzada puedo volver a recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "No cabe otro recurso administrativo, salvo el extraordinario de revisión. Y contra la resolución de una reposición tampoco cabe otra reposición."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el acto no es expreso?"
+  },
+  {
+   "s": "B",
+   "t": "Alzada y reposición se pueden interponer en cualquier momento desde el día siguiente al silencio."
+  },
+  {
+   "s": "A",
+   "t": "¿Recurrir suspende el acto?"
+  },
+  {
+   "s": "B",
+   "t": "No, salvo excepciones. Pero si pides la suspensión y en un mes no te contestan, se entiende suspendido. Silencio positivo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y contra un reglamento?"
+  },
+  {
+   "s": "B",
+   "t": "Contra disposiciones generales no cabe recurso en vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: iniciativa legislativa y potestad reglamentaria."
+  },
+  {
+   "s": "B",
+   "t": "Los reglamentos no pueden tipificar delitos ni infracciones, ni establecer sanciones o tributos. Y deben seguir seis principios de buena regulación: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia."
+  },
+  {
+   "s": "B",
+   "t": "Cada año hay un Plan Normativo. Y antes de redactar una norma, consulta pública previa en el portal web."
+  },
+  {
+   "s": "A",
+   "t": "Trucos. Que hay muchos números."
+  },
+  {
+   "s": "B",
+   "t": "Para los recursos: alzada, uno y tres. Reposición, uno y uno. Extraordinario, cuatro años o tres meses, y tres para resolver."
+  },
+  {
+   "s": "B",
+   "t": "Para la audiencia, diez a quince. La prueba, diez a treinta. La información pública, veinte. Y la subsanación, diez más cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para el silencio?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa: a solicitud, la regla es «sí». Pero dinero, medio ambiente, dominio público, peticiones y recursos, «no»."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la notificación en papel?"
+  },
+  {
+   "s": "B",
+   "t": "Mayor de catorce, tres días, tres horas, antes o después de las tres de la tarde. Todo con tres, menos el catorce."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Plazo máximo para resolver: seis meses; si no se fija, tres. Silencio estimatorio como regla. Plazos por días, hábiles. Notificación electrónica rechazada a los diez días naturales."
+  },
+  {
+   "s": "B",
+   "t": "Las causas de nulidad del cuarenta y siete. Alzada: un mes y tres meses. Reposición: un mes y un mes. Lesividad: cuatro años. Y la universidad, supletoriamente."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno: si la norma no fija plazo para resolver, ¿cuál es? A, seis meses. B, tres meses. C, un mes."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, tres meses. Seis es el máximo que puede fijar una norma sin rango de ley."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos: una notificación electrónica no abierta se entiende rechazada a los… A, diez días hábiles. B, quince días naturales. C, diez días naturales."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. Diez días naturales desde la puesta a disposición."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres: ¿cuál es el plazo para resolver un recurso de alzada? A, un mes. B, tres meses. C, seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, tres meses. Y si no se resuelve, se entiende desestimado, salvo el doble silencio."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro: en un procedimiento de responsabilidad patrimonial, el silencio es… A, estimatorio. B, desestimatorio. C, no hay silencio."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, desestimatorio. Es una de las excepciones a la regla general."
+  },
+  {
+   "s": "A",
+   "t": "¡Genial! Pues hasta aquí la Ley treinta y nueve. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias, Laura. Y a quien escucha: repasa la tabla de recursos, que cae seguro."
+  },
+  {
+   "s": "A",
+   "t": "Nos oímos en el próximo episodio. ¡Ánimo!"
+  }
+ ]
+}

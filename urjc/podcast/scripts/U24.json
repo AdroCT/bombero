@@ -1,0 +1,658 @@
+{
+ "id": "U24",
+ "title": "La sede electrónica de la URJC",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y siete: la sede electrónica, o sea, el Reglamento de Administración Electrónica de la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Este tema es el día a día puro. Registro, notificaciones, firma, la sede… Lo vas a usar todas las mañanas."
+  },
+  {
+   "s": "A",
+   "t": "Pues empezamos por la ficha. ¿Quién lo aprueba y cuándo?"
+  },
+  {
+   "s": "B",
+   "t": "El Consejo de Gobierno, por acuerdo de dieciocho de diciembre de dos mil veinte. Oído el Consejo de Administración Electrónica."
+  },
+  {
+   "s": "B",
+   "t": "Se publica en el Boletín Oficial de la Comunidad de Madrid el once de enero de dos mil veintiuno, por resolución del rector de veintiuno de diciembre de dos mil veinte."
+  },
+  {
+   "s": "A",
+   "t": "Dieciocho de diciembre, aprobación. Once de enero, publicación. ¿Y antes qué había?"
+  },
+  {
+   "s": "B",
+   "t": "El veintiuno de febrero de dos mil doce se publicaron dos reglamentos. Uno que creaba la Sede Electrónica. Y otro del Registro, que creaba el Registro electrónico."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué cambiar?"
+  },
+  {
+   "s": "B",
+   "t": "Por las leyes de dos mil quince. La treinta y nueve, de Procedimiento Administrativo Común, y la cuarenta, de Régimen Jurídico del Sector Público. Hoy la tramitación electrónica tiene que ser lo habitual, no la excepción."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo más del preámbulo?"
+  },
+  {
+   "s": "B",
+   "t": "Dos convenios. La adhesión al convenio marco con la Conferencia de Rectores, el uno de diciembre de dos mil diecisiete. Y el convenio con el Ministerio de Hacienda para usar Geiser, la Gestión Integrada de Servicios de Registro, firmado el veintiuno de junio de dos mil dieciocho."
+  },
+  {
+   "s": "A",
+   "t": "Y había una idea importante sobre excepciones."
+  },
+  {
+   "s": "B",
+   "t": "Sí, y cae. No hay ninguna excepción colectiva a la obligación de relacionarse electrónicamente. Usar la tecnología es condición mínima para formar parte de la comunidad universitaria. Pero sí caben excepciones individuales, por resolución rectoral."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo está estructurado?"
+  },
+  {
+   "s": "B",
+   "t": "Tres títulos y cuarenta artículos. Tres disposiciones adicionales, dos transitorias, una derogatoria, dos finales y dos anexos con flujogramas."
+  },
+  {
+   "s": "B",
+   "t": "El título uno, disposiciones generales, del uno al tres. El dos, normas comunes del procedimiento electrónico, del cuatro al dieciséis. Y el tres, las herramientas, del diecisiete al cuarenta."
+  },
+  {
+   "s": "A",
+   "t": "Título uno. ¿Qué regula?"
+  },
+  {
+   "s": "B",
+   "t": "Tres cosas. El uso de medios electrónicos en la actividad administrativa. Las herramientas que la universidad pone a disposición de sus ciudadanos. Y el Procedimiento Administrativo Electrónico Común."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "A todos los órganos y unidades. A los miembros de la comunidad universitaria. A las personas físicas o jurídicas que sean interesadas en un procedimiento. Y a las relaciones entre unidades, y con otras entidades públicas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué deberes tienen los interesados?"
+  },
+  {
+   "s": "B",
+   "t": "Usar los medios de la sede. Actuar con prudencia y diligencia, con dispositivos seguros. Y como las notificaciones son electrónicas, prestar atención al servicio de notificaciones de la sede."
+  },
+  {
+   "s": "A",
+   "t": "Ojo, que eso tiene consecuencias."
+  },
+  {
+   "s": "B",
+   "t": "Muchas. Ahora lo vemos."
+  },
+  {
+   "s": "A",
+   "t": "Artículo cuatro. ¿Quién está obligado a relacionarse electrónicamente?"
+  },
+  {
+   "s": "B",
+   "t": "Además de los obligados por la ley, cuatro grupos. Los estudiantes, incluidos los que empiezan cualquier estudio. El personal docente e investigador y el de administración y servicios."
+  },
+  {
+   "s": "B",
+   "t": "Los interesados en procedimientos para entrar en la comunidad universitaria, o que vengan de haber sido miembros. Y los proveedores, incluidos los que deban presentar factura electrónica."
+  },
+  {
+   "s": "A",
+   "t": "O sea, un aspirante a una plaza de profesor ya está obligado."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Porque es un procedimiento para incorporarse a la universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la excepción individual?"
+  },
+  {
+   "s": "B",
+   "t": "A petición del interesado, por falta de medios técnicos o de conexión, o por discapacidad. El procedimiento lo establece la Gerencia, lo ejecutan los gerentes de campus, y se aprueba por resolución rectoral."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se identifica uno en la sede?"
+  },
+  {
+   "s": "B",
+   "t": "Con registro previo como usuario. Valen cinco vías. La clave concertada de la universidad, usuario y contraseña, para miembros de la comunidad. Los certificados electrónicos cualificados. El sistema Clave del Estado. Otro sistema válido. Y otro que admita el rector por resolución."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para firmar?"
+  },
+  {
+   "s": "B",
+   "t": "Firma cualificada y avanzada con certificado. Clave. Para miembros de la comunidad, en algunos procedimientos, la clave concertada con el usuario corporativo. Y por resolución del rector, otras firmas no criptográficas."
+  },
+  {
+   "s": "A",
+   "t": "¿Siempre hay que firmar?"
+  },
+  {
+   "s": "B",
+   "t": "No. Solo en cinco casos. Ojo con esto: formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar a derechos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la representación?"
+  },
+  {
+   "s": "B",
+   "t": "Por cualquier medio válido. Incluido el apoderamiento apud acta, por comparecencia personal o electrónica en la sede. O acreditando la inscripción en el registro de apoderamientos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el personal cómo firma?"
+  },
+  {
+   "s": "B",
+   "t": "Con certificados cualificados o clave concertada. Pero solo para las funciones de su puesto. Y la universidad puede usar el código seguro de verificación, siempre que se pueda comprobar en la sede."
+  },
+  {
+   "s": "A",
+   "t": "Notificaciones. El artículo diez."
+  },
+  {
+   "s": "B",
+   "t": "A los obligados, o a quien lo elija, por medios electrónicos. Preferiblemente por comparecencia en la sede o por la dirección electrónica habilitada única."
+  },
+  {
+   "s": "B",
+   "t": "Se manda un aviso al correo corporativo, el de urjc punto es o el de alumnos punto urjc punto es. Diciendo que tienes algo en tu carpeta personal de la sede."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el aviso no llega?"
+  },
+  {
+   "s": "B",
+   "t": "Da igual. La falta de aviso no impide que la notificación sea plenamente válida. Esto es muy de examen."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se entiende hecha?"
+  },
+  {
+   "s": "B",
+   "t": "Practicada, cuando accedes al contenido. Rechazada, cuando pasan diez días naturales desde que se pone a disposición sin que entres. Y entonces el procedimiento sigue adelante."
+  },
+  {
+   "s": "A",
+   "t": "Ponme un ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Un estudiante tiene una resolución de beca en su carpeta el día uno. No entra. El día once se entiende rechazada. Y el plazo de recurso empieza a correr como si se hubiera notificado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si se notifica por los dos cauces, papel y sede?"
+  },
+  {
+   "s": "B",
+   "t": "Vale la fecha de la primera que se produzca."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las comunicaciones internas entre unidades?"
+  },
+  {
+   "s": "B",
+   "t": "Por el correo corporativo, que es la herramienta ordinaria. Todas electrónicas. Y las convocatorias de órganos colegiados, preferiblemente también por correo corporativo."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién hace copias auténticas?"
+  },
+  {
+   "s": "B",
+   "t": "Depende. De documentos de la universidad, las unidades tramitadoras, con funcionarios habilitados. De lo que se presenta en registro, los funcionarios de la oficina de asistencia. Y de documentos del archivo, se piden a la unidad que emitió el original."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Boletín Oficial de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Publica acuerdos, resoluciones y disposiciones generales de los órganos de gobierno. Lo coordina la Secretaría General. Se edita en la sede y en el Portal de Transparencia."
+  },
+  {
+   "s": "B",
+   "t": "Y la publicación en el tablón electrónico, por ejemplo en procesos selectivos o de concurrencia competitiva, surte efectos de notificación."
+  },
+  {
+   "s": "A",
+   "t": "Artículo catorce. Procedimiento."
+  },
+  {
+   "s": "B",
+   "t": "Todo procedimiento administrativo de la universidad será electrónico. Los anexos uno y dos son flujogramas del procedimiento básico, único y común. Uno a solicitud del interesado y otro de oficio."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tiene el Anexo uno?"
+  },
+  {
+   "s": "B",
+   "t": "Las fases entre paréntesis son opcionales. Las obligatorias, en el inicio: solicitud, registro de entrada, codificación del procedimiento por la oficina de registro y remisión al órgano instructor."
+  },
+  {
+   "s": "B",
+   "t": "En la instrucción: aceptación del expediente, confirmación del código, comunicación del plazo y del sentido del silencio, propuesta de resolución y remisión al órgano competente. Y luego resolución y notificación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en el de oficio?"
+  },
+  {
+   "s": "B",
+   "t": "Se inicia por acuerdo del órgano competente. Por iniciativa propia, orden superior, petición razonada o denuncia. Y aquí la codificación la hace el órgano instructor, no la oficina de registro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los procedimientos específicos?"
+  },
+  {
+   "s": "B",
+   "t": "Están en el Catálogo de Procedimientos de la sede. Y si tu trámite tiene formulario específico, es obligatorio usarlo."
+  },
+  {
+   "s": "A",
+   "t": "Artículo dieciséis, mejora continua."
+  },
+  {
+   "s": "B",
+   "t": "Revisar los trámites para eliminar los innecesarios, y reflejarlo en la memoria anual. Y quitar informes redundantes: basta el del órgano más especializado."
+  },
+  {
+   "s": "A",
+   "t": "Título tres. La Sede Electrónica. ¿Qué es?"
+  },
+  {
+   "s": "B",
+   "t": "La dirección electrónica que la universidad pone a disposición de los ciudadanos para comunicarse electrónicamente con ella. Está en sede punto urjc punto es."
+  },
+  {
+   "s": "A",
+   "t": "¿Principios?"
+  },
+  {
+   "s": "B",
+   "t": "Una lista larga: transparencia, publicidad, responsabilidad, seguridad, calidad, disponibilidad, accesibilidad, neutralidad, integridad, veracidad e interoperabilidad. Y garantiza la confidencialidad."
+  },
+  {
+   "s": "B",
+   "t": "Y en accesibilidad, atención especial a las personas con discapacidad y a las personas mayores."
+  },
+  {
+   "s": "A",
+   "t": "¿De quién es la sede?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí hay una tabla que hay que dominar. Titular: la propia universidad. Gestión y administración: la Secretaria General. Asesoramiento: el Consejo de Administración Electrónica."
+  },
+  {
+   "s": "B",
+   "t": "Soporte tecnológico: el área de tecnologías de la información. Seguridad: el Comité de Seguridad de la información. Y protección de datos: el Delegado de Protección de Datos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los contenidos?"
+  },
+  {
+   "s": "B",
+   "t": "Responden los titulares de los órganos y los jefes de servicio, cada uno de lo suyo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tiene que contener la sede como mínimo?"
+  },
+  {
+   "s": "B",
+   "t": "Bastantes cosas. Las más preguntables: identificación de la sede con certificado, mapa de navegación, sistemas de firma admitidos, fecha y hora oficial, registro electrónico, catálogo de procedimientos, tablón electrónico, carpeta ciudadana, calendario de días inhábiles, buzón de quejas, oficinas de registro y el Boletín Oficial."
+  },
+  {
+   "s": "A",
+   "t": "Y si enlaza a otra web…"
+  },
+  {
+   "s": "B",
+   "t": "Muestra un mensaje de abandono de la sede."
+  },
+  {
+   "s": "A",
+   "t": "Hablemos de sugerencias y quejas."
+  },
+  {
+   "s": "B",
+   "t": "Se presentan con un formulario de la sede. Presentarlas no inicia un procedimiento ni interrumpe plazos."
+  },
+  {
+   "s": "B",
+   "t": "Sugerencia es aportar ideas para mejorar. Queja es manifestar insatisfacción con un servicio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para qué no sirve ese formulario?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro cosas, ojo. Quejas al Defensor Universitario, reclamaciones de exámenes, recursos administrativos y reclamaciones de responsabilidad patrimonial. Cada una tiene su vía propia."
+  },
+  {
+   "s": "A",
+   "t": "O sea, un alumno que quiere recurrir una nota no lo hace por el buzón de quejas."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Tiene su procedimiento de reclamación de exámenes."
+  },
+  {
+   "s": "A",
+   "t": "¿Disponibilidad?"
+  },
+  {
+   "s": "B",
+   "t": "Todos los días del año, veinticuatro horas. Salvo interrupciones técnicas, que se anuncian en la sede si se puede."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el sello electrónico?"
+  },
+  {
+   "s": "B",
+   "t": "La sede se identifica con un certificado. La universidad, en sus actuaciones, con un sello electrónico. Y la titular del sello es la Secretaria General, que autoriza su uso antes de incluir un procedimiento en el catálogo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es la actuación automatizada?"
+  },
+  {
+   "s": "B",
+   "t": "Un acto hecho íntegramente por medios electrónicos, sin intervención directa de un empleado público. Por ejemplo, un certificado que la sede genera sola."
+  },
+  {
+   "s": "B",
+   "t": "Por resolución rectoral se fija antes quién programa, supervisa y audita el sistema y su código fuente, y qué órgano responde a efectos de impugnación. Y se firma con sello electrónico o código seguro de verificación."
+  },
+  {
+   "s": "A",
+   "t": "Consejo de Administración Electrónica. Artículo veintiséis."
+  },
+  {
+   "s": "B",
+   "t": "Órgano colegiado asesor de la Secretaría General. Se reúne al menos una vez al semestre, convocado con al menos tres días de antelación."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo forma?"
+  },
+  {
+   "s": "B",
+   "t": "Lo preside el Secretario General. Están el Gerente General, el vicerrector de Tecnologías, el director de la Asesoría Jurídica, el director del Área de Tecnologías, el jefe del Registro General, el director del Archivo General, el director del Área de Administración Electrónica y el Delegado de Protección de Datos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el secretario?"
+  },
+  {
+   "s": "B",
+   "t": "El técnico adscrito al Área de Administración Electrónica."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué funciones tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Propone líneas de actuación con prioridades, impulsa la implantación, informa programas y propone formación."
+  },
+  {
+   "s": "B",
+   "t": "Y algo importante: actúa como Comisión Calificadora de Documentos Administrativos. Asume las funciones de la antigua Comisión de Archivo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué hace en archivo?"
+  },
+  {
+   "s": "B",
+   "t": "Identifica series documentales, propone periodos de conservación, aprueba calendarios de conservación y normaliza el expurgo según el dictamen del Consejo de Archivos de la Comunidad de Madrid. Porque los documentos de la universidad son patrimonio documental madrileño."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo funciona?"
+  },
+  {
+   "s": "B",
+   "t": "Puede reunirse a distancia. Quórum: presidente y secretario, y al menos la mitad de los miembros. Acuerdos por mayoría, y el presidente dirime los empates."
+  },
+  {
+   "s": "B",
+   "t": "Asuntos fuera del orden del día, solo si están todos y se declara la urgencia por mayoría. Y si se reúne a distancia, los acuerdos se entienden adoptados en el Rectorado, en Móstoles."
+  },
+  {
+   "s": "A",
+   "t": "Registro electrónico. Artículo treinta."
+  },
+  {
+   "s": "B",
+   "t": "Hace el asiento de los documentos que entran y anota la salida de los oficiales. El responsable de la gestión es el Secretario General. Y la disponibilidad, el Área de Tecnologías de la Información."
+  },
+  {
+   "s": "B",
+   "t": "Los modelos electrónicos específicos son de uso obligatorio. Y la Secretaría General puede eximir de digitalizar algunos documentos presentados en papel."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué te da el registro al presentar?"
+  },
+  {
+   "s": "B",
+   "t": "Un resguardo con número de registro, fecha y hora, identificación del interesado, órgano destinatario, y referencia al contenido con huella electrónica de los adjuntos. Es un recibo automático, con el sello electrónico de la universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede rechazar documentos?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Si tienen código malicioso, si deben ir a un registro específico, o si faltan campos obligatorios. Informando del motivo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si un obligado presenta en papel?"
+  },
+  {
+   "s": "B",
+   "t": "Esto es clave. Se le requiere para que subsane presentando electrónicamente. Y la fecha de presentación es la de la subsanación, no la del papel."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Así que un profesor que entrega en papel el último día del plazo…"
+  },
+  {
+   "s": "B",
+   "t": "Puede quedarse fuera de plazo si subsana tarde. Por eso hay que avisarle enseguida. Puede hacerlo en el acto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el horario del registro?"
+  },
+  {
+   "s": "B",
+   "t": "Todos los días del año, veinticuatro horas. El plazo se computa por la fecha y hora de la sede. Y la hora oficial es la del Real Instituto y Observatorio de la Armada."
+  },
+  {
+   "s": "A",
+   "t": "¿Las oficinas de asistencia en materia de registro?"
+  },
+  {
+   "s": "B",
+   "t": "Ayudan a los no obligados: identificación, firma, presentación y copias auténticas. Están conectadas al Sistema de Interconexión de Registros. Las crea o suprime la Secretaria General."
+  },
+  {
+   "s": "B",
+   "t": "También digitalizan, devuelven los originales, notifican si el interesado comparece, y registran el apoderamiento apud acta presencial."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué registros auxiliares hay?"
+  },
+  {
+   "s": "B",
+   "t": "Un posible registro electrónico de apoderamientos. Y el registro de funcionarios habilitados para identificación, firma y copias auténticas."
+  },
+  {
+   "s": "A",
+   "t": "Últimos artículos. Documento y expediente."
+  },
+  {
+   "s": "B",
+   "t": "La universidad produce sus documentos de forma electrónica, con los Esquemas Nacionales de Interoperabilidad y de Seguridad. Con metadatos mínimos, que incorpora la unidad que produce el documento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es el expediente electrónico?"
+  },
+  {
+   "s": "B",
+   "t": "Una agregación ordenada de documentos electrónicos, índice electrónico, firma electrónica y metadatos. Lo forma la unidad responsable de la tramitación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las copias que aporta el interesado?"
+  },
+  {
+   "s": "B",
+   "t": "Responde de su veracidad. Y solo valen en el procedimiento en que se aportan. Excepcionalmente se puede pedir el original."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el archivo?"
+  },
+  {
+   "s": "B",
+   "t": "Un archivo electrónico único de los procedimientos finalizados, según el Reglamento del Archivo General."
+  },
+  {
+   "s": "A",
+   "t": "¿Disposiciones finales?"
+  },
+  {
+   "s": "B",
+   "t": "Supletoriamente, las Leyes treinta y nueve y cuarenta de dos mil quince. La derogatoria elimina las dos resoluciones de veintiuno de febrero de dos mil doce. Y entra en vigor al día siguiente de publicarse en el Boletín Oficial de la Comunidad de Madrid."
+  },
+  {
+   "s": "B",
+   "t": "Y un detalle: hasta regular el registro de funcionarios habilitados, rige una instrucción de la Secretaría General de diecinueve de junio de dos mil veinte."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, la firma. «Pide, declara, recurre, desiste, renuncia». Cinco verbos: solo en esos casos hace falta firmar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las notificaciones?"
+  },
+  {
+   "s": "B",
+   "t": "«Diez naturales y adiós». A los diez días naturales sin entrar, rechazada."
+  },
+  {
+   "s": "B",
+   "t": "Tercero, la Secretaría General lo controla casi todo. Gestiona la sede, es titular del sello, crea las oficinas de registro, responde del registro y coordina el Boletín. Si dudas entre órganos, piensa en ella."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo de Administración Electrónica?"
+  },
+  {
+   "s": "B",
+   "t": "«Semestre, tres días, mitad». Se reúne al menos cada semestre, se convoca con tres días, y el quórum es la mitad más presidente y secretario."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Aprobado el dieciocho de diciembre de dos mil veinte, publicado el once de enero de dos mil veintiuno. Tres títulos, cuarenta artículos. Sin excepciones colectivas, solo individuales por resolución rectoral."
+  },
+  {
+   "s": "B",
+   "t": "Obligados: estudiantes, todo el personal, aspirantes y proveedores. Firma solo en cinco casos. Notificación rechazada a los diez días naturales, y válida aunque falle el aviso."
+  },
+  {
+   "s": "B",
+   "t": "Si un obligado presenta en papel, cuenta la fecha de la subsanación. Sede abierta veinticuatro horas, todo el año. Y el formulario de quejas no sirve para recursos ni reclamaciones."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Primera. ¿Cuándo se entiende rechazada una notificación electrónica no abierta? A, a los cinco días hábiles. B, a los diez días naturales. C, al mes."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Diez días naturales desde la puesta a disposición."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. ¿Quién gestiona y administra la sede electrónica? A, el Gerente General. B, la Secretaria General. C, el área de tecnologías de la información."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, la Secretaria General. El área de tecnologías da el soporte técnico, y la titular es la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. Un estudiante presenta en papel una solicitud. ¿Qué fecha de presentación cuenta? A, la del papel. B, la de la subsanación electrónica. C, la de la resolución."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Los estudiantes están obligados, así que cuenta la fecha en que subsana por vía electrónica."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿Para cuál de estos trámites se exige firma? A, consultar el estado de un expediente. B, interponer un recurso. C, descargar un formulario."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Interponer recursos es uno de los cinco casos. Consultar o descargar no requieren firma."
+  },
+  {
+   "s": "A",
+   "t": "Pues aquí lo dejamos. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias a ti, Laura. Y a quien escucha, revisa tu carpeta de la sede… y hasta el próximo episodio."
+  }
+ ]
+}

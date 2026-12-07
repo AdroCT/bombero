@@ -1,0 +1,810 @@
+{
+ "id": "U16",
+ "title": "Estatutos de la Universidad Rey Juan Carlos",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema veintiocho del programa: los Estatutos de la Universidad Rey Juan Carlos."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy toca un tema de casa. Los Estatutos son las reglas internas de nuestra universidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importan tanto a un administrativo?"
+  },
+  {
+   "s": "B",
+   "t": "Porque cada día vas a ver sus órganos en acción. Quién firma una resolución, quién aprueba un presupuesto, quién concede un permiso. Todo eso sale de aquí."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Pues empezamos por el principio. ¿Qué norma los aprueba?"
+  },
+  {
+   "s": "B",
+   "t": "El Decreto sesenta y nueve de dos mil veintiséis, de dos de septiembre, del Consejo de Gobierno de la Comunidad de Madrid. Se publicó en el Boletín Oficial de la Comunidad de Madrid el tres de septiembre."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se llega a ese decreto?"
+  },
+  {
+   "s": "B",
+   "t": "Lo marca la Ley Orgánica del Sistema Universitario, la LOSU, de dos mil veintitrés. El Pleno del Claustro aprueba los Estatutos y los manda a la Comunidad de Madrid para el control de legalidad. La Dirección General de Universidades emite el informe y el Consejo de Gobierno autonómico los aprueba."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los Estatutos anteriores?"
+  },
+  {
+   "s": "B",
+   "t": "Derogados. Eran los del Decreto veintidós de dos mil tres, de veintisiete de febrero. Ojo con esto: las normas de desarrollo que no se opongan siguen vigentes, pero como normas reglamentarias."
+  },
+  {
+   "s": "A",
+   "t": "¿Entrada en vigor?"
+  },
+  {
+   "s": "B",
+   "t": "El día siguiente al de su publicación en el boletín autonómico. Sin periodo de espera."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al Título preliminar. ¿Qué es la universidad, jurídicamente?"
+  },
+  {
+   "s": "B",
+   "t": "Una institución de Derecho público, con personalidad jurídica y patrimonio propio. Y los Estatutos son la norma institucional de su autogobierno."
+  },
+  {
+   "s": "A",
+   "t": "Los símbolos siempre caen. Cuéntame el escudo."
+  },
+  {
+   "s": "B",
+   "t": "La cifra coronada del Rey Juan Carlos sobre campo circular de gules, con siete estrellas plateadas. Y el lema en latín: «Non nova, sed nove». No cosas nuevas, sino de manera nueva."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la bandera?"
+  },
+  {
+   "s": "B",
+   "t": "Azul claro, con el escudo en el centro. Y el sello reproduce el escudo."
+  },
+  {
+   "s": "A",
+   "t": "Siete estrellas, azul claro. Apuntado. ¿Y lo de los servicios gratuitos?"
+  },
+  {
+   "s": "B",
+   "t": "Hay dos, y los dos en colaboración con la Comunidad de Madrid. Uno de orientación psicopedagógica y bienestar emocional. Otro de orientación profesional."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la estructura. ¿Qué campus tiene la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco: Alcorcón, Aranjuez, Fuenlabrada, Móstoles y Madrid. El Rectorado y los servicios centrales están en Móstoles, que es el domicilio social."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Móstoles, domicilio social. Eso es carne de test."
+  },
+  {
+   "s": "B",
+   "t": "Totalmente. Ahora, las facultades y escuelas. Imparten los títulos oficiales de grado y máster y organizan su docencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién crea una facultad?"
+  },
+  {
+   "s": "B",
+   "t": "La Comunidad de Madrid, a iniciativa de la universidad. Hace falta propuesta del Consejo de Gobierno, informe favorable del Consejo Social y una memoria justificativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los departamentos?"
+  },
+  {
+   "s": "B",
+   "t": "Organizan la docencia de sus materias e investigan. Se adscriben, a efectos administrativos, al centro donde tienen la mayoría de su docencia de grado y máster."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién los crea?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí cambia. Los crea, modifica o suprime el Consejo de Gobierno de la universidad. Sin pasar por la Comunidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y un profesor puede estar en dos departamentos?"
+  },
+  {
+   "s": "B",
+   "t": "No. Nadie puede pertenecer a la vez a más de un departamento. Cabe, excepcionalmente, una adscripción temporal a otro, que aprueba el rector, oído el Consejo de Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los institutos universitarios de investigación."
+  },
+  {
+   "s": "B",
+   "t": "Investigación avanzada, creación artística, desarrollo tecnológico y transferencia. No pueden duplicar funciones de los departamentos. Y buscan financiación externa para ir hacia la autofinanciación."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién crea un instituto?"
+  },
+  {
+   "s": "B",
+   "t": "El Consejo de Gobierno, previo informe favorable del Consejo Social. Fíjate: no la Comunidad de Madrid. Es la diferencia con las facultades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los centros adscritos?"
+  },
+  {
+   "s": "B",
+   "t": "Son de entidades públicas o privadas que imparten títulos oficiales. Los aprueba el órgano competente de la Comunidad de Madrid, a propuesta del Consejo de Gobierno y con informe favorable del Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "Entramos en los órganos colegiados. ¿Cuáles son los generales?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro: Claustro Universitario, Consejo de Gobierno, Consejo Social y Consejo de Estudiantes."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos por el Consejo Social."
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano de participación de la sociedad en la universidad. Une la universidad con su entorno."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo forma?"
+  },
+  {
+   "s": "B",
+   "t": "Tres miembros natos: el rector o rectora, el secretario general y el gerente. Luego, un profesor doctor y un miembro del personal técnico, de gestión y de administración y servicios, elegidos por el Consejo de Gobierno entre sus miembros. A ese personal lo llamaremos, para abreviar, personal técnico y de gestión. Y un estudiante elegido por el Consejo de Estudiantes."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién nombra a su presidente?"
+  },
+  {
+   "s": "B",
+   "t": "La Comunidad de Madrid. Y el secretario lo designa el propio Consejo Social, a propuesta de su presidente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sus funciones? Porque imagino que es el que manda en el dinero."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Aprueba los presupuestos y las cuentas anuales. Aprueba el Plan Plurianual de Financiación, a propuesta del Consejo de Gobierno. Y aprueba las asignaciones de los complementos retributivos."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo más?"
+  },
+  {
+   "s": "B",
+   "t": "Elabora un plan trienal de actuaciones. Aprueba los precios de los títulos propios y las fundaciones. Y participa con voz y voto en el Consejo de Gobierno, con dos miembros externos."
+  },
+  {
+   "s": "A",
+   "t": "Plan trienal, tres años. Vale. Vamos al Claustro."
+  },
+  {
+   "s": "B",
+   "t": "Es el máximo órgano de representación de la comunidad universitaria. Lo preside el rector, y su secretario es el secretario general."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos miembros tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Tres natos: rector, secretario general y gerente. Y trescientos cuatro representantes electos, repartidos en cuatro sectores."
+  },
+  {
+   "s": "A",
+   "t": "A ver, dime los sectores despacio."
+  },
+  {
+   "s": "B",
+   "t": "Sector A, personal doctor a tiempo completo con vinculación permanente: ciento cincuenta y siete. Sector B, el resto del personal docente e investigador: cuarenta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los estudiantes?"
+  },
+  {
+   "s": "B",
+   "t": "Sector C: setenta y siete. De ellos, cinco de doctorado y uno de la Universidad de Mayores. Y sector D, el personal técnico y de gestión: treinta."
+  },
+  {
+   "s": "A",
+   "t": "Ciento cincuenta y siete, cuarenta, setenta y siete y treinta. ¿Cada cuánto se renueva?"
+  },
+  {
+   "s": "B",
+   "t": "El Claustro, cada seis años. El sector B, cada tres. Y los estudiantes, cada dos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay tantas candidaturas como puestos, o menos?"
+  },
+  {
+   "s": "B",
+   "t": "Proclamación automática, sin votación."
+  },
+  {
+   "s": "A",
+   "t": "¿Cada cuánto se reúne?"
+  },
+  {
+   "s": "B",
+   "t": "En sesión ordinaria, al menos una vez al año. En extraordinaria, cuando lo pida al menos una cuarta parte de los claustrales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el quórum?"
+  },
+  {
+   "s": "B",
+   "t": "En primera convocatoria, mayoría absoluta. En segunda, al menos una cuarta parte. Y el orden del día incluye lo que pida al menos una quinta parte."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué competencias tiene el Claustro?"
+  },
+  {
+   "s": "B",
+   "t": "Elige a sus representantes en el Consejo de Gobierno. Promueve la moción de censura al rector. Aprueba la reforma de los Estatutos. Elige y remueve al Defensor universitario. Y aprueba los reglamentos del Consejo de Estudiantes y de la Defensoría."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué mayoría decide?"
+  },
+  {
+   "s": "B",
+   "t": "Por mayoría simple, salvo dos excepciones con mayorías especiales: la reforma de Estatutos y la moción de censura."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, la Junta Electoral Central. ¿Quién la preside?"
+  },
+  {
+   "s": "B",
+   "t": "El secretario general. Y cuatro vocales por sorteo: uno del sector A, uno del B, un estudiante y uno del personal técnico y de gestión."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién hace de secretario?"
+  },
+  {
+   "s": "B",
+   "t": "El vocal del personal técnico y de gestión. El gerente puede asistir, con voz pero sin voto."
+  },
+  {
+   "s": "A",
+   "t": "Y un detalle procesal que me interesa…"
+  },
+  {
+   "s": "B",
+   "t": "Sus resoluciones sobre impugnaciones ponen fin a la vía administrativa. En cambio, las de las juntas electorales de facultad no la agotan: se recurren ante la Junta Electoral Central."
+  },
+  {
+   "s": "A",
+   "t": "Siguiente: el Consejo de Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano colegiado de gobierno de la universidad. Lo preside el rector. Además, el secretario general y el gerente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el resto de miembros?"
+  },
+  {
+   "s": "B",
+   "t": "Diecisiete designados por el rector. Veintidós elegidos por el Claustro. Nueve decanos y directores de escuela. Siete directores de departamentos e institutos. Y dos miembros del Consejo Social que no sean de la comunidad universitaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se reparten esos veintidós del Claustro?"
+  },
+  {
+   "s": "B",
+   "t": "Ocho del sector A, dos del B, seis estudiantes y seis del personal técnico y de gestión. Uno de los estudiantes es el presidente del Consejo de Estudiantes."
+  },
+  {
+   "s": "A",
+   "t": "¿Cada cuánto se reúne?"
+  },
+  {
+   "s": "B",
+   "t": "En ordinaria, al menos una vez al cuatrimestre. En extraordinaria, a petición de al menos una cuarta parte."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué competencias destacarías?"
+  },
+  {
+   "s": "B",
+   "t": "Crea, modifica y suprime departamentos. Aprueba la relación de puestos de trabajo del personal técnico y de gestión, a propuesta del rector. Concede el doctorado honoris causa y la medalla de la universidad. Y propone al Consejo Social los presupuestos y las cuentas."
+  },
+  {
+   "s": "A",
+   "t": "Último colegiado general: el Consejo de Estudiantes."
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano de deliberación, consulta y representación del estudiantado. Su reglamento lo aprueba definitivamente el Claustro. Su presidente representa al estudiantado en el exterior. Y puede convocar el paro académico."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los órganos unipersonales. ¿Hay reglas comunes?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Para ocuparlos, el profesorado debe tener dedicación a tiempo completo. Y nunca se pueden ejercer dos a la vez."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura el mandato de los electos?"
+  },
+  {
+   "s": "B",
+   "t": "Seis años, improrrogables y no renovables. Esa frase la vas a oír mucho hoy."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el rector o rectora."
+  },
+  {
+   "s": "B",
+   "t": "Es la máxima autoridad. Representa a la universidad y la dirige. Preside los órganos colegiados que le tocan, con una excepción: el Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo sustituye si está enfermo?"
+  },
+  {
+   "s": "B",
+   "t": "El vicerrector o vicerrectora que designe el Consejo de Gobierno. Y si hay que nombrar un rector en funciones, el Consejo de Gobierno designa a un catedrático o catedrática, como máximo tres meses."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién puede ser candidato?"
+  },
+  {
+   "s": "B",
+   "t": "Personal docente e investigador permanente, doctor y a tiempo completo, con tres sexenios de investigación, tres quinquenios de docencia y cuatro años de gestión en un cargo unipersonal."
+  },
+  {
+   "s": "A",
+   "t": "Tres, tres y cuatro. ¿Y cómo se elige?"
+  },
+  {
+   "s": "B",
+   "t": "Por elección directa y sufragio universal, libre y secreto. Con voto ponderado."
+  },
+  {
+   "s": "A",
+   "t": "Dime los porcentajes."
+  },
+  {
+   "s": "B",
+   "t": "Personal docente doctor con vinculación permanente, cincuenta y tres por ciento. Resto del personal docente, quince. Estudiantes, veintiuno. Y personal técnico y de gestión, once."
+  },
+  {
+   "s": "A",
+   "t": "Cincuenta y tres, quince, veintiuno, once. ¿Quién lo nombra?"
+  },
+  {
+   "s": "B",
+   "t": "El órgano competente de la Comunidad de Madrid. Lo convoca el Consejo de Gobierno, lo proclama la Junta Electoral Central, en primera o segunda vuelta. Y la campaña no puede pasar de quince días naturales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la moción de censura?"
+  },
+  {
+   "s": "B",
+   "t": "La presenta un tercio del Claustro, que incluya al menos un treinta por ciento del profesorado funcionario y permanente laboral. Para aprobarla, dos tercios de los miembros del Claustro. Y los firmantes no pueden presentar otra hasta pasado un año."
+  },
+  {
+   "s": "A",
+   "t": "¿Competencias del rector que debamos saber?"
+  },
+  {
+   "s": "B",
+   "t": "Convoca y preside Claustro y Consejo de Gobierno. Nombra a los vicerrectores y al secretario general. Nombra al gerente, de acuerdo con el Consejo Social. Expide títulos. Ostenta la jefatura de todo el personal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en permisos?"
+  },
+  {
+   "s": "B",
+   "t": "Concede al profesorado licencias y permisos de más de quince días, excedencias y sabáticos. Además, autoriza gastos y ordena pagos, otorga la condición de emérito y tiene la competencia residual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el secretario general?"
+  },
+  {
+   "s": "B",
+   "t": "Da fe de los actos y acuerdos, levanta acta y dirige la asesoría jurídica. Lo nombra el rector entre funcionarios de carrera de cuerpos que exijan doctorado, licenciatura o equivalente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el gerente? Que es nuestro jefe más directo."
+  },
+  {
+   "s": "B",
+   "t": "Gestiona los servicios administrativos y económicos. Lo nombra el rector de acuerdo con el Consejo Social, por mérito y capacidad. Ojo: el gerente no puede dar clase."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué hace con el personal?"
+  },
+  {
+   "s": "B",
+   "t": "Lo gestiona, y lo dirige cuando el rector se lo delega. Además, elabora el inventario y el anteproyecto de presupuesto."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los centros. ¿Cómo es la junta de facultad?"
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano colegiado de gobierno del centro, presidido por el decano o director. Tiene cargos natos, como el gerente del campus o el director de la biblioteca, y miembros electos."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos electos?"
+  },
+  {
+   "s": "B",
+   "t": "El texto dice cincuenta y cinco, pero los sectores suman sesenta y tres. Treinta y dos de profesorado doctor permanente, ocho de profesorado no permanente, dieciocho estudiantes y cinco del personal técnico y de gestión. Quédate con las cifras de cada sector."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se elige al decano?"
+  },
+  {
+   "s": "B",
+   "t": "Entre el profesorado permanente del centro, por sufragio universal con la misma ponderación que para rector. Lo nombra el rector. Seis años, improrrogables y no renovables."
+  },
+  {
+   "s": "A",
+   "t": "¿Su moción de censura?"
+  },
+  {
+   "s": "B",
+   "t": "La presenta un tercio de la junta, se vota en diez días y exige dos tercios."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al consejo de departamento."
+  },
+  {
+   "s": "B",
+   "t": "Lo forman todos los doctores adscritos. Más el profesorado contratado no doctor, que suma el diecisiete por ciento de los doctores. Los estudiantes, el cuarenta por ciento. Y un representante del personal técnico y de gestión."
+  },
+  {
+   "s": "A",
+   "t": "Diecisiete y cuarenta. ¿Qué hace?"
+  },
+  {
+   "s": "B",
+   "t": "Elige y remueve al director. Propone convocatorias de plazas. Aprueba el plan de ordenación docente de cada curso. Y propone el doctorado honoris causa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el director de departamento?"
+  },
+  {
+   "s": "B",
+   "t": "Lo elige el consejo entre el profesorado doctor permanente, y lo nombra el rector. Concede al profesorado permisos de menos de quince días. Si no hay candidatos, el Consejo de Gobierno puede designar uno provisionalmente."
+  },
+  {
+   "s": "A",
+   "t": "Quince días otra vez. ¿Y su remoción?"
+  },
+  {
+   "s": "B",
+   "t": "La propone un tercio del consejo, con una candidatura alternativa, y se aprueba por mayoría absoluta."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la comunidad universitaria. ¿Quién la integra?"
+  },
+  {
+   "s": "B",
+   "t": "El personal docente e investigador, el estudiantado, el personal de proyectos de investigación y el personal técnico y de gestión."
+  },
+  {
+   "s": "A",
+   "t": "Del profesorado, ¿qué cae?"
+  },
+  {
+   "s": "B",
+   "t": "El sabático. Requisitos: seis años de antigüedad, seis desde el último sabático, y cuatro años de servicios ininterrumpidos en la universidad. Lo concede el rector, a propuesta del departamento y con informe favorable del Consejo de Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el estudiantado. ¿Quién es estudiante?"
+  },
+  {
+   "s": "B",
+   "t": "Cualquier persona matriculada en enseñanzas regladas o no regladas de la universidad. Entre sus derechos, conocer antes de matricularse la oferta, las guías y las fechas de examen. Y reclamar una nota antes de que pase al acta."
+  },
+  {
+   "s": "A",
+   "t": "Ese es el típico caso de ventanilla. Una alumna quiere revisar su nota del parcial."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y tiene derecho a ello antes de que la calificación llegue a las actas oficiales. Además, puede acudir a la Defensoría Universitaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el paro académico quién lo declara?"
+  },
+  {
+   "s": "B",
+   "t": "El Consejo de Estudiantes, como máximo órgano de representación estudiantil."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a lo nuestro: el personal técnico, de gestión y de administración y servicios."
+  },
+  {
+   "s": "B",
+   "t": "Lo forman funcionarios de escalas propias, personal laboral, funcionarios de otras administraciones y el personal de proyectos con funciones técnicas o de gestión. Las competencias sobre este personal son del rector, que puede delegarlas en el gerente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la relación de puestos de trabajo?"
+  },
+  {
+   "s": "B",
+   "t": "La aprueba el Consejo de Gobierno a propuesta del rector, oídos los órganos de representación. Y se publica al menos una vez al año."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se entra?"
+  },
+  {
+   "s": "B",
+   "t": "Con la oferta anual de empleo público, que aprueba el Consejo de Gobierno y se publica en el boletín autonómico. Sistemas: oposición, concurso-oposición o concurso. Las convocatorias salen en el Boletín Oficial del Estado y en el de la Comunidad de Madrid."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los tribunales?"
+  },
+  {
+   "s": "B",
+   "t": "Los nombra el rector. Número impar de miembros, no menos de cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para cambiar de puesto?"
+  },
+  {
+   "s": "B",
+   "t": "El sistema ordinario es el concurso. La libre designación, solo para los puestos que diga la relación de puestos por la naturaleza de sus funciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si quiero un permiso sin sueldo?"
+  },
+  {
+   "s": "B",
+   "t": "Un año, renovable hasta otros dos como máximo. Y debes llevar al menos cuatro años trabajando en la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la Defensoría Universitaria."
+  },
+  {
+   "s": "B",
+   "t": "Defiende los derechos de la comunidad universitaria. Principios: independencia, autonomía y confidencialidad. La elige el Claustro."
+  },
+  {
+   "s": "A",
+   "t": "¿Con qué mayoría?"
+  },
+  {
+   "s": "B",
+   "t": "La mitad más uno de los miembros del Claustro en primera vuelta, y mayoría simple en la segunda. Pueden proponer candidato el rector o un veinticinco por ciento del Claustro. Mandato de seis años, improrrogables y no renovables."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las actividades. ¿Algún dato de investigación?"
+  },
+  {
+   "s": "B",
+   "t": "Uno muy preguntable. La universidad destina al menos el cinco por ciento de su presupuesto anual a programas propios de investigación y transferencia."
+  },
+  {
+   "s": "A",
+   "t": "Vamos al dinero. El presupuesto."
+  },
+  {
+   "s": "B",
+   "t": "Anual, único, público y equilibrado. El anteproyecto lo hace el gerente. El rector lo presenta al Consejo de Gobierno, y luego lo aprueba el Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el primero de enero no hay presupuesto?"
+  },
+  {
+   "s": "B",
+   "t": "Se prorroga automáticamente el del año anterior."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las transferencias de crédito? Que siempre me lío."
+  },
+  {
+   "s": "B",
+   "t": "Te lo pongo fácil. Entre capítulos corrientes, o entre capítulos de capital, por debajo del límite del contrato menor de obra: el rector. Por encima: el Consejo de Gobierno. Y de corriente a capital, o de capital a cualquier otro: el Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: la reforma de los Estatutos."
+  },
+  {
+   "s": "B",
+   "t": "Pueden iniciarla el Consejo de Gobierno o un tercio del Claustro. La admisión a trámite pide la mayoría del Claustro. Y la aprobación, mayoría absoluta de sus miembros, en sesión extraordinaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay un periodo en que no se puede?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. En los tres meses anteriores al fin del mandato del Claustro. Y en las transitorias, dos plazos: un año para adaptar reglamentos, y tres meses para convocar elecciones en los órganos en funciones."
+  },
+  {
+   "s": "A",
+   "t": "Marcos, esto es un mar de números. Dame trucos."
+  },
+  {
+   "s": "B",
+   "t": "Primero, las mayorías del Claustro. Mayoría simple para lo normal. Mayoría absoluta para tocar los Estatutos. Dos tercios para echar al rector. Cuanto más grave, más votos."
+  },
+  {
+   "s": "A",
+   "t": "Me gusta. ¿Y el voto ponderado?"
+  },
+  {
+   "s": "B",
+   "t": "Cincuenta y tres, quince, veintiuno, once. Piensa que el profesorado permanente tiene más de la mitad. Y suman cien."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Claustro?"
+  },
+  {
+   "s": "B",
+   "t": "Trescientos cuatro. Y el sector A, ciento cincuenta y siete, que es algo más de la mitad. Igual que en el voto: los doctores permanentes, la mitad larga."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo de quién crea qué?"
+  },
+  {
+   "s": "B",
+   "t": "Regla sencilla. Facultades y centros adscritos: la Comunidad de Madrid. Departamentos: el Consejo de Gobierno, solo. Institutos y otros centros propios: el Consejo de Gobierno, con informe del Consejo Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los quince días?"
+  },
+  {
+   "s": "B",
+   "t": "Permisos de menos de quince días al profesorado, el director de departamento. De más de quince, el rector. Y la campaña a rector, quince días naturales como máximo."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Pues ahora, lo que cae en el examen. Repaso rápido."
+  },
+  {
+   "s": "B",
+   "t": "Decreto sesenta y nueve de dos mil veintiséis. Deroga el veintidós de dos mil tres. En vigor al día siguiente de su publicación."
+  },
+  {
+   "s": "A",
+   "t": "Siete estrellas, bandera azul claro, «Non nova, sed nove»."
+  },
+  {
+   "s": "B",
+   "t": "Cinco campus. Domicilio social en Móstoles."
+  },
+  {
+   "s": "A",
+   "t": "Mandatos de seis años, improrrogables y no renovables. Claustro, seis años; sector B, tres; estudiantes, dos."
+  },
+  {
+   "s": "B",
+   "t": "Consejo Social: aprueba presupuestos, cuentas y complementos retributivos. Su presidente lo nombra la Comunidad de Madrid."
+  },
+  {
+   "s": "A",
+   "t": "Secretario general: fe pública, actas, asesoría jurídica, registro y archivo. Preside la Junta Electoral Central."
+  },
+  {
+   "s": "B",
+   "t": "Gerente: lo nombra el rector de acuerdo con el Consejo Social, y no puede dar clase."
+  },
+  {
+   "s": "A",
+   "t": "Defensoría: la mitad más uno del Claustro en primera vuelta."
+  },
+  {
+   "s": "B",
+   "t": "Y el cinco por ciento del presupuesto para investigación propia."
+  },
+  {
+   "s": "A",
+   "t": "Perfecto. Vamos con el mini test. Pregunta uno. ¿Quién preside el Consejo Social? A, el rector. B, la persona nombrada por la Comunidad de Madrid. C, el secretario general."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… Es la B. El rector preside todos los órganos colegiados que le corresponden, salvo el Consejo Social. A su presidente lo nombra la Comunidad de Madrid."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Qué mayoría exige la moción de censura al rector? A, mayoría absoluta del Claustro. B, tres quintos. C, dos tercios de los miembros del Claustro."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, dos tercios. Y recuerda que la presenta un tercio del Claustro. La mayoría absoluta es para reformar los Estatutos."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿Quién crea, modifica o suprime un departamento? A, la Comunidad de Madrid. B, el Consejo de Gobierno. C, el Claustro."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, el Consejo de Gobierno. La Comunidad de Madrid interviene en las facultades y escuelas, no en los departamentos."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. Un funcionario de la escala administrativa pide un permiso no retribuido. ¿Cuánto puede durar como máximo? A, un año sin prórroga. B, un año renovable hasta otros dos. C, dos años renovables."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Un año, renovable anualmente hasta un máximo de otros dos. Tres en total. Y siempre que lleve cuatro años en la universidad."
+  },
+  {
+   "s": "A",
+   "t": "Pues esto ha sido todo por hoy. Gracias por escucharnos, y nos oímos en el próximo tema de Opopodcast."
+  },
+  {
+   "s": "B",
+   "t": "¡Mucho ánimo! Hasta la próxima."
+  }
+ ]
+}

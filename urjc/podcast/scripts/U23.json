@@ -1,0 +1,622 @@
+{
+ "id": "U23",
+ "title": "Ley de transparencia y buen gobierno",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y seis: la Ley diecinueve de dos mil trece, de transparencia, acceso a la información pública y buen gobierno."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Un tema con mucha miga y con muchos plazos. Pero muy práctico."
+  },
+  {
+   "s": "A",
+   "t": "¿Práctico por qué?"
+  },
+  {
+   "s": "B",
+   "t": "Porque la universidad pública está obligada por esta ley. Tiene que publicar contratos, convenios y presupuestos en su portal. Y cualquier persona puede pedirle información. Esa solicitud puede caer en tu mesa."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Fecha de la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Nueve de diciembre de dos mil trece. Y tiene un triple objeto. Ampliar y reforzar la transparencia, que es la publicidad activa. Regular y garantizar el derecho de acceso. Y fijar las obligaciones de buen gobierno de los responsables públicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se organiza?"
+  },
+  {
+   "s": "B",
+   "t": "Un título preliminar. El título uno, transparencia, con tres capítulos: ámbito, publicidad activa y derecho de acceso. El título dos, buen gobierno. Y el título tres, el Consejo de Transparencia y Buen Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién se aplica el título uno?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo dos. Una lista larga. La Administración General del Estado, las comunidades autónomas, Ceuta y Melilla y las entidades locales. Las entidades gestoras de la Seguridad Social y las mutuas."
+  },
+  {
+   "s": "B",
+   "t": "Organismos autónomos, agencias estatales, entidades públicas empresariales. Y en la letra d, las entidades de derecho público vinculadas a las Administraciones. Incluidas las universidades públicas."
+  },
+  {
+   "s": "A",
+   "t": "Ahí estamos nosotros. Letra d."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y ojo, porque de la a a la d son las que la ley considera Administraciones Públicas a estos efectos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las corporaciones, como los colegios profesionales?"
+  },
+  {
+   "s": "B",
+   "t": "Solo en sus actividades sujetas a derecho administrativo. Igual que la Casa del Rey, el Congreso, el Senado, el Tribunal Constitucional, el Consejo General del Poder Judicial, el Banco de España, el Consejo de Estado, el Defensor del Pueblo o el Tribunal de Cuentas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las empresas públicas?"
+  },
+  {
+   "s": "B",
+   "t": "Las sociedades mercantiles con participación de las anteriores de más del cincuenta por ciento. Las fundaciones del sector público. Y las asociaciones que formen todas ellas."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay otros obligados?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, artículo tres. Pero solo para la publicidad activa. Partidos políticos, sindicatos y organizaciones empresariales."
+  },
+  {
+   "s": "B",
+   "t": "Y las entidades privadas que reciban en un año más de cien mil euros en subvenciones. O cuando al menos el cuarenta por ciento de sus ingresos sean ayudas públicas, siempre que lleguen como mínimo a cinco mil euros."
+  },
+  {
+   "s": "A",
+   "t": "Cien mil, o cuarenta por ciento con mínimo de cinco mil. Vale."
+  },
+  {
+   "s": "B",
+   "t": "Y el artículo cuatro: quien presta servicios públicos o ejerce potestades administrativas debe dar información a su Administración, previo requerimiento. También los adjudicatarios de contratos públicos."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a publicidad activa. ¿Qué es exactamente?"
+  },
+  {
+   "s": "B",
+   "t": "Publicar sin que nadie te lo pida. De forma periódica y actualizada. Son obligaciones mínimas, así que una comunidad autónoma puede exigir más."
+  },
+  {
+   "s": "A",
+   "t": "¿Con algún límite?"
+  },
+  {
+   "s": "B",
+   "t": "Los del artículo catorce y la protección de datos del quince. Si hay datos especialmente protegidos, solo se publica previa disociación. Es decir, quitando lo que permite identificar a la persona."
+  },
+  {
+   "s": "A",
+   "t": "¿Y dónde se publica?"
+  },
+  {
+   "s": "B",
+   "t": "En sedes electrónicas o webs. De forma clara, estructurada y entendible, y preferiblemente en formatos reutilizables. Comprensible, de acceso fácil y gratuito, y accesible a personas con discapacidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las asociaciones pequeñas?"
+  },
+  {
+   "s": "B",
+   "t": "Las entidades sin ánimo de lucro, con fines sociales o culturales y presupuesto de menos de cincuenta mil euros, pueden usar los medios electrónicos de la Administración que más las subvenciona."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué información hay que publicar?"
+  },
+  {
+   "s": "B",
+   "t": "Tres bloques. Primero, la institucional y organizativa, en el artículo seis: funciones, normativa, organigrama actualizado con los responsables, su perfil y trayectoria. Y los planes y programas anuales y plurianuales, con su grado de cumplimiento."
+  },
+  {
+   "s": "B",
+   "t": "Además, el seis bis: el inventario de actividades de tratamiento de datos personales."
+  },
+  {
+   "s": "A",
+   "t": "¿Segundo bloque?"
+  },
+  {
+   "s": "B",
+   "t": "La información de relevancia jurídica, artículo siete. Directrices, instrucciones y circulares que interpreten el derecho. Anteproyectos de ley y proyectos de decretos legislativos, cuando se pidan dictámenes. Proyectos de reglamentos. Memorias de impacto normativo. Y lo que se someta a información pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el tercero?"
+  },
+  {
+   "s": "B",
+   "t": "El más preguntado. Información económica, presupuestaria y estadística. Artículo ocho."
+  },
+  {
+   "s": "B",
+   "t": "Contratos: objeto, duración, importe, procedimiento, número de licitadores y adjudicatario. Los contratos menores se pueden publicar cada trimestre. Y los datos de participación de pequeñas y medianas empresas, cada semestre."
+  },
+  {
+   "s": "A",
+   "t": "Trimestral los menores, semestral las pymes."
+  },
+  {
+   "s": "B",
+   "t": "Sigue: convenios y encomiendas de gestión. Subvenciones, con importe, finalidad y beneficiarios. Presupuestos y su ejecución. Cuentas anuales y auditorías."
+  },
+  {
+   "s": "B",
+   "t": "Las retribuciones anuales de altos cargos y sus indemnizaciones al cesar. Las resoluciones de compatibilidad de empleados públicos. Las declaraciones de bienes de los representantes locales, pero sin la localización concreta de los inmuebles. Y estadísticas de calidad de los servicios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los partidos y entidades privadas qué publican?"
+  },
+  {
+   "s": "B",
+   "t": "Contratos y convenios cuando los firmen con una Administración. Y las subvenciones que reciban de una Administración. Además, las Administraciones publican sus bienes inmuebles, propios o con derecho real."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién controla todo esto?"
+  },
+  {
+   "s": "B",
+   "t": "En la Administración General del Estado, el Consejo de Transparencia y Buen Gobierno. Puede dictar resoluciones para que cese el incumplimiento. Y el incumplimiento reiterado de publicidad activa es infracción grave disciplinaria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Portal de la Transparencia?"
+  },
+  {
+   "s": "B",
+   "t": "Lo desarrolla la Administración General del Estado, dependiente del Ministerio de la Presidencia. Incluye también la información que se pide con más frecuencia."
+  },
+  {
+   "s": "B",
+   "t": "Con tres principios técnicos: accesibilidad, interoperabilidad y reutilización."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el derecho de acceso. ¿Quién lo tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Todas las personas. Así de simple. En los términos del artículo ciento cinco b de la Constitución. No hace falta ser interesado ni ser español."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es información pública?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo trece. Contenidos o documentos, en cualquier formato o soporte, que obren en poder de los sujetos obligados y que se hayan elaborado o adquirido en el ejercicio de sus funciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los límites?"
+  },
+  {
+   "s": "B",
+   "t": "Doce, en el artículo catorce. Seguridad nacional, defensa, relaciones exteriores, seguridad pública. Prevención e investigación de ilícitos. Igualdad de las partes en los procesos judiciales. Funciones de inspección y control."
+  },
+  {
+   "s": "B",
+   "t": "Intereses económicos y comerciales. Política económica y monetaria. Secreto profesional y propiedad intelectual. Confidencialidad en la toma de decisiones. Y protección del medio ambiente."
+  },
+  {
+   "s": "A",
+   "t": "Muchos. ¿Se aplican sin más?"
+  },
+  {
+   "s": "B",
+   "t": "No. De forma justificada y proporcionada, mirando el caso. Sobre todo si hay un interés público o privado superior que justifique el acceso. Es el test del daño y del interés público."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el límite solo afecta a una parte?"
+  },
+  {
+   "s": "B",
+   "t": "Acceso parcial, artículo dieciséis. Se omite esa parte y se da el resto. Salvo que lo que quede no tenga sentido. Y hay que decirle al solicitante qué se ha quitado."
+  },
+  {
+   "s": "A",
+   "t": "Protección de datos. Artículo quince."
+  },
+  {
+   "s": "B",
+   "t": "Dos niveles de datos especialmente protegidos. Primer nivel: ideología, afiliación sindical, religión o creencias. Hace falta consentimiento expreso y por escrito, salvo que el afectado los hubiera hecho manifiestamente públicos."
+  },
+  {
+   "s": "B",
+   "t": "Segundo nivel: origen racial, salud, vida sexual, datos genéticos o biométricos, e infracciones penales o administrativas sin amonestación pública. Aquí basta consentimiento expreso, o que lo ampare una norma con rango de ley."
+  },
+  {
+   "s": "A",
+   "t": "La diferencia está en el «por escrito»."
+  },
+  {
+   "s": "B",
+   "t": "Justo. Y para los datos meramente identificativos ligados a la actividad pública del órgano, como el nombre del jefe de servicio, en general se da acceso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para el resto de datos?"
+  },
+  {
+   "s": "B",
+   "t": "Ponderación razonada entre el interés público y los derechos de los afectados. Con criterios como el paso de los plazos de la Ley de Patrimonio Histórico, si el solicitante es investigador, o si hay menores de edad."
+  },
+  {
+   "s": "B",
+   "t": "Si se disocian los datos de forma que nadie pueda ser identificado, no hace falta todo esto. Y el Consejo de Transparencia y la Agencia Española de Protección de Datos fijan criterios conjuntos."
+  },
+  {
+   "s": "A",
+   "t": "Vamos a la solicitud. ¿A quién se dirige?"
+  },
+  {
+   "s": "B",
+   "t": "Al titular del órgano que tenga la información. Por cualquier medio que deje constancia de cuatro cosas: identidad, información pedida, dirección de contacto, preferentemente electrónica, y modalidad de acceso preferida."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay que explicar para qué la quieres?"
+  },
+  {
+   "s": "B",
+   "t": "No. No es obligatorio motivar. Puedes dar tus motivos, y se tendrán en cuenta. Pero no motivar no es causa de rechazo. Y se puede usar cualquier lengua cooficial del territorio."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se inadmite?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco causas, artículo dieciocho, con resolución motivada. Información en elaboración o pendiente de publicación general. Información auxiliar, como notas, borradores u opiniones. Información que exija reelaboración."
+  },
+  {
+   "s": "B",
+   "t": "Solicitudes a un órgano que no la tiene cuando se desconoce el competente. Y solicitudes manifiestamente repetitivas o abusivas."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo de universidad."
+  },
+  {
+   "s": "B",
+   "t": "Alguien pide «todos los correos internos del rectorado sobre el nuevo grado». Eso son comunicaciones internas, información auxiliar. Se puede inadmitir."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el órgano que recibe la solicitud no la tiene?"
+  },
+  {
+   "s": "B",
+   "t": "La remite al competente, si lo conoce, y se lo dice al solicitante. Si la solicitud es confusa, se le piden aclaraciones en diez días. Si no contesta, desistido."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si afecta a terceros?"
+  },
+  {
+   "s": "B",
+   "t": "Quince días para que hagan alegaciones. Y se suspende el plazo para resolver mientras tanto."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazo para resolver?"
+  },
+  {
+   "s": "B",
+   "t": "Un mes desde que la recibe el órgano competente. Ampliable otro mes por volumen o complejidad, avisando al solicitante."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no contestan?"
+  },
+  {
+   "s": "B",
+   "t": "Silencio negativo. Se entiende desestimada. Ojo con esto, que en esta ley el silencio es negativo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué resoluciones hay que motivar?"
+  },
+  {
+   "s": "B",
+   "t": "Las que deniegan. Las que dan acceso parcial o por otra modalidad. Y las que dan acceso con oposición de un tercero."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una vez concedido?"
+  },
+  {
+   "s": "B",
+   "t": "Preferentemente por vía electrónica. Si no se da con la notificación, en no más de diez días. Si ya está publicada, basta con decir cómo llegar a ella. Y el acceso es gratuito. Solo las copias o el cambio de formato pueden costar dinero."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si me lo deniegan?"
+  },
+  {
+   "s": "B",
+   "t": "Dos opciones. Ir directamente al contencioso. O antes, una reclamación ante el Consejo de Transparencia, que es potestativa y sustituye a los recursos administrativos."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazos de la reclamación?"
+  },
+  {
+   "s": "B",
+   "t": "Un mes para presentarla. Y el Consejo tiene tres meses para resolver. Si no resuelve, desestimada."
+  },
+  {
+   "s": "A",
+   "t": "¿Contra todos?"
+  },
+  {
+   "s": "B",
+   "t": "No. Contra la Casa del Rey, el Congreso, el Senado y los demás órganos constitucionales de la letra f, solo cabe contencioso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la Comunidad de Madrid? Porque nuestra universidad es madrileña."
+  },
+  {
+   "s": "B",
+   "t": "Disposición adicional cuarta. Contra comunidades autónomas y entidades locales, resuelve el órgano independiente que fije cada comunidad. Aunque pueden encargárselo al Consejo estatal mediante convenio."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos al buen gobierno. ¿A quién afecta?"
+  },
+  {
+   "s": "B",
+   "t": "A los miembros del Gobierno, secretarios de Estado y altos cargos del Estado. Y a los altos cargos o asimilados autonómicos y locales, incluidas las Juntas de Gobierno locales. Sin afectar a su condición de cargo electo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué principios deben seguir?"
+  },
+  {
+   "s": "B",
+   "t": "Generales: transparencia, dedicación, imparcialidad, trato igual, diligencia, conducta digna y asumir responsabilidades."
+  },
+  {
+   "s": "B",
+   "t": "Y de actuación. Plena dedicación. Reserva sobre lo que conocen. Denunciar irregularidades. Abstenerse cuando haya causa. Y no aceptar regalos que superen los usos habituales, sociales o de cortesía."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el regalo es importante?"
+  },
+  {
+   "s": "B",
+   "t": "Los de mayor relevancia institucional se incorporan al patrimonio de la Administración. Un jarrón de una delegación extranjera, por ejemplo, no se lo lleva el alto cargo a casa."
+  },
+  {
+   "s": "A",
+   "t": "¡Ya me extrañaba! Infracciones."
+  },
+  {
+   "s": "B",
+   "t": "Tres bloques. Conflictos de intereses, por su normativa. Gestión económico-presupuestaria, artículo veintiocho: todas muy graves si son culpables."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuáles?"
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo, la incursión en alcance con fondos públicos. Comprometer gastos o pagar sin crédito suficiente. Omitir la intervención previa cuando es preceptiva. No justificar fondos. Incumplir la Ley Orgánica de Estabilidad Presupuestaria. O no rendir cuentas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el tercer bloque?"
+  },
+  {
+   "s": "B",
+   "t": "Las disciplinarias, artículo veintinueve. Muy graves: discriminación, acoso, acuerdos manifiestamente ilegales con perjuicio grave, coartar el derecho de huelga, acoso laboral. O cometer una grave tras dos graves el año anterior."
+  },
+  {
+   "s": "B",
+   "t": "Graves: abuso de autoridad, no abstenerse, no guardar sigilo. Y leves: incorrección con compañeros, descuido o negligencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Sanciones?"
+  },
+  {
+   "s": "B",
+   "t": "Leves: amonestación. Graves: declaración del incumplimiento publicada en el Boletín Oficial del Estado, o perder la indemnización por cese."
+  },
+  {
+   "s": "B",
+   "t": "Muy graves: lo anterior, más destitución, e imposibilidad de ser alto cargo entre cinco y diez años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si es delito?"
+  },
+  {
+   "s": "B",
+   "t": "Se comunica al Fiscal General del Estado y se suspende el procedimiento. Y en las del artículo veintiocho, siempre hay que restituir lo cobrado e indemnizar a la Hacienda Pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién sanciona?"
+  },
+  {
+   "s": "B",
+   "t": "A un ministro o secretario de Estado, el Consejo de Ministros. Instruye la Oficina de Conflictos de Intereses. A otros altos cargos del Estado, el ministro de Hacienda. Y se inicia siempre de oficio, también por denuncia de un ciudadano."
+  },
+  {
+   "s": "A",
+   "t": "¿Prescripción?"
+  },
+  {
+   "s": "B",
+   "t": "Fácil: cinco, tres y uno. Muy graves, cinco años. Graves, tres. Leves, uno. Igual para infracciones y sanciones."
+  },
+  {
+   "s": "A",
+   "t": "Último título. El Consejo de Transparencia y Buen Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Organismo público adscrito al Ministerio de Hacienda. Con personalidad jurídica propia, plena capacidad de obrar, autonomía y plena independencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Sus órganos?"
+  },
+  {
+   "s": "B",
+   "t": "Dos. La Comisión de Transparencia y Buen Gobierno y el Presidente, que preside las dos cosas."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién forma la Comisión?"
+  },
+  {
+   "s": "B",
+   "t": "El presidente, un diputado, un senador, y un representante de cada uno de estos: Tribunal de Cuentas, Defensor del Pueblo, Agencia de Protección de Datos, Secretaría de Estado de Administraciones Públicas y Autoridad Independiente de Responsabilidad Fiscal. Sin sueldo, salvo el presidente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el presidente cómo se nombra?"
+  },
+  {
+   "s": "B",
+   "t": "Por real decreto, para cinco años no renovables. Antes comparece en el Congreso, y la comisión debe refrendarlo por mayoría absoluta en un mes natural."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué hace el presidente?"
+  },
+  {
+   "s": "B",
+   "t": "Entre otras cosas, adopta criterios de interpretación uniforme, conoce de las reclamaciones e insta el procedimiento sancionador. Y el Consejo presenta una memoria anual a las Cortes."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo de las disposiciones?"
+  },
+  {
+   "s": "B",
+   "t": "Dos ideas. Primera: el interesado en un procedimiento en curso accede a sus documentos por la ley de procedimiento, no por esta. Segunda, la entrada en vigor escalonada."
+  },
+  {
+   "s": "A",
+   "t": "Cuéntame."
+  },
+  {
+   "s": "B",
+   "t": "El título dos, buen gobierno, entró al día siguiente de publicarse. Los títulos preliminar, uno y tres, al año. Y comunidades y entidades locales tuvieron dos años para adaptarse."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Los plazos del acceso, en orden: «diez, quince, uno, uno, diez». Diez días para aclarar. Quince días de alegaciones de terceros. Un mes para resolver, más otro de ampliación. Diez días para dar el acceso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la reclamación?"
+  },
+  {
+   "s": "B",
+   "t": "«Un mes para reclamar, tres para contestar». Como un trimestre de espera."
+  },
+  {
+   "s": "B",
+   "t": "Y la prescripción, «cinco, tres, uno», como una cuenta atrás."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo del cien mil?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en «cien, cuarenta, cinco». Cien mil euros de subvención, o cuarenta por ciento de ingresos con un mínimo de cinco mil."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Las universidades públicas están en la letra d del artículo dos. Todas las personas tienen derecho de acceso, sin motivar. Un mes para resolver, ampliable otro. Silencio negativo."
+  },
+  {
+   "s": "B",
+   "t": "Reclamación potestativa al Consejo en un mes, resuelta en tres. Ideología, religión y afiliación: consentimiento expreso y por escrito. Infracciones económicas: muy graves. Inhabilitación de cinco a diez años. Presidente del Consejo, cinco años no renovables."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Primera. ¿Qué plazo tiene el órgano para resolver una solicitud de acceso? A, diez días. B, un mes. C, tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Un mes, ampliable otro. Tres meses es para la reclamación ante el Consejo."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. ¿Qué efecto tiene el silencio en una solicitud de acceso? A, estimatorio. B, desestimatorio. C, no produce efectos."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Se entiende desestimada. Silencio negativo."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. Para acceder a datos de afiliación sindical, ¿qué hace falta? A, consentimiento expreso y por escrito. B, una norma con rango de ley. C, solo una ponderación."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. Ideología, afiliación, religión y creencias exigen consentimiento expreso y por escrito. La norma con rango de ley vale para salud o datos genéticos."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿En qué plazo prescriben las infracciones graves de buen gobierno? A, un año. B, tres años. C, cinco años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, tres años. Cinco las muy graves y uno las leves."
+  },
+  {
+   "s": "A",
+   "t": "Y con esto cerramos el tema treinta y seis. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias a ti, Laura. Y a quien nos escucha, mucho ánimo. Hasta la próxima."
+  }
+ ]
+}

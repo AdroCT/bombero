@@ -1,0 +1,590 @@
+{
+ "id": "U07",
+ "title": "Régimen disciplinario de los funcionarios",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema siete, que corresponde al tema trece del programa: el Reglamento de Régimen Disciplinario de los Funcionarios de la Administración del Estado."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy hablamos de faltas, sanciones y expedientes. Un tema muy de memoria, pero con mucha lógica detrás."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en el día a día de un administrativo de la URJC, la u-erre-jota-ce, para qué sirve?"
+  },
+  {
+   "s": "B",
+   "t": "Para mucho. En el servicio de personal se tramitan expedientes disciplinarios: notificaciones, plazos, el registro de sanciones. Y además, conviene saber qué conductas propias pueden ser falta. Llegar tarde, faltar un día, no guardar sigilo…"
+  },
+  {
+   "s": "A",
+   "t": "Vale, empezamos. ¿Qué norma es?"
+  },
+  {
+   "s": "B",
+   "t": "El Real Decreto treinta y tres de mil novecientos ochenta y seis, de diez de enero. Se aprobó en desarrollo de la Ley treinta de mil novecientos ochenta y cuatro, de Medidas para la Reforma de la Función Pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué hizo falta un reglamento nuevo?"
+  },
+  {
+   "s": "B",
+   "t": "Porque esa ley cambió el número y la tipificación de las faltas muy graves. Y eso obligó a reajustar las graves y las leves y a precisar las sanciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Trajo novedades?"
+  },
+  {
+   "s": "B",
+   "t": "Dos importantes. La novedad sustancial: el trámite de audiencia y vista del expediente. Y otra: que la cancelación de las faltas impide apreciar reincidencia."
+  },
+  {
+   "s": "A",
+   "t": "Apuntado. Audiencia y vista, y cancelación sin reincidencia."
+  },
+  {
+   "s": "B",
+   "t": "Se aprobó a propuesta del Ministro de la Presidencia, con informe de la Comisión Superior de Personal y de acuerdo con el Consejo de Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "A los funcionarios incluidos en la Ley treinta de mil novecientos ochenta y cuatro. A los funcionarios en prácticas, en la medida en que les sea aplicable. Y tiene carácter supletorio para los demás funcionarios de las Administraciones públicas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si además hay delito?"
+  },
+  {
+   "s": "B",
+   "t": "El régimen disciplinario es sin perjuicio de la responsabilidad civil o penal. Son cosas distintas y pueden ir a la vez."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las faltas. ¿Qué clases hay?"
+  },
+  {
+   "s": "B",
+   "t": "Tres: muy graves, graves y leves."
+  },
+  {
+   "s": "A",
+   "t": "Empieza por las muy graves."
+  },
+  {
+   "s": "B",
+   "t": "Son catorce, de la a a la n. Las cuento agrupadas para que se queden mejor."
+  },
+  {
+   "s": "B",
+   "t": "Primer grupo, lealtad e igualdad: incumplir el deber de fidelidad a la Constitución, y toda actuación que suponga discriminación por raza, sexo, religión, lengua, opinión o cualquier otra condición."
+  },
+  {
+   "s": "B",
+   "t": "Segundo grupo, el servicio: el abandono de servicio, y la notoria falta de rendimiento que comporte inhibición."
+  },
+  {
+   "s": "B",
+   "t": "Tercer grupo, la legalidad: adoptar acuerdos manifiestamente ilegales que causen perjuicio grave, y publicar o usar indebidamente secretos oficiales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las de política y sindicatos?"
+  },
+  {
+   "s": "B",
+   "t": "Ahí va el cuarto grupo. Violar la neutralidad política para influir en procesos electorales. Incumplir las normas de incompatibilidades. Obstaculizar las libertades públicas y los derechos sindicales. Y los actos limitativos de la libre expresión."
+  },
+  {
+   "s": "B",
+   "t": "Quinto grupo, la huelga, que tiene tres: coartar el libre ejercicio del derecho de huelga, participar en huelgas quien la tenga prohibida por ley, e incumplir los servicios esenciales en caso de huelga."
+  },
+  {
+   "s": "A",
+   "t": "Tres de huelga. ¿Y falta una?"
+  },
+  {
+   "s": "B",
+   "t": "La última, la letra n: haber sido sancionado por tres faltas graves en un período de un año."
+  },
+  {
+   "s": "A",
+   "t": "Tres graves en un año, una muy grave. Fíjate."
+  },
+  {
+   "s": "B",
+   "t": "Y ahora un truco para no confundirlas con las graves. Fíjate en los adjetivos."
+  },
+  {
+   "s": "A",
+   "t": "A ver…"
+  },
+  {
+   "s": "B",
+   "t": "Acuerdos ilegales con perjuicio grave: muy grave. Informes o acuerdos ilegales con perjuicio, pero sin llegar a eso: grave."
+  },
+  {
+   "s": "B",
+   "t": "Notoria falta de rendimiento con inhibición: muy grave. Falta de rendimiento que afecta al normal funcionamiento: grave."
+  },
+  {
+   "s": "B",
+   "t": "Y en incompatibilidades: incumplir las normas, muy grave. Incumplir solo plazos o trámites, sin seguir en situación de incompatibilidad, grave."
+  },
+  {
+   "s": "A",
+   "t": "Claro. Muy grave si es fondo, grave si es forma o es menos intenso."
+  },
+  {
+   "s": "B",
+   "t": "Exacto."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las graves."
+  },
+  {
+   "s": "B",
+   "t": "Son dieciséis, de la a a la p, pasando por la eñe. Te digo las más preguntables."
+  },
+  {
+   "s": "B",
+   "t": "Falta de obediencia debida a los superiores. Abuso de autoridad. Delito doloso relacionado con el servicio. Y la tolerancia de los superiores con faltas graves o muy graves de sus subordinados."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que el jefe que mira para otro lado también comete falta."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Más: grave desconsideración con superiores, compañeros o subordinados. Causar daños graves en locales, material o documentos. E intervenir en un procedimiento cuando hay causa de abstención."
+  },
+  {
+   "s": "A",
+   "t": "Esa me la apunto. Si tramito el expediente de matrícula de mi propio hijo, por ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Buen ejemplo. Ahí tendrías que abstenerte. Sigo: no guardar el debido sigilo, cuando cause perjuicio o se use en provecho propio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las de horario?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí están los números. Incumplir la jornada sin justificar, si acumulado suma un mínimo de diez horas al mes."
+  },
+  {
+   "s": "B",
+   "t": "Y la tercera falta injustificada de asistencia en tres meses, cuando las dos anteriores se sancionaron como leves."
+  },
+  {
+   "s": "A",
+   "t": "Diez horas al mes. Y tercera falta en tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Y el mes es natural: del día primero al último de cada mes del año."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué más?"
+  },
+  {
+   "s": "B",
+   "t": "La grave perturbación del servicio. El atentado grave a la dignidad de los funcionarios o de la Administración. La grave falta de consideración con los administrados. Y la última, la letra p: intentar evadir los sistemas de control horario."
+  },
+  {
+   "s": "A",
+   "t": "O sea, fichar por un compañero."
+  },
+  {
+   "s": "B",
+   "t": "Típico ejemplo, sí. Grave."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las leves?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco. Incumplir el horario sin llegar a grave. Faltar un día sin justificar. La incorrección con el público, superiores, compañeros o subordinados. El descuido o negligencia. Y una cláusula residual: incumplir deberes que no sean falta grave ni muy grave."
+  },
+  {
+   "s": "A",
+   "t": "Ojo con esto. Incorrección con el público es leve, pero grave falta de consideración con los administrados es grave."
+  },
+  {
+   "s": "B",
+   "t": "Muy bien. Y faltar un día es leve. La tercera falta en tres meses, con las dos anteriores sancionadas, ya es grave."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a quién responde."
+  },
+  {
+   "s": "B",
+   "t": "Responden también los funcionarios en situación distinta del servicio activo, por las faltas propias de su situación. Si no puede cumplir la sanción en ese momento, se cumplirá cuando cambie de situación, salvo que haya prescrito."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si deja de ser funcionario?"
+  },
+  {
+   "s": "B",
+   "t": "No se le puede exigir responsabilidad disciplinaria por actos posteriores a la pérdida de la condición. Pero eso no le libra de la responsabilidad civil o penal por lo que hizo siendo funcionario."
+  },
+  {
+   "s": "A",
+   "t": "Inductores y encubridores."
+  },
+  {
+   "s": "B",
+   "t": "Quien induce a otro a cometer una falta incurre en la misma responsabilidad. Y el encubridor responde si encubre faltas consumadas muy graves o graves, y de ello se derivan graves daños para la Administración o los ciudadanos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el encubridor de una falta leve?"
+  },
+  {
+   "s": "B",
+   "t": "No está previsto. Ojo con esto."
+  },
+  {
+   "s": "A",
+   "t": "Vamos a las sanciones."
+  },
+  {
+   "s": "B",
+   "t": "El catálogo: separación del servicio, suspensión de funciones, traslado con cambio de residencia y apercibimiento. Había otra, la letra d, pero está derogada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué sanción va con cada falta?"
+  },
+  {
+   "s": "B",
+   "t": "La separación del servicio, únicamente por faltas muy graves. La suspensión y el traslado, por faltas graves o muy graves. Y las leves, en la práctica, apercibimiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura la suspensión de funciones?"
+  },
+  {
+   "s": "B",
+   "t": "Por falta muy grave, entre tres y seis años. Por falta grave, no más de tres años."
+  },
+  {
+   "s": "A",
+   "t": "Muy grave, de tres a seis. Grave, hasta tres."
+  },
+  {
+   "s": "B",
+   "t": "Y un detalle: si la suspensión firme no supera el tiempo que pasó en suspensión provisional, no implica necesariamente perder el puesto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el traslado con cambio de residencia?"
+  },
+  {
+   "s": "B",
+   "t": "El sancionado no puede volver a obtener destino en la localidad de la que lo trasladaron durante tres años si fue por falta muy grave, o un año si fue por grave. Contando desde que se hizo el traslado."
+  },
+  {
+   "s": "A",
+   "t": "¿Hace falta expediente siempre?"
+  },
+  {
+   "s": "B",
+   "t": "Para las graves y muy graves, sí, expediente conforme al Título Dos. Para las leves no es preceptivo. Pero el trámite de audiencia al inculpado hay que darlo en todo caso."
+  },
+  {
+   "s": "A",
+   "t": "Ahora la extinción de la responsabilidad."
+  },
+  {
+   "s": "B",
+   "t": "Cinco causas: cumplimiento de la sanción, muerte, prescripción de la falta o de la sanción, indulto y amnistía."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si pierde la condición de funcionario a mitad del expediente?"
+  },
+  {
+   "s": "B",
+   "t": "Se declara extinguido el procedimiento y se archivan las actuaciones, salvo que el interesado pida que continúe. Y se dejan sin efecto las medidas provisionales."
+  },
+  {
+   "s": "A",
+   "t": "La prescripción, que esto cae fijo."
+  },
+  {
+   "s": "B",
+   "t": "Faltas muy graves, seis años. Graves, dos años. Leves, un mes. Y las sanciones prescriben en los mismos plazos: seis años, dos años y un mes."
+  },
+  {
+   "s": "A",
+   "t": "Seis, dos y uno. Años, años… y mes."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Las faltas prescriben desde que se cometieron. Y el plazo se interrumpe al iniciarse el procedimiento, pero vuelve a correr si el expediente está paralizado más de seis meses por causa no imputable al funcionario."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las sanciones desde cuándo?"
+  },
+  {
+   "s": "B",
+   "t": "Desde el día siguiente a que la resolución sea firme, o desde que se quebrante su cumplimiento."
+  },
+  {
+   "s": "A",
+   "t": "Entramos en el procedimiento. ¿Y si hay delito por medio?"
+  },
+  {
+   "s": "B",
+   "t": "Si el instructor ve indicios de delito, lo comunica a la autoridad que ordenó la incoación, para que lo traslade al Ministerio Fiscal. Y eso no impide seguir con el expediente."
+  },
+  {
+   "s": "A",
+   "t": "¿Nunca se para?"
+  },
+  {
+   "s": "B",
+   "t": "Hay una excepción. Si los hechos pueden ser delitos de los funcionarios en el ejercicio de sus cargos o contra los derechos de las personas, se suspende la tramitación hasta que haya resolución judicial."
+  },
+  {
+   "s": "A",
+   "t": "¿Y un funcionario procesado?"
+  },
+  {
+   "s": "B",
+   "t": "El Subsecretario puede acordar su suspensión provisional como medida preventiva, y puede durar todo el procesamiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo empieza el expediente?"
+  },
+  {
+   "s": "B",
+   "t": "Siempre de oficio. Por propia iniciativa, por orden superior, por moción razonada de los subordinados o por denuncia. Y si hay denuncia, se comunica el acuerdo al firmante."
+  },
+  {
+   "s": "A",
+   "t": "Siempre de oficio, aunque haya denuncia."
+  },
+  {
+   "s": "B",
+   "t": "Justo. Antes puede abrirse una información reservada, que es potestativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién incoa?"
+  },
+  {
+   "s": "B",
+   "t": "El Subsecretario del departamento, en todo caso. Los Directores generales, respecto de su personal. Y los Delegados del Gobierno, en su ámbito territorial."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el instructor?"
+  },
+  {
+   "s": "B",
+   "t": "Se nombra en la resolución de incoación. Debe ser funcionario de un cuerpo de igual o superior grupo que el inculpado. Y si hace falta, un secretario, que siempre debe ser funcionario."
+  },
+  {
+   "s": "A",
+   "t": "¿Puedo recusar al instructor?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, desde que sepas quién es. Ante la autoridad que lo nombró, que resuelve en tres días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y medidas provisionales?"
+  },
+  {
+   "s": "B",
+   "t": "Las adopta la autoridad que acordó la incoación. La más típica, la suspensión provisional. Pero nunca medidas que causen perjuicios irreparables o violen derechos."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los trámites y sus plazos."
+  },
+  {
+   "s": "B",
+   "t": "Lo primero que hace el instructor es tomar declaración al presunto inculpado. Después, el pliego de cargos, en un plazo no superior a un mes desde la incoación, ampliable."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué lleva el pliego?"
+  },
+  {
+   "s": "B",
+   "t": "Los hechos, en párrafos separados y numerados, la falta presunta y las sanciones aplicables. Y el instructor propone mantener o levantar la suspensión provisional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y luego?"
+  },
+  {
+   "s": "B",
+   "t": "Diez días para contestar el pliego y pedir pruebas. Un mes para practicarlas. El instructor puede denegar las innecesarias, motivadamente, y sin recurso."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede el secretario hacer las pruebas por él?"
+  },
+  {
+   "s": "B",
+   "t": "No. La intervención del instructor en todas las pruebas es esencial y no puede suplirla el secretario."
+  },
+  {
+   "s": "A",
+   "t": "¿Y después de la prueba?"
+  },
+  {
+   "s": "B",
+   "t": "Vista del expediente, diez días. Propuesta de resolución, en los diez días siguientes. Alegaciones a la propuesta, otros diez. Y el expediente va al órgano que acordó la incoación."
+  },
+  {
+   "s": "A",
+   "t": "Diez, diez y diez."
+  },
+  {
+   "s": "B",
+   "t": "Casi todo es diez. Lo que no es diez es un mes: el pliego y la prueba."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la resolución?"
+  },
+  {
+   "s": "B",
+   "t": "En diez días, salvo en caso de separación del servicio. Motivada. Y no puede aceptar hechos distintos de los del pliego y la propuesta, aunque sí valorarlos jurídicamente de otra forma."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién sanciona?"
+  },
+  {
+   "s": "B",
+   "t": "La separación del servicio, el Consejo de Ministros. La suspensión y el traslado, los Ministros y Secretarios de Estado, o los Subsecretarios por delegación. Y el apercibimiento, el Subsecretario, los Directores generales o los Delegados del Gobierno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí está la clave para nosotros: la disposición adicional segunda. En las universidades, incoar y resolver los expedientes del profesorado y del personal de administración y servicios corresponde a los Rectores."
+  },
+  {
+   "s": "A",
+   "t": "¿Siempre?"
+  },
+  {
+   "s": "B",
+   "t": "Salvo la separación del servicio, que la acuerda el Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "Rector, salvo separación. Apuntado."
+  },
+  {
+   "s": "B",
+   "t": "Y la ejecución: en un mes como máximo. Las sanciones se anotan en el Registro Central de Personal. Y las canceladas, o que pudieron serlo, nunca cuentan para la reincidencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el expedientado es delegado sindical?"
+  },
+  {
+   "s": "B",
+   "t": "Se notifica la incoación a la sección sindical o a la junta de personal para que sean oídos. También si la incoación es dentro del año siguiente a su cese, o si es candidato en período electoral."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Prescripción: seis, dos, uno. Seis años, dos años, un mes. Sirve para faltas y para sanciones."
+  },
+  {
+   "s": "B",
+   "t": "Suspensión: muy grave, de tres a seis años. Grave, hasta tres. Y en el traslado, tres años o uno sin volver a la localidad."
+  },
+  {
+   "s": "A",
+   "t": "Y en el procedimiento, todo diez, salvo pliego y prueba, que son un mes."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y para las huelgas, tres muy graves: coartar, participar si te está prohibido y no cubrir servicios esenciales."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Tres graves en un año, muy grave. Diez horas al mes de jornada, grave. Faltar un día, leve. Separación, solo por muy grave y la acuerda el Consejo de Ministros. Rector en la universidad, salvo separación. Leves sin expediente, pero con audiencia."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. Una falta grave prescribe a los: ¿a, seis meses; b, dos años; c, seis años?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Dos años. Seis años son las muy graves y un mes las leves."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. Incumplir la jornada sin justificar es falta grave si acumulado supone al menos: ¿a, cinco horas al mes; b, diez horas al mes; c, diez horas al trimestre?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Diez horas al mes, y mes natural."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. En la universidad, la separación del servicio de un funcionario del personal de administración y servicios la acuerda: ¿a, el Rector; b, el Consejo de Gobierno; c, el Consejo de Ministros?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La c. El Rector incoa y resuelve todo lo demás, pero la separación es del Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. El plazo para contestar al pliego de cargos es: ¿a, diez días; b, quince días; c, un mes?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La a. Diez días. Un mes es para formular el pliego y para practicar la prueba."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema siete. Recuerda: seis, dos, uno."
+  },
+  {
+   "s": "B",
+   "t": "Gracias por escuchar. ¡Hasta el próximo episodio!"
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "id": "U04",
+ "title": "Jurisdicción Contencioso administrativa",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema cuatro: la Ley veintinueve de mil novecientos noventa y ocho, de la Jurisdicción Contencioso administrativa."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos. Hoy salimos de la Administración y entramos en los juzgados, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Eso es, Laura. Cuando se agota la vía administrativa, el ciudadano puede ir a los tribunales. Y esta ley regula ese proceso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a un administrativo de la universidad le toca esto?"
+  },
+  {
+   "s": "B",
+   "t": "Más de lo que parece. Cuando un estudiante o un profesor recurre una resolución ante el juzgado, alguien tiene que preparar y enviar el expediente. Con plazos y formato. Y si no se envía, hay multas."
+  },
+  {
+   "s": "A",
+   "t": "Vale, me has convencido. ¿De qué conoce esta jurisdicción?"
+  },
+  {
+   "s": "B",
+   "t": "De tres cosas. La actuación de las Administraciones sujeta al Derecho Administrativo. Las disposiciones generales de rango inferior a la ley, es decir, los reglamentos. Y los decretos legislativos cuando se exceden de la delegación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué materias entran?"
+  },
+  {
+   "s": "B",
+   "t": "Entre otras: los contratos administrativos y la preparación y adjudicación de los demás contratos públicos. Los actos de las corporaciones de Derecho público. Y la responsabilidad patrimonial."
+  },
+  {
+   "s": "B",
+   "t": "Con la responsabilidad patrimonial ojo: la Administración no puede ser demandada por eso ante los órdenes civil o social. Aunque concurra con particulares o tenga un seguro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué queda fuera?"
+  },
+  {
+   "s": "B",
+   "t": "Lo atribuido a los órdenes civil, penal y social. El recurso contencioso disciplinario militar. Los conflictos de jurisdicción y de atribuciones. Y las normas forales fiscales vascas, que van al Tribunal Constitucional."
+  },
+  {
+   "s": "A",
+   "t": "He leído que la jurisdicción es improrrogable."
+  },
+  {
+   "s": "B",
+   "t": "Sí. Y los jueces aprecian de oficio su falta de jurisdicción, oyendo a las partes y al Ministerio Fiscal diez días."
+  },
+  {
+   "s": "A",
+   "t": "Órganos. ¿Cuántos hay?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco. Juzgados de lo Contencioso administrativo. Juzgados Centrales. Salas de los Tribunales Superiores de Justicia. Sala de la Audiencia Nacional. Y Sala del Tribunal Supremo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo sé cuál toca?"
+  },
+  {
+   "s": "B",
+   "t": "A grandes rasgos: los Juzgados ven actos de entidades locales y algunos de las comunidades autónomas, como personal, sanciones hasta sesenta mil euros o responsabilidad patrimonial hasta treinta mil cincuenta euros."
+  },
+  {
+   "s": "B",
+   "t": "Los Juzgados Centrales, ciertos actos de Ministros y Secretarios de Estado en personal. La Audiencia Nacional, en general, los actos de Ministros y Secretarios de Estado. Y el Supremo, los del Consejo de Ministros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los Tribunales Superiores de Justicia?"
+  },
+  {
+   "s": "B",
+   "t": "Ven, entre otras cosas, las disposiciones generales de comunidades y entidades locales. Y tienen una cláusula residual: lo que no esté atribuido a otro órgano. Además resuelven las apelaciones contra sentencias de los Juzgados."
+  },
+  {
+   "s": "A",
+   "t": "Una cosa práctica: ¿dónde demando por territorio?"
+  },
+  {
+   "s": "B",
+   "t": "Regla general: donde tenga su sede el órgano que dictó el acto. Pero en responsabilidad patrimonial, personal, propiedades especiales y sanciones, el demandante elige: su domicilio o la sede del órgano."
+  },
+  {
+   "s": "A",
+   "t": "O sea, un funcionario con un problema de personal puede elegir su domicilio."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Con un matiz: si el acto es de una comunidad o entidad local, la elección se limita a la circunscripción del Tribunal Superior de Justicia donde está la sede del órgano."
+  },
+  {
+   "s": "A",
+   "t": "Las partes. ¿Quién puede recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "Quien tenga un derecho o interés legítimo. Las corporaciones, asociaciones y sindicatos para intereses colectivos. Las Administraciones para defender su ámbito. El Ministerio Fiscal en los casos de la ley. Y cualquier ciudadano con la acción popular, cuando una ley la prevea."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la propia Administración contra su acto?"
+  },
+  {
+   "s": "B",
+   "t": "Puede, pero antes tiene que declararlo lesivo. Es el recurso de lesividad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién NO puede recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "Los órganos de la propia Administración y los miembros de sus órganos colegiados, salvo que una ley lo autorice. Los particulares que actúan por delegación de la Administración. Y las entidades dependientes contra su Administración matriz, salvo estatuto de autonomía."
+  },
+  {
+   "s": "A",
+   "t": "Interesante. Un miembro del Consejo de Gobierno de la universidad no puede recurrir un acuerdo de ese Consejo, salvo que lo permita una ley."
+  },
+  {
+   "s": "B",
+   "t": "Eso dice la regla general del artículo veinte, sí."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las aseguradoras?"
+  },
+  {
+   "s": "B",
+   "t": "Las de la Administración siempre son parte codemandada."
+  },
+  {
+   "s": "A",
+   "t": "Abogado y procurador. ¿Siempre?"
+  },
+  {
+   "s": "B",
+   "t": "Ante un Juzgado, órgano unipersonal, el procurador es potestativo y el abogado obligatorio. Ante una Sala, órgano colegiado, los dos son obligatorios."
+  },
+  {
+   "s": "B",
+   "t": "Y una excepción muy preguntada: los funcionarios pueden ir por sí mismos en defensa de sus derechos estatutarios, en cuestiones de personal que no impliquen la separación de empleados públicos inamovibles."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué se puede recurrir?"
+  },
+  {
+   "s": "B",
+   "t": "Las disposiciones generales y los actos expresos y presuntos que pongan fin a la vía administrativa. Los de trámite, solo si deciden el fondo, impiden continuar o causan indefensión o perjuicio irreparable."
+  },
+  {
+   "s": "B",
+   "t": "Y también la inactividad de la Administración y la vía de hecho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué no?"
+  },
+  {
+   "s": "B",
+   "t": "Los actos que reproducen otros anteriores definitivos y firmes. Y los que confirman actos consentidos por no haberlos recurrido a tiempo."
+  },
+  {
+   "s": "A",
+   "t": "Explícame la inactividad."
+  },
+  {
+   "s": "B",
+   "t": "Si la Administración está obligada a una prestación concreta y no la cumple, el interesado reclama. Si en tres meses no cumple ni hay acuerdo, puede recurrir."
+  },
+  {
+   "s": "B",
+   "t": "Y si no ejecuta un acto firme, el interesado pide que lo ejecute. Si en un mes no lo hace, recurso por procedimiento abreviado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la vía de hecho?"
+  },
+  {
+   "s": "B",
+   "t": "Es una actuación material sin cobertura legal. El interesado puede requerir que cese. Si no se atiende en diez días, recurre. Y si no requiere, puede recurrir directamente."
+  },
+  {
+   "s": "A",
+   "t": "Pretensiones. ¿Qué se puede pedir?"
+  },
+  {
+   "s": "B",
+   "t": "La anulación del acto o disposición. O la plena jurisdicción: además, que se reconozca una situación jurídica individualizada y se restablezca, con indemnización incluida."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el juez puede ir más allá de lo que se pide?"
+  },
+  {
+   "s": "B",
+   "t": "Juzga dentro de las pretensiones y de los motivos alegados. Si ve otro motivo, lo somete a las partes con diez días para alegar. Es el planteamiento de tesis. Y contra esa providencia no cabe recurso."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a los plazos para interponer. Esto sí que cae."
+  },
+  {
+   "s": "B",
+   "t": "Seguro. Contra un acto expreso o una disposición: dos meses desde el día siguiente a la notificación o publicación."
+  },
+  {
+   "s": "B",
+   "t": "Contra un acto presunto, por silencio: seis meses desde el día siguiente a producirse."
+  },
+  {
+   "s": "A",
+   "t": "Dos meses expreso, seis meses presunto."
+  },
+  {
+   "s": "B",
+   "t": "Contra la inactividad: dos meses desde que vencen sus plazos. Contra la vía de hecho: diez días si hubo requerimiento, veinte días si no. Y la lesividad, dos meses desde la declaración de lesividad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si antes he presentado un recurso de reposición?"
+  },
+  {
+   "s": "B",
+   "t": "Entonces el plazo cuenta desde que te notifican la resolución de la reposición, o desde que se entiende desestimada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y litigios entre Administraciones?"
+  },
+  {
+   "s": "B",
+   "t": "No cabe recurso en vía administrativa. Pero una Administración puede requerir antes a la otra, en dos meses. Si no contesta en un mes, se entiende rechazado. Y luego, dos meses para recurrir."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo empieza el proceso?"
+  },
+  {
+   "s": "B",
+   "t": "Con un escrito de interposición muy breve: identifica el acto y pide que se tenga por interpuesto el recurso. Con la representación, la legitimación y una copia del acto."
+  },
+  {
+   "s": "B",
+   "t": "Si hay defectos, el Letrado de la Administración de Justicia da diez días para subsanar."
+  },
+  {
+   "s": "A",
+   "t": "Y ahora lo nuestro: el expediente."
+  },
+  {
+   "s": "B",
+   "t": "El Letrado reclama el expediente a la Administración. Plazo de remisión: veinte días improrrogables. Completo, en soporte electrónico, foliado, autentificado y con índice."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la universidad no lo manda?"
+  },
+  {
+   "s": "B",
+   "t": "Se reitera la reclamación. Si en diez días no llega, previo apercibimiento, multa coercitiva de trescientos a mil doscientos euros a la autoridad o empleado responsable. Reiterable cada veinte días."
+  },
+  {
+   "s": "B",
+   "t": "Y tras las tres primeras multas sin éxito, se da cuenta al Ministerio Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! O sea, que la multa la puede pagar personalmente quien se retrasa."
+  },
+  {
+   "s": "B",
+   "t": "Si se le puede individualizar, sí. Si no, la paga la Administración, que luego puede repercutirla."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el emplazamiento?"
+  },
+  {
+   "s": "B",
+   "t": "La Administración, al recibir la petición del expediente, notifica en cinco días a los interesados y les emplaza para personarse como demandados en nueve días."
+  },
+  {
+   "s": "B",
+   "t": "La propia Administración se entiende personada por el simple envío del expediente."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se puede inadmitir el recurso?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando conste de forma inequívoca y manifiesta: falta de jurisdicción o incompetencia, falta de legitimación, actividad no impugnable o plazo caducado. Antes se oye a las partes diez días."
+  },
+  {
+   "s": "A",
+   "t": "Seguimos. La demanda."
+  },
+  {
+   "s": "B",
+   "t": "Recibido el expediente, el recurrente tiene veinte días para presentar la demanda. Con hechos, fundamentos de Derecho y pretensiones, separados."
+  },
+  {
+   "s": "B",
+   "t": "Y ojo: puede alegar cualquier motivo, aunque no lo planteara ante la Administración."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si se pasa del plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Se declara la caducidad por auto. Pero se admite la demanda si se presenta dentro del mismo día en que se notifica ese auto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la contestación?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte días también. Contesta primero la Administración y luego los demás demandados. Y dentro de los primeros cinco días de ese plazo, los demandados pueden plantear alegaciones previas sobre incompetencia o inadmisibilidad."
+  },
+  {
+   "s": "A",
+   "t": "Prueba."
+  },
+  {
+   "s": "B",
+   "t": "Se pide por otrosí en la demanda o la contestación. Se abre cuando hay disconformidad en los hechos. Y si se recurre una sanción, siempre que haya disconformidad en los hechos. Plazo de práctica: treinta días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y después?"
+  },
+  {
+   "s": "B",
+   "t": "Vista o conclusiones. Las conclusiones, diez días sucesivos para cada parte. Y en ellas no se pueden plantear cuestiones nuevas."
+  },
+  {
+   "s": "A",
+   "t": "Sentencia. ¿Plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Diez días desde que el pleito se declara concluso. Y puede ser de inadmisibilidad, estimación o desestimación, con pronunciamiento sobre costas."
+  },
+  {
+   "s": "A",
+   "t": "¿Causas de inadmisibilidad en sentencia?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco: falta de jurisdicción; recurso de persona incapaz, mal representada o no legitimada; actos no impugnables; cosa juzgada o litispendencia; y escrito presentado fuera de plazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo se estima?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando la actuación incurre en cualquier infracción del ordenamiento, incluida la desviación de poder. Que es usar potestades administrativas para fines distintos de los fijados por el ordenamiento."
+  },
+  {
+   "s": "A",
+   "t": "¿El juez puede redactar el reglamento nuevo o decidir lo que la Administración tenía que decidir con discrecionalidad?"
+  },
+  {
+   "s": "B",
+   "t": "No. Ni la redacción de los preceptos que sustituyen a los anulados, ni el contenido discrecional de los actos anulados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los efectos?"
+  },
+  {
+   "s": "B",
+   "t": "La inadmisión o desestimación, solo entre las partes. La anulación de un acto, para todas las personas afectadas. Y la anulación de una disposición general, efectos generales desde que se publica el fallo."
+  },
+  {
+   "s": "A",
+   "t": "Otras formas de terminar."
+  },
+  {
+   "s": "B",
+   "t": "Desistimiento del recurrente, en cualquier momento antes de la sentencia. Allanamiento del demandado. Satisfacción extraprocesal, cuando la Administración reconoce totalmente lo pedido. Y conciliación o transacción."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo universitario de satisfacción extraprocesal."
+  },
+  {
+   "s": "B",
+   "t": "Un estudiante recurre la denegación de un reconocimiento de créditos. Durante el pleito, la universidad revisa y le reconoce todo lo que pedía. Se comunica al juez, que oye a las partes cinco días y archiva por auto."
+  },
+  {
+   "s": "A",
+   "t": "El procedimiento abreviado. ¿Para qué asuntos?"
+  },
+  {
+   "s": "B",
+   "t": "Lo ven los Juzgados y los Juzgados Centrales. Para cuestiones de personal, extranjería, inadmisión de asilo, dopaje en disciplina deportiva y asuntos de cuantía no superior a treinta mil euros."
+  },
+  {
+   "s": "A",
+   "t": "Personal. Eso a la universidad le toca de lleno."
+  },
+  {
+   "s": "B",
+   "t": "Totalmente. Empieza directamente con demanda. El Letrado cita a las partes a una vista y pide el expediente con al menos quince días de antelación a esa vista."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no va nadie a la vista?"
+  },
+  {
+   "s": "B",
+   "t": "Si no comparece nadie, o solo el demandado, el actor se tiene por desistido y se le condena en costas. Si solo va el actor, la vista sigue."
+  },
+  {
+   "s": "B",
+   "t": "Y la sentencia se dicta en diez días, o incluso oralmente al terminar la vista."
+  },
+  {
+   "s": "A",
+   "t": "Recursos contra las resoluciones judiciales. Empezamos por la reposición."
+  },
+  {
+   "s": "B",
+   "t": "Contra providencias y autos no apelables ni recurribles en casación. Cinco días."
+  },
+  {
+   "s": "A",
+   "t": "Apelación."
+  },
+  {
+   "s": "B",
+   "t": "Son apelables las sentencias de los Juzgados y Juzgados Centrales, salvo las de cuantía no superior a treinta mil euros y las de materia electoral."
+  },
+  {
+   "s": "A",
+   "t": "¿Pero hay excepciones a esa excepción?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, siempre son apelables: las que declaran la inadmisibilidad, las de derechos fundamentales, las de litigios entre Administraciones, las de impugnación indirecta de disposiciones generales y las susceptibles de extensión de efectos."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Quince días desde la notificación, ante el Juzgado que dictó la sentencia, por escrito razonado. Y la apelación no impide la ejecución provisional."
+  },
+  {
+   "s": "A",
+   "t": "Casación."
+  },
+  {
+   "s": "B",
+   "t": "Ante el Tribunal Supremo. Solo cuestiones de derecho, no de hecho. Y se admite si hay interés casacional objetivo para formar jurisprudencia."
+  },
+  {
+   "s": "B",
+   "t": "Se prepara ante la Sala de instancia en treinta días. Y se interpone, también, en treinta días."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo se presume ese interés casacional?"
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo, cuando no hay jurisprudencia sobre la norma aplicada, cuando la sentencia se aparta deliberadamente de la jurisprudencia o cuando declara nula una disposición general."
+  },
+  {
+   "s": "A",
+   "t": "¿Y revisión de sentencias firmes?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando se recobran documentos decisivos, cuando la sentencia se basó en documentos falsos o en testigos condenados por falso testimonio, o cuando hubo cohecho, prevaricación, violencia o maquinación fraudulenta."
+  },
+  {
+   "s": "A",
+   "t": "Ejecución de sentencias."
+  },
+  {
+   "s": "B",
+   "t": "Hacer ejecutar las sentencias corresponde exclusivamente a los jueces de este orden. Firme la sentencia, se comunica en diez días al órgano responsable de cumplirla."
+  },
+  {
+   "s": "B",
+   "t": "Si en dos meses no se cumple, cualquiera de las partes puede pedir la ejecución forzosa."
+  },
+  {
+   "s": "A",
+   "t": "¿La Administración puede negarse a cumplir?"
+  },
+  {
+   "s": "B",
+   "t": "No puede suspender el cumplimiento ni declarar la inejecución. Si hay imposibilidad material o legal, lo comunica al juez en esos dos meses, y el juez decide y fija, en su caso, una indemnización."
+  },
+  {
+   "s": "B",
+   "t": "Y son nulos de pleno derecho los actos dictados para eludir el cumplimiento de una sentencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la condena es a pagar dinero?"
+  },
+  {
+   "s": "B",
+   "t": "Si hace falta una modificación presupuestaria, debe concluir en tres meses. Se pagan intereses legales. Y si hay falta de diligencia, el juez puede subir el interés dos puntos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y multas para quien no cumple?"
+  },
+  {
+   "s": "B",
+   "t": "Multas coercitivas de ciento cincuenta a mil quinientos euros a autoridades y funcionarios, reiterables. Y se puede deducir testimonio para responsabilidad penal."
+  },
+  {
+   "s": "A",
+   "t": "No confundir con las del expediente."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Expediente: trescientos a mil doscientos. Ejecución de sentencias: ciento cincuenta a mil quinientos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la extensión de efectos?"
+  },
+  {
+   "s": "B",
+   "t": "En materia tributaria, de personal y de unidad de mercado. Si otra persona está en idéntica situación, el juez es competente por territorio, y lo pide en el plazo de un año desde la última notificación de la sentencia."
+  },
+  {
+   "s": "A",
+   "t": "Esto en personal universitario puede ser útil. Si un compañero gana un complemento y yo estoy igual…"
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Puedes pedir que se te extiendan los efectos, sin pleitear de nuevo."
+  },
+  {
+   "s": "A",
+   "t": "Procedimientos especiales. Derechos fundamentales."
+  },
+  {
+   "s": "B",
+   "t": "Es el amparo judicial del artículo cincuenta y tres punto dos de la Constitución. Tramitación preferente. Plazo de interposición: diez días."
+  },
+  {
+   "s": "B",
+   "t": "Demanda en ocho días, alegaciones en ocho días, prueba hasta veinte días y sentencia en cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el derecho de reunión?"
+  },
+  {
+   "s": "B",
+   "t": "Contra la prohibición o la modificación de una reunión, recurso en las cuarenta y ocho horas siguientes. Audiencia en cuatro días. Y sin ulterior recurso."
+  },
+  {
+   "s": "A",
+   "t": "¿La cuestión de ilegalidad?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando un juez anula un acto porque el reglamento que aplica es ilegal, y no es competente para anular ese reglamento, plantea la cuestión al tribunal competente. Mediante auto, en los cinco días siguientes a la firmeza de la sentencia."
+  },
+  {
+   "s": "A",
+   "t": "Disposiciones comunes. Plazos."
+  },
+  {
+   "s": "B",
+   "t": "Son improrrogables. Pero se admite el escrito presentado dentro del día en que se notifica la resolución que da por perdido el trámite, salvo para preparar o interponer recursos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y agosto?"
+  },
+  {
+   "s": "B",
+   "t": "En agosto no corre ningún plazo de esta ley. Salvo en el procedimiento de derechos fundamentales, donde agosto es hábil."
+  },
+  {
+   "s": "A",
+   "t": "Medidas cautelares."
+  },
+  {
+   "s": "B",
+   "t": "Se pueden pedir en cualquier momento del proceso. Proceden únicamente cuando la ejecución del acto podría hacer perder al recurso su finalidad legítima. Y se pueden denegar si causan una perturbación grave de los intereses generales."
+  },
+  {
+   "s": "B",
+   "t": "Se tramitan en pieza separada: audiencia de hasta diez días y auto en cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si es urgentísimo?"
+  },
+  {
+   "s": "B",
+   "t": "Medidas sin oír a la otra parte. El juez decide en dos días, por auto no recurrible, y luego oye a la contraria."
+  },
+  {
+   "s": "A",
+   "t": "Costas."
+  },
+  {
+   "s": "B",
+   "t": "En primera o única instancia, criterio del vencimiento: paga quien ve rechazadas todas sus pretensiones, salvo serias dudas de hecho o de derecho. Si la estimación es parcial, cada uno las suyas y las comunes por mitad."
+  },
+  {
+   "s": "B",
+   "t": "Y hay un límite: el condenado paga como máximo la tercera parte de la cuantía. Si la cuantía es indeterminada, se valora en dieciocho mil euros. Y nunca se imponen costas al Ministerio Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "Momento trucos."
+  },
+  {
+   "s": "B",
+   "t": "Plazos de recurso: «dos expreso, seis presunto, diez y veinte la vía de hecho». Como un número de teléfono: dos, seis, diez, veinte."
+  },
+  {
+   "s": "B",
+   "t": "Para el procedimiento de derechos fundamentales: diez para recurrir, ocho para demandar, ocho para alegar, veinte de prueba, cinco para sentencia. Diez, ocho, ocho, veinte, cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para las cuantías?"
+  },
+  {
+   "s": "B",
+   "t": "Treinta mil: el abreviado y el límite de la apelación. Sesenta mil: sanciones de los Juzgados. Y dieciocho mil, la cuantía indeterminada para las costas."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Dos meses contra actos expresos y seis contra presuntos. Expediente en veinte días, y multas de trescientos a mil doscientos euros."
+  },
+  {
+   "s": "B",
+   "t": "Procurador potestativo ante Juzgados, obligatorio ante Salas. Funcionarios por sí mismos en sus derechos estatutarios."
+  },
+  {
+   "s": "B",
+   "t": "Abreviado y apelación: treinta mil euros. Agosto inhábil, salvo derechos fundamentales. Y costas por vencimiento."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno: ¿plazo para recurrir un acto presunto? A, dos meses. B, seis meses. C, un año."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, seis meses desde el día siguiente a producirse el acto presunto."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos: ¿en qué plazo debe la Administración remitir el expediente? A, diez días. B, quince días. C, veinte días improrrogables."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, veinte días improrrogables."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres: ¿cuál de estas sentencias de un Juzgado NO es apelable? A, una de cuantía de veinte mil euros sobre el fondo. B, una de derechos fundamentales. C, una que declara la inadmisibilidad."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. Hasta treinta mil euros no hay apelación, salvo los casos que siempre son apelables, como B y C."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro: en el mes de agosto… A, corren todos los plazos. B, no corre ningún plazo, sin excepción. C, no corren, salvo en el procedimiento de derechos fundamentales."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. En derechos fundamentales agosto es hábil."
+  },
+  {
+   "s": "A",
+   "t": "¡Genial! Hasta aquí el contencioso. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias, Laura. Y a quien escucha: dos meses, seis meses. Que no se te olvide."
+  },
+  {
+   "s": "A",
+   "t": "¡Nos oímos en el próximo episodio!"
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "id": "U20",
+ "title": "Ley de la Ciencia, la Tecnología y la Innovación",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y tres: la Ley de la Ciencia, la Tecnología y la Innovación."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy vemos la Ley catorce de dos mil once, de uno de junio. Es la ley de la investigación en España, reformada en dos mil veintidós."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué pinta en el día a día de un administrativo de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Mucho, si trabajas en investigación. Contratos de investigadores predoctorales, convenios con empresas, patentes, excedencias del personal. Y la propia ley dice que el personal de gestión y administración relacionado con la investigación forma parte del sistema."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! Así que nosotros también contamos."
+  },
+  {
+   "s": "B",
+   "t": "Contamos. Y nuestro régimen es el de la normativa general de la función pública."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Cuál es el objeto de la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Fijar el marco para fomentar la investigación científica y técnica y sus instrumentos de coordinación general. Su objeto fundamental es promover la investigación, el desarrollo experimental y la innovación como base del desarrollo económico sostenible y del bienestar social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y entre sus objetivos?"
+  },
+  {
+   "s": "B",
+   "t": "Una investigación abierta, inclusiva y responsable. La ciencia como bien común. Ciencia abierta. Transferencia de conocimiento en ambos sentidos. Perspectiva de género. Atraer y retener talento. Y luchar contra la despoblación."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es el Sistema Español de Ciencia, Tecnología e Innovación?"
+  },
+  {
+   "s": "B",
+   "t": "El conjunto de agentes, públicos y privados, que financian, ejecutan o coordinan. Hay tres tipos de agentes: de coordinación, de financiación y de ejecución."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién coordina en general?"
+  },
+  {
+   "s": "B",
+   "t": "La Administración General del Estado. Ojo con esto, que lo preguntan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y una universidad qué tipo de agente es?"
+  },
+  {
+   "s": "B",
+   "t": "De ejecución, porque realiza investigación. Agentes de financiación son los que pagan la investigación que hacen otros."
+  },
+  {
+   "s": "A",
+   "t": "¿Principios del sistema?"
+  },
+  {
+   "s": "B",
+   "t": "Calidad, coordinación, cooperación, eficacia, eficiencia, transparencia, internacionalización, evaluación de resultados, igualdad y rendición de cuentas, entre otros."
+  },
+  {
+   "s": "A",
+   "t": "Hablemos de igualdad de género."
+  },
+  {
+   "s": "B",
+   "t": "La ley pide composición equilibrada en órganos y comisiones de evaluación: ninguno de los dos sexos por encima del sesenta por ciento ni por debajo del cuarenta."
+  },
+  {
+   "s": "A",
+   "t": "Sesenta, cuarenta. ¿Y si solo se invita a una persona colaboradora?"
+  },
+  {
+   "s": "B",
+   "t": "Será del sexo menos representado en ese órgano. Y los procesos de evaluación no pueden penalizar las bajas, permisos o excedencias por nacimiento, cuidado o violencia de género."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los organismos estatales?"
+  },
+  {
+   "s": "B",
+   "t": "Deben tener planes de igualdad y protocolos frente al acoso, con seguimiento anual."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se reparte el dinero público de investigación?"
+  },
+  {
+   "s": "B",
+   "t": "Con transparencia y eficiencia, sobre la base de una evaluación científica o técnica. La hacen órganos específicos con autonomía, neutralidad y especialización."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la evaluación por pares es anónima?"
+  },
+  {
+   "s": "B",
+   "t": "Se protege el anonimato del evaluador, pero su identidad queda en el expediente administrativo. Así el interesado puede ejercer sus derechos."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la gobernanza. La Estrategia Española de Ciencia, Tecnología e Innovación."
+  },
+  {
+   "s": "B",
+   "t": "Es el instrumento para alcanzar los objetivos de la ley, para un periodo plurianual. La elabora el Ministerio de Ciencia e Innovación, con el Consejo de Política Científica. La aprueba el Gobierno y se remite a las Cortes Generales."
+  },
+  {
+   "s": "A",
+   "t": "¿Necesita algún informe?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Del Consejo de Política, del Consejo Asesor y un informe de impacto de género previo, que hace el Ministerio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Estrategia se evalúa?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. La Estrategia y el Plan Estatal tienen evaluación externa e independiente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo de Política Científica, Tecnológica y de Innovación?"
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano de cooperación y coordinación general de la investigación entre el Estado y las comunidades autónomas. Adscrito al Ministerio de Ciencia e Innovación."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién lo forma?"
+  },
+  {
+   "s": "B",
+   "t": "Ministros que designe el Gobierno y representantes de cada comunidad autónoma. Lo preside el ministro de Ciencia e Innovación. La vicepresidencia rota cada año entre las comunidades."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo vota?"
+  },
+  {
+   "s": "B",
+   "t": "El Estado tiene tantos votos como la suma de las comunidades. Cada comunidad, un voto. Y para elaborar la Estrategia, aprobar los criterios de intercambio de información o repartir territorialmente las ayudas europeas no competitivas, hacen falta dos tercios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y su reglamento?"
+  },
+  {
+   "s": "B",
+   "t": "Lo aprueba el propio Consejo, también por dos tercios. Además, aprueba el Mapa de Infraestructuras Científicas y Técnicas Singulares."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Consejo Asesor?"
+  },
+  {
+   "s": "B",
+   "t": "Es el órgano de participación de la comunidad científica y de los agentes económicos y sociales. Al menos dos tercios de sus miembros deben ser de prestigio en ciencia, tecnología o innovación. Su presidente lo nombra el Consejo de Política."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Comité Español de Ética de la Investigación?"
+  },
+  {
+   "s": "B",
+   "t": "Adscrito al Consejo de Política. Es colegiado, independiente y consultivo. Sus miembros, mitad a propuesta de las comunidades y mitad del Estado. Mandato de cuatro años, renovable una sola vez. Y se renueva por mitades cada dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Representa a España en todo?"
+  },
+  {
+   "s": "B",
+   "t": "En integridad científica, sí. Pero en bioética, no: ahí representa a España el Comité de Bioética de España."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el Sistema de Información?"
+  },
+  {
+   "s": "B",
+   "t": "Depende del Ministerio de Ciencia e Innovación. Recoge datos para la Estrategia. Y cumplir sus criterios de intercambio de información puede ser requisito para participar en las convocatorias."
+  },
+  {
+   "s": "A",
+   "t": "Título segundo: el personal investigador. ¿A quién se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "Al personal investigador de las universidades públicas, de los organismos públicos de investigación del Estado y de los organismos de investigación de otras Administraciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es la actividad investigadora?"
+  },
+  {
+   "s": "B",
+   "t": "El trabajo creativo realizado de forma sistemática para aumentar el volumen de conocimientos, y su uso, transferencia y divulgación."
+  },
+  {
+   "s": "A",
+   "t": "¿Algún derecho que caiga?"
+  },
+  {
+   "s": "B",
+   "t": "Varios. Determinar libremente sus métodos. Ser reconocido como autor o coautor. Y participar en los beneficios de la explotación de sus resultados. Ojo: esa participación no se considera en ningún caso retribución ni salario."
+  },
+  {
+   "s": "A",
+   "t": "¿Y deberes?"
+  },
+  {
+   "s": "B",
+   "t": "Evitar el plagio. Comunicar a su entidad todos los hallazgos que puedan protegerse jurídicamente. Difundir resultados. E informar de retrasos o del abandono de proyectos."
+  },
+  {
+   "s": "A",
+   "t": "¿La selección?"
+  },
+  {
+   "s": "B",
+   "t": "Igualdad, mérito y capacidad. Con publicidad, transparencia, imparcialidad, agilidad. Y algo muy humano: no se tienen en cuenta las interrupciones en la carrera investigadora. En la universidad, la selección se rige por la legislación universitaria."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la movilidad. Caso práctico. Un investigador funcionario quiere irse unos años a otro centro público."
+  },
+  {
+   "s": "B",
+   "t": "Puede pedir excedencia temporal. Requisitos: ser funcionario de carrera o laboral fijo, con cinco años de antigüedad, e informe favorable de su unidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura?"
+  },
+  {
+   "s": "B",
+   "t": "Máximo cinco años. Con reserva de puesto y cómputo de antigüedad, pero sin cobrar del puesto de origen. Y no puede pedir otra por lo mismo hasta pasados dos años desde el reingreso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no pide volver?"
+  },
+  {
+   "s": "B",
+   "t": "Pasa de oficio a excedencia voluntaria por interés particular, sin reserva de puesto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la Administración no contesta a su solicitud?"
+  },
+  {
+   "s": "B",
+   "t": "Silencio desestimatorio. Ojo con este dato, que es al revés de lo habitual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para irse a una empresa privada?"
+  },
+  {
+   "s": "B",
+   "t": "Excedencia con los mismos números: cinco años de antigüedad y cinco años como máximo. Pero la entidad de origen debe mantener una vinculación jurídica con la empresa de destino."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las estancias formativas?"
+  },
+  {
+   "s": "B",
+   "t": "En centros de prestigio, conservando el sueldo. La duración acumulada, cada cinco años, no puede superar dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y trabajar en una empresa creada por la propia universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Se considera actividad de interés general. La autoriza la universidad pública, con contrato laboral a tiempo parcial. Y no puede cambiar su jornada ni su horario."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las modalidades de contrato. ¿Cuántas hay?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro: predoctoral, de acceso de personal investigador doctor, de investigador distinguido y de actividades científico-técnicas."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos por el predoctoral. El de los doctorandos."
+  },
+  {
+   "s": "B",
+   "t": "Para quien tenga un máster, o un grado de al menos trescientos créditos, y esté admitido en un programa de doctorado. Se firma por escrito, con el escrito de admisión."
+  },
+  {
+   "s": "A",
+   "t": "¿Duración?"
+  },
+  {
+   "s": "B",
+   "t": "Temporal y a tiempo completo. No menos de un año ni más de cuatro. Las prórrogas, de al menos un año. Y con discapacidad, hasta seis años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto cobra?"
+  },
+  {
+   "s": "B",
+   "t": "Al menos el cincuenta y seis por ciento del salario de su categoría equivalente los dos primeros años. El sesenta, el tercero. Y el setenta y cinco, el cuarto. Nunca menos del salario mínimo interprofesional."
+  },
+  {
+   "s": "A",
+   "t": "Cincuenta y seis, cincuenta y seis, sesenta, setenta y cinco. ¿Quién lo evalúa?"
+  },
+  {
+   "s": "B",
+   "t": "Cada año, la comisión académica del programa de doctorado. Si la evaluación es desfavorable, se puede resolver el contrato. Y al obtener el doctorado, termina la etapa de formación y empieza la postdoctoral."
+  },
+  {
+   "s": "A",
+   "t": "El contrato de acceso de personal investigador doctor."
+  },
+  {
+   "s": "B",
+   "t": "Para doctores, dentro de un itinerario hacia un puesto estable. Al menos tres años, y hasta seis como máximo. Con discapacidad, hasta ocho. Y puede dar clase, hasta cien horas al año."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la evaluación?"
+  },
+  {
+   "s": "B",
+   "t": "Desde el final del segundo año puede pedir una evaluación. En las universidades públicas la hace la agencia nacional de evaluación o las agencias autonómicas. Si la supera, puede obtener el certificado de investigador establecido, el erre tres."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién da ese certificado?"
+  },
+  {
+   "s": "B",
+   "t": "En todos los casos, la Agencia Estatal de Investigación. Y el silencio es desestimatorio."
+  },
+  {
+   "s": "A",
+   "t": "¿Para qué sirve el erre tres?"
+  },
+  {
+   "s": "B",
+   "t": "Para reservas de plazas. En las universidades, mínimo el quince por ciento de las plazas de cuerpos docentes y contratados doctores. En los organismos públicos de investigación, mínimo el veinticinco."
+  },
+  {
+   "s": "A",
+   "t": "El investigador distinguido."
+  },
+  {
+   "s": "B",
+   "t": "Para investigadores de reconocido prestigio internacional, que dirigen equipos, centros o instalaciones singulares. La duración, la que acuerden las partes. Puede dar hasta cien horas de clase al año. Y si el empleador desiste, debe avisar con tres meses de antelación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el contrato de actividades científico-técnicas?"
+  },
+  {
+   "s": "B",
+   "t": "Para trabajar en líneas de investigación o servicios científico-técnicos, incluida su gestión. Es de duración indefinida. Y no forma parte de la oferta de empleo público."
+  },
+  {
+   "s": "A",
+   "t": "¿Lo puede usar la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Las universidades públicas pueden contratar con él personal técnico de apoyo a la investigación y a la transferencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los organismos públicos de investigación del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "Son el Consejo Superior de Investigaciones Científicas, el Instituto de Salud Carlos III, el Instituto de Astrofísica de Canarias y otros. Su personal investigador funcionario tiene tres escalas: Profesorado de Investigación, Personal Investigador Científico y Personal Científico Titular."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se entra?"
+  },
+  {
+   "s": "B",
+   "t": "Por concurso público, valorando el currículo. Con título de doctor. Y los órganos de selección, formados mayoritariamente por personal de fuera del organismo."
+  },
+  {
+   "s": "A",
+   "t": "Título tercero: impulso de la investigación. Hablemos de convenios."
+  },
+  {
+   "s": "B",
+   "t": "Los agentes públicos pueden firmar convenios, sujetos al derecho administrativo, para proyectos de investigación, crear o financiar centros, formar personal, divulgar o compartir instalaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto duran?"
+  },
+  {
+   "s": "B",
+   "t": "Los de proyectos, como máximo cinco años de duración inicial, con prórroga unánime de hasta otros cinco. Y los que crean o financian centros, o afectan a infraestructuras europeas, pueden tener vigencia indefinida."
+  },
+  {
+   "s": "A",
+   "t": "¿Un convenio puede sustituir a un contrato?"
+  },
+  {
+   "s": "B",
+   "t": "No. Su objeto no puede coincidir con el de los contratos del sector público."
+  },
+  {
+   "s": "A",
+   "t": "¿Y de quién son los resultados de una investigación?"
+  },
+  {
+   "s": "B",
+   "t": "De la entidad a la que está vinculado el investigador, salvo renuncia expresa y por escrito. Y también los derechos de explotación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el investigador no se lleva nada?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. En universidades y organismos públicos, al menos un tercio de los beneficios va al personal autor o coautor. Las comunidades autónomas pueden fijar otro mínimo para sus universidades."
+  },
+  {
+   "s": "A",
+   "t": "Un tercio. ¿Y los contratos de transferencia?"
+  },
+  {
+   "s": "B",
+   "t": "Se rigen por el Derecho privado, con libertad de pactos, y pueden adjudicarse de forma directa. Por ejemplo, prestar servicios de investigación o asistencia técnica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si la universidad cede una patente a una empresa?"
+  },
+  {
+   "s": "B",
+   "t": "Siempre a valor de mercado. Y con cláusulas obligatorias: derechos de mejor fortuna, derecho de reversión si no se explota, y una licencia gratuita para docencia e investigación sin ánimo de lucro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la compra pública de innovación?"
+  },
+  {
+   "s": "B",
+   "t": "Comprar bienes o servicios innovadores que no existen en el mercado. Dos modalidades: compra pública de tecnología innovadora y compra pública precomercial."
+  },
+  {
+   "s": "A",
+   "t": "Ciencia abierta. Esto le toca a cualquier profesor."
+  },
+  {
+   "s": "B",
+   "t": "El personal de investigación del sector público, o financiado mayoritariamente con fondos públicos, debe depositar la versión final aceptada y los datos en repositorios de acceso abierto. A la vez que se publica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los datos?"
+  },
+  {
+   "s": "B",
+   "t": "Sencillos de encontrar, accesibles, interoperables y reutilizables. Y se pueden proteger los derechos antes de publicar, por ejemplo con una patente."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo de cultura científica?"
+  },
+  {
+   "s": "B",
+   "t": "Las cadenas públicas de radio y televisión del Estado promoverán espacios de divulgación científica."
+  },
+  {
+   "s": "A",
+   "t": "Título cuarto. El Plan Estatal."
+  },
+  {
+   "s": "B",
+   "t": "Es el instrumento con el que el Estado desarrolla la Estrategia. Lo propone el Ministerio de Ciencia e Innovación y lo aprueba el Gobierno, previo informe del Consejo Asesor."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se financia y se revisa?"
+  },
+  {
+   "s": "B",
+   "t": "Con los Presupuestos Generales del Estado, aportaciones públicas y privadas y fondos europeos. Se revisa cada año. Y tiene la consideración de plan estratégico de subvenciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los agentes de financiación del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "Dos, adscritos al Ministerio de Ciencia e Innovación. La Agencia Estatal de Investigación, que financia la generación de conocimiento con criterio de mérito científico o técnico. Y el Centro para el Desarrollo Tecnológico y la Innovación, que fomenta la innovación con criterio de mérito técnico o de mercado e impacto socioeconómico."
+  },
+  {
+   "s": "A",
+   "t": "Agencia, ciencia. Centro, empresa. ¿Y la joven empresa innovadora?"
+  },
+  {
+   "s": "B",
+   "t": "La reconoce el Ministerio de Ciencia e Innovación. Menos de seis años de antigüedad. Gastos en investigación de al menos el quince por ciento de sus gastos totales. Y superar una evaluación de expertos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la entrada en vigor de la ley?"
+  },
+  {
+   "s": "B",
+   "t": "A los seis meses de su publicación. Salvo el contrato predoctoral, que entró en vigor al año."
+  },
+  {
+   "s": "A",
+   "t": "Marcos, ¿trucos para esta ley?"
+  },
+  {
+   "s": "B",
+   "t": "El número cinco manda en la movilidad. Cinco años de antigüedad para pedir excedencia, cinco años como máximo de excedencia. Y estancias de dos años cada cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los contratos?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en una escalera. Predoctoral, de uno a cuatro años. Acceso de doctor, de tres a seis. Con discapacidad, se suman dos años: seis y ocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el sueldo del predoctoral?"
+  },
+  {
+   "s": "B",
+   "t": "Cincuenta y seis, sesenta, setenta y cinco. Sube cada curso de la tesis: los dos primeros iguales, luego sesenta, y el último, tres cuartos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y lo del silencio?"
+  },
+  {
+   "s": "B",
+   "t": "En esta ley, el silencio en excedencias y en el certificado erre tres es desestimatorio. Si no te contestan, es que no."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las reservas de plazas?"
+  },
+  {
+   "s": "B",
+   "t": "Quince en universidades, veinticinco en organismos de investigación. Y las plazas que queden desiertas se acumulan al resto."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Ley catorce de dos mil once, de uno de junio. Entrada en vigor a los seis meses."
+  },
+  {
+   "s": "A",
+   "t": "Coordinación general de la investigación: la Administración General del Estado."
+  },
+  {
+   "s": "B",
+   "t": "Composición equilibrada: ni más del sesenta ni menos del cuarenta por ciento de cada sexo."
+  },
+  {
+   "s": "A",
+   "t": "Consejo de Política Científica: lo preside el ministro; cada comunidad, un voto; dos tercios para la Estrategia y el reglamento."
+  },
+  {
+   "s": "B",
+   "t": "Comité de Ética: cuatro años, renovable una vez, renovación por mitades cada dos años."
+  },
+  {
+   "s": "A",
+   "t": "Participación en beneficios: no es salario."
+  },
+  {
+   "s": "B",
+   "t": "Resultados: de la entidad. Al menos un tercio de los beneficios para los autores."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro contratos: predoctoral, acceso de doctor, distinguido y actividades científico-técnicas."
+  },
+  {
+   "s": "B",
+   "t": "Y el de actividades científico-técnicas: indefinido y fuera de la oferta de empleo público."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Cuál es la duración máxima de un contrato predoctoral, sin discapacidad? A, tres años. B, cuatro años. C, seis años."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, cuatro años. Seis es el máximo con discapacidad, y también el máximo del contrato de acceso de personal investigador doctor."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. Un funcionario pide una excedencia temporal para incorporarse a otro agente público y la Administración no resuelve en plazo. ¿Qué ocurre? A, se entiende concedida. B, se entiende desestimada. C, se prorroga el plazo dos meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. La ley dice que el vencimiento del plazo sin resolución expresa tiene carácter desestimatorio."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿Qué porcentaje mínimo de los beneficios de explotación corresponde al personal autor en una universidad pública? A, un cuarto. B, un tercio. C, la mitad."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, al menos un tercio. Salvo que la comunidad autónoma fije otro porcentaje mínimo para sus universidades."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. ¿Quién concede el certificado de investigador establecido, el erre tres? A, la agencia nacional de evaluación. B, la universidad. C, la Agencia Estatal de Investigación."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C. En todos los casos, la Agencia Estatal de Investigación. Aunque la evaluación previa en las universidades la hagan otras agencias."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí la Ley de la Ciencia. Gracias por escucharnos en Opopodcast."
+  },
+  {
+   "s": "B",
+   "t": "¡Mucho ánimo! Nos oímos en el próximo tema."
+  }
+ ]
+}

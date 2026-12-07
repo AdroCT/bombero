@@ -1,0 +1,718 @@
+{
+ "id": "U25",
+ "title": "Prevención de riesgos laborales",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema treinta y ocho: la Ley treinta y uno de mil novecientos noventa y cinco, de Prevención de Riesgos Laborales."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Un tema largo, pero muy agradecido. Tiene muchos números fáciles de preguntar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué pinta un administrativo de universidad con los riesgos laborales?"
+  },
+  {
+   "s": "B",
+   "t": "Mucho. La universidad es empleadora: tiene laboratorios, talleres, oficinas. Vas a gestionar formación en prevención, vigilancia de la salud, contratas de limpieza que trabajan en tus edificios… Y tú misma eres trabajadora con derechos y deberes."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Ficha de la ley."
+  },
+  {
+   "s": "B",
+   "t": "Ley treinta y uno de mil novecientos noventa y cinco, de ocho de noviembre. Desarrolla el artículo cuarenta punto dos de la Constitución, que manda velar por la seguridad e higiene en el trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué objeto tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Promover la seguridad y la salud de los trabajadores, aplicando medidas para prevenir los riesgos del trabajo. Con información, consulta, participación equilibrada y formación."
+  },
+  {
+   "s": "B",
+   "t": "Y un concepto clave: sus normas laborales son derecho necesario mínimo indisponible. Es decir, un suelo. Los convenios colectivos pueden mejorarlo, nunca empeorarlo."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "A los trabajadores laborales. Y también al personal funcionario y estatutario de las Administraciones. O sea, a toda la plantilla de la universidad."
+  },
+  {
+   "s": "B",
+   "t": "Además, a fabricantes, importadores y suministradores, a autónomos y a cooperativas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a quién no?"
+  },
+  {
+   "s": "B",
+   "t": "A ciertas funciones públicas cuyas particularidades lo impidan. Policía, seguridad y resguardo aduanero. Protección civil y peritaje forense en catástrofes. Y Fuerzas Armadas y actividades militares de la Guardia Civil. Aunque la ley inspira su normativa propia."
+  },
+  {
+   "s": "A",
+   "t": "Definiciones, artículo cuatro."
+  },
+  {
+   "s": "B",
+   "t": "Prevención: actividades y medidas en todas las fases de la actividad para evitar o disminuir riesgos."
+  },
+  {
+   "s": "B",
+   "t": "Riesgo laboral: la posibilidad de que un trabajador sufra un daño. Y su gravedad se mide valorando conjuntamente la probabilidad y la severidad."
+  },
+  {
+   "s": "A",
+   "t": "Probabilidad y severidad. Juntas."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Riesgo grave e inminente: el que es racionalmente probable que se materialice en un futuro inmediato y pueda causar un daño grave."
+  },
+  {
+   "s": "B",
+   "t": "Equipo de trabajo: cualquier máquina, aparato, instrumento o instalación. Y equipo de protección individual: el que lleva o sujeta el trabajador para protegerse."
+  },
+  {
+   "s": "A",
+   "t": "Unas gafas de laboratorio, por ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. O unos guantes. Una campana de extracción, en cambio, es protección colectiva."
+  },
+  {
+   "s": "A",
+   "t": "Política de prevención. Artículo cinco."
+  },
+  {
+   "s": "B",
+   "t": "Su objetivo es mejorar las condiciones de trabajo. Se hace con la participación de empresarios y trabajadores, a través de sus organizaciones más representativas."
+  },
+  {
+   "s": "B",
+   "t": "Las Administraciones promueven la educación preventiva en todos los niveles de enseñanza. Hay incentivos, sobre todo para pequeñas y medianas empresas. Y se consideran las variables relacionadas con el sexo para detectar daños ligados a él."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién dicta los reglamentos?"
+  },
+  {
+   "s": "B",
+   "t": "El Gobierno, previa consulta a las organizaciones sindicales y empresariales más representativas. Regula requisitos mínimos, prohibiciones de agentes peligrosos, evaluación de riesgos, servicios de prevención, trabajos peligrosos y la calificación de enfermedades profesionales."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los órganos. Que aquí hay lío de nombres."
+  },
+  {
+   "s": "B",
+   "t": "Vamos uno a uno. Primero, las Administraciones laborales: promueven, asesoran, vigilan, controlan y sancionan. Salvo en minas, canteras, túneles, explosivos y energía nuclear, que tienen sus órganos específicos."
+  },
+  {
+   "s": "A",
+   "t": "Segundo."
+  },
+  {
+   "s": "B",
+   "t": "El Instituto Nacional de Seguridad e Higiene en el Trabajo. Es el órgano científico técnico especializado de la Administración General del Estado."
+  },
+  {
+   "s": "B",
+   "t": "Asesora, forma, investiga y da apoyo técnico a la Inspección. Es centro de referencia nacional ante la Agencia Europea para la Seguridad y la Salud en el Trabajo. Y lleva la Secretaría de la Comisión Nacional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Inspección de Trabajo?"
+  },
+  {
+   "s": "B",
+   "t": "Vigila y controla. Propone sanciones a la autoridad laboral, asesora, informa a los Juzgados de lo Social, informa de los accidentes mortales, muy graves y graves. Y puede ordenar la paralización inmediata de trabajos con riesgo grave e inminente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los técnicos habilitados de las comunidades?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden comprobar y requerir. Si hay infracción y no se atiende el requerimiento, informan a la Inspección para que levante acta. Sus hechos tienen presunción de certeza. Y deben ser de los grupos A o B."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sanidad?"
+  },
+  {
+   "s": "B",
+   "t": "Las Administraciones sanitarias controlan la parte sanitaria de los servicios de prevención y elaboran mapas de riesgos laborales. Y todas se coordinan: laboral, sanitaria y de industria."
+  },
+  {
+   "s": "A",
+   "t": "La Comisión Nacional de Seguridad y Salud en el Trabajo."
+  },
+  {
+   "s": "B",
+   "t": "Órgano colegiado asesor de las Administraciones y de participación institucional. Composición: un representante de cada comunidad autónoma, el mismo número de la Administración General del Estado, y paritariamente con todos ellos, las organizaciones empresariales y sindicales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo votan?"
+  },
+  {
+   "s": "B",
+   "t": "Esto cae. Los representantes de las Administraciones tienen un voto cada uno. Los de empresarios y sindicatos, dos votos cada uno."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! ¿Y quién preside?"
+  },
+  {
+   "s": "B",
+   "t": "El secretario general de Empleo y Relaciones Laborales. Con cuatro vicepresidentes, uno por grupo. La Secretaría la lleva la Dirección del Instituto Nacional. Y funciona en Pleno, Comisión Permanente o Grupos de Trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Algo más institucional?"
+  },
+  {
+   "s": "B",
+   "t": "La Fundación Estatal para la Prevención de Riesgos Laborales. Promueve la prevención, sobre todo en pequeñas empresas. Gestiona el treinta y tres por ciento del presupuesto de las acciones de ámbito estatal. Y se financia con el Fondo de Contingencias Profesionales de la Seguridad Social."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos al corazón. Derechos y obligaciones. Artículo catorce."
+  },
+  {
+   "s": "B",
+   "t": "Los trabajadores tienen derecho a una protección eficaz. Y eso supone un deber correlativo del empresario. Que también es deber de las Administraciones con su personal."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué incluye ese derecho?"
+  },
+  {
+   "s": "B",
+   "t": "Información, consulta y participación. Formación. Paralizar la actividad si hay riesgo grave e inminente. Y vigilancia de la salud."
+  },
+  {
+   "s": "B",
+   "t": "Y dos frases para el examen. El coste de las medidas de seguridad y salud no recae en modo alguno sobre los trabajadores. Y que el empresario contrate un servicio externo no le exime de su deber."
+  },
+  {
+   "s": "A",
+   "t": "Los principios de la acción preventiva. Artículo quince."
+  },
+  {
+   "s": "B",
+   "t": "Nueve. Evitar los riesgos. Evaluar los que no se puedan evitar. Combatirlos en su origen. Adaptar el trabajo a la persona, sobre todo para atenuar el trabajo monótono y repetitivo. Tener en cuenta la evolución de la técnica."
+  },
+  {
+   "s": "B",
+   "t": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro. Planificar la prevención. Anteponer la protección colectiva a la individual. Y dar las debidas instrucciones."
+  },
+  {
+   "s": "A",
+   "t": "Lo de anteponer la colectiva es muy de pregunta."
+  },
+  {
+   "s": "B",
+   "t": "Muchísimo. Primero la campana de extracción. Después, si no basta, la mascarilla."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las imprudencias del trabajador?"
+  },
+  {
+   "s": "B",
+   "t": "Las medidas deben prever las distracciones o imprudencias no temerarias. Si alguien se despista, la protección tiene que seguir funcionando."
+  },
+  {
+   "s": "A",
+   "t": "Plan de prevención. Artículo dieciséis."
+  },
+  {
+   "s": "B",
+   "t": "La prevención se integra en el sistema general de gestión, en todos los niveles jerárquicos, mediante un plan de prevención. Con estructura, responsabilidades, procedimientos y recursos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sus instrumentos?"
+  },
+  {
+   "s": "B",
+   "t": "Dos esenciales. La evaluación de riesgos y la planificación de la actividad preventiva."
+  },
+  {
+   "s": "B",
+   "t": "La evaluación inicial mira la actividad, los puestos y los trabajadores. Se actualiza cuando cambian las condiciones y se revisa cuando hay daños para la salud."
+  },
+  {
+   "s": "B",
+   "t": "La planificación fija, para cada actividad, el plazo, los responsables y los recursos. Y en empresas pequeñas puede hacerse de forma simplificada, sin bajar la protección."
+  },
+  {
+   "s": "A",
+   "t": "Equipos de protección individual."
+  },
+  {
+   "s": "B",
+   "t": "Se usan cuando los riesgos no se pueden evitar o limitar con protección colectiva o con organización del trabajo. Los proporciona el empresario y vela por su uso."
+  },
+  {
+   "s": "A",
+   "t": "Información y formación."
+  },
+  {
+   "s": "B",
+   "t": "Si hay representantes, la información va a través de ellos. Pero los riesgos específicos de cada puesto se informan directamente a cada trabajador."
+  },
+  {
+   "s": "B",
+   "t": "La formación es teórica y práctica, suficiente y adecuada. Al contratar, sea cual sea el contrato o su duración. Al cambiar de funciones. Y al introducir nuevas tecnologías."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en qué horario?"
+  },
+  {
+   "s": "B",
+   "t": "Dentro de la jornada siempre que sea posible. Si no, fuera, pero descontando ese tiempo. Y su coste nunca recae sobre el trabajador."
+  },
+  {
+   "s": "A",
+   "t": "Emergencias. Artículo veinte."
+  },
+  {
+   "s": "B",
+   "t": "Según el tamaño y la actividad, y si hay personas ajenas, el empresario prevé primeros auxilios, lucha contra incendios y evacuación. Designa personal formado, en número suficiente y con material adecuado."
+  },
+  {
+   "s": "A",
+   "t": "En una universidad, con miles de estudiantes, eso es clave."
+  },
+  {
+   "s": "B",
+   "t": "Claro. Por eso hay simulacros de evacuación en las facultades."
+  },
+  {
+   "s": "A",
+   "t": "Riesgo grave e inminente. Artículo veintiuno."
+  },
+  {
+   "s": "B",
+   "t": "El empresario informa lo antes posible. Y permite que los trabajadores interrumpan su actividad y abandonen el lugar. Y no puede exigirles volver mientras persista el peligro."
+  },
+  {
+   "s": "B",
+   "t": "El trabajador tiene derecho a interrumpir y abandonar si considera que hay un riesgo grave e inminente para su vida o salud."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los representantes?"
+  },
+  {
+   "s": "B",
+   "t": "Si el empresario no actúa, pueden acordar la paralización por mayoría. Se comunica de inmediato a la empresa y a la autoridad laboral, que en veinticuatro horas la anula o la ratifica."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se puede reunir a los representantes?"
+  },
+  {
+   "s": "B",
+   "t": "La pueden acordar los Delegados de Prevención por mayoría. Y nadie sufre perjuicio por ello, salvo mala fe o negligencia grave."
+  },
+  {
+   "s": "A",
+   "t": "Vigilancia de la salud. Artículo veintidós."
+  },
+  {
+   "s": "B",
+   "t": "La regla es la voluntariedad. Solo con consentimiento del trabajador."
+  },
+  {
+   "s": "A",
+   "t": "¿Excepciones?"
+  },
+  {
+   "s": "B",
+   "t": "Tres, previo informe de los representantes. Cuando sea imprescindible para evaluar los efectos del trabajo en la salud. Cuando el estado de salud pueda ser un peligro para él o para otros. O cuando lo diga una disposición legal para riesgos específicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién ve los resultados?"
+  },
+  {
+   "s": "B",
+   "t": "La información médica, solo el personal médico y las autoridades sanitarias. El empresario no, salvo consentimiento expreso. El empresario solo recibe las conclusiones sobre la aptitud."
+  },
+  {
+   "s": "B",
+   "t": "Y se respeta la intimidad, la dignidad y la confidencialidad. Y nunca puede usarse para discriminar."
+  },
+  {
+   "s": "A",
+   "t": "Documentación. Artículo veintitrés."
+  },
+  {
+   "s": "B",
+   "t": "El empresario conserva a disposición de la autoridad laboral cinco cosas. El plan de prevención. La evaluación de riesgos. La planificación preventiva. Los controles de salud y sus conclusiones. Y la relación de accidentes y enfermedades profesionales con baja de más de un día de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "Más de un día. ¿Y si cierra la empresa?"
+  },
+  {
+   "s": "B",
+   "t": "Remite esa documentación a la autoridad laboral. Y los daños para la salud se notifican por escrito."
+  },
+  {
+   "s": "A",
+   "t": "Coordinación de actividades empresariales. Artículo veinticuatro."
+  },
+  {
+   "s": "B",
+   "t": "Cuando en un mismo centro trabajan dos o más empresas, deben cooperar y coordinarse. El titular del centro informa a los demás de los riesgos y de las medidas de emergencia."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo de la universidad."
+  },
+  {
+   "s": "B",
+   "t": "La empresa de limpieza o de mantenimiento trabaja en un edificio de la universidad. La universidad, como titular, le informa de los riesgos del edificio y del plan de evacuación."
+  },
+  {
+   "s": "B",
+   "t": "Y si contratas obras o servicios de tu propia actividad, en tus propios centros, tienes que vigilar que la contrata cumple la normativa."
+  },
+  {
+   "s": "A",
+   "t": "Colectivos específicos. Empecemos por los especialmente sensibles."
+  },
+  {
+   "s": "B",
+   "t": "Los que, por características personales, estado biológico conocido o discapacidad, son más vulnerables. No se les puede poner en puestos donde se pongan en peligro ellos u otros. Y se evalúan los riesgos para la procreación."
+  },
+  {
+   "s": "A",
+   "t": "Maternidad. Artículo veintiséis."
+  },
+  {
+   "s": "B",
+   "t": "Va en escalera. Primer escalón: adaptar las condiciones o el tiempo de trabajo, incluso evitando el trabajo nocturno o a turnos."
+  },
+  {
+   "s": "B",
+   "t": "Segundo: si no basta, cambio a un puesto compatible. Con certificado de los servicios médicos del Instituto Nacional de la Seguridad Social o de la Mutua. Y si no hay puesto de su grupo, a otro, conservando su sueldo."
+  },
+  {
+   "s": "B",
+   "t": "Tercero: si tampoco es posible, suspensión del contrato por riesgo durante el embarazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la lactancia?"
+  },
+  {
+   "s": "B",
+   "t": "Lo mismo, durante la lactancia natural de hijos menores de nueve meses. Y la trabajadora puede ausentarse con sueldo para exámenes prenatales y preparación al parto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los menores?"
+  },
+  {
+   "s": "B",
+   "t": "Menores de dieciocho años: evaluación específica antes de incorporarse. Se informa también a padres o tutores. Y el Gobierno limita los trabajos con riesgos específicos."
+  },
+  {
+   "s": "A",
+   "t": "¿Temporales?"
+  },
+  {
+   "s": "B",
+   "t": "Mismo nivel de protección. La temporalidad no justifica diferencias. Y con empresas de trabajo temporal: la usuaria responde de las condiciones de ejecución, y la empresa de trabajo temporal, de la formación y la vigilancia de la salud."
+  },
+  {
+   "s": "A",
+   "t": "Obligaciones de los trabajadores. Artículo veintinueve."
+  },
+  {
+   "s": "B",
+   "t": "Cada trabajador vela por su propia seguridad y por la de los demás a los que pueda afectar su actividad. Según su formación y las instrucciones del empresario."
+  },
+  {
+   "s": "A",
+   "t": "¿En concreto?"
+  },
+  {
+   "s": "B",
+   "t": "Usar bien las máquinas y sustancias. Usar correctamente los equipos de protección facilitados por el empresario. No anular los dispositivos de seguridad. Informar de inmediato a su superior jerárquico directo de cualquier riesgo. Contribuir al cumplimiento de las obligaciones. Y cooperar con el empresario."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no cumple?"
+  },
+  {
+   "s": "B",
+   "t": "Para el laboral, incumplimiento laboral del artículo cincuenta y ocho punto uno del Estatuto de los Trabajadores. Para el funcionario, falta disciplinaria según su normativa."
+  },
+  {
+   "s": "A",
+   "t": "Servicios de prevención. Artículo treinta."
+  },
+  {
+   "s": "B",
+   "t": "El empresario tiene tres opciones. Designar a uno o varios trabajadores. Constituir un servicio de prevención propio. O concertarlo con una entidad especializada ajena."
+  },
+  {
+   "s": "A",
+   "t": "¿Y puede hacerlo él mismo?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. En empresas de hasta diez trabajadores, si está habitualmente en el centro y tiene capacidad. O de hasta veinticinco, si la empresa tiene un único centro de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la auditoría?"
+  },
+  {
+   "s": "B",
+   "t": "Obligatoria para quien no haya concertado el servicio con una entidad ajena. Y ojo: la autorización de los auditores y la acreditación de los servicios ajenos tienen silencio desestimatorio."
+  },
+  {
+   "s": "A",
+   "t": "¿Las mutuas pueden ser servicio de prevención?"
+  },
+  {
+   "s": "B",
+   "t": "No. Las Mutuas Colaboradoras con la Seguridad Social no pueden hacer las funciones de servicio de prevención ajeno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los recursos preventivos?"
+  },
+  {
+   "s": "B",
+   "t": "Su presencia es necesaria cuando se agravan los riesgos por concurrencia de operaciones, en actividades peligrosas, o cuando lo pida la Inspección. Y deben permanecer en el centro mientras dure la situación."
+  },
+  {
+   "s": "A",
+   "t": "Consulta y participación. Artículo treinta y tres."
+  },
+  {
+   "s": "B",
+   "t": "El empresario consulta con antelación sobre organización del trabajo, nuevas tecnologías, servicios de prevención, emergencias y formación. Si hay representantes, con ellos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y desde cuántos trabajadores?"
+  },
+  {
+   "s": "B",
+   "t": "En empresas o centros de seis o más trabajadores, la participación se canaliza por los representantes."
+  },
+  {
+   "s": "A",
+   "t": "Delegados de Prevención. Artículo treinta y cinco. La tabla."
+  },
+  {
+   "s": "B",
+   "t": "Se designan por y entre los representantes del personal. Hasta treinta trabajadores, el Delegado de Personal. De treinta y uno a cuarenta y nueve, uno."
+  },
+  {
+   "s": "B",
+   "t": "De cincuenta a cien, dos. De ciento uno a quinientos, tres. De quinientos uno a mil, cuatro. De mil uno a dos mil, cinco. De dos mil uno a tres mil, seis. De tres mil uno a cuatro mil, siete. Y de cuatro mil uno en adelante, ocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los contratos temporales cómo cuentan?"
+  },
+  {
+   "s": "B",
+   "t": "Los de más de un año, como fijos. Los de hasta un año: cada doscientos días trabajados en el año anterior cuentan como un trabajador más."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué pueden hacer?"
+  },
+  {
+   "s": "B",
+   "t": "Acompañar a los inspectores. Acceder a la información. Ir al lugar de los daños aunque sea fuera de su jornada. Visitar los lugares de trabajo. Y proponer la paralización."
+  },
+  {
+   "s": "A",
+   "t": "¿Y sus informes?"
+  },
+  {
+   "s": "B",
+   "t": "En quince días. Si no informan, el empresario puede seguir adelante. Y si rechaza sus propuestas, tiene que motivarlo."
+  },
+  {
+   "s": "A",
+   "t": "¿Crédito horario?"
+  },
+  {
+   "s": "B",
+   "t": "Su tiempo cuenta como crédito horario. Pero las reuniones del Comité, las convocadas por el empresario y ciertas visitas son tiempo de trabajo sin gastar crédito. La formación, a cargo del empresario y tiempo de trabajo. Y tienen sigilo profesional."
+  },
+  {
+   "s": "A",
+   "t": "Comité de Seguridad y Salud. Artículo treinta y ocho."
+  },
+  {
+   "s": "B",
+   "t": "Órgano paritario y colegiado de participación. Obligatorio en empresas o centros con cincuenta o más trabajadores."
+  },
+  {
+   "s": "B",
+   "t": "De un lado, los Delegados de Prevención. Del otro, el empresario o sus representantes en igual número. Con voz pero sin voto, los delegados sindicales y los técnicos de prevención."
+  },
+  {
+   "s": "A",
+   "t": "¿Cada cuánto se reúne?"
+  },
+  {
+   "s": "B",
+   "t": "Trimestralmente, y siempre que lo pida alguna de las partes. Y si hay varios centros, se puede acordar un Comité Intercentros."
+  },
+  {
+   "s": "A",
+   "t": "Inspección y responsabilidades."
+  },
+  {
+   "s": "B",
+   "t": "Los trabajadores pueden acudir a la Inspección. El inspector comunica su visita para que le acompañen. Y deja diligencia en el Libro de Visitas, que debe haber en cada centro."
+  },
+  {
+   "s": "B",
+   "t": "Las responsabilidades del empresario pueden ser administrativas, penales y civiles. Y son compatibles con las indemnizaciones y el recargo de prestaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la paralización por el inspector?"
+  },
+  {
+   "s": "B",
+   "t": "Si aprecia riesgo grave e inminente, la ordena de inmediato. La empresa la cumple, pero puede impugnarla ante la autoridad laboral en tres días hábiles, que resuelve en veinticuatro horas. Y los trabajadores siguen cobrando."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en las Administraciones Públicas?"
+  },
+  {
+   "s": "B",
+   "t": "Para el personal civil, las infracciones dan lugar a medidas correctoras, impuestas por resolución de la autoridad competente. Y en el Estado, las discrepancias entre ministros las resuelve el Consejo de Ministros."
+  },
+  {
+   "s": "B",
+   "t": "Un detalle: los artículos cuarenta y cinco a cincuenta y dos, infracciones y sanciones, figuran derogados en el texto. Ese régimen está hoy fuera de esta ley."
+  },
+  {
+   "s": "A",
+   "t": "Últimos datos."
+  },
+  {
+   "s": "B",
+   "t": "La ley entró en vigor a los tres meses de su publicación. Y la disposición adicional cuarta: en centros sin representantes por falta de antigüedad, los trabajadores eligen por mayoría a uno que haga de delegado."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, los umbrales: «seis, cincuenta, trimestre». Desde seis trabajadores, participación por representantes. Desde cincuenta, Comité de Seguridad y Salud. Y el Comité se reúne cada trimestre."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la tabla de delegados?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa que hasta cien, sube a saltos pequeños: uno, dos. A partir de ahí, cada tramo suma uno: tres hasta quinientos, cuatro hasta mil, y luego uno más cada mil, hasta ocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los días?"
+  },
+  {
+   "s": "B",
+   "t": "«Veinticuatro horas, tres días, quince días». Veinticuatro horas para ratificar o anular una paralización. Tres días hábiles para impugnar la del inspector. Quince días para los informes de los delegados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para el empresario que se encarga él mismo?"
+  },
+  {
+   "s": "B",
+   "t": "«Diez, o veinticinco con un solo centro»."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Ley de ocho de noviembre de mil novecientos noventa y cinco. Derecho necesario mínimo indisponible. Gravedad del riesgo: probabilidad más severidad. Protección colectiva antes que individual. El coste nunca para el trabajador."
+  },
+  {
+   "s": "B",
+   "t": "Vigilancia de la salud voluntaria, con tres excepciones. Maternidad en tres escalones. Comisión Nacional: dos votos para empresarios y sindicatos. Delegados según la tabla. Comité desde cincuenta trabajadores, reunión trimestral."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Primera. ¿A partir de cuántos trabajadores es obligatorio el Comité de Seguridad y Salud? A, treinta. B, cincuenta. C, cien."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, cincuenta o más trabajadores."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. Un centro tiene trescientos trabajadores. ¿Cuántos Delegados de Prevención le corresponden? A, dos. B, tres. C, cuatro."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, tres. Es el tramo de ciento uno a quinientos."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. ¿Qué principio de la acción preventiva es correcto? A, anteponer la protección individual a la colectiva. B, anteponer la protección colectiva a la individual. C, elegir siempre la más barata."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. La colectiva va primero. El equipo individual es el último recurso."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿En qué plazo debe la autoridad laboral ratificar o anular la paralización acordada por los representantes? A, veinticuatro horas. B, tres días hábiles. C, quince días."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A, veinticuatro horas. Tres días hábiles es lo que tiene la empresa para impugnar la paralización del inspector."
+  },
+  {
+   "s": "A",
+   "t": "Y hasta aquí el tema treinta y ocho. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias, Laura. Cuidaos mucho, también en el trabajo. Hasta el próximo episodio."
+  }
+ ]
+}

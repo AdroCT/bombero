@@ -1,0 +1,750 @@
+{
+ "id": "U05",
+ "title": "Estatuto Básico del Empleado Público",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema cinco: el texto refundido del Estatuto Básico del Empleado Público."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos. Este tema va de nosotros mismos, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Totalmente, Laura. Es la ley de los que vamos a ser funcionarios. Nuestros derechos, deberes, permisos, vacaciones, situaciones y faltas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa a un administrativo de la universidad?"
+  },
+  {
+   "s": "B",
+   "t": "Por dos motivos. Uno, porque es tu propio estatuto. Y dos, porque en un servicio de personal gestionas permisos, excedencias y concursos de compañeros todos los días."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos. ¿A quién se aplica?"
+  },
+  {
+   "s": "B",
+   "t": "Al personal funcionario y, en lo que proceda, al laboral de la Administración del Estado, las comunidades autónomas, las entidades locales, los organismos públicos y, ojo, las universidades públicas."
+  },
+  {
+   "s": "A",
+   "t": "Universidades, expresamente. Bien. ¿Y a quién no se aplica directamente?"
+  },
+  {
+   "s": "B",
+   "t": "A colectivos con legislación propia: personal de las Cortes, jueces y fiscales, militares, Fuerzas y Cuerpos de Seguridad, el Centro Nacional de Inteligencia o el Banco de España. Solo se les aplica cuando su legislación lo diga."
+  },
+  {
+   "s": "A",
+   "t": "Clases de personal."
+  },
+  {
+   "s": "B",
+   "t": "Cuatro. Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el directivo?"
+  },
+  {
+   "s": "B",
+   "t": "No es una clase de personal. Se regula aparte, en el artículo trece."
+  },
+  {
+   "s": "A",
+   "t": "Funcionario de carrera."
+  },
+  {
+   "s": "B",
+   "t": "Vinculado por nombramiento legal, con una relación estatutaria regida por el Derecho Administrativo, para servicios permanentes."
+  },
+  {
+   "s": "B",
+   "t": "Y una regla clave: las funciones que implican ejercer potestades públicas o salvaguardar los intereses generales corresponden exclusivamente a los funcionarios."
+  },
+  {
+   "s": "A",
+   "t": "Interinos. Aquí hay plazos."
+  },
+  {
+   "s": "B",
+   "t": "Sí. Se nombran por necesidad y urgencia en cuatro casos. Una, plazas vacantes: máximo tres años. Dos, sustitución de titulares: lo estrictamente necesario."
+  },
+  {
+   "s": "B",
+   "t": "Tres, programas temporales: máximo tres años, ampliables doce meses. Y cuatro, exceso o acumulación de tareas: máximo nueve meses dentro de un periodo de dieciocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y pasados los tres años en una vacante?"
+  },
+  {
+   "s": "B",
+   "t": "Termina la interinidad, y la plaza solo la puede ocupar un funcionario de carrera. Salvo que el proceso quede desierto, o que la convocatoria se haya publicado dentro de esos tres años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el interino llega a ser de carrera por el tiempo?"
+  },
+  {
+   "s": "B",
+   "t": "Nunca. El nombramiento interino nunca da lugar a la condición de funcionario de carrera."
+  },
+  {
+   "s": "A",
+   "t": "Personal eventual."
+  },
+  {
+   "s": "B",
+   "t": "Funciones de confianza o asesoramiento especial. Nombramiento y cese libres. Y cesa siempre cuando cesa la autoridad a la que asesora."
+  },
+  {
+   "s": "B",
+   "t": "Y ojo: haber sido eventual no puede ser mérito para acceder a la función pública ni para la promoción interna."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué pasa si se abusa de la interinidad?"
+  },
+  {
+   "s": "B",
+   "t": "Los actos que incumplan los plazos máximos de permanencia temporal son nulos de pleno derecho. Y el interino tiene derecho a una compensación de veinte días de retribuciones fijas por año de servicio, con un máximo de doce mensualidades."
+  },
+  {
+   "s": "B",
+   "t": "Eso sí, no hay compensación si el cese es por causas disciplinarias o por renuncia voluntaria."
+  },
+  {
+   "s": "A",
+   "t": "Y el personal directivo, ya que lo hemos nombrado."
+  },
+  {
+   "s": "B",
+   "t": "Se designa por mérito, capacidad e idoneidad, con publicidad y concurrencia. Está sujeto a evaluación. Y sus condiciones de empleo no se negocian colectivamente."
+  },
+  {
+   "s": "A",
+   "t": "Derechos. ¿Cuáles se ejercen individualmente?"
+  },
+  {
+   "s": "B",
+   "t": "Muchos: la inamovilidad del funcionario de carrera, la carrera profesional, las retribuciones, la formación continua, la defensa jurídica por actos de servicio, la desconexión digital, las vacaciones y permisos, y la libre asociación profesional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los colectivos?"
+  },
+  {
+   "s": "B",
+   "t": "Cinco: libertad sindical, negociación colectiva, huelga con servicios esenciales, conflictos colectivos y reunión."
+  },
+  {
+   "s": "A",
+   "t": "Trampa: la libre asociación profesional, ¿individual o colectiva?"
+  },
+  {
+   "s": "B",
+   "t": "Individual. Y la libertad sindical, colectiva. Es pregunta típica."
+  },
+  {
+   "s": "A",
+   "t": "Carrera profesional. Cuatro modalidades."
+  },
+  {
+   "s": "B",
+   "t": "Carrera horizontal: progresas en grados o escalones sin cambiar de puesto. Carrera vertical: asciendes a otro puesto por los procedimientos de provisión."
+  },
+  {
+   "s": "B",
+   "t": "Promoción interna vertical: pasas a un cuerpo de un subgrupo superior. Y promoción interna horizontal: a otro cuerpo del mismo subgrupo."
+  },
+  {
+   "s": "A",
+   "t": "¿Requisitos para la promoción interna?"
+  },
+  {
+   "s": "B",
+   "t": "Tener los requisitos de ingreso, al menos dos años de servicio activo en el subgrupo inferior y superar las pruebas."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo: yo entro como administrativa, subgrupo Ce uno. Dentro de dos años puedo presentarme a la promoción interna al subgrupo superior."
+  },
+  {
+   "s": "B",
+   "t": "Exacto, si tienes la titulación exigida para ese subgrupo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la evaluación del desempeño?"
+  },
+  {
+   "s": "B",
+   "t": "Mide y valora la conducta profesional y el rendimiento. Con transparencia, objetividad, imparcialidad y no discriminación. Y afecta a la carrera horizontal, la formación, la provisión de puestos y ciertas retribuciones complementarias."
+  },
+  {
+   "s": "A",
+   "t": "Retribuciones."
+  },
+  {
+   "s": "B",
+   "t": "Básicas y complementarias. Las básicas son solo dos: el sueldo del subgrupo y los trienios, una cantidad por cada tres años de servicio."
+  },
+  {
+   "s": "B",
+   "t": "Las complementarias retribuyen la progresión en la carrera, las características del puesto, el rendimiento y los servicios extraordinarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las pagas extra?"
+  },
+  {
+   "s": "B",
+   "t": "Dos al año. Cada una con una mensualidad de básicas y todas las complementarias, salvo las de rendimiento y servicios extraordinarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hago huelga?"
+  },
+  {
+   "s": "B",
+   "t": "No cobras el tiempo de huelga. Pero esa deducción no es una sanción. Y está prohibido que un funcionario cobre una parte de las multas, aunque estén atribuidas a su servicio."
+  },
+  {
+   "s": "A",
+   "t": "Negociación colectiva."
+  },
+  {
+   "s": "B",
+   "t": "Principios: legalidad, cobertura presupuestaria, obligatoriedad, buena fe, publicidad y transparencia."
+  },
+  {
+   "s": "B",
+   "t": "En las Mesas negocian, por la parte social, los sindicatos más representativos estatales y autonómicos, y los que tengan el diez por ciento o más de representantes en el ámbito."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuántos miembros puede tener cada parte en una Mesa?"
+  },
+  {
+   "s": "B",
+   "t": "Como máximo quince. Y los asesores tienen voz pero no voto."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué no es obligatorio negociar?"
+  },
+  {
+   "s": "B",
+   "t": "Las potestades de organización, los derechos de los ciudadanos, las condiciones del personal directivo, los poderes de dirección y control, y la regulación concreta de los sistemas de acceso."
+  },
+  {
+   "s": "A",
+   "t": "¿Diferencia entre Pacto y Acuerdo?"
+  },
+  {
+   "s": "B",
+   "t": "El Pacto trata materias del órgano administrativo que lo firma y se aplica directamente. El Acuerdo trata materias de los órganos de gobierno y necesita su aprobación expresa y formal."
+  },
+  {
+   "s": "A",
+   "t": "Representación. Delegados y Juntas de Personal."
+  },
+  {
+   "s": "B",
+   "t": "Delegados de Personal en unidades de seis a cuarenta y nueve funcionarios. Hasta treinta, un delegado. De treinta y uno a cuarenta y nueve, tres."
+  },
+  {
+   "s": "B",
+   "t": "Juntas de Personal a partir de cincuenta funcionarios. De cincuenta a cien, cinco miembros. Y va subiendo hasta un máximo de setenta y cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué garantías tienen los representantes?"
+  },
+  {
+   "s": "B",
+   "t": "Un crédito de horas mensuales que va de quince horas, en unidades de hasta cien funcionarios, a cuarenta, a partir de setecientos cincuenta y uno."
+  },
+  {
+   "s": "B",
+   "t": "Y no pueden ser trasladados ni sancionados por su actuación como representantes, durante el mandato ni en el año siguiente. Además, se les oye en los expedientes disciplinarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura el mandato?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro años, y pueden ser reelegidos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el derecho de reunión?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden convocar los sindicatos, los delegados, las juntas, los comités de empresa y los empleados en número no inferior al cuarenta por ciento del colectivo. Y, en principio, fuera de las horas de trabajo."
+  },
+  {
+   "s": "A",
+   "t": "Jornada y teletrabajo."
+  },
+  {
+   "s": "B",
+   "t": "Se puede flexibilizar el horario para cuidar a hijos menores de doce años o a familiares dependientes hasta el segundo grado."
+  },
+  {
+   "s": "B",
+   "t": "El teletrabajo tiene que estar expresamente autorizado, ser voluntario y reversible. Y la Administración proporciona y mantiene los medios tecnológicos."
+  },
+  {
+   "s": "A",
+   "t": "Permisos. Esto sí que se pregunta."
+  },
+  {
+   "s": "B",
+   "t": "Muchísimo. Vamos con los del artículo cuarenta y ocho. Accidente, enfermedad grave, hospitalización o intervención con reposo de un familiar de primer grado: cinco días hábiles. Si es de segundo grado: cuatro días hábiles."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por fallecimiento?"
+  },
+  {
+   "s": "B",
+   "t": "Primer grado: tres días hábiles en la misma localidad y cinco si es en otra. Segundo grado: dos días en la misma localidad y cuatro en otra."
+  },
+  {
+   "s": "A",
+   "t": "Cinco y cuatro por enfermedad. Tres y cinco, dos y cuatro por fallecimiento."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Más: traslado de domicilio sin cambiar de residencia, un día. Asuntos particulares, seis días al año. Y matrimonio o registro de pareja de hecho, quince días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la lactancia?"
+  },
+  {
+   "s": "B",
+   "t": "Hasta que el hijo cumple doce meses: una hora diaria, que se puede dividir en dos fracciones, o reducir media hora al inicio y al final. Y se puede acumular en jornadas completas."
+  },
+  {
+   "s": "B",
+   "t": "Es un derecho individual e intransferible."
+  },
+  {
+   "s": "A",
+   "t": "¿Hijos prematuros?"
+  },
+  {
+   "s": "B",
+   "t": "Hasta dos horas diarias de ausencia retribuidas. Y además una reducción de hasta dos horas, con disminución proporcional de sueldo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cuidado de un familiar con enfermedad muy grave?"
+  },
+  {
+   "s": "B",
+   "t": "Familiar de primer grado: reducción de hasta el cincuenta por ciento de la jornada, retribuida, durante un mes como máximo."
+  },
+  {
+   "s": "A",
+   "t": "Permisos de nacimiento."
+  },
+  {
+   "s": "B",
+   "t": "Para la madre biológica, diecinueve semanas. Treinta y dos en familias monoparentales. Las seis primeras semanas tras el parto son obligatorias e ininterrumpidas."
+  },
+  {
+   "s": "B",
+   "t": "Luego once semanas hasta que el hijo cumpla doce meses, y dos semanas hasta que cumpla ocho años."
+  },
+  {
+   "s": "A",
+   "t": "Seis, once y dos. Diecinueve."
+  },
+  {
+   "s": "B",
+   "t": "Perfecto. Y lo mismo para el progenitor diferente de la madre biológica y para adopción, guarda o acogimiento: diecinueve semanas cada uno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el permiso parental?"
+  },
+  {
+   "s": "B",
+   "t": "Hasta que el hijo cumpla ocho años. No retribuido. Máximo ocho semanas, continuas o discontinuas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y un hijo con cáncer u otra enfermedad grave?"
+  },
+  {
+   "s": "B",
+   "t": "Si trabajan ambos progenitores, reducción de al menos la mitad de la jornada con retribuciones íntegras, hasta que el hijo cumpla veintitrés años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la funcionaria víctima de violencia de género?"
+  },
+  {
+   "s": "B",
+   "t": "Sus faltas de asistencia se consideran justificadas cuando lo determinen los servicios sociales o de salud. Puede reducir la jornada o reordenar su horario. Y si reduce un tercio o menos, mantiene íntegras sus retribuciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay días extra por antigüedad?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, en las disposiciones adicionales. Hasta dos días más de asuntos particulares al cumplir el sexto trienio, y uno más por cada trienio a partir del octavo. Y hasta cuatro días más de vacaciones según antigüedad."
+  },
+  {
+   "s": "A",
+   "t": "Vacaciones."
+  },
+  {
+   "s": "B",
+   "t": "Veintidós días hábiles por año natural. Y los sábados no son hábiles. No se pueden cambiar por dinero, salvo que la relación termine por causas ajenas a la voluntad del funcionario."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo: me cojo vacaciones de lunes a domingo dos semanas. ¿Cuántos días gasto?"
+  },
+  {
+   "s": "B",
+   "t": "Diez hábiles. Ni sábados ni domingos cuentan. Así que te quedan doce."
+  },
+  {
+   "s": "A",
+   "t": "Deberes y código de conducta."
+  },
+  {
+   "s": "B",
+   "t": "Hay principios éticos y de conducta. Dos de los más preguntados: obedecer las órdenes, salvo que constituyan una infracción manifiesta del ordenamiento, y en ese caso comunicarlo a los órganos de inspección."
+  },
+  {
+   "s": "B",
+   "t": "Y rechazar regalos, favores o servicios que vayan más allá de los usos habituales, sociales y de cortesía."
+  },
+  {
+   "s": "A",
+   "t": "O sea, una caja de bombones de un estudiante agradecido en Navidad…"
+  },
+  {
+   "s": "B",
+   "t": "Eso podría entrar en los usos de cortesía. Un viaje pagado, claramente no."
+  },
+  {
+   "s": "B",
+   "t": "Y otro: atender al ciudadano en la lengua que pida, si es oficial en el territorio."
+  },
+  {
+   "s": "A",
+   "t": "Acceso al empleo público."
+  },
+  {
+   "s": "B",
+   "t": "Por igualdad, mérito y capacidad. Con publicidad, transparencia, imparcialidad de los tribunales, independencia y discrecionalidad técnica, adecuación de las pruebas a las funciones y agilidad."
+  },
+  {
+   "s": "A",
+   "t": "Requisitos generales."
+  },
+  {
+   "s": "B",
+   "t": "Nacionalidad española, salvo excepciones. Capacidad funcional. Dieciséis años cumplidos y no superar la edad de jubilación forzosa. No haber sido separado ni estar inhabilitado. Y la titulación exigida."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los extranjeros?"
+  },
+  {
+   "s": "B",
+   "t": "Los nacionales de la Unión Europea pueden ser funcionarios, salvo en empleos que impliquen ejercer poder público. Y los extranjeros con residencia legal, como personal laboral."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la reserva para personas con discapacidad?"
+  },
+  {
+   "s": "B",
+   "t": "No inferior al siete por ciento de las vacantes. Y de ese siete, al menos un dos por ciento para discapacidad intelectual."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién no puede estar en un tribunal de oposición?"
+  },
+  {
+   "s": "B",
+   "t": "El personal de elección o designación política, los funcionarios interinos y el personal eventual. Y nadie está en representación de otro: se forma parte a título individual."
+  },
+  {
+   "s": "A",
+   "t": "¿Sistemas selectivos?"
+  },
+  {
+   "s": "B",
+   "t": "Para funcionarios de carrera: oposición y concurso oposición. El concurso solo, por ley y con carácter excepcional."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo soy funcionaria de verdad?"
+  },
+  {
+   "s": "B",
+   "t": "Cuatro pasos, en este orden: superar el proceso, nombramiento publicado en el diario oficial, acatamiento de la Constitución y toma de posesión en plazo."
+  },
+  {
+   "s": "A",
+   "t": "Pérdida de la condición de funcionario."
+  },
+  {
+   "s": "B",
+   "t": "Cinco causas: renuncia, pérdida de la nacionalidad, jubilación total, separación del servicio firme e inhabilitación absoluta o especial firme."
+  },
+  {
+   "s": "A",
+   "t": "¿Puedo renunciar cuando quiera?"
+  },
+  {
+   "s": "B",
+   "t": "Por escrito, y la Administración la tiene que aceptar expresamente. No se acepta si estás en un expediente disciplinario o procesado por delito. Y renunciar no te impide volver a opositar."
+  },
+  {
+   "s": "A",
+   "t": "¿Jubilación?"
+  },
+  {
+   "s": "B",
+   "t": "Voluntaria, forzosa o por incapacidad permanente. La forzosa, de oficio a los sesenta y cinco años, con posible prolongación hasta los setenta."
+  },
+  {
+   "s": "A",
+   "t": "Y si he perdido la condición, ¿puedo recuperarla?"
+  },
+  {
+   "s": "B",
+   "t": "Es la rehabilitación. Si la perdiste por pérdida de la nacionalidad o por incapacidad permanente, y desaparece la causa, la pides y se te concede."
+  },
+  {
+   "s": "B",
+   "t": "Si fue por inhabilitación, solo excepcionalmente. Y si no se resuelve en plazo, se entiende desestimada."
+  },
+  {
+   "s": "A",
+   "t": "Planificación. La oferta de empleo público."
+  },
+  {
+   "s": "B",
+   "t": "Recoge las plazas con dotación presupuestaria que deben cubrirse con nuevo ingreso. Obliga a convocar esas plazas y hasta un diez por ciento adicional. Se ejecuta en un plazo improrrogable de tres años. Y se aprueba anualmente."
+  },
+  {
+   "s": "A",
+   "t": "Grupos de clasificación. Que nos toca de cerca."
+  },
+  {
+   "s": "B",
+   "t": "Grupo A, con subgrupos A uno y A dos: título de Grado. Grupo B: Técnico Superior. Subgrupo Ce uno: Bachiller o Técnico. Subgrupo Ce dos: Graduado en Educación Secundaria Obligatoria. Y agrupaciones profesionales sin titulación."
+  },
+  {
+   "s": "A",
+   "t": "Nuestra escala administrativa es Ce uno, así que Bachiller o Técnico."
+  },
+  {
+   "s": "B",
+   "t": "Exacto."
+  },
+  {
+   "s": "A",
+   "t": "Provisión de puestos."
+  },
+  {
+   "s": "B",
+   "t": "Dos procedimientos: concurso y libre designación con convocatoria pública. El concurso es el procedimiento normal, con valoración de méritos por órganos técnicos."
+  },
+  {
+   "s": "B",
+   "t": "La libre designación es para puestos de especial responsabilidad y confianza. Y su titular puede ser cesado discrecionalmente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la movilidad de una víctima de violencia de género?"
+  },
+  {
+   "s": "B",
+   "t": "Si tiene que dejar su puesto, tiene derecho al traslado a otro puesto análogo, aunque no sea una vacante de necesaria cobertura. Se considera traslado forzoso. Y se protege su intimidad."
+  },
+  {
+   "s": "A",
+   "t": "Situaciones administrativas."
+  },
+  {
+   "s": "B",
+   "t": "Cinco: servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Servicios especiales cuándo?"
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo, ser miembro del Gobierno, alto cargo, diputado o senador, o personal eventual que no opte por el servicio activo. Cobras lo del cargo, pero mantienes los trienios. Y el tiempo te computa."
+  },
+  {
+   "s": "A",
+   "t": "Excedencias. Hay varias."
+  },
+  {
+   "s": "B",
+   "t": "Por interés particular: necesitas cinco años de servicios previos. Sin sueldo y sin computar el tiempo."
+  },
+  {
+   "s": "B",
+   "t": "Por agrupación familiar: sin requisito de servicios previos, si tu cónyuge tiene un puesto definitivo en otra localidad."
+  },
+  {
+   "s": "B",
+   "t": "Por cuidado de familiares: hasta tres años por cada hijo o familiar dependiente hasta segundo grado. Computa, y se reserva el puesto dos años."
+  },
+  {
+   "s": "B",
+   "t": "Y por violencia de género o sexual, o terrorista: sin tiempo mínimo, reserva del puesto seis meses prorrogables hasta dieciocho, y retribuciones íntegras los dos primeros meses."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la suspensión de funciones?"
+  },
+  {
+   "s": "B",
+   "t": "Si dura más de seis meses, pierdes el puesto. Y la disciplinaria no puede pasar de seis años."
+  },
+  {
+   "s": "A",
+   "t": "Régimen disciplinario. Último bloque."
+  },
+  {
+   "s": "B",
+   "t": "Principios: legalidad y tipicidad, irretroactividad de lo desfavorable y retroactividad de lo favorable, proporcionalidad, culpabilidad y presunción de inocencia."
+  },
+  {
+   "s": "B",
+   "t": "Y quien induce a cometer una falta tiene la misma responsabilidad. Y quien encubre faltas graves o muy graves también responde, si hay daño grave."
+  },
+  {
+   "s": "A",
+   "t": "Faltas muy graves, algunas."
+  },
+  {
+   "s": "B",
+   "t": "Incumplir el deber de respeto a la Constitución, el acoso y la discriminación, el abandono del servicio, la desobediencia abierta a órdenes, el notorio incumplimiento de funciones esenciales, el acoso laboral o no atender los servicios esenciales en huelga."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las sanciones?"
+  },
+  {
+   "s": "B",
+   "t": "Separación del servicio, solo por faltas muy graves. Despido disciplinario del personal laboral. Suspensión firme de funciones, hasta seis años. Traslado forzoso. Demérito. Y apercibimiento."
+  },
+  {
+   "s": "A",
+   "t": "Prescripción."
+  },
+  {
+   "s": "B",
+   "t": "Faltas: muy graves, tres años. Graves, dos años. Leves, seis meses. Sanciones: tres años, dos años y un año."
+  },
+  {
+   "s": "A",
+   "t": "Igual que en la Ley cuarenta."
+  },
+  {
+   "s": "B",
+   "t": "Muy bien. Mismos números. Y la suspensión provisional durante el expediente: máximo seis meses, cobrando las retribuciones básicas."
+  },
+  {
+   "s": "A",
+   "t": "Momento trucos."
+  },
+  {
+   "s": "B",
+   "t": "Para los permisos por familiar: enfermedad, cinco y cuatro. Muerte, tres y cinco, o dos y cuatro. Piensa que el segundo grado siempre es un día menos que el primero."
+  },
+  {
+   "s": "B",
+   "t": "Para el nacimiento: seis, once, dos. Diecinueve semanas. Y para las vacaciones: veintidós hábiles, sin sábados."
+  },
+  {
+   "s": "B",
+   "t": "Para el tribunal: «ni políticos, ni interinos, ni eventuales». Y para la pérdida de la condición: «Renuncia, Nacionalidad, Jubilación, Separación e Inhabilitación»."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Cuatro clases de personal. Interinos: tres años en vacante, nueve meses en dieciocho por acumulación. Promoción interna: dos años en el subgrupo inferior."
+  },
+  {
+   "s": "B",
+   "t": "Asuntos particulares, seis días. Matrimonio, quince. Vacaciones, veintidós hábiles. Reserva por discapacidad, siete por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Excedencia por interés particular, cinco años previos. Faltas y sanciones: tres, dos, seis meses; tres, dos, un año."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno: ¿cuántos días de asuntos particulares tiene un funcionario al año? A, cuatro. B, seis. C, quince."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, seis días. Quince es el permiso por matrimonio."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos: ¿quién NO puede formar parte de un órgano de selección? A, un funcionario de carrera. B, un funcionario interino. C, un profesor de universidad funcionario."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Los interinos, igual que el personal eventual y el de designación política, no pueden formar parte."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres: la excedencia voluntaria por interés particular exige haber prestado servicios efectivos durante… A, tres años. B, cinco años. C, no exige tiempo mínimo."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, cinco años. La que no exige tiempo es la de agrupación familiar."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro: ¿qué titulación corresponde al subgrupo Ce uno? A, Graduado en Educación Secundaria Obligatoria. B, Técnico Superior. C, Bachiller o Técnico."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, Bachiller o Técnico. La nuestra."
+  },
+  {
+   "s": "A",
+   "t": "¡Pleno! Pues hasta aquí el Estatuto Básico. Gracias, Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Gracias, Laura. Y a quien escucha: repasa los permisos, que caen fijo."
+  },
+  {
+   "s": "A",
+   "t": "¡Nos oímos en el próximo episodio!"
+  }
+ ]
+}

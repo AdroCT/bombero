@@ -1,0 +1,630 @@
+{
+ "id": "U06",
+ "title": "Reglamento de ingreso, provisión y promoción",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, oposiciones de la Universidad Rey Juan Carlos, escala administrativa. Tema seis del podcast, que junta los temas once y doce del programa: el Reglamento General de Ingreso, Provisión de Puestos y Promoción Profesional."
+  },
+  {
+   "s": "A",
+   "t": "Soy Laura, y estoy con Marcos."
+  },
+  {
+   "s": "B",
+   "t": "Hola, Laura. Hoy toca un reglamento largo, pero muy agradecido para el examen. Está lleno de plazos y números."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué le importa a un administrativo de universidad un reglamento del Estado?"
+  },
+  {
+   "s": "B",
+   "t": "Porque el propio reglamento es supletorio para las restantes Administraciones públicas, incluidas las universidades. Cuando en la URJC, la u-erre-jota-ce, se gestiona un concurso, una comisión de servicios o una promoción interna, este reglamento está de fondo."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿De cuándo es?"
+  },
+  {
+   "s": "B",
+   "t": "Real Decreto trescientos sesenta y cuatro de mil novecientos noventa y cinco, de diez de marzo. A propuesta del Ministro para las Administraciones Públicas, con informe de la Comisión Superior de Personal y de acuerdo con el Consejo de Estado. Entró en vigor el día siguiente a su publicación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y su origen?"
+  },
+  {
+   "s": "B",
+   "t": "La Ley veintidós de mil novecientos noventa y tres, que introdujo los Planes de Empleo. Quédate con eso, porque salen varias veces."
+  },
+  {
+   "s": "A",
+   "t": "El ámbito, artículo uno."
+  },
+  {
+   "s": "B",
+   "t": "Se aplica al ingreso del personal de la Administración General del Estado y sus organismos autónomos, y a la provisión, promoción y carrera de sus funcionarios."
+  },
+  {
+   "s": "B",
+   "t": "El personal docente, investigador, sanitario y de servicios postales se rige por él solo en lo no previsto por sus normas específicas. Y tiene carácter supletorio para las restantes Administraciones públicas."
+  },
+  {
+   "s": "A",
+   "t": "Planificación, artículo dos."
+  },
+  {
+   "s": "B",
+   "t": "Los Planes de Empleo tienen dos modalidades. Los Planes Integrales de Recursos Humanos, instrumento básico de planificación global. Y los Planes Operativos, centrados en movilidad, redistribución de efectivos y asignación de puestos."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién los aprueba?"
+  },
+  {
+   "s": "B",
+   "t": "El Secretario de Estado para la Administración Pública, con informe favorable de Economía y Hacienda y previa negociación con los sindicatos."
+  },
+  {
+   "s": "A",
+   "t": "Entramos en el ingreso. ¿Qué sistemas hay?"
+  },
+  {
+   "s": "B",
+   "t": "Tres: oposición, concurso-oposición y concurso, todos libres. Con igualdad, mérito, capacidad y publicidad."
+  },
+  {
+   "s": "B",
+   "t": "La oposición es el sistema ordinario. El concurso-oposición, cuando lo aconseje la naturaleza de las funciones. Y el concurso, solo excepcionalmente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo deben ser las pruebas?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden incluir test psicotécnicos y entrevistas. Y ojo con esto: salvo excepciones justificadas, si hay varios ejercicios, al menos uno será práctico."
+  },
+  {
+   "s": "A",
+   "t": "Como el supuesto práctico de tantas oposiciones de universidad."
+  },
+  {
+   "s": "B",
+   "t": "Exacto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la oferta de empleo público?"
+  },
+  {
+   "s": "B",
+   "t": "Recoge las necesidades que no pueden cubrirse con los efectivos existentes, siempre que haya crédito presupuestario. La aprueba el Gobierno en el primer trimestre de cada año."
+  },
+  {
+   "s": "A",
+   "t": "Primer trimestre. Hasta finales de marzo."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y convocan los departamentos de adscripción de los cuerpos, con informe favorable de la Dirección General de la Función Pública."
+  },
+  {
+   "s": "A",
+   "t": "Vamos a los órganos de selección."
+  },
+  {
+   "s": "B",
+   "t": "Dos: los Tribunales y las Comisiones Permanentes de Selección. Las comisiones se usan cuando hay muchísimos aspirantes."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo es un tribunal?"
+  },
+  {
+   "s": "B",
+   "t": "Número impar de miembros, funcionarios de carrera, no menos de cinco, con el mismo número de suplentes. Todos con titulación igual o superior a la exigida."
+  },
+  {
+   "s": "A",
+   "t": "Impar y mínimo cinco. Para que no haya empates."
+  },
+  {
+   "s": "B",
+   "t": "Justo. Y tres reglas que caen siempre. No pueden estar formados mayoritariamente por funcionarios del mismo cuerpo que se selecciona."
+  },
+  {
+   "s": "B",
+   "t": "No puede formar parte quien haya preparado aspirantes en los cinco años anteriores a la convocatoria. Y pueden tener asesores especialistas, solo para su especialidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden recurrir sus decisiones?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, en alzada ante la autoridad que nombró a su presidente."
+  },
+  {
+   "s": "A",
+   "t": "Las convocatorias."
+  },
+  {
+   "s": "B",
+   "t": "Se publican con sus bases en el Boletín Oficial del Estado. Y las bases vinculan a todos: Administración, tribunal y participantes."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué destacas del contenido mínimo?"
+  },
+  {
+   "s": "B",
+   "t": "La declaración expresa de que no se puede aprobar a más aspirantes que plazas. Y que entre el final de un ejercicio y el siguiente hay mínimo setenta y dos horas y máximo cuarenta y cinco días naturales."
+  },
+  {
+   "s": "A",
+   "t": "Setenta y dos horas, o sea, tres días. Y como mucho cuarenta y cinco días naturales."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y el orden de actuación sale de un único sorteo público anual de la Secretaría de Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazo de solicitudes?"
+  },
+  {
+   "s": "B",
+   "t": "Veinte días naturales desde el siguiente a la publicación. Y basta con manifestar que se cumplen los requisitos al acabar el plazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las listas de admitidos?"
+  },
+  {
+   "s": "B",
+   "t": "Se resuelven en un mes como máximo y hay diez días hábiles para subsanar."
+  },
+  {
+   "s": "A",
+   "t": "Diez días hábiles. Como cuando a alguien le falta pagar la tasa."
+  },
+  {
+   "s": "B",
+   "t": "El ejemplo típico. Luego, los anuncios de las siguientes pruebas: doce horas de antelación si es el mismo ejercicio, veinticuatro si es uno nuevo."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede haber más aprobados que plazas?"
+  },
+  {
+   "s": "B",
+   "t": "Solo en un caso: cuando hay curso selectivo. Con período de prácticas, no."
+  },
+  {
+   "s": "A",
+   "t": "Ojo con esto, que es pregunta típica."
+  },
+  {
+   "s": "B",
+   "t": "Muy típica. Después, veinte días naturales para presentar documentación. Si no se presenta, salvo fuerza mayor, no hay nombramiento y se anulan las actuaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién nombra?"
+  },
+  {
+   "s": "B",
+   "t": "El Secretario de Estado para la Administración Pública. Si se nombra a más que plazas, es nulo de pleno derecho. Y los primeros destinos tienen carácter definitivo, como si fueran de concurso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los interinos?"
+  },
+  {
+   "s": "B",
+   "t": "Se nombran con mérito y capacidad, por un procedimiento de máxima agilidad, y deben tener la titulación y requisitos de los de carrera."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el personal laboral?"
+  },
+  {
+   "s": "B",
+   "t": "Mismos sistemas. Pero en el órgano de selección, al menos un miembro lo propone la representación de los trabajadores."
+  },
+  {
+   "s": "A",
+   "t": "Esa es la diferencia."
+  },
+  {
+   "s": "B",
+   "t": "Esa. Hasta firmar el contrato no se cobra nada. Y se es laboral fijo al superar el período de prueba."
+  },
+  {
+   "s": "A",
+   "t": "Cambiamos al tema doce: la provisión de puestos. ¿Cómo se cubren?"
+  },
+  {
+   "s": "B",
+   "t": "Formas ordinarias: concurso, que es el sistema normal, y libre designación. Por necesidades del servicio: redistribución y reasignación de efectivos. Y temporalmente: comisión de servicios y adscripción provisional."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién puede concursar?"
+  },
+  {
+   "s": "B",
+   "t": "Los funcionarios en cualquier situación, excepto los suspensos en firme mientras dure la suspensión. Y hace falta una permanencia mínima de dos años en el puesto de destino definitivo, salvo excepciones como la supresión del puesto."
+  },
+  {
+   "s": "A",
+   "t": "Había algo bonito para parejas, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "La petición condicional por convivencia familiar. Dos funcionarios que piden vacantes en el mismo municipio pueden condicionarlo a que los dos obtengan destino allí. Si no, se anula la petición de ambos."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazo de solicitudes del concurso?"
+  },
+  {
+   "s": "B",
+   "t": "Quince días hábiles desde el siguiente a la publicación en el boletín. Distinto del ingreso, que eran veinte naturales."
+  },
+  {
+   "s": "A",
+   "t": "Ahora los méritos."
+  },
+  {
+   "s": "B",
+   "t": "Grado personal, trabajo desarrollado, cursos de formación y antigüedad, más los méritos específicos si la convocatoria los fija. El grado siempre puntúa en sentido positivo. Y los cursos, solo los expresamente incluidos en la convocatoria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la antigüedad?"
+  },
+  {
+   "s": "B",
+   "t": "Por años de servicios, incluidos los previos reconocidos. Pero no se computan servicios simultáneos."
+  },
+  {
+   "s": "A",
+   "t": "Y luego la conciliación."
+  },
+  {
+   "s": "B",
+   "t": "Tres supuestos que pueden puntuar como máximo lo mismo que la antigüedad. Destino previo del cónyuge funcionario en el municipio. Cuidado de hijos hasta que cumplan doce años. Y cuidado de un familiar hasta el segundo grado que no pueda valerse por sí mismo. Este último es incompatible con el de hijos."
+  },
+  {
+   "s": "A",
+   "t": "¿Hay topes por concepto?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Ningún concepto puede pasar del cuarenta por ciento de la puntuación máxima total, ni bajar del diez por ciento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay empate?"
+  },
+  {
+   "s": "B",
+   "t": "Primero, la puntuación de los méritos por el orden en que se enumeran. Después, la fecha de ingreso en el cuerpo. Y en último lugar, el número obtenido en el proceso selectivo. Además es obligatorio fijar una puntuación mínima para adjudicar destino."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el concurso específico?"
+  },
+  {
+   "s": "B",
+   "t": "Tiene dos fases. La primera, los méritos generales. La segunda, los méritos específicos del puesto, con posible memoria o entrevista. Se hace la media de las notas de los miembros, desechando la máxima y la mínima."
+  },
+  {
+   "s": "A",
+   "t": "Como en patinaje artístico."
+  },
+  {
+   "s": "B",
+   "t": "¡Exacto! Y las Comisiones de Valoración tienen un mínimo de cuatro miembros. Los sindicatos más representativos, o con más del diez por ciento de representantes, pueden participar, pero nunca en número igual o superior a los de la Administración. Los asesores, con voz pero sin voto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto se tarda en resolver?"
+  },
+  {
+   "s": "B",
+   "t": "Dos meses desde el día siguiente al fin de solicitudes, salvo que la convocatoria diga otro plazo."
+  },
+  {
+   "s": "A",
+   "t": "Ahora la toma de posesión, que esto lo vas a tramitar mucho."
+  },
+  {
+   "s": "B",
+   "t": "Tres días hábiles si no hay cambio de residencia. Un mes si lo hay, o si es reingreso. Y se cuenta desde el cese, que se produce en los tres días hábiles siguientes a la publicación."
+  },
+  {
+   "s": "A",
+   "t": "¿Se puede retrasar el cese?"
+  },
+  {
+   "s": "B",
+   "t": "El Subsecretario del departamento de origen puede diferirlo hasta veinte días hábiles. Y excepcionalmente, la Secretaría de Estado puede aplazarlo hasta tres meses en total. A su vez, el de destino puede prorrogar la incorporación hasta veinte días hábiles si hay cambio de residencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Puedo renunciar a un destino?"
+  },
+  {
+   "s": "B",
+   "t": "No, son irrenunciables. Salvo que antes de acabar el plazo de toma de posesión obtengas otro por convocatoria pública. Y como son voluntarios, no generan indemnización."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la remoción?"
+  },
+  {
+   "s": "B",
+   "t": "Se puede remover a quien obtuvo el puesto por concurso por dos causas: que cambie el contenido del puesto, o falta de capacidad por rendimiento insuficiente que no sea inhibición. Hay diez días hábiles para alegaciones y la Junta de Personal informa en otros diez. La resolución pone fin a la vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué puesto le dan?"
+  },
+  {
+   "s": "B",
+   "t": "Uno provisional en el mismo municipio, no inferior en más de dos niveles a su grado personal."
+  },
+  {
+   "s": "A",
+   "t": "Libre designación."
+  },
+  {
+   "s": "B",
+   "t": "Solo para puestos directivos o de especial responsabilidad: subdirectores generales, delegados y directores territoriales, secretarías de altos cargos. Quince días hábiles para solicitudes."
+  },
+  {
+   "s": "B",
+   "t": "Nombramiento en un mes como máximo, prorrogable un mes más. Y si el candidato es de otro departamento, hace falta informe de este. Si no llega en quince días naturales, se entiende favorable."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cese?"
+  },
+  {
+   "s": "B",
+   "t": "Discrecional. Y se le adscribe provisionalmente a un puesto no inferior en más de dos niveles a su grado, en el mismo municipio. Salvo los destinados en el exterior."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las otras formas de movilidad."
+  },
+  {
+   "s": "B",
+   "t": "La redistribución: adscribir a un funcionario con destino definitivo a otro puesto no singularizado, del mismo nivel y complementos, sin cambiar de municipio. Y la reasignación, para cuando un Plan de Empleo suprime su puesto."
+  },
+  {
+   "s": "A",
+   "t": "¿La reasignación cómo va?"
+  },
+  {
+   "s": "B",
+   "t": "Por fases. Primera: seis meses como máximo, el Subsecretario lo reasigna en su departamento. Segunda: tres meses como máximo, la Secretaría de Estado lo reasigna en otro departamento. Tercera: queda adscrito al ministerio en expectativa de destino."
+  },
+  {
+   "s": "A",
+   "t": "Seis, tres y expectativa."
+  },
+  {
+   "s": "B",
+   "t": "Eso. Y la adscripción provisional solo cabe en tres casos: remoción o cese, supresión del puesto y reingreso sin reserva."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la comisión de servicios, que en la universidad es muy habitual."
+  },
+  {
+   "s": "B",
+   "t": "Puede ser voluntaria, para un puesto vacante con urgente e inaplazable necesidad. O forzosa, si un concurso queda desierto. En la forzosa se elige al del municipio más próximo, con menos cargas familiares y, si hay igualdad, al de menor antigüedad."
+  },
+  {
+   "s": "A",
+   "t": "¿Duración?"
+  },
+  {
+   "s": "B",
+   "t": "Máximo un año, prorrogable por otro. Se reserva el puesto y se cobra todo con cargo al puesto que realmente desempeñas. Y el puesto se incluye en la siguiente convocatoria."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los plazos de cese y toma?"
+  },
+  {
+   "s": "B",
+   "t": "Tres días sin cambio de residencia. Con cambio, ocho días si es voluntaria y treinta si es forzosa."
+  },
+  {
+   "s": "A",
+   "t": "Hay más figuras, ¿verdad?"
+  },
+  {
+   "s": "B",
+   "t": "Las misiones de cooperación internacional, de seis meses como máximo. La atribución temporal de funciones, cobrando las retribuciones del propio puesto. La movilidad por salud o rehabilitación, del funcionario, su cónyuge o los hijos a su cargo, con informe del servicio médico oficial. Y el traslado de la funcionaria víctima de violencia de género, con la orden de protección o, excepcionalmente, un informe del Ministerio Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para irse a una comunidad autónoma?"
+  },
+  {
+   "s": "B",
+   "t": "Por concurso, con dos años en el puesto. O por libre designación, con informe favorable del departamento, que se entiende favorable si no llega en quince días naturales. Y las comisiones de servicios en comunidades autónomas pueden durar hasta dos años."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a la carrera. El grado personal."
+  },
+  {
+   "s": "B",
+   "t": "Hay treinta niveles. El grado se consolida desempeñando puestos de un nivel durante dos años continuados o tres con interrupción."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el puesto está muy por encima de mi grado?"
+  },
+  {
+   "s": "B",
+   "t": "Si es superior en más de dos niveles, cada dos años consolidas el grado superior en dos niveles. El reconocimiento lo hace el Subsecretario y da derecho a cobrar como mínimo el complemento de destino de ese nivel."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la excedencia por cuidado de hijos?"
+  },
+  {
+   "s": "B",
+   "t": "El primer año computa como prestado en tu puesto."
+  },
+  {
+   "s": "A",
+   "t": "Los intervalos de niveles, que siempre caen."
+  },
+  {
+   "s": "B",
+   "t": "Grupo A, del veinte al treinta. B, del dieciséis al veintiséis. C, del once al veintidós. D, del nueve al dieciocho. Y E, del siete al catorce."
+  },
+  {
+   "s": "A",
+   "t": "Y la garantía del puesto."
+  },
+  {
+   "s": "B",
+   "t": "Si te suprimen o alteran el puesto, sigues cobrando sus complementos un máximo de tres meses, hasta que te den otro no inferior en más de dos niveles a tu grado."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: promoción interna."
+  },
+  {
+   "s": "B",
+   "t": "Es ascender al grupo inmediato superior o pasar a otro cuerpo del mismo grupo. Por oposición o concurso-oposición. Y la nota del concurso nunca sirve para aprobar los ejercicios de la oposición."
+  },
+  {
+   "s": "A",
+   "t": "¿Requisitos?"
+  },
+  {
+   "s": "B",
+   "t": "Dos años de antigüedad en tu cuerpo, el día que acaba el plazo de solicitudes, y la titulación del cuerpo al que accedes."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué ventajas tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Preferencia para elegir vacantes sobre los de acceso libre. Exención de pruebas ya superadas. Conservar el grado si cabe en el nuevo intervalo. Y las vacantes desiertas se suman al acceso libre, salvo en convocatorias independientes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y del grupo D al C?"
+  },
+  {
+   "s": "B",
+   "t": "Por concurso-oposición. Con la titulación, o con diez años en el grupo D, o con cinco años más un curso específico."
+  },
+  {
+   "s": "A",
+   "t": "Y en las disposiciones adicionales hay dos de universidad."
+  },
+  {
+   "s": "B",
+   "t": "Sí. La tercera: las comisiones de servicios de los docentes de universidad las concede el Rector. Y la cuarta: las comisiones para puestos en universidades las acuerda el departamento donde estuviera destinado el funcionario. Y la quinta da un permiso retribuido al acceder a un nuevo cuerpo: tres días hábiles, o un mes con cambio de residencia."
+  },
+  {
+   "s": "A",
+   "t": "Venga, trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, los intervalos. Fíjate en el techo: treinta, veintiséis, veintidós, dieciocho, catorce. Baja de cuatro en cuatro. Y el suelo empieza en veinte, dieciséis, once, nueve, siete."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! El techo baja de cuatro en cuatro. Eso ayuda."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, los plazos de solicitud. Ingreso, veinte naturales. Concurso y libre designación, quince hábiles."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la toma de posesión?"
+  },
+  {
+   "s": "B",
+   "t": "Tres días o un mes. Es la regla que se repite en concursos, salud, violencia de género y el permiso al nuevo cuerpo. Tres días si te quedas, un mes si te mudas."
+  },
+  {
+   "s": "A",
+   "t": "Y la reasignación, seis, tres y expectativa."
+  },
+  {
+   "s": "B",
+   "t": "Como una cuenta atrás."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Tribunal impar, mínimo cinco, sin preparadores en cinco años. Entre ejercicios, setenta y dos horas a cuarenta y cinco días naturales. Subsanación, diez días hábiles."
+  },
+  {
+   "s": "B",
+   "t": "Más aprobados que plazas, solo con curso selectivo. Méritos entre el diez y el cuarenta por ciento. Comisión de servicios, un año más otro. Grado, dos años seguidos o tres con interrupción. Y promoción interna, dos años en el cuerpo."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. El tribunal de selección: ¿a, número par de al menos cuatro; b, número impar no inferior a cinco; c, número impar no inferior a tres?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Impar y no inferior a cinco, con igual número de suplentes."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿En qué caso puede haber más aprobados que plazas? ¿A, período de prácticas; b, curso selectivo; c, nunca?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Solo cuando el proceso incluye curso selectivo."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. Una comisión de servicios dura como máximo: ¿a, seis meses; b, un año prorrogable por otro; c, dos años improrrogables?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Un año, prorrogable por otro si no se cubre el puesto definitivamente."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. El intervalo de niveles del grupo C es: ¿a, del nueve al dieciocho; b, del once al veintidós; c, del dieciséis al veintiséis?"
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La b. Del once al veintidós. El nueve al dieciocho es el D."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema seis. Repasa los plazos, que es donde se gana el punto."
+  },
+  {
+   "s": "B",
+   "t": "Gracias por escuchar. ¡Nos oímos en el siguiente!"
+  }
+ ]
+}
