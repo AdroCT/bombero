@@ -16,8 +16,26 @@ chunks = []
 prev = None
 for i, l in enumerate(ep['lines']):
     t = l['t'].strip()
-    a = np.asarray(tts.tts(text=t, speaker=VOZ[l['s']], language='es', temperature=0.9, repetition_penalty=4.0,
-                           top_p=0.92, speed=1.05, enable_text_splitting=True), dtype=np.float32)
+    # XTTS corta a ~239 caracteres en español: se parte la intervención en frases de hasta ~220
+    parts, cur = [], ''
+    for sent in re.split(r'(?<=[.!?…])\s+', t):
+        if cur and len(cur) + 1 + len(sent) > 220: parts.append(cur); cur = sent
+        else: cur = (cur + ' ' + sent).strip()
+    if cur: parts.append(cur)
+    segs = []
+    for ptxt in parts:
+        while len(ptxt) > 235:  # frase larguísima: corta por la última coma
+            k = ptxt.rfind(',', 0, 220); k = k if k > 60 else 220
+            segs.append(ptxt[:k + 1].strip()); ptxt = ptxt[k + 1:].strip()
+        segs.append(ptxt)
+    aud = []
+    for sg in segs:
+        x = np.asarray(tts.tts(text=sg, speaker=VOZ[l['s']], language='es', temperature=0.9, repetition_penalty=4.0,
+                               top_p=0.92, speed=1.05), dtype=np.float32)
+        nz = np.where(np.abs(x) > 0.01)[0]
+        if len(nz): x = x[max(0, nz[0] - int(SR * .03)): nz[-1] + int(SR * .08)]
+        aud += [x, pause(0.12)]
+    a = np.concatenate(aud[:-1])
     # recorta silencios del principio y del final para que el diálogo fluya
     nz = np.where(np.abs(a) > 0.01)[0]
     if len(nz): a = a[max(0, nz[0] - int(SR * .03)): nz[-1] + int(SR * .08)]
