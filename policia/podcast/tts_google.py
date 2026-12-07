@@ -41,9 +41,10 @@ for f in sorted(glob.glob(os.path.join(D, 'scripts', '*.json'))):
         open(f'{tmp}/l.txt', 'w').write(''.join(f"file '{p}'\n" for p in lst))
         out = f'{tmp}/{tid}.mp3'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/l.txt', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9',
-                        '-ac', '1', '-ar', '24000', '-b:a', '56k', '-metadata', f"title={tid} · {ep['title']}", '-metadata', f'artist={ARTIST}', out], check=True)
+                        '-ac', '1', '-ar', '24000', '-b:a', '40k', '-metadata', f"title={tid} · {ep['title']}", '-metadata', f'artist={ARTIST}', out], check=True)
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout)
-        subprocess.run(['gh', 'release', 'upload', REL, out, '--clobber', '-R', REPO], check=True)
-    idx[tid] = {'title': ep['title'], 'dur': round(dur), 'hash': h, 'v': 'google', 'url': f'https://github.com/{REPO}/releases/download/{REL}/{tid}.mp3'}
+        # se sirve desde la propia web (GitHub Pages) con tipo audio/mpeg: el iPhone no reproduce los archivos de las releases
+        os.makedirs(os.path.join(D, 'audio'), exist_ok=True); import shutil; shutil.copy(out, os.path.join(D, 'audio', f'{tid}.mp3'))
+    idx[tid] = {'title': ep['title'], 'dur': round(dur), 'hash': h, 'v': 'google', 'url': f'podcast/audio/{tid}.mp3'}
     json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1, sort_keys=True)
     print('ok', tid, round(dur), 's', flush=True)

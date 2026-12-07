@@ -476,7 +476,7 @@ function buildExam(n, hard){
 let POD = null; // índice de episodios
 const podState = () => (P.pod = P.pod || { pos:{}, done:{}, rate:1 });
 async function podIndex(){ if(POD) return POD; try{ const r = await fetch("podcast/index.json", { cache:"no-store" }); const all = r.ok ? await r.json() : {}; POD = Object.fromEntries(Object.entries(all).filter(([k, v]) => (v.v === "google" || v.v === "xtts") && k !== "T00")); }catch(e){ POD = {}; } return POD; }
-const AUD = (() => { const a = document.createElement("audio"); a.preload = "metadata"; a.id = "podaudio"; document.body.appendChild(a); return a; })();
+const AUD = (() => { const a = document.createElement("audio"); a.preload = "metadata"; a.setAttribute("playsinline", ""); a.id = "podaudio"; document.body.appendChild(a); return a; })();
 let podCur = null, podSaveT = 0;
 const fmtMin = s => { s = Math.max(0, Math.round(s || 0)); const m = Math.floor(s / 60); return `${m}:${String(s % 60).padStart(2, "0")}`; };
 function podHomeCard(){
@@ -484,7 +484,7 @@ function podHomeCard(){
   return `<button class="card row" id="m-pod" style="border-radius:var(--r)"><div class="txt"><b>🎧 Audios</b><small>${podCur ? "Escuchando: " + esc(TOP[podCur] ? TOP[podCur].lab : podCur) + " · " : ""}Todo el temario explicado en audio · ${n} escuchados</small></div>${chev}</button>`;
 }
 async function podPlay(id, autoplay = true){
-  const idx = await podIndex(), ep = idx[id];
+  const idx = POD || await podIndex(), ep = idx[id];
   if(!ep){ toast("Este episodio aún no está listo"); return; }
   const st = podState();
   if(podCur !== id){ podCur = id; AUD.src = ep.url; AUD.playbackRate = st.rate || 1; const pos = st.pos[id] || 0;
@@ -552,6 +552,7 @@ VIEWS.pod = () => {
       openSheet(ep.title, `<div class="stack small" style="gap:10px">${ep.lines.map(l => `<p style="margin:0"><b style="color:${l.s === "A" ? "var(--accent)" : "var(--warn)"}">${l.s === "A" ? "Laura" : "Marcos"}:</b> ${esc(l.t)}</p>`).join("")}</div>`); }catch(e){ toast("No se pudo cargar la transcripción"); } };
   });
 };
+podIndex();
 try{ const pp = ls("urjc-podpos"); if(pp) podState().pos = Object.assign(podState().pos || {}, pp); }catch(e){}
 
 
