@@ -1,0 +1,16 @@
+name: Podcast muestras Google
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env: { GOOGLE_API_KEY: '${{ secrets.GOOGLE_API_KEY }}' }
+        run: |
+          [ -n "$GOOGLE_API_KEY" ] || { echo "Falta el secreto GOOGLE_API_KEY"; exit 1; }
+          python3 policia/podcast/muestras/gen_google.py
+      - if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: ls google-*.mp3 gemini-*.mp3 2>/dev/null && gh release upload podcast-pl google-*.mp3 gemini-*.mp3 --clobber || true
