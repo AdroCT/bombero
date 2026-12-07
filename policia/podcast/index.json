@@ -178,5 +178,11 @@
   "hash": "5effac2807ef",
   "title": "La Policía Local de la Comunitat Valenciana, primera parte",
   "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T29.mp3"
+ },
+ "T30": {
+  "dur": 806,
+  "hash": "9948abb1c936",
+  "title": "La Policía Local de la Comunitat Valenciana, segunda parte",
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T30.mp3"
  }
 }
