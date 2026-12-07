@@ -13,4 +13,4 @@ jobs:
           python3 policia/podcast/muestras/gen_google.py
       - if: always()
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: ls google-*.mp3 gemini-*.mp3 2>/dev/null && gh release upload podcast-pl google-*.mp3 gemini-*.mp3 --clobber || true
+        run: shopt -s nullglob; f=(google-*.mp3 gemini-*.mp3); [ ${#f[@]} -gt 0 ] && gh release upload podcast-pl "${f[@]}" --clobber
