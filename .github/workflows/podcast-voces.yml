@@ -1,0 +1,25 @@
+name: Podcast muestras de voces
+on:
+  push: { paths: ['policia/podcast/muestras/**', '.github/workflows/podcast-voces.yml'] }
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { eng: [kokoro, xtts] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - if: matrix.eng == 'kokoro'
+        run: pip install -q "kokoro>=0.9" soundfile
+      - if: matrix.eng == 'xtts'
+        run: pip install -q coqui-tts soundfile "transformers<4.50"
+      - run: python policia/podcast/muestras/gen.py ${{ matrix.eng }} muestra-${{ matrix.eng }}.mp3
+      - if: matrix.eng == 'xtts'
+        run: |
+          python policia/podcast/muestras/gen.py xtts muestra-xtts2.mp3 "Ana Florence" "Luis Moray"
+          python policia/podcast/muestras/gen.py xtts muestra-xtts3.mp3 "Sofia Hellen" "Andrew Chipper"
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release upload podcast-pl muestra-*.mp3 --clobber
