@@ -4,19 +4,23 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema treinta y ocho: delitos de odio y migraciones. Soy Laura."
+   "t": "¡Hola! Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema treinta y ocho: delitos de odio y migraciones. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Hoy hablamos de diversidad, racismo y xenofobia, de los delitos de odio del Código Penal y de la criminología y la victimología de las migraciones."
+   "t": "Y yo, Marcos. Hoy hablamos de diversidad, racismo y xenofobia. De los delitos de odio del Código Penal. Y de la criminología y la victimología de las migraciones."
   },
   {
    "s": "A",
-   "t": "¿Por qué le importa esto a un policía local?"
+   "t": "¿Y por qué le importa esto a un policía local?"
   },
   {
    "s": "B",
-   "t": "Porque somos la policía más cercana. Una pintada racista en una mezquita de Valencia, un insulto homófobo a la salida de un bar en Benidorm o una agresión a una persona sin hogar en Alicante. Lo primero que llega es una patrulla de Policía Local, y cómo se recoja ese primer momento decide si se investiga como delito de odio o no."
+   "t": "Porque somos la policía más cercana. Una pintada racista en una mezquita de Valencia. Un insulto homófobo a la salida de un bar en Benidorm. Una agresión a una persona sin hogar en Alicante. ¿Quién llega primero? Una patrulla de Policía Local."
+  },
+  {
+   "s": "B",
+   "t": "Y cómo se recoja ese primer momento decide si se investiga como delito de odio… o no."
   },
   {
    "s": "A",
@@ -24,7 +28,7 @@
   },
   {
    "s": "B",
-   "t": "La convivencia de personas de distintos orígenes, culturas, religiones, orientaciones sexuales, identidades, capacidades y edades. España y la Comunitat Valenciana son sociedades cada vez más diversas, sobre todo por la inmigración."
+   "t": "La convivencia de personas de distintos orígenes, culturas, religiones, orientaciones sexuales, identidades, capacidades y edades. España y la Comunitat Valenciana son sociedades cada vez más diversas. Sobre todo, por la inmigración."
   },
   {
    "s": "A",
@@ -32,7 +36,11 @@
   },
   {
    "s": "B",
-   "t": "Hay tres modelos. Primero, el asimilacionismo: el migrante tiene que abandonar su cultura y adoptar la de acogida. Segundo, el multiculturalismo: las culturas coexisten, pero separadas, cada una en su burbuja."
+   "t": "Hay tres modelos. Primero, el asimilacionismo: el migrante tiene que abandonar su cultura y adoptar la de acogida."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, el multiculturalismo: las culturas coexisten, pero separadas. Cada una en su burbuja."
   },
   {
    "s": "B",
@@ -44,23 +52,31 @@
   },
   {
    "s": "B",
-   "t": "Policía de proximidad, mediación intercultural, formación en igualdad de trato, y algo muy importante: evitar los perfiles étnicos discriminatorios en las identificaciones. Parar a alguien solo por su color de piel no es aceptable."
+   "t": "Policía de proximidad. Mediación intercultural. Formación en igualdad de trato. Y algo muy importante: evitar los perfiles étnicos discriminatorios en las identificaciones."
   },
   {
    "s": "B",
-   "t": "Además, algunas policías locales tienen unidades de gestión de la diversidad, recogen datos de incidentes y atienden especialmente a las víctimas."
+   "t": "Parar a alguien solo por su color de piel no es aceptable. Así de claro."
+  },
+  {
+   "s": "B",
+   "t": "Además, algunas policías locales tienen unidades de gestión de la diversidad. Recogen datos de incidentes. Y atienden especialmente a las víctimas."
   },
   {
    "s": "A",
-   "t": "Aquí entra una ley clave, la Ley quince de dos mil veintidós."
+   "t": "Aquí entra una ley clave: la Ley quince de dos mil veintidós."
   },
   {
    "s": "B",
-   "t": "La Ley quince de dos mil veintidós, de doce de julio, integral para la igualdad de trato y la no discriminación. Prohíbe la discriminación también por parte de las Administraciones, y define varios tipos."
+   "t": "La Ley quince de dos mil veintidós, de doce de julio, integral para la igualdad de trato y la no discriminación. Prohíbe la discriminación, también por parte de las Administraciones. Y define varios tipos."
   },
   {
    "s": "B",
-   "t": "Discriminación directa, que es tratar peor a alguien por un motivo protegido. Indirecta, cuando una norma aparentemente neutra perjudica a un colectivo. Y también la discriminación por asociación, por error, la múltiple e interseccional, el acoso discriminatorio y las represalias."
+   "t": "Discriminación directa: tratar peor a alguien por un motivo protegido. Indirecta: cuando una norma aparentemente neutra perjudica a un colectivo."
+  },
+  {
+   "s": "B",
+   "t": "Y también la discriminación por asociación, por error, la múltiple e interseccional, el acoso discriminatorio y las represalias."
   },
   {
    "s": "A",
@@ -68,15 +84,19 @@
   },
   {
    "s": "B",
-   "t": "Sí: la Autoridad Independiente para la Igualdad de Trato y la No Discriminación."
+   "t": "Sí. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación."
   },
   {
    "s": "A",
-   "t": "Segundo apartado: racismo, xenofobia y delito de odio. Definiciones."
+   "t": "Segundo apartado: racismo, xenofobia y delito de odio. Vamos con las definiciones."
   },
   {
    "s": "B",
-   "t": "Racismo es la ideología o actitud que atribuye superioridad a un grupo sobre otros por su raza, color, linaje u origen étnico, y justifica su discriminación. Xenofobia es el rechazo, la hostilidad o el odio hacia los extranjeros o lo extranjero."
+   "t": "Racismo es la ideología o actitud que atribuye superioridad a un grupo sobre otros. Por su raza, color, linaje u origen étnico. Y que justifica su discriminación."
+  },
+  {
+   "s": "B",
+   "t": "Xenofobia es el rechazo, la hostilidad o el odio hacia los extranjeros. O hacia lo extranjero."
   },
   {
    "s": "A",
@@ -84,11 +104,11 @@
   },
   {
    "s": "B",
-   "t": "Antisemitismo, contra los judíos. Antigitanismo, contra el pueblo gitano. Islamofobia. LGTBIfobia. Capacitismo, contra las personas con discapacidad. Y una palabra que cae mucho: aporofobia, que es el rechazo a las personas pobres."
+   "t": "Antisemitismo, contra los judíos. Antigitanismo, contra el pueblo gitano. Islamofobia. LGTBIfobia. Capacitismo, contra las personas con discapacidad. Y una palabra que cae mucho: aporofobia. El rechazo a las personas pobres."
   },
   {
    "s": "A",
-   "t": "Aporofobia, del griego «áporos», el que no tiene recursos."
+   "t": "Aporofobia, del griego «áporos». El que no tiene recursos."
   },
   {
    "s": "B",
@@ -100,19 +120,23 @@
   },
   {
    "s": "B",
-   "t": "Según el concepto de la Organización para la Seguridad y la Cooperación en Europa, es cualquier infracción penal en la que la víctima, el lugar o el objeto se eligen por su conexión, pertenencia o apoyo, real o percibido, a un grupo con características protegidas. La clave es la motivación por prejuicio."
-  },
-  {
-   "s": "A",
-   "t": "O sea, no es un único delito."
+   "t": "Hay un concepto de la Organización para la Seguridad y la Cooperación en Europa. Es cualquier infracción penal en la que la víctima, el lugar o el objeto se eligen por su conexión, pertenencia o apoyo, real o percibido, a un grupo con características protegidas."
   },
   {
    "s": "B",
-   "t": "No. En el Código Penal no hay un artículo llamado «delito de odio». Es un conjunto de tipos penales más una agravante. Unas lesiones, unos daños o unas amenazas pueden ser delito de odio si hay ese prejuicio detrás."
+   "t": "La clave es la motivación por prejuicio."
   },
   {
    "s": "A",
-   "t": "Vamos con la agravante."
+   "t": "O sea, que no es un único delito."
+  },
+  {
+   "s": "B",
+   "t": "No. En el Código Penal no hay un artículo llamado «delito de odio». Es un conjunto de tipos penales, más una agravante. Unas lesiones, unos daños o unas amenazas pueden ser delito de odio. Si hay ese prejuicio detrás."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Vamos con la agravante."
   },
   {
    "s": "B",
@@ -120,7 +144,7 @@
   },
   {
    "s": "B",
-   "t": "Por ideología, religión o creencias de la víctima; por la etnia, raza o nación; por su sexo, edad, orientación o identidad sexual o de género; por razones de género; por aporofobia o exclusión social; por enfermedad o por discapacidad."
+   "t": "Por ideología, religión o creencias de la víctima. Por la etnia, raza o nación. Por su sexo, edad, orientación o identidad sexual o de género. Por razones de género. Por aporofobia o exclusión social. Por enfermedad. O por discapacidad."
   },
   {
    "s": "A",
@@ -128,19 +152,23 @@
   },
   {
    "s": "B",
-   "t": "Sí: se aplica con independencia de que esas condiciones concurran de verdad en la víctima. Si alguien agrede a un chico creyendo que es gay y no lo es, la agravante se aplica igual. Lo que cuenta es la motivación del autor."
+   "t": "Sí. Se aplica con independencia de que esas condiciones concurran de verdad en la víctima. Si alguien agrede a un chico creyendo que es gay, y no lo es, la agravante se aplica igual. Lo que cuenta es la motivación del autor."
   },
   {
    "s": "A",
-   "t": "Pasamos al artículo quinientos diez, la incitación al odio."
+   "t": "Pasamos al artículo quinientos diez: la incitación al odio."
   },
   {
    "s": "B",
-   "t": "El quinientos diez punto uno castiga a quien públicamente fomente, promueva o incite, directa o indirectamente, al odio, la hostilidad, la discriminación o la violencia contra un grupo o una persona por motivos discriminatorios."
+   "t": "El quinientos diez punto uno castiga a quien públicamente fomente, promueva o incite, directa o indirectamente, al odio, la hostilidad, la discriminación o la violencia. Contra un grupo o una persona, por motivos discriminatorios."
   },
   {
    "s": "B",
-   "t": "También a quien produzca o difunda material para ello, y a quien niegue, trivialice gravemente o enaltezca el genocidio, los crímenes de lesa humanidad o de guerra, cuando eso promueva un clima de violencia u odio. La pena es prisión de uno a cuatro años y multa de seis a doce meses."
+   "t": "También a quien produzca o difunda material para ello. Y a quien niegue, trivialice gravemente o enaltezca el genocidio, los crímenes de lesa humanidad o de guerra, cuando eso promueva un clima de violencia u odio."
+  },
+  {
+   "s": "B",
+   "t": "La pena: prisión de uno a cuatro años y multa de seis a doce meses."
   },
   {
    "s": "A",
@@ -148,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Castiga lesionar la dignidad de las personas con acciones de humillación, menosprecio o descrédito de los grupos protegidos, o enaltecer o justificar delitos cometidos contra ellos. Prisión de seis meses a dos años y multa de seis a doce meses."
+   "t": "Castiga lesionar la dignidad de las personas con acciones de humillación, menosprecio o descrédito de los grupos protegidos. O enaltecer o justificar delitos cometidos contra ellos. Prisión de seis meses a dos años, y multa de seis a doce meses."
   },
   {
    "s": "B",
@@ -160,11 +188,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos diez punto tres: las penas se imponen en su mitad superior si se cometen a través de medios de comunicación social, internet o tecnologías de la información que hagan llegar el mensaje a muchas personas."
+   "t": "Artículo quinientos diez punto tres. Las penas se imponen en su mitad superior si se cometen a través de medios de comunicación social, internet o tecnologías de la información que hagan llegar el mensaje a muchas personas."
   },
   {
    "s": "B",
-   "t": "El punto cuatro sube la pena en grado si se puede alterar la paz pública o crear un grave sentimiento de inseguridad. El juez además puede acordar la inhabilitación en ámbitos educativos o deportivos, la destrucción o borrado de los contenidos y el bloqueo de los portales. Y el quinientos diez bis prevé la responsabilidad de las personas jurídicas."
+   "t": "El punto cuatro sube la pena en grado si se puede alterar la paz pública, o crear un grave sentimiento de inseguridad."
+  },
+  {
+   "s": "B",
+   "t": "El juez, además, puede acordar la inhabilitación en ámbitos educativos o deportivos. La destrucción o borrado de los contenidos. Y el bloqueo de los portales. Y el quinientos diez bis prevé la responsabilidad de las personas jurídicas."
   },
   {
    "s": "A",
@@ -172,7 +204,11 @@
   },
   {
    "s": "B",
-   "t": "Es la denegación de una prestación en un servicio público. El particular encargado de un servicio público que niega a alguien una prestación a la que tiene derecho por motivos discriminatorios: prisión de seis meses a dos años, multa de doce a veinticuatro meses e inhabilitación especial de uno a tres años."
+   "t": "Es la denegación de una prestación en un servicio público. El particular encargado de un servicio público que niega a alguien una prestación a la que tiene derecho, por motivos discriminatorios."
+  },
+  {
+   "s": "B",
+   "t": "Pena: prisión de seis meses a dos años, multa de doce a veinticuatro meses, e inhabilitación especial de uno a tres años."
   },
   {
    "s": "A",
@@ -180,7 +216,7 @@
   },
   {
    "s": "B",
-   "t": "Entonces, apartado tercero del quinientos once, las penas se imponen en su mitad superior y la inhabilitación especial es de dos a cuatro años. Imagina un empleado municipal que se niega a empadronar a alguien por su origen."
+   "t": "Entonces, por el apartado tercero del quinientos once, las penas se imponen en su mitad superior. Y la inhabilitación especial es de dos a cuatro años. Imagina un empleado municipal que se niega a empadronar a alguien por su origen."
   },
   {
    "s": "A",
@@ -188,11 +224,11 @@
   },
   {
    "s": "B",
-   "t": "Es lo mismo en el ámbito privado: quien, en el ejercicio de actividades profesionales o empresariales, deniega a una persona una prestación a la que tiene derecho por motivos discriminatorios. Pena: inhabilitación especial para profesión, oficio, industria o comercio de uno a cuatro años."
+   "t": "Es lo mismo, pero en el ámbito privado. Quien, en el ejercicio de actividades profesionales o empresariales, deniega a una persona una prestación a la que tiene derecho, por motivos discriminatorios."
   },
   {
    "s": "B",
-   "t": "Por ejemplo, el portero de una discoteca de Valencia que no deja entrar a alguien por ser gitano o por ser negro."
+   "t": "Pena: inhabilitación especial para profesión, oficio, industria o comercio, de uno a cuatro años. Por ejemplo, el portero de una discoteca de Valencia que no deja entrar a alguien por ser gitano. O por ser negro."
   },
   {
    "s": "A",
@@ -200,7 +236,7 @@
   },
   {
    "s": "B",
-   "t": "Sí: amenazas a colectivos, artículo ciento setenta punto uno; trato degradante, ciento setenta y tres punto uno; discriminación laboral grave, trescientos catorce; asociaciones ilícitas que promueven el odio, quinientos quince; y escarnio de sentimientos religiosos, quinientos veinticinco."
+   "t": "Sí. Amenazas a colectivos, artículo ciento setenta punto uno. Trato degradante, ciento setenta y tres punto uno. Discriminación laboral grave, trescientos catorce. Asociaciones ilícitas que promueven el odio, quinientos quince. Y escarnio de sentimientos religiosos, quinientos veinticinco."
   },
   {
    "s": "A",
@@ -208,7 +244,7 @@
   },
   {
    "s": "B",
-   "t": "Siguiendo el protocolo de las Fuerzas y Cuerpos de Seguridad, lo primero es detectar los indicadores de polarización."
+   "t": "Siguiendo el protocolo de las Fuerzas y Cuerpos de Seguridad. Y lo primero es detectar los indicadores de polarización."
   },
   {
    "s": "A",
@@ -216,7 +252,7 @@
   },
   {
    "s": "B",
-   "t": "La percepción de la víctima o de los testigos. Los símbolos, tatuajes o vestimenta del autor. Las expresiones o comentarios que hizo. Una fecha o lugar significativos. La ausencia de otro motivo. La pertenencia del autor a grupos de odio. Y sus antecedentes."
+   "t": "La percepción de la víctima o de los testigos. Los símbolos, tatuajes o vestimenta del autor. Las expresiones o comentarios que hizo. Una fecha o un lugar significativos. La ausencia de otro motivo. La pertenencia del autor a grupos de odio. Y sus antecedentes."
   },
   {
    "s": "A",
@@ -224,19 +260,23 @@
   },
   {
    "s": "B",
-   "t": "Atender y proteger a la víctima, evitando la victimización secundaria. Reflejar todos esos indicadores en el atestado. Recoger las pruebas digitales, como capturas de redes sociales. Y comunicarlo a la Fiscalía de delitos de odio, que tiene un fiscal delegado en cada provincia."
+   "t": "Atender y proteger a la víctima, evitando la victimización secundaria. Reflejar todos esos indicadores en el atestado. Recoger las pruebas digitales, como capturas de redes sociales."
   },
   {
    "s": "B",
-   "t": "Además existe la Oficina Nacional de Lucha contra los Delitos de Odio, y el Ministerio del Interior publica cada año un informe sobre su evolución."
+   "t": "Y comunicarlo a la Fiscalía de delitos de odio, que tiene un fiscal delegado en cada provincia."
+  },
+  {
+   "s": "B",
+   "t": "Además existe la Oficina Nacional de Lucha contra los Delitos de Odio. Y el Ministerio del Interior publica cada año un informe sobre su evolución."
   },
   {
    "s": "A",
-   "t": "Tercer apartado: criminología y victimología de las migraciones. ¿Qué es migrar?"
+   "t": "Tercer apartado: criminología y victimología de las migraciones. Para empezar, ¿qué es migrar?"
   },
   {
    "s": "B",
-   "t": "Desplazarse desde el lugar de residencia habitual. Puede ser regular o irregular, y voluntaria o forzada, como el refugio, el asilo o el desplazamiento por conflictos o por el clima."
+   "t": "Desplazarse desde el lugar de residencia habitual. Puede ser regular o irregular. Y voluntaria o forzada: como el refugio, el asilo o el desplazamiento por conflictos o por el clima."
   },
   {
    "s": "A",
@@ -247,8 +287,16 @@
    "t": "Sí. No existe una relación causal entre inmigración y delincuencia. Cuando en algunas estadísticas aparecen más extranjeros, se explica por otros factores."
   },
   {
+   "s": "A",
+   "t": "¿Cuáles?"
+  },
+  {
    "s": "B",
-   "t": "Primero, factores socioeconómicos: población joven, masculina, con precariedad y exclusión. Segundo, sesgos de control: más presencia policial en ciertos barrios. Tercero, más prisión preventiva por falta de arraigo. Y cuarto, las infracciones de extranjería, que un nacional no puede cometer."
+   "t": "Primero, factores socioeconómicos: población joven, masculina, con precariedad y exclusión. Segundo, sesgos de control: más presencia policial en ciertos barrios."
+  },
+  {
+   "s": "B",
+   "t": "Tercero, más prisión preventiva por falta de arraigo. Y cuarto, las infracciones de extranjería, que un nacional no puede cometer."
   },
   {
    "s": "A",
@@ -256,11 +304,11 @@
   },
   {
    "s": "B",
-   "t": "La anomia, de Durkheim y Merton: tensión entre las metas culturales y los medios legítimos para alcanzarlas. El conflicto cultural, de Sellin: choque entre las normas de origen y las de acogida."
+   "t": "La anomia, de Durkheim y Merton: tensión entre las metas culturales y los medios legítimos para alcanzarlas. Y el conflicto cultural, de Sellin: choque entre las normas de origen y las de acogida."
   },
   {
    "s": "B",
-   "t": "La Escuela de Chicago, con la desorganización social en los barrios de acogida. La asociación diferencial, de Sutherland, y las subculturas, de Cohen. Y el etiquetamiento: estigmatizar refuerza la desviación."
+   "t": "La Escuela de Chicago, con la desorganización social en los barrios de acogida. La asociación diferencial, de Sutherland. Las subculturas, de Cohen. Y el etiquetamiento: estigmatizar refuerza la desviación."
   },
   {
    "s": "A",
@@ -268,7 +316,7 @@
   },
   {
    "s": "B",
-   "t": "Se distingue entre primera y segunda generación. El riesgo suele ser mayor en la segunda, por expectativas frustradas: han crecido aquí, esperan lo mismo que sus compañeros y no siempre lo consiguen."
+   "t": "Se distingue entre primera y segunda generación. El riesgo suele ser mayor en la segunda. ¿Por qué? Por expectativas frustradas. Han crecido aquí, esperan lo mismo que sus compañeros… y no siempre lo consiguen."
   },
   {
    "s": "A",
@@ -276,7 +324,11 @@
   },
   {
    "s": "B",
-   "t": "Con frecuencia son víctimas. De trata de seres humanos, artículo ciento setenta y siete bis del Código Penal. De tráfico ilegal de personas, trescientos dieciocho bis. De explotación laboral y sexual, de delitos de odio, de violencia de género con especial vulnerabilidad, y de estafas y abusos con la vivienda."
+   "t": "Con frecuencia son víctimas. De trata de seres humanos, artículo ciento setenta y siete bis del Código Penal. De tráfico ilegal de personas, trescientos dieciocho bis."
+  },
+  {
+   "s": "B",
+   "t": "Y también de explotación laboral y sexual. De delitos de odio. De violencia de género, con especial vulnerabilidad. Y de estafas y abusos con la vivienda."
   },
   {
    "s": "A",
@@ -284,15 +336,15 @@
   },
   {
    "s": "B",
-   "t": "Primaria, el daño que causa el propio delito. Secundaria, la que produce el trato de las instituciones, por ejemplo hacerle repetir el relato cinco veces o tratarle con desconfianza. Y terciaria, la estigmatización social o la autoculpa."
+   "t": "Primaria: el daño que causa el propio delito. Secundaria: la que produce el trato de las instituciones. Por ejemplo, hacerle repetir el relato cinco veces, o tratarle con desconfianza. Y terciaria: la estigmatización social o la autoculpa."
   },
   {
    "s": "A",
-   "t": "¿Por qué denuncian poco?"
+   "t": "¿Y por qué denuncian poco?"
   },
   {
    "s": "B",
-   "t": "Hay mucha cifra negra: miedo a la expulsión, barreras con el idioma y desconfianza hacia la policía."
+   "t": "Hay mucha cifra negra. Miedo a la expulsión. Barreras con el idioma. Y desconfianza hacia la policía."
   },
   {
    "s": "A",
@@ -300,11 +352,15 @@
   },
   {
    "s": "B",
-   "t": "El Estatuto de la víctima del delito, la Ley cuatro de dos mil quince, con derecho a intérprete y traducción, a información y a protección."
+   "t": "El Estatuto de la víctima del delito, que es la Ley cuatro de dos mil quince. Con derecho a intérprete y traducción, a información y a protección."
   },
   {
    "s": "B",
-   "t": "En la Ley Orgánica de derechos y libertades de los extranjeros, el artículo cincuenta y nueve bis da a las víctimas de trata un periodo de restablecimiento y reflexión de al menos noventa días. Y el treinta y uno bis protege a las mujeres extranjeras víctimas de violencia de género: no se les abre expediente sancionador por estancia irregular."
+   "t": "Y en la Ley Orgánica de derechos y libertades de los extranjeros, el artículo cincuenta y nueve bis da a las víctimas de trata un periodo de restablecimiento y reflexión. De al menos noventa días. Tres meses, como mínimo."
+  },
+  {
+   "s": "B",
+   "t": "Y el treinta y uno bis protege a las mujeres extranjeras víctimas de violencia de género. No se les abre expediente sancionador por estancia irregular."
   },
   {
    "s": "A",
@@ -312,7 +368,11 @@
   },
   {
    "s": "B",
-   "t": "Para los artículos: «quinientos diez, palabras; quinientos once, lo público; quinientos doce, el negocio». El quinientos diez castiga discursos, el once la denegación en un servicio público y el doce la denegación de un profesional o empresario."
+   "t": "Para los artículos: «quinientos diez, palabras; quinientos once, lo público; quinientos doce, el negocio»."
+  },
+  {
+   "s": "B",
+   "t": "El quinientos diez castiga discursos. El once, la denegación en un servicio público. Y el doce, la denegación de un profesional o empresario."
   },
   {
    "s": "A",
@@ -320,7 +380,7 @@
   },
   {
    "s": "B",
-   "t": "«Incitar, de uno a cuatro; humillar, de seis meses a dos años». Incitar es más grave porque empuja a otros a la violencia. Y si es por internet, mitad superior: más gente lo ve, más pena."
+   "t": "«Incitar, de uno a cuatro; humillar, de seis meses a dos años». Incitar es más grave, porque empuja a otros a la violencia. Y si es por internet, mitad superior: más gente lo ve, más pena."
   },
   {
    "s": "A",
@@ -328,7 +388,7 @@
   },
   {
    "s": "B",
-   "t": "«Sellin sella el choque de culturas»: conflicto cultural."
+   "t": "«Sellin sella el choque de culturas». Conflicto cultural."
   },
   {
    "s": "A",
@@ -336,7 +396,7 @@
   },
   {
    "s": "B",
-   "t": "Uno, el delito. Dos, las instituciones. Tres, la sociedad. Primaria, secundaria y terciaria, de lo más cercano a lo más lejano."
+   "t": "Uno, el delito. Dos, las instituciones. Tres, la sociedad. Primaria, secundaria y terciaria. De lo más cercano a lo más lejano."
   },
   {
    "s": "A",
@@ -344,19 +404,19 @@
   },
   {
    "s": "B",
-   "t": "Agravante genérica de discriminación, artículo veintidós, circunstancia cuarta del Código Penal, aunque la condición no concurra realmente en la víctima."
+   "t": "Agravante genérica de discriminación: artículo veintidós, circunstancia cuarta, del Código Penal. Aunque la condición no concurra realmente en la víctima."
   },
   {
    "s": "B",
-   "t": "Quinientos diez punto uno, prisión de uno a cuatro años y multa de seis a doce meses. Quinientos diez punto dos, prisión de seis meses a dos años y multa de seis a doce meses. Por internet, mitad superior."
+   "t": "Quinientos diez punto uno: prisión de uno a cuatro años y multa de seis a doce meses. Quinientos diez punto dos: prisión de seis meses a dos años y multa de seis a doce meses. Por internet, mitad superior."
   },
   {
    "s": "B",
-   "t": "Denegación por funcionario, quinientos once punto tres, mitad superior e inhabilitación de dos a cuatro años. Por profesional o empresario, quinientos doce, inhabilitación especial de uno a cuatro años."
+   "t": "Denegación por funcionario: quinientos once punto tres, mitad superior e inhabilitación de dos a cuatro años. Por profesional o empresario: quinientos doce, inhabilitación especial de uno a cuatro años."
   },
   {
    "s": "B",
-   "t": "Ley integral de igualdad de trato, Ley quince de dos mil veintidós. Rechazo a los pobres, aporofobia. Teoría de Sellin, conflicto cultural. Victimización institucional, secundaria. Trata, ciento setenta y siete bis. Periodo de restablecimiento para víctimas de trata, mínimo noventa días."
+   "t": "Ley integral de igualdad de trato: Ley quince de dos mil veintidós. Rechazo a los pobres: aporofobia. Teoría de Sellin: conflicto cultural. Victimización institucional: secundaria. Trata: ciento setenta y siete bis. Y periodo de restablecimiento para víctimas de trata: mínimo noventa días."
   },
   {
    "s": "A",
@@ -364,7 +424,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, aporofobia. Xenofobia es hacia los extranjeros y capacitismo hacia las personas con discapacidad."
+   "t": "Piénsalo… La B, aporofobia. Xenofobia es hacia los extranjeros. Y capacitismo, hacia las personas con discapacidad."
   },
   {
    "s": "A",
@@ -372,7 +432,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, el quinientos doce, porque es una actividad empresarial privada. El quinientos once es para servicios públicos."
+   "t": "Piénsalo… La C, el quinientos doce. Porque es una actividad empresarial privada. El quinientos once es para servicios públicos."
   },
   {
    "s": "A",
@@ -388,11 +448,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A, Sellin. Merton es la anomia y Sutherland la asociación diferencial."
+   "t": "Piénsalo… La A, Sellin. Merton es la anomia. Y Sutherland, la asociación diferencial."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema treinta y ocho. Detecta los indicadores, protege a la víctima y nos oímos en el próximo episodio."
+   "t": "Hasta aquí el tema treinta y ocho. Detecta los indicadores, protege a la víctima… ¡y nos oímos en el próximo episodio!"
   }
  ]
 }

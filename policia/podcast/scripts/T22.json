@@ -8,7 +8,7 @@
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Este es de los temas más prácticos: terrazas, obras, mercadillos, discotecas, absentismo y cámaras. Lo que te vas a encontrar cada semana en la calle."
+   "t": "Y yo Marcos. Este es de los temas más prácticos. Terrazas, obras, mercadillos, discotecas, absentismo y cámaras. Lo que te vas a encontrar cada semana en la calle."
   },
   {
    "s": "A",
@@ -16,7 +16,11 @@
   },
   {
    "s": "B",
-   "t": "Es la actividad de la Administración que limita los derechos de los particulares para proteger el interés público: la seguridad, la salubridad, la tranquilidad, el medio ambiente o el urbanismo. Sus técnicas son las licencias y autorizaciones, las declaraciones responsables y comunicaciones, la inspección, las órdenes y las sanciones."
+   "t": "Es la actividad de la Administración que limita los derechos de los particulares para proteger el interés público. La seguridad, la salubridad, la tranquilidad, el medio ambiente o el urbanismo."
+  },
+  {
+   "s": "B",
+   "t": "¿Y con qué técnicas? Las licencias y autorizaciones. Las declaraciones responsables y comunicaciones. La inspección. Las órdenes. Y las sanciones."
   },
   {
    "s": "A",
@@ -24,7 +28,7 @@
   },
   {
    "s": "B",
-   "t": "En el artículo cincuenta y tres punto uno, letra d, de la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad. Dice que la Policía Local ejerce la policía administrativa en lo relativo a las ordenanzas, bandos y demás disposiciones municipales."
+   "t": "En el artículo cincuenta y tres punto uno, letra d, de la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad. Dice que la Policía Local ejerce la policía administrativa en todo lo que toca a las ordenanzas, bandos y demás disposiciones municipales."
   },
   {
    "s": "A",
@@ -32,15 +36,23 @@
   },
   {
    "s": "B",
-   "t": "Y recuerda que somos agentes de la autoridad. Nuestras actas y denuncias tienen presunción de veracidad, por el artículo setenta y siete punto cinco de la Ley treinta y nueve de dos mil quince. La actuación típica es inspeccionar, levantar acta, denunciar, proponer medidas provisionales como el precinto o la retirada de elementos, y comunicarlo al órgano competente."
+   "t": "Y recuerda que somos agentes de la autoridad. Nuestras actas y denuncias tienen presunción de veracidad. Lo dice el artículo setenta y siete punto cinco de la Ley treinta y nueve de dos mil quince."
   },
   {
    "s": "A",
-   "t": "Primer apartado: control ambiental de actividades."
+   "t": "¿Y qué hacemos en la práctica?"
   },
   {
    "s": "B",
-   "t": "Lo regula la Ley seis de dos mil catorce, de la Generalitat, de prevención, calidad y control ambiental de actividades en la Comunitat Valenciana. Tiene cuatro instrumentos, de mayor a menor incidencia ambiental."
+   "t": "Lo típico es inspeccionar, levantar acta y denunciar. Proponer medidas provisionales, como el precinto o la retirada de elementos. Y comunicarlo al órgano competente."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Primer apartado: control ambiental de actividades."
+  },
+  {
+   "s": "B",
+   "t": "Lo regula la Ley seis de dos mil catorce, de la Generalitat, de prevención, calidad y control ambiental de actividades en la Comunitat Valenciana. Tiene cuatro instrumentos. Van de mayor a menor incidencia ambiental."
   },
   {
    "s": "A",
@@ -48,7 +60,11 @@
   },
   {
    "s": "B",
-   "t": "Primero, la autorización ambiental integrada, para las grandes instalaciones industriales del anexo primero. Es competencia de la Generalitat. Segundo, la licencia ambiental, para las actividades del anexo segundo, y la da el Ayuntamiento."
+   "t": "Primero, la autorización ambiental integrada. Es para las grandes instalaciones industriales del anexo primero, y es competencia de la Generalitat."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, la licencia ambiental. Es para las actividades del anexo segundo, y la da el Ayuntamiento."
   },
   {
    "s": "A",
@@ -56,15 +72,23 @@
   },
   {
    "s": "B",
-   "t": "Tercero, la declaración responsable ambiental, para actividades que no necesitan ninguna de las anteriores pero tampoco son inocuas. Y cuarto, la comunicación de actividades inocuas, para las que cumplen los criterios de inocuidad del anexo tercero. Ambas se presentan en el Ayuntamiento."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué hace aquí la Policía Local?"
+   "t": "Tercero, la declaración responsable ambiental. Para actividades que no necesitan ninguna de las anteriores, pero que tampoco son inocuas."
   },
   {
    "s": "B",
-   "t": "Inspeccionar. Tenemos condición de agentes de la autoridad, podemos acceder a las instalaciones y levantar actas. Ante una actividad sin título o que incumple sus condiciones, se puede requerir la regularización, suspender o clausurar la actividad y precintar instalaciones. Las infracciones son muy graves, graves y leves."
+   "t": "Y cuarto, la comunicación de actividades inocuas. Para las que cumplen los criterios de inocuidad del anexo tercero. Estas dos últimas se presentan en el Ayuntamiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué pinta aquí la Policía Local?"
+  },
+  {
+   "s": "B",
+   "t": "Inspeccionar. Tenemos condición de agentes de la autoridad. Podemos acceder a las instalaciones y levantar actas."
+  },
+  {
+   "s": "B",
+   "t": "Ante una actividad sin título, o que incumple sus condiciones, se puede requerir la regularización. Suspender o clausurar la actividad. Y precintar instalaciones. Las infracciones son muy graves, graves y leves."
   },
   {
    "s": "A",
@@ -72,7 +96,7 @@
   },
   {
    "s": "B",
-   "t": "Lo regula la Ley siete de dos mil dos, de protección contra la contaminación acústica de la Comunitat Valenciana, junto con las ordenanzas municipales. En la práctica, mediciones con sonómetro y control de horarios."
+   "t": "Lo regula la Ley siete de dos mil dos, de protección contra la contaminación acústica de la Comunitat Valenciana. Junto con las ordenanzas municipales. En la práctica… mediciones con sonómetro y control de horarios."
   },
   {
    "s": "A",
@@ -80,7 +104,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo veinticinco punto dos, letra a, de la Ley de Bases de Régimen Local da al municipio como competencia propia el planeamiento, la gestión, la ejecución y la disciplina urbanística. En la Comunitat Valenciana se aplica el texto refundido de la ley de ordenación del territorio, urbanismo y paisaje."
+   "t": "El artículo veinticinco punto dos, letra a, de la Ley de Bases de Régimen Local da al municipio una competencia propia. El planeamiento, la gestión, la ejecución y la disciplina urbanística."
+  },
+  {
+   "s": "B",
+   "t": "Y en la Comunitat Valenciana se aplica el texto refundido de la ley de ordenación del territorio, urbanismo y paisaje."
   },
   {
    "s": "A",
@@ -88,15 +116,19 @@
   },
   {
    "s": "B",
-   "t": "Las de mayor entidad, como una obra nueva, una ampliación o una demolición, necesitan licencia. Las obras menores y otros supuestos, una declaración responsable."
+   "t": "Depende. Las de mayor entidad, como una obra nueva, una ampliación o una demolición, necesitan licencia. Las obras menores y otros supuestos, una declaración responsable."
   },
   {
    "s": "A",
-   "t": "Pongamos un ejemplo."
+   "t": "Ponme un ejemplo."
   },
   {
    "s": "B",
-   "t": "Patrullas por una urbanización de Llíria y ves una ampliación de un chalé sin cartel de obra. Compruebas si tienen título. Si no lo tienen, levantas acta de inspección con la situación, la fase de la obra, el promotor, el constructor y fotografías, y la remites a disciplina urbanística."
+   "t": "Mira. Patrullas por una urbanización de Llíria y ves una ampliación de un chalé sin cartel de obra. Compruebas si tienen título."
+  },
+  {
+   "s": "B",
+   "t": "Si no lo tienen, levantas acta de inspección. Con la situación, la fase de la obra, el promotor, el constructor y fotografías. Y la remites a disciplina urbanística."
   },
   {
    "s": "A",
@@ -104,7 +136,11 @@
   },
   {
    "s": "B",
-   "t": "Si la obra está en curso sin título, ordena la suspensión inmediata, que es ejecutiva, con posible precinto y retirada de maquinaria, y requiere que se legalice. Si ya está terminada, puede ordenar la restauración de la legalidad dentro del plazo legal. Y aparte va el procedimiento sancionador."
+   "t": "Si la obra está en curso sin título, ordena la suspensión inmediata. Esa orden es ejecutiva. Puede haber precinto y retirada de maquinaria. Y requiere que se legalice."
+  },
+  {
+   "s": "B",
+   "t": "Si ya está terminada, puede ordenar la restauración de la legalidad dentro del plazo legal. Y aparte va el procedimiento sancionador."
   },
   {
    "s": "A",
@@ -112,7 +148,7 @@
   },
   {
    "s": "B",
-   "t": "El Código Penal castiga en el artículo trescientos diecinueve las construcciones no autorizables, y en el trescientos veinte la prevaricación urbanística."
+   "t": "El Código Penal castiga en el artículo trescientos diecinueve las construcciones no autorizables. Y en el trescientos veinte, la prevaricación urbanística."
   },
   {
    "s": "A",
@@ -120,7 +156,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo siete de la Ley dieciséis de mil novecientos ochenta y cinco, del Patrimonio Histórico Español, dice que los Ayuntamientos cooperan en la conservación y custodia del patrimonio de su término, adoptan medidas para evitar su deterioro y notifican a la Administración competente cualquier amenaza o daño."
+   "t": "Aquí tienes el artículo siete de la Ley dieciséis de mil novecientos ochenta y cinco, del Patrimonio Histórico Español. Dice que los Ayuntamientos cooperan en la conservación y custodia del patrimonio de su término."
+  },
+  {
+   "s": "B",
+   "t": "Que adoptan medidas para evitar su deterioro. Y que notifican a la Administración competente cualquier amenaza o daño."
   },
   {
    "s": "A",
@@ -128,7 +168,7 @@
   },
   {
    "s": "B",
-   "t": "La Ley cuatro de mil novecientos noventa y ocho, del Patrimonio Cultural Valenciano, con tres categorías: Bienes de Interés Cultural, Bienes de Relevancia Local y bienes inventariados no declarados. Los de relevancia local van en los catálogos municipales."
+   "t": "La Ley cuatro de mil novecientos noventa y ocho, del Patrimonio Cultural Valenciano. Tiene tres categorías. Bienes de Interés Cultural, Bienes de Relevancia Local y bienes inventariados no declarados. Los de relevancia local van en los catálogos municipales."
   },
   {
    "s": "A",
@@ -136,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Un hallazgo arqueológico casual debe comunicarse a la Administración. La Policía Local protege el lugar y da aviso. Y los daños a bienes de valor histórico son delito, artículos trescientos veintiuno a trescientos veinticuatro del Código Penal."
+   "t": "Un hallazgo arqueológico casual debe comunicarse a la Administración. La Policía Local protege el lugar y da aviso. Y ojo, los daños a bienes de valor histórico son delito. Artículos trescientos veintiuno a trescientos veinticuatro del Código Penal."
   },
   {
    "s": "A",
@@ -144,7 +184,7 @@
   },
   {
    "s": "B",
-   "t": "Calles, plazas y paseos son bienes de dominio público. El Reglamento de Bienes de las Entidades Locales, de mil novecientos ochenta y seis, distingue tres usos."
+   "t": "Calles, plazas y paseos son bienes de dominio público. Y el Reglamento de Bienes de las Entidades Locales, de mil novecientos ochenta y seis, distingue tres usos."
   },
   {
    "s": "A",
@@ -152,31 +192,51 @@
   },
   {
    "s": "B",
-   "t": "Primero, el uso común general, artículo setenta y cinco: libre, para todos, sin licencia. Pasear por la plaza. Segundo, el uso común especial, artículo setenta y siete: hay peligrosidad o intensidad, y necesita licencia. Terrazas, vados, contenedores, andamios, mudanzas o rodajes. Y tercero, el uso privativo, artículo setenta y ocho: limita o excluye el uso de los demás. Si hay obras o instalaciones fijas, necesita concesión."
-  },
-  {
-   "s": "A",
-   "t": "Truco: general, libre; especial, licencia; privativo con obras, concesión."
+   "t": "Primero, el uso común general, artículo setenta y cinco. Libre, para todos, sin licencia. Pasear por la plaza, por ejemplo."
   },
   {
    "s": "B",
-   "t": "Así es. Las licencias se dan en precario o con plazo, y se pueden revocar por interés público. Además, el Ayuntamiento cobra tasas por mesas y sillas, quioscos, vallas, andamios, puestos o vados."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué controla el agente?"
+   "t": "Segundo, el uso común especial, artículo setenta y siete. Aquí hay peligrosidad o intensidad, y necesita licencia. Terrazas, vados, contenedores, andamios, mudanzas o rodajes."
   },
   {
    "s": "B",
-   "t": "En una terraza del paseo marítimo de Dénia, que la licencia esté expuesta en lugar visible, el número de mesas, la superficie y el horario. Si ocupa sin licencia o se excede, se denuncia por infracción de la ordenanza y, en su caso, se retiran los elementos."
+   "t": "Y tercero, el uso privativo, artículo setenta y ocho. Limita o excluye el uso de los demás. Si hay obras o instalaciones fijas, necesita concesión."
   },
   {
    "s": "A",
-   "t": "Quinto apartado: la venta no sedentaria, la venta ambulante de toda la vida."
+   "t": "Truco: general, libre. Especial, licencia. Privativo con obras, concesión."
   },
   {
    "s": "B",
-   "t": "Es competencia municipal propia por el artículo veinticinco punto dos, letra i, de la Ley de Bases de Régimen Local: ferias, abastos, mercados y comercio ambulante. Es la venta que se hace fuera de un establecimiento comercial permanente, en instalaciones desmontables o vehículos, en lugares y fechas determinados."
+   "t": "Así es. Las licencias se dan en precario o con plazo. Y se pueden revocar por interés público."
+  },
+  {
+   "s": "B",
+   "t": "Además, el Ayuntamiento cobra tasas por mesas y sillas, quioscos, vallas, andamios, puestos o vados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué controla el agente?"
+  },
+  {
+   "s": "B",
+   "t": "Imagina una terraza del paseo marítimo de Dénia. Miras que la licencia esté expuesta en lugar visible. El número de mesas. La superficie. Y el horario."
+  },
+  {
+   "s": "B",
+   "t": "Si ocupa sin licencia o se excede, se denuncia por infracción de la ordenanza. Y, en su caso, se retiran los elementos."
+  },
+  {
+   "s": "A",
+   "t": "Quinto apartado: la venta no sedentaria. La venta ambulante de toda la vida."
+  },
+  {
+   "s": "B",
+   "t": "Es competencia municipal propia por el artículo veinticinco punto dos, letra i, de la Ley de Bases de Régimen Local. Ferias, abastos, mercados y comercio ambulante."
+  },
+  {
+   "s": "B",
+   "t": "Es la venta que se hace fuera de un establecimiento comercial permanente. En instalaciones desmontables o vehículos. Y en lugares y fechas determinados."
   },
   {
    "s": "A",
@@ -184,15 +244,19 @@
   },
   {
    "s": "B",
-   "t": "Mercados periódicos, como el mercadillo semanal; mercados ocasionales, por fiestas o ferias; y otras que prevea la ordenanza municipal. Siempre hace falta autorización municipal, que es personal y para un lugar y una modalidad concretos."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué debe cumplir el vendedor?"
+   "t": "Mercados periódicos, como el mercadillo semanal. Mercados ocasionales, por fiestas o ferias. Y otras que prevea la ordenanza municipal."
   },
   {
    "s": "B",
-   "t": "Exhibir la autorización de forma visible, cumplir las condiciones higiénico sanitarias, tener los precios a la vista, dar ticket o factura si se lo piden y disponer de hojas de reclamaciones."
+   "t": "Siempre hace falta autorización municipal. Es personal, y para un lugar y una modalidad concretos."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué tiene que cumplir el vendedor?"
+  },
+  {
+   "s": "B",
+   "t": "Exhibir la autorización de forma visible. Cumplir las condiciones higiénico sanitarias. Tener los precios a la vista. Dar ticket o factura si se lo piden. Y disponer de hojas de reclamaciones."
   },
   {
    "s": "A",
@@ -200,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "Denuncia e intervención cautelar de la mercancía. Y si vende falsificaciones, puede ser un delito contra la propiedad industrial, artículo doscientos setenta y cuatro del Código Penal."
+   "t": "Denuncia e intervención cautelar de la mercancía. Y si vende falsificaciones, puede ser un delito contra la propiedad industrial. Artículo doscientos setenta y cuatro del Código Penal."
   },
   {
    "s": "A",
@@ -208,7 +272,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo veinticinco punto dos, letra n, de la Ley de Bases da al municipio la competencia de participar en la vigilancia del cumplimiento de la escolaridad obligatoria. Y la Ley Orgánica de Educación, de dos mil seis, en su artículo cuarto, dice que la enseñanza básica es obligatoria y gratuita, son diez cursos, de los seis a los dieciséis años."
+   "t": "El artículo veinticinco punto dos, letra n, de la Ley de Bases da al municipio una competencia: participar en la vigilancia del cumplimiento de la escolaridad obligatoria."
+  },
+  {
+   "s": "B",
+   "t": "Y la Ley Orgánica de Educación, de dos mil seis, en su artículo cuarto, dice que la enseñanza básica es obligatoria y gratuita. Son diez cursos. De los seis a los dieciséis años."
   },
   {
    "s": "A",
@@ -216,15 +284,23 @@
   },
   {
    "s": "B",
-   "t": "Cualquiera. El artículo trece punto dos de la Ley Orgánica uno de mil novecientos noventa y seis, de Protección Jurídica del Menor, obliga a cualquier persona o autoridad que sepa que un menor no está escolarizado, o que falta habitualmente sin justificar, a comunicarlo a las autoridades competentes."
-  },
-  {
-   "s": "A",
-   "t": "¿Cómo actúa la Policía Local?"
+   "t": "Cualquiera. El artículo trece punto dos de la Ley Orgánica uno de mil novecientos noventa y seis, de Protección Jurídica del Menor, obliga a cualquier persona o autoridad."
   },
   {
    "s": "B",
-   "t": "Normalmente con el agente tutor. Un martes a las once de la mañana ves a un chaval de trece años en un parque de Torrent. Lo identificas y lo acompañas al centro o a su casa, con buen trato, porque no es una detención. Luego comunicas al centro, a la familia y a los servicios sociales, y haces un informe."
+   "t": "Si sabe que un menor no está escolarizado, o que falta habitualmente sin justificar, tiene que comunicarlo a las autoridades competentes."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo actúa la Policía Local?"
+  },
+  {
+   "s": "B",
+   "t": "Normalmente con el agente tutor. Un martes a las once de la mañana ves a un chaval de trece años en un parque de Torrent. Lo identificas. Y lo acompañas al centro o a su casa, con buen trato. Que no es una detención, ojo."
+  },
+  {
+   "s": "B",
+   "t": "Luego lo comunicas al centro, a la familia y a los servicios sociales. Y haces un informe."
   },
   {
    "s": "A",
@@ -232,7 +308,7 @@
   },
   {
    "s": "B",
-   "t": "El incumplimiento grave y reiterado puede llevar a medidas de protección y, en casos extremos, al delito de abandono de familia, artículo doscientos veintiséis del Código Penal."
+   "t": "El incumplimiento grave y reiterado puede llevar a medidas de protección. Y en casos extremos, al delito de abandono de familia, artículo doscientos veintiséis del Código Penal."
   },
   {
    "s": "A",
@@ -248,15 +324,23 @@
   },
   {
    "s": "B",
-   "t": "Según el aforo y el riesgo, el titular presenta una declaración responsable o necesita licencia de apertura."
+   "t": "Según el aforo y el riesgo, el titular presenta una declaración responsable. O necesita licencia de apertura."
   },
   {
    "s": "A",
-   "t": "¿Qué obligaciones tiene el titular de un pub?"
+   "t": "¿Y qué obligaciones tiene el titular de un pub?"
   },
   {
    "s": "B",
-   "t": "Respetar el aforo y el horario, tener seguro de responsabilidad civil y hojas de reclamaciones, poner carteles de aforo, horario y prohibición de venta de alcohol y tabaco a menores, y cumplir las condiciones de seguridad. El derecho de admisión solo con condiciones objetivas, visibles y no discriminatorias."
+   "t": "Unas cuantas. Respetar el aforo y el horario. Tener seguro de responsabilidad civil y hojas de reclamaciones. Poner carteles de aforo, de horario y de prohibición de venta de alcohol y tabaco a menores. Y cumplir las condiciones de seguridad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el derecho de admisión?"
+  },
+  {
+   "s": "B",
+   "t": "Solo con condiciones objetivas, visibles y no discriminatorias."
   },
   {
    "s": "A",
@@ -264,7 +348,11 @@
   },
   {
    "s": "B",
-   "t": "Accedemos al local, comprobamos licencia, aforo, horario y seguridad, y levantamos acta. Si hay riesgo grave para personas o bienes, o funciona sin título, se puede suspender el espectáculo, desalojar, clausurar o precintar."
+   "t": "Accedemos al local. Comprobamos licencia, aforo, horario y seguridad. Y levantamos acta."
+  },
+  {
+   "s": "B",
+   "t": "Si hay riesgo grave para personas o bienes, o funciona sin título, se puede suspender el espectáculo. Desalojar. Clausurar. O precintar."
   },
   {
    "s": "A",
@@ -272,7 +360,11 @@
   },
   {
    "s": "B",
-   "t": "Lo regula la Ley Orgánica cuatro de mil novecientos noventa y siete y su reglamento, el Real Decreto quinientos noventa y seis de mil novecientos noventa y nueve. Permite a las Fuerzas y Cuerpos de Seguridad, incluidas las Policías Locales, grabar imágenes y sonidos en lugares públicos, abiertos o cerrados, para la convivencia y la prevención de delitos."
+   "t": "Lo regula la Ley Orgánica cuatro de mil novecientos noventa y siete. Y su reglamento, el Real Decreto quinientos noventa y seis de mil novecientos noventa y nueve."
+  },
+  {
+   "s": "B",
+   "t": "Permite a las Fuerzas y Cuerpos de Seguridad, incluidas las Policías Locales, grabar imágenes y sonidos en lugares públicos, abiertos o cerrados. Para la convivencia y la prevención de delitos."
   },
   {
    "s": "A",
@@ -280,7 +372,11 @@
   },
   {
    "s": "B",
-   "t": "El Delegado del Gobierno en la comunidad autónoma, artículo tercero, previo informe de una Comisión presidida por el Presidente del Tribunal Superior de Justicia. Si ese informe es negativo, es vinculante: no se puede autorizar. La autorización es motivada, para un lugar concreto, y dura como máximo un año, renovable."
+   "t": "El Delegado del Gobierno en la comunidad autónoma, artículo tercero. Pero antes hay un informe de una Comisión. Y esa Comisión la preside el Presidente del Tribunal Superior de Justicia."
+  },
+  {
+   "s": "B",
+   "t": "Ojo con esto: si ese informe es negativo, es vinculante. No se puede autorizar. La autorización es motivada, para un lugar concreto, y dura como máximo un año, renovable."
   },
   {
    "s": "A",
@@ -288,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Las autoriza el máximo responsable provincial de las Fuerzas y Cuerpos de Seguridad. En urgencia máxima se pueden usar sin autorización, pero hay que dar cuenta en setenta y dos horas."
+   "t": "Las autoriza el máximo responsable provincial de las Fuerzas y Cuerpos de Seguridad. En urgencia máxima se pueden usar sin autorización. Pero hay que dar cuenta en setenta y dos horas. Tres días, vamos."
   },
   {
    "s": "A",
@@ -296,7 +392,7 @@
   },
   {
    "s": "B",
-   "t": "El interior de las viviendas y sus vestíbulos, salvo consentimiento o autorización judicial, y las conversaciones de naturaleza estrictamente privada. Rige la proporcionalidad y la intervención mínima."
+   "t": "El interior de las viviendas y sus vestíbulos, salvo consentimiento o autorización judicial. Y las conversaciones de naturaleza estrictamente privada. Rige la proporcionalidad y la intervención mínima."
   },
   {
    "s": "A",
@@ -304,15 +400,15 @@
   },
   {
    "s": "B",
-   "t": "Se pone a disposición judicial en un máximo de setenta y dos horas. Y al público se le informa con carteles de que hay cámaras, sin decir dónde están exactamente."
+   "t": "Se pone a disposición judicial en un máximo de setenta y dos horas. Y al público se le informa con carteles de que hay cámaras. Pero sin decir dónde están exactamente."
   },
   {
    "s": "A",
-   "t": "Hora de los trucos."
+   "t": "Bueno, pues hora de los trucos."
   },
   {
    "s": "B",
-   "t": "Primero, los instrumentos ambientales por orden de anexo: uno, integrada, Generalitat; dos, licencia ambiental, Ayuntamiento; tres, inocua, Ayuntamiento. Cuanto más grande el anexo, más pequeña la actividad."
+   "t": "Primero, los instrumentos ambientales por orden de anexo. Uno, integrada, Generalitat. Dos, licencia ambiental, Ayuntamiento. Tres, inocua, Ayuntamiento. Cuanto más grande el número del anexo… más pequeña la actividad."
   },
   {
    "s": "A",
@@ -320,15 +416,19 @@
   },
   {
    "s": "B",
-   "t": "Las letras del artículo veinticinco punto dos de este tema: la a de arquitectura para urbanismo y patrimonio, la i de itinerante para la venta ambulante, y la n de niños para la escolaridad."
+   "t": "Las letras del artículo veinticinco punto dos de este tema. La a de arquitectura, para urbanismo y patrimonio. La i de itinerante, para la venta ambulante. Y la n de niños, para la escolaridad."
   },
   {
    "s": "A",
-   "t": "Tercero."
+   "t": "¡Esa me gusta! Tercero."
   },
   {
    "s": "B",
-   "t": "Cámaras: setenta y dos horas para todo lo urgente, tanto para dar cuenta del uso de una móvil como para llevar al juez una grabación con delito. Y la fija la autoriza el Delegado del Gobierno, con un juez de alto nivel, el Presidente del Tribunal Superior, al frente de la Comisión."
+   "t": "Cámaras: setenta y dos horas para todo lo urgente. Tanto para dar cuenta del uso de una móvil como para llevar al juez una grabación con delito."
+  },
+  {
+   "s": "B",
+   "t": "Y la fija la autoriza el Delegado del Gobierno. Con un juez de alto nivel, el Presidente del Tribunal Superior, al frente de la Comisión."
   },
   {
    "s": "A",
@@ -336,7 +436,7 @@
   },
   {
    "s": "B",
-   "t": "Policía administrativa de la Policía Local, artículo cincuenta y tres punto uno, letra d, de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Autorización ambiental integrada, anexo primero, Generalitat. Licencia ambiental, anexo segundo. Inocuidad, anexo tercero."
+   "t": "Policía administrativa de la Policía Local: artículo cincuenta y tres punto uno, letra d, de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Autorización ambiental integrada: anexo primero, Generalitat. Licencia ambiental: anexo segundo. Inocuidad: anexo tercero."
   },
   {
    "s": "A",
@@ -344,7 +444,11 @@
   },
   {
    "s": "B",
-   "t": "Uso común especial, licencia, artículo setenta y siete del Reglamento de Bienes. Uso privativo con obras, concesión, artículo setenta y ocho. Comercio ambulante, artículo veinticinco punto dos, letra i. Escolaridad de seis a dieciséis años, y competencia municipal en la letra n. Deber de comunicar la no escolarización, artículo trece punto dos de la Ley de Protección Jurídica del Menor."
+   "t": "Uso común especial: licencia, artículo setenta y siete del Reglamento de Bienes. Uso privativo con obras: concesión, artículo setenta y ocho. Comercio ambulante: artículo veinticinco punto dos, letra i."
+  },
+  {
+   "s": "B",
+   "t": "Escolaridad, de seis a dieciséis años. Y la competencia municipal, en la letra n. Deber de comunicar la no escolarización: artículo trece punto dos de la Ley de Protección Jurídica del Menor."
   },
   {
    "s": "A",
@@ -352,7 +456,7 @@
   },
   {
    "s": "B",
-   "t": "Ley valenciana de espectáculos, Ley catorce de dos mil diez, de tres de diciembre. Cámaras fijas, Delegado del Gobierno con informe de la Comisión presidida por el Presidente del Tribunal Superior de Justicia. Cámaras móviles en urgencia, dar cuenta en setenta y dos horas."
+   "t": "Ley valenciana de espectáculos: Ley catorce de dos mil diez, de tres de diciembre. Cámaras fijas: Delegado del Gobierno, con informe de la Comisión presidida por el Presidente del Tribunal Superior de Justicia. Cámaras móviles en urgencia: dar cuenta en setenta y dos horas."
   },
   {
    "s": "A",
@@ -360,7 +464,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, el uso común especial, artículo setenta y siete del Reglamento de Bienes. El general es libre y el privativo con obras va por concesión."
+   "t": "Piénsalo… La B, el uso común especial. Artículo setenta y siete del Reglamento de Bienes. El general es libre, y el privativo con obras va por concesión."
   },
   {
    "s": "A",
@@ -376,7 +480,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, de seis a dieciséis años, artículo cuarto de la Ley Orgánica de Educación."
+   "t": "Piénsalo… La B, de seis a dieciséis años. Artículo cuarto de la Ley Orgánica de Educación."
   },
   {
    "s": "A",
@@ -384,11 +488,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C. El Delegado del Gobierno es quien autoriza, pero la Comisión la preside el Presidente del Tribunal Superior de Justicia."
+   "t": "Piénsalo… La C. Ojo, que aquí se falla mucho. El Delegado del Gobierno es quien autoriza. Pero la Comisión la preside el Presidente del Tribunal Superior de Justicia."
   },
   {
    "s": "A",
-   "t": "Y con esto cerramos el tema veintidós. La próxima vez que veas una terraza, piensa en el artículo setenta y siete."
+   "t": "Y con esto cerramos el tema veintidós. La próxima vez que veas una terraza… piensa en el artículo setenta y siete."
+  },
+  {
+   "s": "B",
+   "t": "¡Nos oímos en el siguiente!"
   }
  ]
 }

@@ -4,11 +4,19 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema veintisiete. Hoy toca seguridad ciudadana y protección de datos: infracciones y sanciones de la ley de seguridad ciudadana, quién sanciona, incluidos los alcaldes, y lo básico de la protección de datos personales."
+   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema veintisiete. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Es de los temas más prácticos. Cuando un chaval fuma un porro en un parque de Benidorm o alguien se niega a identificarse, tú haces una denuncia por esta ley. Y cada vez que consultas datos de alguien, estás tratando datos personales."
+   "t": "Y yo Marcos."
+  },
+  {
+   "s": "A",
+   "t": "Hoy toca seguridad ciudadana y protección de datos. Infracciones y sanciones de la ley de seguridad ciudadana. Quién sanciona, incluidos los alcaldes. Y lo básico de la protección de datos personales."
+  },
+  {
+   "s": "B",
+   "t": "Es de los temas más prácticos. Cuando un chaval fuma un porro en un parque de Benidorm, o alguien se niega a identificarse, tú haces una denuncia por esta ley. Y cada vez que consultas datos de alguien… estás tratando datos personales."
   },
   {
    "s": "A",
@@ -16,7 +24,11 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica cuatro de dos mil quince, de treinta de marzo, de Protección de la Seguridad Ciudadana. Su objeto, artículo uno, es tutelar la seguridad ciudadana protegiendo a las personas y los bienes y manteniendo la tranquilidad de los ciudadanos."
+   "t": "La Ley Orgánica cuatro de dos mil quince, de treinta de marzo, de Protección de la Seguridad Ciudadana."
+  },
+  {
+   "s": "B",
+   "t": "Su objeto, artículo uno, es tutelar la seguridad ciudadana. Protegiendo a las personas y los bienes. Y manteniendo la tranquilidad de los ciudadanos."
   },
   {
    "s": "A",
@@ -24,7 +36,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatro: legalidad, igualdad de trato y no discriminación, oportunidad, proporcionalidad, eficacia, eficiencia, responsabilidad y control judicial. Y los policías locales pueden actuar con base en esta ley dentro de sus competencias."
+   "t": "Artículo cuatro. Legalidad, igualdad de trato y no discriminación, oportunidad, proporcionalidad, eficacia, eficiencia, responsabilidad y control judicial."
+  },
+  {
+   "s": "B",
+   "t": "Y los policías locales pueden actuar con base en esta ley. Dentro de sus competencias, claro."
   },
   {
    "s": "A",
@@ -32,7 +48,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta: los autores. Y ojo con los menores. Responden los mayores de catorce años. Y de los menores de dieciocho no emancipados responden solidariamente sus padres, tutores, curadores, acogedores o guardadores."
+   "t": "Artículo treinta: los autores. Y ojo con los menores. Responden los mayores de catorce años."
+  },
+  {
+   "s": "B",
+   "t": "Y de los menores de dieciocho no emancipados responden solidariamente sus padres, tutores, curadores, acogedores o guardadores."
   },
   {
    "s": "A",
@@ -40,7 +60,11 @@
   },
   {
    "s": "B",
-   "t": "Rige el principio non bis in idem, artículo treinta y uno. No se sanciona dos veces cuando hay identidad de sujeto, hecho y fundamento. Y si los hechos pueden ser delito, se pasa el asunto al Ministerio Fiscal y se suspende el procedimiento administrativo."
+   "t": "Rige el principio non bis in idem, artículo treinta y uno. No se sanciona dos veces cuando hay identidad de sujeto, hecho y fundamento."
+  },
+  {
+   "s": "B",
+   "t": "Y si los hechos pueden ser delito, se pasa el asunto al Ministerio Fiscal. Y se suspende el procedimiento administrativo."
   },
   {
    "s": "A",
@@ -48,7 +72,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta y tres. Cada sanción tiene tres grados: mínimo, medio y máximo. Se va al grado medio o máximo si hay reincidencia, es decir, más de una infracción de la misma naturaleza en dos años declarada firme, o si se actúa ocultando el rostro, con violencia o en grupo. Y las infracciones se dividen en muy graves, graves y leves."
+   "t": "Artículo treinta y tres. Cada sanción tiene tres grados: mínimo, medio y máximo."
+  },
+  {
+   "s": "B",
+   "t": "Se va al grado medio o máximo si hay reincidencia. Es decir, más de una infracción de la misma naturaleza en dos años, declarada firme. O si se actúa ocultando el rostro, con violencia o en grupo."
+  },
+  {
+   "s": "B",
+   "t": "Y las infracciones se dividen en muy graves, graves y leves."
   },
   {
    "s": "A",
@@ -56,7 +88,11 @@
   },
   {
    "s": "B",
-   "t": "Te digo las principales. Primera, reuniones o manifestaciones no comunicadas o prohibidas en infraestructuras de servicios básicos, cuando generan riesgo para la vida o la integridad de las personas. Segunda, fabricar, almacenar, transportar o usar armas reglamentarias, explosivos o artículos pirotécnicos incumpliendo la normativa, con riesgo grave."
+   "t": "Te digo las principales. Primera, reuniones o manifestaciones no comunicadas o prohibidas en infraestructuras de servicios básicos. Cuando generan riesgo para la vida o la integridad de las personas."
+  },
+  {
+   "s": "B",
+   "t": "Segunda, fabricar, almacenar, transportar o usar armas reglamentarias, explosivos o artículos pirotécnicos incumpliendo la normativa. Con riesgo grave."
   },
   {
    "s": "A",
@@ -64,7 +100,11 @@
   },
   {
    "s": "B",
-   "t": "Tercera, celebrar espectáculos públicos saltándose una prohibición o suspensión por seguridad pública. Y cuarta, proyectar dispositivos luminosos, como un láser, sobre pilotos o conductores de medios de transporte, que puedan deslumbrarlos y provocar accidentes."
+   "t": "Tercera, celebrar espectáculos públicos saltándose una prohibición o suspensión por seguridad pública."
+  },
+  {
+   "s": "B",
+   "t": "Y cuarta, proyectar dispositivos luminosos, como un láser, sobre pilotos o conductores de medios de transporte. Que puedan deslumbrarlos y provocar accidentes."
   },
   {
    "s": "A",
@@ -72,7 +112,7 @@
   },
   {
    "s": "B",
-   "t": "Sí. La desobediencia o resistencia a la autoridad o a sus agentes cuando no es delito. La negativa a identificarse cuando el agente lo requiere, o dar datos falsos o inexactos. Y los actos de obstrucción para impedir a los agentes ejercer sus funciones."
+   "t": "Sí. La desobediencia o resistencia a la autoridad o a sus agentes, cuando no es delito. La negativa a identificarse cuando el agente lo requiere. O dar datos falsos o inexactos. Y los actos de obstrucción para impedir a los agentes ejercer sus funciones."
   },
   {
    "s": "A",
@@ -80,7 +120,11 @@
   },
   {
    "s": "B",
-   "t": "Perturbar la seguridad ciudadana en actos públicos, espectáculos deportivos o culturales, o celebraciones religiosas. Causar desórdenes graves u obstaculizar la vía pública con contenedores, vehículos o mobiliario. Negarse a disolver una reunión cuando lo ordena la autoridad. Y entrar en infraestructuras de servicios básicos, incluso sobrevolándolas, con riesgo para las personas."
+   "t": "Perturbar la seguridad ciudadana en actos públicos, espectáculos deportivos o culturales, o celebraciones religiosas. Causar desórdenes graves u obstaculizar la vía pública con contenedores, vehículos o mobiliario."
+  },
+  {
+   "s": "B",
+   "t": "Negarse a disolver una reunión cuando lo ordena la autoridad. Y entrar en infraestructuras de servicios básicos, incluso sobrevolándolas, con riesgo para las personas."
   },
   {
    "s": "A",
@@ -88,7 +132,11 @@
   },
   {
    "s": "B",
-   "t": "También son graves. El consumo o la tenencia ilícitos de drogas en lugares, vías, establecimientos públicos o transportes colectivos, aunque no sean para traficar, y abandonar los instrumentos, como jeringuillas. La plantación o cultivo en lugares visibles al público. Y que el dueño o encargado de un local tolere el consumo o el tráfico."
+   "t": "También son graves. El consumo o la tenencia ilícitos de drogas en lugares, vías, establecimientos públicos o transportes colectivos. Aunque no sean para traficar. Y abandonar los instrumentos, como jeringuillas."
+  },
+  {
+   "s": "B",
+   "t": "La plantación o cultivo en lugares visibles al público. Y que el dueño o encargado de un local tolere el consumo o el tráfico."
   },
   {
    "s": "A",
@@ -96,7 +144,11 @@
   },
   {
    "s": "B",
-   "t": "Patrullas por el paseo marítimo de Valencia y ves a un joven con una bolsita de hachís. No es delito, porque es para consumo propio, pero es infracción grave del artículo treinta y seis punto dieciséis. Intervienes la sustancia y formulas la denuncia."
+   "t": "Patrullas por el paseo marítimo de Valencia y ves a un joven con una bolsita de hachís. No es delito, porque es para consumo propio. Pero es infracción grave del artículo treinta y seis punto dieciséis."
+  },
+  {
+   "s": "B",
+   "t": "Intervienes la sustancia. Y formulas la denuncia."
   },
   {
    "s": "A",
@@ -104,7 +156,7 @@
   },
   {
    "s": "B",
-   "t": "Solicitar o aceptar servicios sexuales retribuidos en zonas de tránsito público cerca de lugares para menores, como parques o colegios, o cuando generen riesgo para la seguridad vial."
+   "t": "Solicitar o aceptar servicios sexuales retribuidos en zonas de tránsito público. Cerca de lugares para menores, como parques o colegios. O cuando generen riesgo para la seguridad vial."
   },
   {
    "s": "A",
@@ -112,7 +164,19 @@
   },
   {
    "s": "B",
-   "t": "Las faltas de respeto y consideración a un agente en el ejercicio de sus funciones, cuando no son delito. Esta cae mucho: la desobediencia es grave, pero la falta de respeto es leve. También reuniones o manifestaciones en lugares de tránsito público incumpliendo la ley de reunión, de las que responden los organizadores o promotores."
+   "t": "Las faltas de respeto y consideración a un agente en el ejercicio de sus funciones, cuando no son delito. Y esta cae mucho, ojo."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué?"
+  },
+  {
+   "s": "B",
+   "t": "Porque la gente las confunde. La desobediencia es grave. Pero la falta de respeto… es leve."
+  },
+  {
+   "s": "B",
+   "t": "También son leves las reuniones o manifestaciones en lugares de tránsito público incumpliendo la ley de reunión. De esas responden los organizadores o promotores."
   },
   {
    "s": "A",
@@ -120,7 +184,11 @@
   },
   {
    "s": "B",
-   "t": "Perder o extraviar la documentación personal más de tres veces en un año. Negarse a entregar la documentación cuando se ha acordado retirarla. Daños o deslucimiento leves de bienes públicos, o privados en la vía pública, si no son delito. Escalar edificios o monumentos sin autorización cuando hay riesgo. Y beber alcohol en la calle cuando perturba gravemente la tranquilidad ciudadana."
+   "t": "Perder o extraviar la documentación personal más de tres veces en un año. Negarse a entregar la documentación cuando se ha acordado retirarla. Daños o deslucimiento leves de bienes públicos, o privados en la vía pública, si no son delito."
+  },
+  {
+   "s": "B",
+   "t": "Escalar edificios o monumentos sin autorización cuando hay riesgo. Y beber alcohol en la calle cuando perturba gravemente la tranquilidad ciudadana."
   },
   {
    "s": "A",
@@ -128,7 +196,11 @@
   },
   {
    "s": "B",
-   "t": "Leves, de cien a seiscientos euros. Graves, de seiscientos uno a treinta mil euros. Muy graves, de treinta mil uno a seiscientos mil euros. Fíjate que cada tramo empieza un euro por encima del anterior."
+   "t": "Leves, de cien a seiscientos euros. Graves, de seiscientos uno a treinta mil euros. Muy graves, de treinta mil uno a seiscientos mil euros."
+  },
+  {
+   "s": "B",
+   "t": "Fíjate que cada tramo empieza un euro por encima del anterior."
   },
   {
    "s": "A",
@@ -136,7 +208,11 @@
   },
   {
    "s": "B",
-   "t": "Sí: retirada de armas y licencias, clausura de locales, suspensión de licencias y comiso de los efectos e instrumentos. Y existe un Registro Central de Infracciones contra la Seguridad Ciudadana, artículo cuarenta y tres, que sirve para apreciar la reincidencia."
+   "t": "Sí. Retirada de armas y licencias. Clausura de locales. Suspensión de licencias. Y comiso de los efectos e instrumentos."
+  },
+  {
+   "s": "B",
+   "t": "Y existe un Registro Central de Infracciones contra la Seguridad Ciudadana, artículo cuarenta y tres. Sirve para apreciar la reincidencia."
   },
   {
    "s": "A",
@@ -144,7 +220,11 @@
   },
   {
    "s": "B",
-   "t": "Las infracciones, artículo treinta y ocho: leves, seis meses; graves, un año; muy graves, dos años. Las sanciones, artículo cuarenta: leves, un año; graves, dos años; muy graves, tres años."
+   "t": "Las infracciones, artículo treinta y ocho. Leves, seis meses. Graves, un año. Muy graves, dos años."
+  },
+  {
+   "s": "B",
+   "t": "Las sanciones, artículo cuarenta. Leves, un año. Graves, dos años. Muy graves, tres años."
   },
   {
    "s": "A",
@@ -152,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "En la Administración General del Estado, el Ministro del Interior sanciona las muy graves, el Secretario de Estado de Seguridad las graves, y los Delegados del Gobierno las graves y las leves."
+   "t": "En la Administración General del Estado, el Ministro del Interior sanciona las muy graves. El Secretario de Estado de Seguridad, las graves. Y los Delegados del Gobierno, las graves y las leves."
   },
   {
    "s": "A",
@@ -168,7 +248,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta y dos punto tres. Los alcaldes pueden imponer las sanciones y adoptar las medidas de esta ley cuando las infracciones se cometen en espacios públicos municipales o afectan a bienes de titularidad local, siempre que tengan competencia sobre la materia según su legislación específica."
+   "t": "Artículo treinta y dos punto tres. Los alcaldes pueden imponer las sanciones y adoptar las medidas de esta ley. Cuando las infracciones se cometen en espacios públicos municipales, o afectan a bienes de titularidad local."
+  },
+  {
+   "s": "B",
+   "t": "Eso sí, siempre que tengan competencia sobre la materia según su legislación específica."
   },
   {
    "s": "A",
@@ -176,7 +260,7 @@
   },
   {
    "s": "B",
-   "t": "En Elche, alguien pinta y estropea un banco del parque municipal. Es un daño leve a un bien público local. El alcalde puede sancionarlo, con base en tu denuncia."
+   "t": "En Elche, alguien pinta y estropea un banco del parque municipal. Es un daño leve a un bien público local. Y el alcalde puede sancionarlo, con base en tu denuncia."
   },
   {
    "s": "A",
@@ -184,7 +268,11 @@
   },
   {
    "s": "B",
-   "t": "No. El artículo cuarenta y uno dice que pueden introducir especificaciones o graduaciones en el cuadro de infracciones y sanciones, pero sin crear infracciones ni sanciones nuevas, y sin alterar su naturaleza ni sus límites."
+   "t": "No. El artículo cuarenta y uno dice que pueden introducir especificaciones o graduaciones en el cuadro de infracciones y sanciones."
+  },
+  {
+   "s": "B",
+   "t": "Pero sin crear infracciones ni sanciones nuevas. Y sin alterar su naturaleza ni sus límites."
   },
   {
    "s": "A",
@@ -192,7 +280,11 @@
   },
   {
    "s": "B",
-   "t": "Las denuncias de los agentes de la autoridad tienen valor probatorio de los hechos que constatan, salvo prueba en contrario. Es la presunción de veracidad. Por eso hay que redactarlas con cuidado y con detalle."
+   "t": "Las denuncias de los agentes de la autoridad tienen valor probatorio de los hechos que constatan. Salvo prueba en contrario. Es la presunción de veracidad."
+  },
+  {
+   "s": "B",
+   "t": "Por eso hay que redactarlas con cuidado. Y con detalle."
   },
   {
    "s": "A",
@@ -200,7 +292,11 @@
   },
   {
    "s": "B",
-   "t": "Se rige por la Ley treinta y nueve de dos mil quince, del Procedimiento Administrativo Común, con las especialidades de esta ley. Puede haber medidas provisionales, como el comiso o la clausura preventiva. Y lo más preguntado: el procedimiento abreviado del artículo cincuenta y cuatro."
+   "t": "Se rige por la Ley treinta y nueve de dos mil quince, del Procedimiento Administrativo Común. Con las especialidades de esta ley. Puede haber medidas provisionales, como el comiso o la clausura preventiva."
+  },
+  {
+   "s": "B",
+   "t": "Y lo más preguntado: el procedimiento abreviado del artículo cincuenta y cuatro."
   },
   {
    "s": "A",
@@ -208,7 +304,11 @@
   },
   {
    "s": "B",
-   "t": "Eso. Si el interesado paga voluntariamente en quince días desde que se le notifica la incoación, tiene una reducción del cincuenta por ciento y el procedimiento termina. A cambio, renuncia a hacer alegaciones. No se aplica a las muy graves."
+   "t": "Eso. Si el interesado paga voluntariamente en quince días desde que se le notifica la incoación, tiene una reducción del cincuenta por ciento. Y el procedimiento termina."
+  },
+  {
+   "s": "B",
+   "t": "A cambio, renuncia a hacer alegaciones. Y no se aplica a las muy graves."
   },
   {
    "s": "A",
@@ -216,7 +316,11 @@
   },
   {
    "s": "B",
-   "t": "Del artículo dieciocho punto cuatro de la Constitución Española: la ley limitará el uso de la informática para garantizar el honor y la intimidad. El Tribunal Constitucional, en su sentencia doscientos noventa y dos de dos mil, lo configuró como un derecho fundamental autónomo."
+   "t": "Del artículo dieciocho punto cuatro de la Constitución Española. La ley limitará el uso de la informática para garantizar el honor y la intimidad."
+  },
+  {
+   "s": "B",
+   "t": "Y el Tribunal Constitucional, en su sentencia doscientos noventa y dos de dos mil, lo configuró como un derecho fundamental autónomo."
   },
   {
    "s": "A",
@@ -224,15 +328,27 @@
   },
   {
    "s": "B",
-   "t": "Tres. El Reglamento General de Protección de Datos de la Unión Europea, de dos mil dieciséis, aplicable desde el veinticinco de mayo de dos mil dieciocho. La Ley Orgánica tres de dos mil dieciocho, de cinco de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Y la Ley Orgánica siete de dos mil veintiuno, para datos tratados con fines de prevención, investigación y enjuiciamiento de infracciones penales."
-  },
-  {
-   "s": "A",
-   "t": "¿Cuándo aplica la policía local una u otra?"
+   "t": "Tres. El Reglamento General de Protección de Datos de la Unión Europea, de dos mil dieciséis. Aplicable desde el veinticinco de mayo de dos mil dieciocho."
   },
   {
    "s": "B",
-   "t": "Cuando investigas delitos o actúas como policía judicial, aplicas la Ley Orgánica siete de dos mil veintiuno. En tareas administrativas, como tramitar una denuncia por ordenanza, el Reglamento europeo y la Ley Orgánica tres de dos mil dieciocho."
+   "t": "La Ley Orgánica tres de dos mil dieciocho, de cinco de diciembre, de Protección de Datos Personales y garantía de los derechos digitales."
+  },
+  {
+   "s": "B",
+   "t": "Y la Ley Orgánica siete de dos mil veintiuno. Para datos tratados con fines de prevención, investigación y enjuiciamiento de infracciones penales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo aplica la policía local una u otra?"
+  },
+  {
+   "s": "B",
+   "t": "Cuando investigas delitos, o actúas como policía judicial, aplicas la Ley Orgánica siete de dos mil veintiuno."
+  },
+  {
+   "s": "B",
+   "t": "En tareas administrativas, como tramitar una denuncia por ordenanza, el Reglamento europeo y la Ley Orgánica tres de dos mil dieciocho."
   },
   {
    "s": "A",
@@ -240,7 +356,15 @@
   },
   {
    "s": "B",
-   "t": "Dato personal es toda información sobre una persona física identificada o identificable. Tratamiento es cualquier operación con datos: recoger, guardar, consultar, comunicar o borrar. El responsable decide los fines y los medios, y el encargado trata los datos por cuenta del responsable. Y hay categorías especiales, como la salud, la ideología, la religión, el origen étnico, la orientación sexual o los datos genéticos y biométricos, que en general están prohibidos salvo excepciones."
+   "t": "Dato personal es toda información sobre una persona física identificada o identificable. Tratamiento es cualquier operación con datos: recoger, guardar, consultar, comunicar o borrar."
+  },
+  {
+   "s": "B",
+   "t": "El responsable decide los fines y los medios. Y el encargado trata los datos por cuenta del responsable."
+  },
+  {
+   "s": "B",
+   "t": "Y luego hay categorías especiales. La salud, la ideología, la religión, el origen étnico, la orientación sexual, o los datos genéticos y biométricos. En general están prohibidos, salvo excepciones."
   },
   {
    "s": "A",
@@ -248,7 +372,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo cinco del Reglamento: licitud, lealtad y transparencia; limitación de la finalidad; minimización; exactitud; limitación del plazo de conservación; integridad y confidencialidad; y responsabilidad proactiva. Por ejemplo, si consultas la matrícula de un coche por un accidente, no puedes usar esos datos para otra cosa."
+   "t": "Artículo cinco del Reglamento. Licitud, lealtad y transparencia. Limitación de la finalidad. Minimización. Exactitud. Limitación del plazo de conservación. Integridad y confidencialidad. Y responsabilidad proactiva."
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo, si consultas la matrícula de un coche por un accidente, no puedes usar esos datos para otra cosa."
   },
   {
    "s": "A",
@@ -256,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Desde los catorce años, según el artículo siete de la Ley Orgánica tres de dos mil dieciocho."
+   "t": "Desde los catorce años. Según el artículo siete de la Ley Orgánica tres de dos mil dieciocho."
   },
   {
    "s": "A",
@@ -264,7 +392,11 @@
   },
   {
    "s": "B",
-   "t": "Acceso, rectificación, supresión, también llamado derecho al olvido, limitación del tratamiento, portabilidad, oposición, y a no ser objeto de decisiones automatizadas. Son gratuitos, y hay que responder en un mes, prorrogable dos meses más."
+   "t": "Acceso. Rectificación. Supresión, también llamado derecho al olvido. Limitación del tratamiento. Portabilidad. Oposición. Y a no ser objeto de decisiones automatizadas."
+  },
+  {
+   "s": "B",
+   "t": "Son gratuitos. Y hay que responder en un mes, prorrogable dos meses más."
   },
   {
    "s": "A",
@@ -272,7 +404,11 @@
   },
   {
    "s": "B",
-   "t": "Llevar un registro de actividades, garantizar la seguridad y notificar las brechas de seguridad a la autoridad de control en setenta y dos horas, y a los afectados si hay alto riesgo. Además, las autoridades y organismos públicos deben tener un Delegado de Protección de Datos."
+   "t": "Llevar un registro de actividades. Garantizar la seguridad. Y notificar las brechas de seguridad a la autoridad de control en setenta y dos horas. Y a los afectados, si hay alto riesgo."
+  },
+  {
+   "s": "B",
+   "t": "Además, las autoridades y organismos públicos deben tener un Delegado de Protección de Datos."
   },
   {
    "s": "A",
@@ -280,31 +416,47 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintidós de la Ley Orgánica tres de dos mil dieciocho. Las imágenes se suprimen como máximo en un mes desde que se captan, salvo que haya que conservarlas para acreditar hechos ilícitos. En ese caso se ponen a disposición de la autoridad en setenta y dos horas."
-  },
-  {
-   "s": "A",
-   "t": "¿Quién controla todo esto?"
+   "t": "Artículo veintidós de la Ley Orgánica tres de dos mil dieciocho. Las imágenes se suprimen como máximo en un mes desde que se captan."
   },
   {
    "s": "B",
-   "t": "La Agencia Española de Protección de Datos. La Comunitat Valenciana no tiene autoridad autonómica propia. Las multas del Reglamento llegan hasta diez millones de euros o el dos por ciento de la facturación mundial, o hasta veinte millones o el cuatro por ciento, según la infracción."
+   "t": "Salvo que haya que conservarlas para acreditar hechos ilícitos. En ese caso, se ponen a disposición de la autoridad en setenta y dos horas."
   },
   {
    "s": "A",
-   "t": "¿Y si quien incumple es un ayuntamiento?"
+   "t": "¿Y quién controla todo esto?"
   },
   {
    "s": "B",
-   "t": "El artículo setenta y siete de la Ley Orgánica tres de dos mil dieciocho dice que a las Administraciones públicas no se les imponen multas. La Agencia declara la infracción, con apercibimiento, fija las medidas para corregirla y puede proponer actuaciones disciplinarias."
+   "t": "La Agencia Española de Protección de Datos. La Comunitat Valenciana no tiene autoridad autonómica propia."
+  },
+  {
+   "s": "B",
+   "t": "Las multas del Reglamento llegan hasta diez millones de euros o el dos por ciento de la facturación mundial. O hasta veinte millones o el cuatro por ciento, según la infracción."
   },
   {
    "s": "A",
-   "t": "Trucos para memorizar."
+   "t": "¡Menudas cifras! ¿Y si quien incumple es un ayuntamiento?"
   },
   {
    "s": "B",
-   "t": "Para las multas: cien, seiscientos, treinta mil, seiscientos mil. Fíjate en que seiscientos aparece dos veces: tope de la leve y, con mil detrás, tope de la muy grave. Para la prescripción, infracciones seis meses, uno y dos; y las sanciones, un escalón más: uno, dos y tres. Para el pronto pago, la mitad en la mitad de un mes: cincuenta por ciento en quince días."
+   "t": "El artículo setenta y siete de la Ley Orgánica tres de dos mil dieciocho dice que a las Administraciones públicas no se les imponen multas."
+  },
+  {
+   "s": "B",
+   "t": "La Agencia declara la infracción, con apercibimiento. Fija las medidas para corregirla. Y puede proponer actuaciones disciplinarias."
+  },
+  {
+   "s": "A",
+   "t": "Bueno, pues trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Para las multas: cien, seiscientos, treinta mil, seiscientos mil. Fíjate en que seiscientos aparece dos veces. Tope de la leve. Y, con mil detrás, tope de la muy grave."
+  },
+  {
+   "s": "B",
+   "t": "Para la prescripción, infracciones: seis meses, uno y dos. Y las sanciones, un escalón más: uno, dos y tres. Y para el pronto pago, la mitad en la mitad de un mes. Cincuenta por ciento en quince días."
   },
   {
    "s": "A",
@@ -312,7 +464,11 @@
   },
   {
    "s": "B",
-   "t": "Piensa así: si no obedeces o no te identificas, es grave; si solo faltas al respeto, es leve. Y el catorce se repite: con catorce años respondes por seguridad ciudadana y con catorce consientes tus datos."
+   "t": "Piensa así. Si no obedeces o no te identificas, es grave. Si solo faltas al respeto, es leve."
+  },
+  {
+   "s": "B",
+   "t": "Y el catorce se repite. Con catorce años respondes por seguridad ciudadana. Y con catorce consientes tus datos."
   },
   {
    "s": "A",
@@ -320,7 +476,11 @@
   },
   {
    "s": "B",
-   "t": "Multas: leves de cien a seiscientos euros, graves de seiscientos uno a treinta mil, muy graves de treinta mil uno a seiscientos mil. Prescripción de infracciones: seis meses, un año y dos años. De sanciones: uno, dos y tres años. Negarse a identificarse, grave, artículo treinta y seis punto seis. Falta de respeto, leve, treinta y siete punto cuatro. Drogas en la vía pública, grave."
+   "t": "Multas: leves de cien a seiscientos euros. Graves, de seiscientos uno a treinta mil. Muy graves, de treinta mil uno a seiscientos mil. Prescripción de infracciones: seis meses, un año y dos años. De sanciones: uno, dos y tres años."
+  },
+  {
+   "s": "B",
+   "t": "Negarse a identificarse: grave, artículo treinta y seis punto seis. Falta de respeto: leve, treinta y siete punto cuatro. Drogas en la vía pública: grave."
   },
   {
    "s": "A",
@@ -328,7 +488,11 @@
   },
   {
    "s": "B",
-   "t": "Alcaldes, artículo treinta y dos punto tres. Pronto pago, cincuenta por ciento en quince días. Responsabilidad desde los catorce años. Brecha de datos, setenta y dos horas. Videovigilancia, un mes como máximo. Consentimiento de menores, catorce años. Y a una Administración no se la multa: solo apercibimiento."
+   "t": "Alcaldes, artículo treinta y dos punto tres. Pronto pago, cincuenta por ciento en quince días. Responsabilidad desde los catorce años. Brecha de datos, setenta y dos horas."
+  },
+  {
+   "s": "B",
+   "t": "Videovigilancia, un mes como máximo. Consentimiento de menores, catorce años. Y a una Administración no se la multa. Solo apercibimiento."
   },
   {
    "s": "A",
@@ -336,7 +500,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, grave, artículo treinta y seis punto seis. No la confundas con la falta de respeto, que es leve."
+   "t": "Piénsalo… La B, grave. Artículo treinta y seis punto seis. No la confundas con la falta de respeto, que es leve."
   },
   {
    "s": "A",
@@ -344,7 +508,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. La A es la leve y la C, la muy grave."
+   "t": "Piénsalo… La B. La A es la leve, y la C, la muy grave."
   },
   {
    "s": "A",
@@ -352,7 +516,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, tres años. Dos años es la prescripción de la infracción muy grave, no de la sanción."
+   "t": "Piénsalo… La B, tres años. Dos años es la prescripción de la infracción muy grave. No de la sanción."
   },
   {
    "s": "A",
@@ -360,11 +524,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, por el artículo setenta y siete de la Ley Orgánica tres de dos mil dieciocho. A las Administraciones no se les multa."
+   "t": "Piénsalo… La B. Por el artículo setenta y siete de la Ley Orgánica tres de dos mil dieciocho. A las Administraciones no se les multa."
   },
   {
    "s": "A",
-   "t": "Y hasta aquí el tema veintisiete. Nos oímos en el siguiente episodio."
+   "t": "Y hasta aquí el tema veintisiete."
+  },
+  {
+   "s": "B",
+   "t": "¡Nos oímos en el siguiente episodio!"
   }
  ]
 }

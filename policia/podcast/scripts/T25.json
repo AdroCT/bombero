@@ -8,7 +8,7 @@
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Este tema es la base de tu trabajo diario: qué puede hacer el Ayuntamiento, cómo se hace una ordenanza, cuánto puede multar y qué es un bando."
+   "t": "Y yo Marcos. Este tema es la base de tu trabajo diario. Qué puede hacer el Ayuntamiento. Cómo se hace una ordenanza. Cuánto puede multar. Y qué es un bando."
   },
   {
    "s": "A",
@@ -16,7 +16,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo segundo de la Ley de Bases de Régimen Local dice que las leyes estatales y autonómicas deben asegurar a los municipios su derecho a intervenir en los asuntos que les afecten, con los principios de descentralización, proximidad, eficacia y eficiencia, y estabilidad presupuestaria y sostenibilidad financiera."
+   "t": "El artículo segundo de la Ley de Bases de Régimen Local dice que las leyes estatales y autonómicas deben asegurar a los municipios su derecho a intervenir en los asuntos que les afecten."
+  },
+  {
+   "s": "B",
+   "t": "Y con unos principios. Descentralización, proximidad, eficacia y eficiencia. Y estabilidad presupuestaria y sostenibilidad financiera."
   },
   {
    "s": "A",
@@ -24,7 +28,15 @@
   },
   {
    "s": "B",
-   "t": "El artículo siete distingue tres. Primero, las propias, que solo puede determinar una ley y que se ejercen con autonomía. Segundo, las delegadas, que el Estado o la comunidad autónoma delegan, con financiación y por un plazo no inferior a cinco años. Y tercero, las distintas de las propias y delegadas, solo si no ponen en riesgo la sostenibilidad financiera ni hay duplicidad."
+   "t": "El artículo siete distingue tres. Primero, las propias. Solo puede determinarlas una ley, y se ejercen con autonomía."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, las delegadas. Las delega el Estado o la comunidad autónoma, con financiación, y por un plazo no inferior a cinco años."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, las distintas de las propias y de las delegadas. Solo si no ponen en riesgo la sostenibilidad financiera, y si no hay duplicidad."
   },
   {
    "s": "A",
@@ -32,7 +44,11 @@
   },
   {
    "s": "B",
-   "t": "Te digo las más útiles. Letra a, urbanismo y patrimonio histórico. Letra b, medio ambiente urbano: parques, residuos y contaminación acústica, lumínica y atmosférica. Letra f, la nuestra: policía local, protección civil, prevención y extinción de incendios."
+   "t": "Te digo las más útiles. Letra a, urbanismo y patrimonio histórico. Letra b, medio ambiente urbano: parques, residuos, y contaminación acústica, lumínica y atmosférica."
+  },
+  {
+   "s": "B",
+   "t": "Y letra f… la nuestra. Policía local, protección civil, prevención y extinción de incendios."
   },
   {
    "s": "A",
@@ -40,15 +56,19 @@
   },
   {
    "s": "B",
-   "t": "Letra g, tráfico, estacionamiento, movilidad y transporte colectivo urbano. Letra i, ferias, mercados y comercio ambulante. Letra j, salubridad pública. Letra k, cementerios. Letra n, vigilancia de la escolaridad obligatoria. Y letra o, igualdad entre mujeres y hombres y lucha contra la violencia de género."
-  },
-  {
-   "s": "A",
-   "t": "Truco para la letra f."
+   "t": "Letra g, tráfico, estacionamiento, movilidad y transporte colectivo urbano. Letra i, ferias, mercados y comercio ambulante. Letra j, salubridad pública. Letra k, cementerios."
   },
   {
    "s": "B",
-   "t": "F de fuerza: la Policía Local, junto con protección civil y bomberos. Todo lo que es emergencia y seguridad, en la f."
+   "t": "Letra n, vigilancia de la escolaridad obligatoria. Y letra o, igualdad entre mujeres y hombres y lucha contra la violencia de género."
+  },
+  {
+   "s": "A",
+   "t": "¿Algún truco para la letra f?"
+  },
+  {
+   "s": "B",
+   "t": "F de fuerza. La Policía Local, junto con protección civil y bomberos. Todo lo que es emergencia y seguridad, en la f."
   },
   {
    "s": "A",
@@ -56,7 +76,7 @@
   },
   {
    "s": "B",
-   "t": "En todos los municipios, ocho servicios: alumbrado público, cementerio, recogida de residuos, limpieza viaria, abastecimiento domiciliario de agua potable, alcantarillado, acceso a los núcleos de población y pavimentación de las vías públicas."
+   "t": "En todos los municipios, ocho servicios. Alumbrado público. Cementerio. Recogida de residuos. Limpieza viaria. Abastecimiento domiciliario de agua potable. Alcantarillado. Acceso a los núcleos de población. Y pavimentación de las vías públicas."
   },
   {
    "s": "A",
@@ -72,7 +92,7 @@
   },
   {
    "s": "B",
-   "t": "Además, protección civil, evaluación e información de situaciones de necesidad social y atención inmediata a personas en riesgo de exclusión, prevención y extinción de incendios, e instalaciones deportivas de uso público."
+   "t": "Además, protección civil. Evaluación e información de situaciones de necesidad social, y atención inmediata a personas en riesgo de exclusión. Prevención y extinción de incendios. E instalaciones deportivas de uso público."
   },
   {
    "s": "A",
@@ -80,7 +100,7 @@
   },
   {
    "s": "B",
-   "t": "Además, transporte colectivo urbano de viajeros y medio ambiente urbano."
+   "t": "Además, transporte colectivo urbano de viajeros. Y medio ambiente urbano."
   },
   {
    "s": "A",
@@ -88,7 +108,11 @@
   },
   {
    "s": "B",
-   "t": "Un pueblo de tres mil habitantes de l'Alcoià tiene que tener alumbrado, cementerio y agua, pero no está obligado a tener biblioteca. Una ciudad como Torrevieja, que pasa de ochenta mil, tiene que tenerlo todo, incluido el autobús urbano."
+   "t": "Un pueblo de tres mil habitantes de l'Alcoià tiene que tener alumbrado, cementerio y agua. Pero no está obligado a tener biblioteca."
+  },
+  {
+   "s": "B",
+   "t": "En cambio, una ciudad como Torrevieja, que pasa de ochenta mil, tiene que tenerlo todo. Incluido el autobús urbano."
   },
   {
    "s": "A",
@@ -96,15 +120,23 @@
   },
   {
    "s": "B",
-   "t": "En los municipios de menos de veinte mil habitantes, la Diputación coordina la prestación de servicios como la recogida y tratamiento de residuos, el agua, la limpieza viaria, el acceso a núcleos, la pavimentación y el alumbrado. Y los municipios pueden pedir a la comunidad autónoma la dispensa de un servicio mínimo cuando les resulte imposible o muy difícil prestarlo."
-  },
-  {
-   "s": "A",
-   "t": "¿Y la Policía Local es obligatoria?"
+   "t": "En los municipios de menos de veinte mil habitantes, la Diputación coordina la prestación de algunos servicios. La recogida y tratamiento de residuos, el agua, la limpieza viaria, el acceso a núcleos, la pavimentación y el alumbrado."
   },
   {
    "s": "B",
-   "t": "El artículo cincuenta y uno de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad dice que los municipios pueden crear cuerpos de policía propios. Donde no existen, sus funciones las ejercen el personal de custodia y vigilancia: guardas, vigilantes, agentes o alguaciles."
+   "t": "Y los municipios pueden pedir a la comunidad autónoma la dispensa de un servicio mínimo. Cuando les resulte imposible, o muy difícil, prestarlo."
+  },
+  {
+   "s": "A",
+   "t": "Oye, ¿y la Policía Local es obligatoria?"
+  },
+  {
+   "s": "B",
+   "t": "No. El artículo cincuenta y uno de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad dice que los municipios pueden crear cuerpos de policía propios."
+  },
+  {
+   "s": "B",
+   "t": "Donde no existen, sus funciones las ejerce el personal de custodia y vigilancia. Guardas, vigilantes, agentes o alguaciles."
   },
   {
    "s": "A",
@@ -112,15 +144,23 @@
   },
   {
    "s": "B",
-   "t": "El artículo cuarto punto uno, letra a, da al municipio la potestad reglamentaria, siempre dentro de su competencia y sometida a la ley. Por encima están la Constitución, las leyes y los reglamentos estatales y autonómicos. Una ordenanza no puede contradecirlos."
-  },
-  {
-   "s": "A",
-   "t": "¿Diferencia entre ordenanza y reglamento?"
+   "t": "El artículo cuarto punto uno, letra a, da al municipio la potestad reglamentaria. Siempre dentro de su competencia, y sometida a la ley."
   },
   {
    "s": "B",
-   "t": "La ordenanza mira hacia fuera: regula derechos y obligaciones de los vecinos, como la convivencia, el ruido, las terrazas o la limpieza. El reglamento mira hacia dentro: regula la organización y el funcionamiento, como el Reglamento Orgánico Municipal. Además están las ordenanzas fiscales, que regulan los tributos, y los bandos del Alcalde."
+   "t": "Por encima están la Constitución, las leyes y los reglamentos estatales y autonómicos. Una ordenanza no puede contradecirlos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué diferencia hay entre ordenanza y reglamento?"
+  },
+  {
+   "s": "B",
+   "t": "La ordenanza mira hacia fuera. Regula derechos y obligaciones de los vecinos: la convivencia, el ruido, las terrazas o la limpieza."
+  },
+  {
+   "s": "B",
+   "t": "El reglamento mira hacia dentro. Regula la organización y el funcionamiento, como el Reglamento Orgánico Municipal. Y además están las ordenanzas fiscales, que regulan los tributos. Y los bandos del Alcalde."
   },
   {
    "s": "A",
@@ -128,7 +168,11 @@
   },
   {
    "s": "B",
-   "t": "Directamente ante la Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia, en dos meses desde su publicación. O indirectamente, recurriendo un acto que la aplique. Contra una ordenanza no cabe recurso administrativo."
+   "t": "Directamente, ante la Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia. En dos meses desde su publicación. O indirectamente, recurriendo un acto que la aplique."
+  },
+  {
+   "s": "B",
+   "t": "Y ojo: contra una ordenanza no cabe recurso administrativo."
   },
   {
    "s": "A",
@@ -136,7 +180,11 @@
   },
   {
    "s": "B",
-   "t": "Tres pasos. Primero, aprobación inicial por el Pleno, con dictamen previo de la comisión informativa. Segundo, información pública y audiencia a los interesados durante un mínimo de treinta días, para reclamaciones y sugerencias. Y tercero, se resuelven las reclamaciones y el Pleno hace la aprobación definitiva."
+   "t": "Tres pasos. Primero, aprobación inicial por el Pleno, con dictamen previo de la comisión informativa."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, información pública y audiencia a los interesados. Un mínimo de treinta días, para reclamaciones y sugerencias. Y tercero, se resuelven las reclamaciones y el Pleno hace la aprobación definitiva."
   },
   {
    "s": "A",
@@ -144,7 +192,7 @@
   },
   {
    "s": "B",
-   "t": "El acuerdo inicial se entiende definitivamente adoptado, sin necesidad de un nuevo acuerdo."
+   "t": "El acuerdo inicial se entiende definitivamente adoptado. Sin necesidad de un nuevo acuerdo."
   },
   {
    "s": "A",
@@ -152,15 +200,19 @@
   },
   {
    "s": "B",
-   "t": "Mayoría simple, salvo el reglamento orgánico, que necesita mayoría absoluta."
+   "t": "Mayoría simple. Salvo el reglamento orgánico, que necesita mayoría absoluta."
   },
   {
    "s": "A",
-   "t": "¿Cuándo entra en vigor?"
+   "t": "¿Y cuándo entra en vigor?"
   },
   {
    "s": "B",
-   "t": "Se publica el texto íntegro en el Boletín Oficial de la Provincia, y entra en vigor cuando pasan quince días hábiles desde la comunicación del acuerdo a la Administración del Estado y a la comunidad autónoma. Artículos setenta punto dos y sesenta y cinco punto dos."
+   "t": "Se publica el texto íntegro en el Boletín Oficial de la Provincia. Y entra en vigor cuando pasan quince días hábiles desde la comunicación del acuerdo a la Administración del Estado y a la comunidad autónoma."
+  },
+  {
+   "s": "B",
+   "t": "Lo tienes en los artículos setenta punto dos y sesenta y cinco punto dos."
   },
   {
    "s": "A",
@@ -168,15 +220,19 @@
   },
   {
    "s": "B",
-   "t": "Exposición pública de al menos treinta días, anuncio en el Boletín Oficial de la Provincia y, en municipios de más de diez mil habitantes, también en un diario de los de mayor difusión de la provincia. Entran en vigor con su publicación íntegra."
+   "t": "Exposición pública de al menos treinta días. Anuncio en el Boletín Oficial de la Provincia. Y en municipios de más de diez mil habitantes, también en un diario de los de mayor difusión de la provincia. Entran en vigor con su publicación íntegra."
   },
   {
    "s": "A",
-   "t": "Cuarto apartado: las infracciones a las ordenanzas, artículos ciento treinta y nueve a ciento cuarenta y uno."
+   "t": "Cuarto apartado: las infracciones a las ordenanzas. Artículos ciento treinta y nueve a ciento cuarenta y uno."
   },
   {
    "s": "B",
-   "t": "El ciento treinta y nueve permite a los entes locales, en defecto de normativa sectorial específica, tipificar infracciones y sanciones en sus ordenanzas. Es para ordenar las relaciones de convivencia de interés local y el uso de sus servicios, equipamientos, infraestructuras, instalaciones y espacios públicos."
+   "t": "El ciento treinta y nueve permite a los entes locales tipificar infracciones y sanciones en sus ordenanzas. En defecto de normativa sectorial específica."
+  },
+  {
+   "s": "B",
+   "t": "¿Para qué? Para ordenar las relaciones de convivencia de interés local. Y el uso de sus servicios, equipamientos, infraestructuras, instalaciones y espacios públicos."
   },
   {
    "s": "A",
@@ -184,7 +240,11 @@
   },
   {
    "s": "B",
-   "t": "En muy graves, graves y leves. El artículo ciento cuarenta dice que son muy graves, por ejemplo, una perturbación relevante de la convivencia que afecte de forma grave, inmediata y directa a la tranquilidad de otras personas, impedir u obstruir gravemente el uso de un servicio público o de un espacio público, o el deterioro grave y relevante de equipamientos o espacios públicos."
+   "t": "En muy graves, graves y leves. El artículo ciento cuarenta pone ejemplos de muy graves. Una perturbación relevante de la convivencia que afecte de forma grave, inmediata y directa a la tranquilidad de otras personas."
+  },
+  {
+   "s": "B",
+   "t": "Impedir u obstruir gravemente el uso de un servicio público o de un espacio público. O el deterioro grave y relevante de equipamientos o espacios públicos."
   },
   {
    "s": "A",
@@ -208,7 +268,7 @@
   },
   {
    "s": "B",
-   "t": "Exacto. Tres mil, la mitad mil quinientos, la mitad setecientos cincuenta. Con recordar los tres mil, sacas las otras dos."
+   "t": "Exacto. Tres mil. La mitad, mil quinientos. La mitad, setecientos cincuenta. Con recordar los tres mil, sacas las otras dos."
   },
   {
    "s": "A",
@@ -216,7 +276,11 @@
   },
   {
    "s": "B",
-   "t": "Están en los artículos veinticinco a treinta y uno de la Ley cuarenta de dos mil quince. Legalidad: solo si lo reconoce una ley, y en los entes locales, el título undécimo de la Ley de Bases. Irretroactividad, salvo lo que favorezca al infractor. Tipicidad: las ordenanzas pueden especificar o graduar, pero no inventar sanciones sin cobertura legal. Y responsabilidad a título de dolo o culpa."
+   "t": "Están en los artículos veinticinco a treinta y uno de la Ley cuarenta de dos mil quince. Legalidad: solo si lo reconoce una ley. Y en los entes locales, el título undécimo de la Ley de Bases."
+  },
+  {
+   "s": "B",
+   "t": "Irretroactividad, salvo lo que favorezca al infractor. Tipicidad: las ordenanzas pueden especificar o graduar, pero no inventar sanciones sin cobertura legal. Y responsabilidad a título de dolo o culpa."
   },
   {
    "s": "A",
@@ -224,7 +288,15 @@
   },
   {
    "s": "B",
-   "t": "Para graduar la sanción se tiene en cuenta la culpabilidad o intencionalidad, la continuidad o persistencia, los perjuicios causados y la reincidencia, que es cometer más de una infracción de la misma naturaleza en un año, declarada por resolución firme."
+   "t": "Para graduar la sanción se tiene en cuenta la culpabilidad o intencionalidad. La continuidad o persistencia. Los perjuicios causados. Y la reincidencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué es exactamente reincidir?"
+  },
+  {
+   "s": "B",
+   "t": "Cometer más de una infracción de la misma naturaleza en un año. Declarada por resolución firme."
   },
   {
    "s": "A",
@@ -232,7 +304,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta, si la ley no dice otra cosa. Las infracciones prescriben: las muy graves a los tres años, las graves a los dos y las leves a los seis meses. Las sanciones: muy graves a los tres años, graves a los dos y leves al año."
+   "t": "Artículo treinta, si la ley no dice otra cosa. Las infracciones prescriben así. Las muy graves, a los tres años. Las graves, a los dos. Y las leves, a los seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Y las sanciones. Muy graves, a los tres años. Graves, a los dos. Y leves, al año."
   },
   {
    "s": "A",
@@ -240,7 +316,11 @@
   },
   {
    "s": "B",
-   "t": "Justo. Infracción leve, seis meses; sanción leve, un año. Y la prescripción se interrumpe al iniciarse el procedimiento con conocimiento del interesado, pero se reanuda si el expediente se para más de un mes por causa no imputable a él."
+   "t": "Justo. Infracción leve, seis meses. Sanción leve, un año."
+  },
+  {
+   "s": "B",
+   "t": "Y la prescripción se interrumpe al iniciarse el procedimiento con conocimiento del interesado. Pero se reanuda si el expediente se para más de un mes por causa no imputable a él."
   },
   {
    "s": "A",
@@ -248,7 +328,7 @@
   },
   {
    "s": "B",
-   "t": "No se puede sancionar dos veces por lo mismo cuando hay identidad de sujeto, hecho y fundamento."
+   "t": "No se puede sancionar dos veces por lo mismo. Cuando hay identidad de sujeto, hecho y fundamento."
   },
   {
    "s": "A",
@@ -256,7 +336,11 @@
   },
   {
    "s": "B",
-   "t": "Con la Ley treinta y nueve de dos mil quince. Primero, la fase instructora y la sancionadora van a órganos distintos. El acuerdo de iniciación identifica al presunto responsable, los hechos, la posible sanción, el instructor y el órgano competente, y da diez días para alegar. Si no alega, ese acuerdo puede valer como propuesta de resolución."
+   "t": "Va con la Ley treinta y nueve de dos mil quince. Primero, la fase instructora y la sancionadora van a órganos distintos."
+  },
+  {
+   "s": "B",
+   "t": "El acuerdo de iniciación identifica al presunto responsable, los hechos, la posible sanción, el instructor y el órgano competente. Y da diez días para alegar. Si no alega, ese acuerdo puede valer como propuesta de resolución."
   },
   {
    "s": "A",
@@ -264,7 +348,11 @@
   },
   {
    "s": "B",
-   "t": "Por el artículo setenta y siete punto cinco, los hechos que constatas como agente de la autoridad en documento público hacen prueba salvo prueba en contrario. Por eso tu denuncia tiene que ser precisa: hora, lugar, hechos y lo que has visto tú directamente."
+   "t": "Por el artículo setenta y siete punto cinco, los hechos que constatas como agente de la autoridad en documento público hacen prueba. Salvo prueba en contrario."
+  },
+  {
+   "s": "B",
+   "t": "Por eso tu denuncia tiene que ser precisa. Hora, lugar, hechos. Y lo que has visto tú directamente."
   },
   {
    "s": "A",
@@ -272,7 +360,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo ochenta y cinco. Si el infractor reconoce su responsabilidad, reducción de al menos el veinte por ciento. Si paga voluntariamente antes de la resolución, otra de al menos el veinte por ciento. Son acumulables, y exigen renunciar a recurrir en vía administrativa."
+   "t": "Artículo ochenta y cinco. Si el infractor reconoce su responsabilidad, reducción de al menos el veinte por ciento. Si paga voluntariamente antes de la resolución, otra de al menos el veinte por ciento."
+  },
+  {
+   "s": "B",
+   "t": "Son acumulables. Pero exigen renunciar a recurrir en vía administrativa."
   },
   {
    "s": "A",
@@ -280,7 +372,7 @@
   },
   {
    "s": "B",
-   "t": "En Sagunto denuncias a un vecino por una fiesta con ruido excesivo, infracción grave de la ordenanza. Si reconoce y paga pronto, se ahorra al menos el cuarenta por ciento, pero renuncia a recurrir en vía administrativa."
+   "t": "En Sagunto denuncias a un vecino por una fiesta con ruido excesivo. Infracción grave de la ordenanza. Si reconoce y paga pronto, se ahorra al menos el cuarenta por ciento. Pero renuncia a recurrir en vía administrativa."
   },
   {
    "s": "A",
@@ -288,15 +380,23 @@
   },
   {
    "s": "B",
-   "t": "El que diga la norma, y si no dice nada, tres meses. Si vence, caduca. Para infracciones leves cabe el procedimiento simplificado, de treinta días. Y la resolución es ejecutiva cuando ya no cabe recurso ordinario en vía administrativa."
-  },
-  {
-   "s": "A",
-   "t": "¿Quién sanciona?"
+   "t": "El que diga la norma. Y si no dice nada, tres meses. Si vence, caduca. Para infracciones leves cabe el procedimiento simplificado, de treinta días."
   },
   {
    "s": "B",
-   "t": "El Alcalde, por el artículo veintiuno punto uno, letra n, de la Ley de Bases: las infracciones de ordenanzas, y es delegable. Además, el artículo treinta y dos punto tres de la Ley Orgánica cuatro de dos mil quince, de protección de la seguridad ciudadana, permite a los alcaldes sancionar algunas infracciones de esa ley cometidas en espacios públicos municipales."
+   "t": "Y la resolución es ejecutiva cuando ya no cabe recurso ordinario en vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién sanciona?"
+  },
+  {
+   "s": "B",
+   "t": "El Alcalde, por el artículo veintiuno punto uno, letra n, de la Ley de Bases. Las infracciones de ordenanzas. Y eso es delegable."
+  },
+  {
+   "s": "B",
+   "t": "Además, el artículo treinta y dos punto tres de la Ley Orgánica cuatro de dos mil quince, de protección de la seguridad ciudadana, permite a los alcaldes sancionar algunas infracciones de esa ley. Las cometidas en espacios públicos municipales."
   },
   {
    "s": "A",
@@ -304,7 +404,11 @@
   },
   {
    "s": "B",
-   "t": "Los dicta el Alcalde por el artículo veintiuno punto uno, letra e, y no puede delegarlos. Son actos dirigidos a todos los vecinos para recordar normas, informar o dar instrucciones. Pero ojo: no son normas. No pueden crear infracciones ni sanciones."
+   "t": "Los dicta el Alcalde por el artículo veintiuno punto uno, letra e. Y no puede delegarlos. Son actos dirigidos a todos los vecinos, para recordar normas, informar o dar instrucciones."
+  },
+  {
+   "s": "B",
+   "t": "Pero ojo con esto: no son normas. No pueden crear infracciones ni sanciones."
   },
   {
    "s": "A",
@@ -312,7 +416,11 @@
   },
   {
    "s": "B",
-   "t": "Primero, los ordinarios o recordatorios, como el que recuerda limpiar los solares antes del verano. Segundo, los de ejecución, que concretan cómo aplicar una norma o un acuerdo. Y tercero, los de necesidad o urgencia, en caso de catástrofe, infortunio público o grave riesgo, con medidas extraordinarias y dando cuenta inmediata al Pleno."
+   "t": "Primero, los ordinarios o recordatorios. Como el que recuerda limpiar los solares antes del verano. Segundo, los de ejecución, que concretan cómo aplicar una norma o un acuerdo."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, los de necesidad o urgencia. En caso de catástrofe, infortunio público o grave riesgo. Con medidas extraordinarias, y dando cuenta inmediata al Pleno."
   },
   {
    "s": "A",
@@ -328,15 +436,19 @@
   },
   {
    "s": "B",
-   "t": "Vigila su cumplimiento y denuncia las infracciones de las ordenanzas a las que el bando se remite. Por ejemplo, en Fallas, un bando recuerda los horarios de las mascletàs; si alguien lo incumple, se le denuncia por la ordenanza, no por el bando."
-  },
-  {
-   "s": "A",
-   "t": "Trucos para memorizar."
+   "t": "Vigila su cumplimiento. Y denuncia las infracciones de las ordenanzas a las que el bando se remite."
   },
   {
    "s": "B",
-   "t": "Primero, los servicios mínimos por escalones: cinco mil, libros y parque; veinte mil, emergencias y deporte; cincuenta mil, autobús y medio ambiente."
+   "t": "Por ejemplo, en Fallas, un bando recuerda los horarios de las mascletàs. Si alguien lo incumple, se le denuncia por la ordenanza. No por el bando."
+  },
+  {
+   "s": "A",
+   "t": "¡Ah, claro! Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, los servicios mínimos por escalones. Cinco mil: libros y parque. Veinte mil: emergencias y deporte. Cincuenta mil: autobús y medio ambiente."
   },
   {
    "s": "A",
@@ -344,7 +456,7 @@
   },
   {
    "s": "B",
-   "t": "Ordenanza: treinta y quince. Treinta días de información pública y quince días hábiles para entrar en vigor tras publicarse."
+   "t": "Ordenanza: treinta y quince. Treinta días de información pública. Y quince días hábiles para entrar en vigor tras publicarse."
   },
   {
    "s": "A",
@@ -352,7 +464,7 @@
   },
   {
    "s": "B",
-   "t": "Multas: tres mil, mil quinientos, setecientos cincuenta, siempre la mitad. Y prescripción: tres, dos y seis meses para infracciones, cambiando los seis meses por un año en las sanciones."
+   "t": "Multas: tres mil, mil quinientos, setecientos cincuenta. Siempre la mitad. Y prescripción: tres, dos y seis meses para infracciones. En las sanciones, los seis meses pasan a ser un año."
   },
   {
    "s": "A",
@@ -360,7 +472,11 @@
   },
   {
    "s": "B",
-   "t": "Servicios en todos los municipios: alumbrado, cementerio, recogida de residuos, limpieza viaria, agua potable, alcantarillado, acceso a núcleos y pavimentación. Más de cinco mil: parque, biblioteca y tratamiento de residuos. Protección civil e incendios, más de veinte mil. Transporte urbano, más de cincuenta mil. Policía local, artículo veinticinco punto dos, letra f."
+   "t": "Servicios en todos los municipios: alumbrado, cementerio, recogida de residuos, limpieza viaria, agua potable, alcantarillado, acceso a núcleos y pavimentación. Más de cinco mil: parque, biblioteca y tratamiento de residuos."
+  },
+  {
+   "s": "B",
+   "t": "Protección civil e incendios, más de veinte mil. Transporte urbano, más de cincuenta mil. Y policía local, artículo veinticinco punto dos, letra f."
   },
   {
    "s": "A",
@@ -368,7 +484,7 @@
   },
   {
    "s": "B",
-   "t": "Delegación de competencias, mínimo cinco años. Información pública de una ordenanza, mínimo treinta días, y si no hay reclamaciones se entiende aprobada. Entrada en vigor, publicación íntegra en el Boletín Oficial de la Provincia y quince días hábiles. Se recurre ante el Tribunal Superior de Justicia."
+   "t": "Delegación de competencias: mínimo cinco años. Información pública de una ordenanza: mínimo treinta días, y si no hay reclamaciones, se entiende aprobada. Entrada en vigor: publicación íntegra en el Boletín Oficial de la Provincia y quince días hábiles. Se recurre ante el Tribunal Superior de Justicia."
   },
   {
    "s": "A",
@@ -376,7 +492,7 @@
   },
   {
    "s": "B",
-   "t": "Multa máxima muy grave, tres mil euros; leve, setecientos cincuenta. Infracción leve prescribe a los seis meses. Pago voluntario, al menos el veinte por ciento, acumulable. Y los bandos los dicta el Alcalde y no se delegan."
+   "t": "Multa máxima muy grave, tres mil euros. Leve, setecientos cincuenta. La infracción leve prescribe a los seis meses. Pago voluntario, al menos el veinte por ciento, acumulable. Y los bandos los dicta el Alcalde y no se delegan."
   },
   {
    "s": "A",
@@ -384,7 +500,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, más de cincuenta mil habitantes, junto con el medio ambiente urbano."
+   "t": "Piénsalo… La B, más de cincuenta mil habitantes. Junto con el medio ambiente urbano."
   },
   {
    "s": "A",
@@ -392,7 +508,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A, setecientos cincuenta euros, artículo ciento cuarenta y uno. Mil quinientos es para las graves."
+   "t": "Piénsalo… La A, setecientos cincuenta euros. Artículo ciento cuarenta y uno. Mil quinientos es para las graves."
   },
   {
    "s": "A",
@@ -400,7 +516,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C. El acuerdo inicial pasa a ser definitivo sin nuevo acuerdo."
+   "t": "Piénsalo… La C. El acuerdo inicial pasa a ser definitivo, sin nuevo acuerdo."
   },
   {
    "s": "A",
@@ -412,7 +528,11 @@
   },
   {
    "s": "A",
-   "t": "Y cerramos el tema veinticinco. Tres mil, mil quinientos, setecientos cincuenta. Que no se te olvide. Hasta el próximo episodio."
+   "t": "Y cerramos el tema veinticinco. Tres mil, mil quinientos, setecientos cincuenta. Que no se te olvide."
+  },
+  {
+   "s": "B",
+   "t": "¡Hasta el próximo episodio!"
   }
  ]
 }

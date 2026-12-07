@@ -8,23 +8,31 @@
   },
   {
    "s": "B",
-   "t": "Hola. Este tema tiene dos mitades. La primera explica qué significa que España sea un Estado social, democrático y de Derecho. La segunda es la Corona, el Título segundo de la Constitución, del artículo cincuenta y seis al sesenta y cinco. Y la Corona cae muchísimo en los test."
-  },
-  {
-   "s": "A",
-   "t": "¿Y por qué le importa a un policía local?"
+   "t": "¡Hola! Este tema tiene dos mitades. La primera: qué significa que España sea un Estado social, democrático y de Derecho."
   },
   {
    "s": "B",
-   "t": "Porque el Estado de Derecho es lo que da cobertura a cada intervención que hacemos. Y porque la Corona está llena de datos concretos, quién refrenda, cuántas personas forman la Regencia, quién nombra al tutor. Datos fáciles de preguntar."
+   "t": "La segunda: la Corona. El Título segundo de la Constitución, del artículo cincuenta y seis al sesenta y cinco. Y la Corona… cae muchísimo en los test."
   },
   {
    "s": "A",
-   "t": "Empezamos por el marco general. El artículo uno punto uno."
+   "t": "¿Y a un policía local por qué le importa esto?"
   },
   {
    "s": "B",
-   "t": "España se constituye en un Estado social y democrático de Derecho. Sobre eso se monta la separación de poderes. El legislativo son las Cortes Generales, Título tercero. El ejecutivo, el Gobierno, Título cuarto. Y el judicial, los Jueces y Magistrados, Título sexto."
+   "t": "Por dos cosas. Una: el Estado de Derecho es lo que da cobertura a cada intervención que hacemos. Y dos: la Corona está llena de datos concretos. Quién refrenda, cuántas personas forman la Regencia, quién nombra al tutor… Datos muy fáciles de preguntar."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Empezamos por el marco general. El artículo uno punto uno."
+  },
+  {
+   "s": "B",
+   "t": "España se constituye en un Estado social y democrático de Derecho. Y sobre eso se monta la separación de poderes."
+  },
+  {
+   "s": "B",
+   "t": "El legislativo: las Cortes Generales, Título tercero. El ejecutivo: el Gobierno, Título cuarto. Y el judicial: los Jueces y Magistrados, Título sexto."
   },
   {
    "s": "A",
@@ -32,7 +40,11 @@
   },
   {
    "s": "B",
-   "t": "Por encima de la pelea política, como Jefe del Estado con una función arbitral y moderadora. Y el Tribunal Constitucional, como intérprete supremo de la Constitución. La forma de gobierno es parlamentaria, porque el Gobierno depende de la confianza del Congreso. Y la forma territorial es el Estado autonómico, artículos dos y ciento treinta y siete."
+   "t": "Por encima de la pelea política. Es el Jefe del Estado, con una función arbitral y moderadora. Y el Tribunal Constitucional es el intérprete supremo de la Constitución."
+  },
+  {
+   "s": "B",
+   "t": "La forma de gobierno es parlamentaria. ¿Por qué? Porque el Gobierno depende de la confianza del Congreso. Y la forma territorial es el Estado autonómico, artículos dos y ciento treinta y siete."
   },
   {
    "s": "A",
@@ -40,11 +52,11 @@
   },
   {
    "s": "B",
-   "t": "El Estado social no se queda mirando: interviene. Su base es el artículo nueve punto dos, que obliga a los poderes públicos a lograr que la libertad y la igualdad sean reales y efectivas y a remover los obstáculos."
+   "t": "El Estado social no se queda mirando. Interviene. Su base es el artículo nueve punto dos. Obliga a los poderes públicos a lograr que la libertad y la igualdad sean reales y efectivas. Y a remover los obstáculos."
   },
   {
    "s": "B",
-   "t": "Y se concreta sobre todo en el Capítulo tercero del Título primero, artículos treinta y nueve a cincuenta y dos: los principios rectores de la política social y económica. Familia, Seguridad Social, salud, vivienda digna, medio ambiente, personas con discapacidad, tercera edad, consumidores."
+   "t": "Y se concreta sobre todo en el Capítulo tercero del Título primero. Artículos treinta y nueve a cincuenta y dos: los principios rectores de la política social y económica. Familia, Seguridad Social, salud, vivienda digna, medio ambiente, personas con discapacidad, tercera edad, consumidores…"
   },
   {
    "s": "A",
@@ -52,31 +64,35 @@
   },
   {
    "s": "B",
-   "t": "Solo de acuerdo con las leyes que los desarrollen. Lo dice el artículo cincuenta y tres punto tres: informan la legislación, la práctica judicial y la actuación de los poderes públicos. No tienen recurso de amparo."
+   "t": "Solo de acuerdo con las leyes que los desarrollen. Lo dice el artículo cincuenta y tres punto tres. Informan la legislación, la práctica judicial y la actuación de los poderes públicos. Pero ojo: no tienen recurso de amparo."
   },
   {
    "s": "A",
-   "t": "Un ejemplo de servicio."
+   "t": "Dame un ejemplo de servicio."
   },
   {
    "s": "B",
-   "t": "Una patrulla en Torrent encuentra a una persona mayor que vive sola y desorientada. La deriva a servicios sociales. Eso es el Estado social en la calle, aunque el derecho concreto dependa de la ley autonómica o estatal que lo desarrolle."
+   "t": "Una patrulla en Torrent encuentra a una persona mayor que vive sola. Está desorientada. La patrulla la deriva a servicios sociales. Eso es el Estado social en la calle. Aunque el derecho concreto dependa de la ley autonómica o estatal que lo desarrolle."
   },
   {
    "s": "A",
-   "t": "Segundo pilar, el Estado democrático."
+   "t": "Segundo pilar: el Estado democrático."
   },
   {
    "s": "B",
-   "t": "La soberanía reside en el pueblo, artículo uno punto dos. El pluralismo político es valor superior y los partidos son su expresión, artículo seis. Y el artículo veintitrés reconoce el derecho a participar en los asuntos públicos, directamente o por medio de representantes elegidos en elecciones periódicas por sufragio universal."
+   "t": "La soberanía reside en el pueblo, artículo uno punto dos. El pluralismo político es valor superior. Y los partidos son su expresión, artículo seis."
+  },
+  {
+   "s": "B",
+   "t": "Y el artículo veintitrés reconoce el derecho a participar en los asuntos públicos. Directamente, o por medio de representantes elegidos en elecciones periódicas por sufragio universal."
   },
   {
    "s": "A",
-   "t": "El veintitrés también tiene que ver con nosotros, los opositores."
+   "t": "Oye, el veintitrés también va con nosotros, ¿no? Con los opositores."
   },
   {
    "s": "B",
-   "t": "Totalmente. El veintitrés punto dos reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos. Es la base constitucional de esta oposición, junto con el mérito y la capacidad del artículo ciento tres."
+   "t": "¡Totalmente! El veintitrés punto dos reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos. Es la base constitucional de esta oposición. Junto con el mérito y la capacidad del artículo ciento tres."
   },
   {
    "s": "A",
@@ -84,27 +100,39 @@
   },
   {
    "s": "B",
-   "t": "Cuatro instrumentos. El referéndum consultivo, artículo noventa y dos. La iniciativa legislativa popular, artículo ochenta y siete punto tres. El concejo abierto en los municipios, artículo ciento cuarenta. Y el jurado, artículo ciento veinticinco."
+   "t": "Cuatro instrumentos. Uno, el referéndum consultivo, artículo noventa y dos. Dos, la iniciativa legislativa popular, artículo ochenta y siete punto tres. Tres, el concejo abierto en los municipios, artículo ciento cuarenta. Y cuatro, el jurado, artículo ciento veinticinco."
   },
   {
    "s": "A",
-   "t": "Tercer pilar, el Estado de Derecho."
+   "t": "Tercer pilar: el Estado de Derecho."
   },
   {
    "s": "B",
-   "t": "Aquí el poder está sometido a normas. El artículo nueve punto uno sujeta a ciudadanos y poderes públicos a la Constitución. El nueve punto tres garantiza la legalidad, la jerarquía normativa, la seguridad jurídica y la interdicción de la arbitrariedad, entre otros principios. Y el Título primero reconoce y protege los derechos fundamentales."
+   "t": "Aquí la idea es que el poder está sometido a normas. El artículo nueve punto uno sujeta a ciudadanos y poderes públicos a la Constitución."
   },
   {
    "s": "B",
-   "t": "Además, el artículo ciento seis punto uno permite a los tribunales controlar la actuación administrativa, y el ciento seis punto dos da derecho a indemnización por los daños que causen los servicios públicos, salvo fuerza mayor. A eso se suma la independencia judicial del artículo ciento diecisiete y el control del Tribunal Constitucional."
+   "t": "El nueve punto tres garantiza, entre otros principios, la legalidad, la jerarquía normativa, la seguridad jurídica y la interdicción de la arbitrariedad. Y el Título primero reconoce y protege los derechos fundamentales."
+  },
+  {
+   "s": "B",
+   "t": "Hay más. El artículo ciento seis punto uno permite a los tribunales controlar la actuación administrativa. Y el ciento seis punto dos da derecho a indemnización por los daños de los servicios públicos. Salvo fuerza mayor."
+  },
+  {
+   "s": "B",
+   "t": "Súmale la independencia judicial del artículo ciento diecisiete. Y el control del Tribunal Constitucional."
   },
   {
    "s": "A",
-   "t": "Aplicado a la Policía Local."
+   "t": "Vale. Aplicado a la Policía Local."
   },
   {
    "s": "B",
-   "t": "Toda intervención necesita una norma que la habilite. Y si un vehículo policial en Sagunto daña un coche aparcado durante un servicio, el Ayuntamiento responde patrimonialmente. Además, la Administración civil nunca puede imponer sanciones que impliquen privación de libertad: un alcalde no puede arrestar a nadie como castigo."
+   "t": "Toda intervención necesita una norma que la habilite. Ejemplo: un vehículo policial en Sagunto daña un coche aparcado durante un servicio. ¿Quién paga? El Ayuntamiento responde patrimonialmente."
+  },
+  {
+   "s": "B",
+   "t": "Y otra cosa. La Administración civil nunca puede imponer sanciones que impliquen privación de libertad. Un alcalde no puede arrestar a nadie como castigo."
   },
   {
    "s": "A",
@@ -112,43 +140,47 @@
   },
   {
    "s": "B",
-   "t": "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia. Arbitra y modera el funcionamiento regular de las instituciones. Asume la más alta representación del Estado en las relaciones internacionales, especialmente con las naciones de su comunidad histórica. Y ejerce las funciones que le atribuyen expresamente la Constitución y las leyes."
+   "t": "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia. Arbitra y modera el funcionamiento regular de las instituciones."
+  },
+  {
+   "s": "B",
+   "t": "Asume la más alta representación del Estado en las relaciones internacionales. Sobre todo con las naciones de su comunidad histórica. Y ejerce las funciones que le atribuyen expresamente la Constitución y las leyes."
   },
   {
    "s": "A",
-   "t": "¿Su título?"
+   "t": "¿Y su título?"
   },
   {
    "s": "B",
-   "t": "Rey de España, y puede usar los demás títulos que correspondan a la Corona."
+   "t": "Rey de España. Y puede usar los demás títulos que correspondan a la Corona."
   },
   {
    "s": "A",
-   "t": "Y el famoso cincuenta y seis punto tres."
+   "t": "Y ahora el famoso cincuenta y seis punto tres."
   },
   {
    "s": "B",
-   "t": "La persona del Rey es inviolable y no está sujeta a responsabilidad. Por eso sus actos tienen que estar siempre refrendados, y sin refrendo no son válidos, salvo lo que dice el artículo sesenta y cinco punto dos. Inviolable, irresponsable y refrendo: van siempre juntos."
+   "t": "La persona del Rey es inviolable y no está sujeta a responsabilidad. Por eso sus actos tienen que estar siempre refrendados. Sin refrendo, no son válidos. Salvo lo que dice el artículo sesenta y cinco punto dos. Inviolable, irresponsable y refrendo: van siempre juntos."
   },
   {
    "s": "A",
-   "t": "Artículo cincuenta y siete, la sucesión."
+   "t": "Artículo cincuenta y siete: la sucesión."
   },
   {
    "s": "B",
-   "t": "La Corona es hereditaria en los sucesores de Don Juan Carlos primero de Borbón. Se sigue el orden regular de primogenitura y representación, con cuatro reglas en cascada."
+   "t": "La Corona es hereditaria en los sucesores de Don Juan Carlos primero de Borbón. Se sigue el orden regular de primogenitura y representación. Con cuatro reglas en cascada."
   },
   {
    "s": "B",
-   "t": "Primera, la línea anterior es preferida a las posteriores. Segunda, en la misma línea, el grado más próximo al más remoto. Tercera, en el mismo grado, el varón a la mujer. Y cuarta, en el mismo sexo, la persona de más edad a la de menos."
+   "t": "Primera: la línea anterior va antes que las posteriores. Segunda: en la misma línea, el grado más próximo antes que el más remoto. Tercera: en el mismo grado, el varón antes que la mujer. Y cuarta: en el mismo sexo, la persona de más edad antes que la de menos."
   },
   {
    "s": "A",
-   "t": "Lo del varón sigue así en el texto, ¿no?"
+   "t": "Lo del varón… sigue así en el texto, ¿no?"
   },
   {
    "s": "B",
-   "t": "Sí, el texto vigente no se ha cambiado. Y cambiarlo exigiría el procedimiento agravado, porque afecta al Título segundo."
+   "t": "Sí. El texto vigente no se ha tocado. Y cambiarlo exigiría el procedimiento agravado, porque afecta al Título segundo."
   },
   {
    "s": "A",
@@ -156,23 +188,23 @@
   },
   {
    "s": "B",
-   "t": "Tiene la dignidad de Príncipe de Asturias, desde su nacimiento o desde que se produce el hecho que origina el llamamiento, además de los demás títulos tradicionales del sucesor."
+   "t": "Tiene la dignidad de Príncipe de Asturias. Desde su nacimiento, o desde que se produce el hecho que origina el llamamiento. Y además, los demás títulos tradicionales del sucesor."
   },
   {
    "s": "A",
-   "t": "¿Qué pasa si se extinguen todas las líneas?"
+   "t": "¿Y si se extinguen todas las líneas?"
   },
   {
    "s": "B",
-   "t": "Las Cortes Generales proveen a la sucesión de la forma que más convenga a los intereses de España."
+   "t": "Entonces las Cortes Generales proveen a la sucesión. De la forma que más convenga a los intereses de España."
   },
   {
    "s": "A",
-   "t": "Y la exclusión por matrimonio."
+   "t": "Vale. Y la exclusión por matrimonio."
   },
   {
    "s": "B",
-   "t": "Quien tenga derecho a la sucesión y se case contra la expresa prohibición del Rey y de las Cortes Generales queda excluido, él y sus descendientes. Ojo: del Rey y de las Cortes, las dos cosas."
+   "t": "Quien tenga derecho a la sucesión y se case contra la expresa prohibición del Rey y de las Cortes Generales queda excluido. Él y sus descendientes. Ojo con esto: del Rey y de las Cortes. Las dos cosas."
   },
   {
    "s": "A",
@@ -180,39 +212,43 @@
   },
   {
    "s": "B",
-   "t": "Las abdicaciones, renuncias y cualquier duda de hecho o de derecho en el orden de sucesión se resuelven por una ley orgánica. El ejemplo es la Ley Orgánica tres de dos mil catorce, de dieciocho de junio, que hizo efectiva la abdicación de Juan Carlos primero. Felipe sexto fue proclamado al día siguiente, el diecinueve de junio de dos mil catorce."
-  },
-  {
-   "s": "A",
-   "t": "Artículo cincuenta y ocho, el consorte."
+   "t": "Las abdicaciones, las renuncias y cualquier duda de hecho o de derecho en el orden de sucesión se resuelven por una ley orgánica."
   },
   {
    "s": "B",
-   "t": "La Reina consorte o el consorte de la Reina no pueden asumir funciones constitucionales, salvo lo previsto para la Regencia."
+   "t": "El ejemplo: la Ley Orgánica tres de dos mil catorce, de dieciocho de junio. Hizo efectiva la abdicación de Juan Carlos primero. Y Felipe sexto fue proclamado al día siguiente, el diecinueve de junio de dos mil catorce."
   },
   {
    "s": "A",
-   "t": "Artículo cincuenta y nueve, la Regencia. Primer caso."
+   "t": "Artículo cincuenta y ocho: el consorte."
   },
   {
    "s": "B",
-   "t": "Rey menor de edad. La mayoría de edad son los dieciocho años. Ejerce la Regencia el padre o la madre del Rey y, si no hay, el pariente mayor de edad más próximo a suceder en la Corona."
+   "t": "La Reina consorte, o el consorte de la Reina, no pueden asumir funciones constitucionales. Salvo lo previsto para la Regencia."
   },
   {
    "s": "A",
-   "t": "Segundo caso."
+   "t": "Artículo cincuenta y nueve: la Regencia. Primer caso."
   },
   {
    "s": "B",
-   "t": "El Rey se inhabilita para ejercer su autoridad, y esa imposibilidad la reconocen las Cortes Generales. Entonces es Regente el Príncipe heredero, si es mayor de edad. Si no lo es, se sigue el criterio anterior hasta que cumpla los dieciocho."
+   "t": "Rey menor de edad. Y la mayoría de edad son los dieciocho años. Ejerce la Regencia el padre o la madre del Rey. Y si no hay, el pariente mayor de edad más próximo a suceder en la Corona."
   },
   {
    "s": "A",
-   "t": "¿Y si no hay nadie a quien corresponda?"
+   "t": "¿Y el segundo caso?"
   },
   {
    "s": "B",
-   "t": "Regencia electiva. La nombran las Cortes Generales y la forman una, tres o cinco personas. Siempre número impar."
+   "t": "El Rey se inhabilita para ejercer su autoridad. Y esa imposibilidad la reconocen las Cortes Generales. Entonces es Regente el Príncipe heredero, si es mayor de edad. Si no lo es, se sigue el criterio anterior hasta que cumpla los dieciocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no hay nadie a quien le toque?"
+  },
+  {
+   "s": "B",
+   "t": "Regencia electiva. La nombran las Cortes Generales. Y la forman una, tres o cinco personas. Siempre número impar."
   },
   {
    "s": "A",
@@ -220,15 +256,23 @@
   },
   {
    "s": "B",
-   "t": "Ser español y mayor de edad. Y la Regencia se ejerce por mandato constitucional y siempre en nombre del Rey."
+   "t": "Dos: ser español y mayor de edad. Y la Regencia se ejerce por mandato constitucional. Siempre en nombre del Rey."
   },
   {
    "s": "A",
-   "t": "Artículo sesenta, la tutela del Rey menor. ¿En qué se diferencia de la Regencia?"
+   "t": "Artículo sesenta: la tutela del Rey menor. ¿En qué se diferencia de la Regencia?"
   },
   {
    "s": "B",
-   "t": "La Regencia ejerce las funciones de Jefe del Estado. La tutela cuida de la persona y los bienes del Rey niño. El tutor es, primero, quien haya nombrado el Rey difunto en su testamento, siempre que sea mayor de edad y español de nacimiento. Si no lo hay, el padre o la madre mientras permanezcan viudos. Y si tampoco, lo nombran las Cortes Generales."
+   "t": "La Regencia ejerce las funciones de Jefe del Estado. La tutela cuida de la persona y los bienes del Rey niño. Son cosas distintas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién es el tutor?"
+  },
+  {
+   "s": "B",
+   "t": "Primero, quien haya nombrado el Rey difunto en su testamento. Siempre que sea mayor de edad y español de nacimiento. Si no lo hay, el padre o la madre, mientras sigan viudos. Y si tampoco, lo nombran las Cortes Generales."
   },
   {
    "s": "A",
@@ -240,11 +284,15 @@
   },
   {
    "s": "A",
-   "t": "Artículo sesenta y uno, el juramento."
+   "t": "Artículo sesenta y uno: el juramento."
   },
   {
    "s": "B",
-   "t": "El Rey, al ser proclamado ante las Cortes Generales, jura desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las Comunidades Autónomas. El Príncipe heredero al cumplir la mayoría de edad, y los Regentes al asumir el cargo, prestan el mismo juramento y además el de fidelidad al Rey."
+   "t": "El Rey, al ser proclamado ante las Cortes Generales, jura desempeñar fielmente sus funciones. Guardar y hacer guardar la Constitución y las leyes. Y respetar los derechos de los ciudadanos y de las Comunidades Autónomas."
+  },
+  {
+   "s": "B",
+   "t": "El Príncipe heredero, al cumplir la mayoría de edad, y los Regentes, al asumir el cargo, prestan el mismo juramento. Y además, el de fidelidad al Rey."
   },
   {
    "s": "A",
@@ -252,11 +300,15 @@
   },
   {
    "s": "B",
-   "t": "Son diez letras. Las más preguntadas. Sancionar y promulgar las leyes. Convocar y disolver las Cortes y convocar elecciones. Convocar referéndum. Proponer el candidato a Presidente del Gobierno y nombrarlo. Nombrar y separar a los ministros, a propuesta del Presidente."
+   "t": "Son diez letras. Y son de lo más preguntado. Sancionar y promulgar las leyes. Convocar y disolver las Cortes y convocar elecciones. Convocar referéndum. Proponer el candidato a Presidente del Gobierno, y nombrarlo. Nombrar y separar a los ministros, a propuesta del Presidente."
   },
   {
    "s": "B",
-   "t": "Sigo. Expedir los decretos del Consejo de Ministros, conferir empleos civiles y militares y conceder honores. Ser informado de los asuntos de Estado y presidir el Consejo de Ministros cuando lo estime oportuno, a petición del Presidente del Gobierno. El mando supremo de las Fuerzas Armadas. El derecho de gracia, que no puede autorizar indultos generales. Y el Alto Patronazgo de las Reales Academias."
+   "t": "Sigo. Expedir los decretos del Consejo de Ministros. Conferir empleos civiles y militares, y conceder honores. Ser informado de los asuntos de Estado. Y presidir el Consejo de Ministros cuando lo estime oportuno, a petición del Presidente del Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Más: el mando supremo de las Fuerzas Armadas. El derecho de gracia, que no puede autorizar indultos generales. Y el Alto Patronazgo de las Reales Academias."
   },
   {
    "s": "A",
@@ -264,23 +316,27 @@
   },
   {
    "s": "B",
-   "t": "Segura. Indulto particular, sí. Indulto general, prohibido. Y para presidir el Consejo de Ministros hace falta que lo pida el Presidente del Gobierno."
+   "t": "Segurísima. Indulto particular: sí. Indulto general: prohibido. Y para presidir el Consejo de Ministros hace falta que lo pida el Presidente del Gobierno."
   },
   {
    "s": "A",
-   "t": "Artículo sesenta y tres, relaciones internacionales."
+   "t": "Artículo sesenta y tres: relaciones internacionales."
   },
   {
    "s": "B",
-   "t": "El Rey acredita a los embajadores, y los representantes extranjeros están acreditados ante él. Manifiesta el consentimiento del Estado para obligarse por tratados. Y declara la guerra y hace la paz, previa autorización de las Cortes Generales."
+   "t": "El Rey acredita a los embajadores. Y los representantes extranjeros están acreditados ante él. Manifiesta el consentimiento del Estado para obligarse por tratados. Y declara la guerra y hace la paz… previa autorización de las Cortes Generales."
   },
   {
    "s": "A",
-   "t": "Artículo sesenta y cuatro, el refrendo."
+   "t": "Artículo sesenta y cuatro: el refrendo."
   },
   {
    "s": "B",
-   "t": "Los actos del Rey los refrenda el Presidente del Gobierno y, en su caso, los ministros competentes. Pero hay una excepción muy preguntada: la propuesta y el nombramiento del Presidente del Gobierno, y la disolución por investidura fallida del artículo noventa y nueve, los refrenda el Presidente del Congreso."
+   "t": "Los actos del Rey los refrenda el Presidente del Gobierno. Y, en su caso, los ministros competentes."
+  },
+  {
+   "s": "B",
+   "t": "Pero hay una excepción muy preguntada. La propuesta y el nombramiento del Presidente del Gobierno, y la disolución por investidura fallida del artículo noventa y nueve… los refrenda el Presidente del Congreso."
   },
   {
    "s": "A",
@@ -288,15 +344,15 @@
   },
   {
    "s": "B",
-   "t": "De los actos del Rey responden las personas que los refrendan. El refrendo puede ser expreso, con la firma, o tácito, por ejemplo cuando un ministro acompaña al Rey en un viaje oficial."
+   "t": "De los actos del Rey responden las personas que los refrendan. El refrendo puede ser expreso, con la firma. O tácito, por ejemplo cuando un ministro acompaña al Rey en un viaje oficial."
   },
   {
    "s": "A",
-   "t": "Y el sesenta y cinco, los actos sin refrendo."
+   "t": "Y el sesenta y cinco: los actos sin refrendo."
   },
   {
    "s": "B",
-   "t": "El Rey recibe de los Presupuestos del Estado una cantidad global para el sostenimiento de su Familia y Casa, y la distribuye libremente. Y nombra y releva libremente a los miembros civiles y militares de su Casa. Esos actos no necesitan refrendo."
+   "t": "Dos cosas. El Rey recibe de los Presupuestos del Estado una cantidad global para el sostenimiento de su Familia y Casa. Y la distribuye libremente. Y además nombra y releva libremente a los miembros civiles y militares de su Casa. Nada de eso necesita refrendo."
   },
   {
    "s": "A",
@@ -304,7 +360,7 @@
   },
   {
    "s": "B",
-   "t": "Para la sucesión, piensa en una carrera de relevos en cuatro filtros: línea, grado, sexo y edad. Siempre en ese orden. Primero miras la rama de la familia, luego lo cerca que está, luego si es varón y por último quién es mayor."
+   "t": "Para la sucesión, piensa en una carrera de relevos con cuatro filtros: línea, grado, sexo y edad. Siempre en ese orden. Primero miras la rama de la familia. Luego, lo cerca que está. Luego, si es varón. Y al final, quién es mayor."
   },
   {
    "s": "A",
@@ -312,7 +368,7 @@
   },
   {
    "s": "B",
-   "t": "El Regente es español. El tutor testamentario es español de nacimiento. Piensa que al tutor se le exige más porque cuida al niño en casa. Y la Regencia electiva, como los dedos impares de la mano: uno, tres o cinco."
+   "t": "El Regente: español. El tutor testamentario: español de nacimiento. Piensa que al tutor se le pide más porque cuida al niño en casa. Y la Regencia electiva, como los dedos impares de la mano: uno, tres o cinco."
   },
   {
    "s": "A",
@@ -320,7 +376,7 @@
   },
   {
    "s": "B",
-   "t": "Regla general, firma el Presidente del Gobierno. Pero el Presidente del Gobierno no puede refrendar su propio nombramiento, sería raro. Por eso lo refrenda el Presidente del Congreso. Con esa lógica no se olvida."
+   "t": "Regla general: firma el Presidente del Gobierno. Pero claro, el Presidente del Gobierno no va a refrendar su propio nombramiento. Sería rarísimo. Por eso lo refrenda el Presidente del Congreso. Con esa lógica, no se te olvida."
   },
   {
    "s": "A",
@@ -328,7 +384,11 @@
   },
   {
    "s": "B",
-   "t": "El Rey es Jefe del Estado según el artículo cincuenta y seis punto uno. Es inviolable y no sujeto a responsabilidad, artículo cincuenta y seis punto tres. El heredero es Príncipe de Asturias. Las abdicaciones se resuelven por ley orgánica, y la de Juan Carlos primero fue la Ley Orgánica tres de dos mil catorce, de dieciocho de junio."
+   "t": "El Rey es Jefe del Estado, artículo cincuenta y seis punto uno. Inviolable y no sujeto a responsabilidad, artículo cincuenta y seis punto tres. El heredero es Príncipe de Asturias."
+  },
+  {
+   "s": "B",
+   "t": "Las abdicaciones se resuelven por ley orgánica. Y la de Juan Carlos primero fue la Ley Orgánica tres de dos mil catorce, de dieciocho de junio."
   },
   {
    "s": "A",
@@ -336,7 +396,7 @@
   },
   {
    "s": "B",
-   "t": "Regencia electiva de una, tres o cinco personas. Regente, español y mayor de edad. Tutor testamentario, mayor de edad y español de nacimiento. La inhabilitación del Rey la reconocen las Cortes Generales."
+   "t": "Regencia electiva: una, tres o cinco personas. Regente: español y mayor de edad. Tutor testamentario: mayor de edad y español de nacimiento. Y la inhabilitación del Rey la reconocen las Cortes Generales."
   },
   {
    "s": "A",
@@ -344,7 +404,7 @@
   },
   {
    "s": "B",
-   "t": "Indultos generales prohibidos. El nombramiento del Presidente del Gobierno lo refrenda el Presidente del Congreso. Sin refrendo, la distribución de la dotación y el nombramiento de su Casa. Declara la guerra el Rey, previa autorización de las Cortes. Y el mando supremo de las Fuerzas Armadas es del Rey."
+   "t": "Indultos generales, prohibidos. El nombramiento del Presidente del Gobierno lo refrenda el Presidente del Congreso. Sin refrendo: la distribución de la dotación y el nombramiento de su Casa. La guerra la declara el Rey, previa autorización de las Cortes. Y el mando supremo de las Fuerzas Armadas es del Rey."
   },
   {
    "s": "A",
@@ -352,35 +412,35 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la B, el Presidente del Congreso, según el artículo sesenta y cuatro. También refrenda la disolución por investidura fallida."
+   "t": "Piénsalo… La respuesta es… la B. El Presidente del Congreso, según el artículo sesenta y cuatro. Y también refrenda la disolución por investidura fallida."
   },
   {
    "s": "A",
-   "t": "Pregunta dos. La Regencia nombrada por las Cortes Generales se compone de: A, una, tres o cinco personas. B, dos o cuatro personas. C, siempre tres personas."
+   "t": "Pregunta dos. La Regencia nombrada por las Cortes Generales se compone de… A, una, tres o cinco personas. B, dos o cuatro personas. C, siempre tres personas."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la A, una, tres o cinco. Siempre número impar."
+   "t": "Piénsalo… Es la A. Una, tres o cinco. Siempre número impar."
   },
   {
    "s": "A",
-   "t": "Pregunta tres. Para ser tutor testamentario del Rey menor se exige: A, ser español y mayor de edad. B, ser mayor de edad y español de nacimiento. C, ser pariente directo del Rey."
+   "t": "Pregunta tres. Para ser tutor testamentario del Rey menor se exige… A, ser español y mayor de edad. B, ser mayor de edad y español de nacimiento. C, ser pariente directo del Rey."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La correcta es la B. Mayor de edad y español de nacimiento. La A son los requisitos del Regente, que es la confusión típica."
+   "t": "Piénsalo… La correcta es la B: mayor de edad y español de nacimiento. La A son los requisitos del Regente. Es la confusión típica."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. Respecto al derecho de gracia, el Rey: A, puede conceder indultos generales con autorización de las Cortes. B, no puede autorizar indultos generales. C, no puede conceder ningún indulto."
+   "t": "Pregunta cuatro. Respecto al derecho de gracia, el Rey… A, puede conceder indultos generales con autorización de las Cortes. B, no puede autorizar indultos generales. C, no puede conceder ningún indulto."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la B. El artículo sesenta y dos, letra i, permite ejercer el derecho de gracia con arreglo a la ley, pero prohíbe los indultos generales. Los particulares sí caben."
+   "t": "Piénsalo… Es la B. El artículo sesenta y dos, letra i, permite ejercer el derecho de gracia con arreglo a la ley. Pero prohíbe los indultos generales. Los particulares, sí."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema dos. Repasa la sucesión en voz alta antes de dormir y mañana te sale sola. Nos oímos en el tema tres."
+   "t": "Hasta aquí el tema dos. Repasa la sucesión en voz alta antes de dormir. Ya verás cómo mañana te sale sola. ¡Nos oímos en el tema tres!"
   }
  ]
 }

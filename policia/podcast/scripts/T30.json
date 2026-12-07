@@ -4,11 +4,19 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema treinta. Segunda parte de la Policía Local valenciana: la Agencia Valenciana de Seguridad y Respuesta a las Emergencias y el Instituto Valenciano de Seguridad Pública y Emergencias. Qué son, qué funciones tienen y qué competencias."
+   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema treinta. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Te toca de cerca por dos razones. Si apruebas, tu curso selectivo lo harás en el Instituto. Y en una emergencia grave, como una inundación, vas a trabajar coordinado con la Agencia y con el uno uno dos."
+   "t": "Y yo Marcos."
+  },
+  {
+   "s": "A",
+   "t": "Hoy, segunda parte de la Policía Local valenciana. La Agencia Valenciana de Seguridad y Respuesta a las Emergencias. Y el Instituto Valenciano de Seguridad Pública y Emergencias. Qué son, qué funciones tienen y qué competencias."
+  },
+  {
+   "s": "B",
+   "t": "Te toca de cerca por dos razones. Si apruebas, tu curso selectivo lo harás en el Instituto. Y en una emergencia grave, como una inundación, vas a trabajar coordinado con la Agencia. Y con el uno uno dos."
   },
   {
    "s": "A",
@@ -16,7 +24,11 @@
   },
   {
    "s": "B",
-   "t": "La seguridad pública es competencia exclusiva del Estado, según el artículo ciento cuarenta y nueve de la Constitución Española. Pero el artículo ciento cuarenta y ocho permite a las comunidades autónomas coordinar las policías locales. Y el Estatuto de Autonomía atribuye a la Generalitat la protección civil y la coordinación de las policías locales, sin perjuicio de su dependencia municipal."
+   "t": "La seguridad pública es competencia exclusiva del Estado, según el artículo ciento cuarenta y nueve de la Constitución Española. Pero el artículo ciento cuarenta y ocho permite a las comunidades autónomas coordinar las policías locales."
+  },
+  {
+   "s": "B",
+   "t": "Y el Estatuto de Autonomía atribuye a la Generalitat la protección civil y la coordinación de las policías locales. Sin perjuicio de su dependencia municipal."
   },
   {
    "s": "A",
@@ -24,7 +36,7 @@
   },
   {
    "s": "B",
-   "t": "Sí. Desde mil novecientos noventa y dos, la Comunitat Valenciana tiene adscrita una Unidad del Cuerpo Nacional de Policía, porque no tiene policía autonómica propia."
+   "t": "Sí. Desde mil novecientos noventa y dos, la Comunitat Valenciana tiene adscrita una Unidad del Cuerpo Nacional de Policía. Porque no tiene policía autonómica propia."
   },
   {
    "s": "A",
@@ -32,15 +44,23 @@
   },
   {
    "s": "B",
-   "t": "Con la Ley cuatro de dos mil diecisiete, de tres de febrero, de la Generalitat. Ojo, que es del mismo año que la Ley de Coordinación, la diecisiete de dos mil diecisiete, pero de febrero, no de diciembre."
-  },
-  {
-   "s": "A",
-   "t": "¿Por qué se crea?"
+   "t": "Con la Ley cuatro de dos mil diecisiete, de tres de febrero, de la Generalitat."
   },
   {
    "s": "B",
-   "t": "Según su preámbulo, para responder a los riesgos históricos de nuestra tierra, como la riada de mil novecientos cincuenta y siete o la pantanada de Tous de mil novecientos ochenta y dos, y a los nuevos riesgos del cambio climático. La idea es tener un ente reconocible por la ciudadanía como máximo referente en seguridad y emergencias, que unifique directrices y simplifique órganos."
+   "t": "Ojo, que es del mismo año que la Ley de Coordinación, la diecisiete de dos mil diecisiete. Pero de febrero, no de diciembre."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por qué se crea?"
+  },
+  {
+   "s": "B",
+   "t": "Según su preámbulo, para responder a los riesgos históricos de nuestra tierra. Como la riada de mil novecientos cincuenta y siete, o la pantanada de Tous de mil novecientos ochenta y dos. Y a los nuevos riesgos del cambio climático."
+  },
+  {
+   "s": "B",
+   "t": "La idea es tener un ente reconocible por la ciudadanía como máximo referente en seguridad y emergencias. Que unifique directrices y simplifique órganos."
   },
   {
    "s": "A",
@@ -48,7 +68,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo uno: es un organismo autónomo de la Generalitat, con personalidad jurídica pública propia y plena capacidad de obrar. Se le encomienda, en régimen de descentralización funcional, ejecutar las políticas de la Generalitat en interior, seguridad pública, protección ciudadana y coordinación de policías locales."
+   "t": "Artículo uno. Es un organismo autónomo de la Generalitat, con personalidad jurídica pública propia y plena capacidad de obrar."
+  },
+  {
+   "s": "B",
+   "t": "Se le encomienda, en régimen de descentralización funcional, ejecutar las políticas de la Generalitat en interior, seguridad pública, protección ciudadana y coordinación de policías locales."
   },
   {
    "s": "A",
@@ -56,7 +80,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo dos: al departamento del Consell con competencias en seguridad y gestión de emergencias, a través de la secretaría autonómica competente. La conselleria fija las políticas públicas y la Agencia las ejecuta. Esa es la diferencia: una decide, la otra hace."
+   "t": "Artículo dos. Al departamento del Consell con competencias en seguridad y gestión de emergencias. A través de la secretaría autonómica competente."
+  },
+  {
+   "s": "B",
+   "t": "La conselleria fija las políticas públicas, y la Agencia las ejecuta. Esa es la diferencia: una decide… la otra hace."
   },
   {
    "s": "A",
@@ -64,7 +92,11 @@
   },
   {
    "s": "B",
-   "t": "Gestionar la Unidad del Cuerpo Nacional de Policía Adscrita, la formación de policías locales y del personal de emergencias, la protección civil, la extinción de incendios y el salvamento, la participación de la Generalitat en los consorcios de bomberos, y la encomienda del Consejo de Seguridad Nuclear."
+   "t": "Gestionar la Unidad del Cuerpo Nacional de Policía Adscrita. La formación de policías locales y del personal de emergencias. La protección civil. La extinción de incendios y el salvamento."
+  },
+  {
+   "s": "B",
+   "t": "La participación de la Generalitat en los consorcios de bomberos. Y la encomienda del Consejo de Seguridad Nuclear."
   },
   {
    "s": "A",
@@ -72,7 +104,11 @@
   },
   {
    "s": "B",
-   "t": "La finalidad general es dar una respuesta eficaz y eficiente ante emergencias y situaciones que atenten contra la seguridad de personas y bienes. Y tiene objetivos concretos. Los más preguntados: la coordinación de las policías locales; la dirección de la formación y selección de policías locales y bomberos; las políticas de protección civil y de extinción de incendios forestales; y los mapas de riesgos del territorio."
+   "t": "La finalidad general es dar una respuesta eficaz y eficiente ante emergencias y situaciones que atenten contra la seguridad de personas y bienes."
+  },
+  {
+   "s": "B",
+   "t": "Y tiene objetivos concretos. Los más preguntados: la coordinación de las policías locales. La dirección de la formación y selección de policías locales y bomberos. Las políticas de protección civil y de extinción de incendios forestales. Y los mapas de riesgos del territorio."
   },
   {
    "s": "A",
@@ -80,15 +116,23 @@
   },
   {
    "s": "B",
-   "t": "La gestión de las llamadas de emergencia a través del uno uno dos Comunitat Valenciana. La rehabilitación de zonas afectadas y la vuelta a la normalidad. La dirección de la Unidad del Cuerpo Nacional de Policía Adscrita. Y, ojo a este, estudiar el diseño de una policía autónoma valenciana dependiente del Consell."
-  },
-  {
-   "s": "A",
-   "t": "Tercer apartado: las funciones. Artículo cuatro."
+   "t": "La gestión de las llamadas de emergencia a través del uno uno dos Comunitat Valenciana. La rehabilitación de zonas afectadas y la vuelta a la normalidad. La dirección de la Unidad del Cuerpo Nacional de Policía Adscrita."
   },
   {
    "s": "B",
-   "t": "En protección civil y emergencias: elaborar el Plan Territorial de Emergencia de la Comunitat Valenciana y los planes especiales; gestionar el Centro de Coordinación de Emergencias; gestionar la extinción de incendios forestales; coordinar los servicios que intervienen en emergencias; promocionar el voluntariado de protección civil; e intervenir operativamente en casos de grave riesgo, catástrofe o calamidad pública."
+   "t": "Y, ojo a este… estudiar el diseño de una policía autónoma valenciana dependiente del Consell."
+  },
+  {
+   "s": "A",
+   "t": "¡Fíjate! Tercer apartado: las funciones. Artículo cuatro."
+  },
+  {
+   "s": "B",
+   "t": "En protección civil y emergencias. Elaborar el Plan Territorial de Emergencia de la Comunitat Valenciana y los planes especiales. Gestionar el Centro de Coordinación de Emergencias. Gestionar la extinción de incendios forestales."
+  },
+  {
+   "s": "B",
+   "t": "Coordinar los servicios que intervienen en emergencias. Promocionar el voluntariado de protección civil. E intervenir operativamente en casos de grave riesgo, catástrofe o calamidad pública."
   },
   {
    "s": "A",
@@ -96,7 +140,11 @@
   },
   {
    "s": "B",
-   "t": "Dirigir y gestionar las políticas de seguridad pública de la Generalitat. Gestionar el Registro de Policías Locales de la Comunitat Valenciana. Elaborar estudios y propuestas normativas sobre policía local. Asesorar jurídica y técnicamente a los cuerpos de policía local. Y tramitar los reconocimientos, distinciones y condecoraciones."
+   "t": "Dirigir y gestionar las políticas de seguridad pública de la Generalitat. Gestionar el Registro de Policías Locales de la Comunitat Valenciana. Elaborar estudios y propuestas normativas sobre policía local."
+  },
+  {
+   "s": "B",
+   "t": "Asesorar jurídica y técnicamente a los cuerpos de policía local. Y tramitar los reconocimientos, distinciones y condecoraciones."
   },
   {
    "s": "A",
@@ -104,7 +152,11 @@
   },
   {
    "s": "B",
-   "t": "Sí, en protección civil, según la Ley trece de dos mil diez, de veintitrés de noviembre, de protección civil y gestión de emergencias. Las infracciones graves y muy graves las sanciona la dirección de la Agencia, y las leves, las direcciones territoriales o la conselleria."
+   "t": "Sí, en protección civil. Según la Ley trece de dos mil diez, de veintitrés de noviembre, de protección civil y gestión de emergencias."
+  },
+  {
+   "s": "B",
+   "t": "Las infracciones graves y muy graves las sanciona la dirección de la Agencia. Y las leves, las direcciones territoriales o la conselleria."
   },
   {
    "s": "A",
@@ -112,7 +164,11 @@
   },
   {
    "s": "B",
-   "t": "Importante para no caer en trampas. No aprueba los reglamentos de los cuerpos de Policía Local: eso lo hacen los ayuntamientos, ajustándose a la norma marco. No tiene la potestad reglamentaria de coordinación, que es del Consell. Y no dirige operativamente a las policías locales, que dependen del alcalde."
+   "t": "Importante, para no caer en trampas. No aprueba los reglamentos de los cuerpos de Policía Local. Eso lo hacen los ayuntamientos, ajustándose a la norma marco."
+  },
+  {
+   "s": "B",
+   "t": "No tiene la potestad reglamentaria de coordinación, que es del Consell. Y no dirige operativamente a las policías locales. Esas dependen del alcalde."
   },
   {
    "s": "A",
@@ -120,7 +176,11 @@
   },
   {
    "s": "B",
-   "t": "Tras una inundación con emergencia declarada en la Ribera, la Agencia coordina a los servicios que intervienen, gestiona las llamadas al uno uno dos desde el Centro de Coordinación de Emergencias e impulsa la vuelta a la normalidad con los ayuntamientos. Tú, como policía local de Alzira, sigues a las órdenes de tu alcalde, pero dentro de ese plan coordinado."
+   "t": "Tras una inundación con emergencia declarada en la Ribera, la Agencia coordina a los servicios que intervienen. Gestiona las llamadas al uno uno dos desde el Centro de Coordinación de Emergencias. E impulsa la vuelta a la normalidad con los ayuntamientos."
+  },
+  {
+   "s": "B",
+   "t": "Tú, como policía local de Alzira, sigues a las órdenes de tu alcalde. Pero dentro de ese plan coordinado."
   },
   {
    "s": "A",
@@ -128,7 +188,11 @@
   },
   {
    "s": "B",
-   "t": "Hay tres órganos directivos: el Consejo de Dirección, la Presidencia y la Dirección. La Presidencia corresponde al conseller o consellera competente en seguridad y emergencias. Y la Dirección la ostenta la persona titular de la secretaría autonómica competente."
+   "t": "Hay tres órganos directivos. El Consejo de Dirección, la Presidencia y la Dirección."
+  },
+  {
+   "s": "B",
+   "t": "La Presidencia corresponde al conseller o consellera competente en seguridad y emergencias. Y la Dirección la ostenta la persona titular de la secretaría autonómica competente."
   },
   {
    "s": "A",
@@ -136,15 +200,27 @@
   },
   {
    "s": "B",
-   "t": "El órgano colegiado de control, planificación y supervisión general. Aprueba las directrices de actuación, las cuentas anuales, los planes y la memoria, y ratifica las resoluciones urgentes de la Dirección. Se reúne en pleno como mínimo una vez cada seis meses, y también cuando lo convoque la Presidencia o lo pida un tercio de sus miembros. Tiene además una Comisión Permanente para los asuntos urgentes."
+   "t": "El órgano colegiado de control, planificación y supervisión general. Aprueba las directrices de actuación, las cuentas anuales, los planes y la memoria. Y ratifica las resoluciones urgentes de la Dirección."
   },
   {
    "s": "A",
-   "t": "¿Qué hace la Presidencia y qué hace la Dirección?"
+   "t": "¿Cada cuánto se reúne?"
   },
   {
    "s": "B",
-   "t": "La Presidencia lleva la representación institucional, firma convenios y comparece ante Les Corts. La Dirección lleva la representación ordinaria, incluida la judicial, la jefatura del personal, la gestión económica y la potestad disciplinaria, salvo la separación del servicio. Si falta la Presidencia, la sustituye la Dirección."
+   "t": "En pleno, como mínimo una vez cada seis meses. Y también cuando lo convoque la Presidencia, o lo pida un tercio de sus miembros. Tiene además una Comisión Permanente para los asuntos urgentes."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué hace la Presidencia? ¿Y qué hace la Dirección?"
+  },
+  {
+   "s": "B",
+   "t": "La Presidencia lleva la representación institucional. Firma convenios y comparece ante Les Corts."
+  },
+  {
+   "s": "B",
+   "t": "La Dirección lleva la representación ordinaria, incluida la judicial. La jefatura del personal. La gestión económica. Y la potestad disciplinaria, salvo la separación del servicio. Si falta la Presidencia, la sustituye la Dirección."
   },
   {
    "s": "A",
@@ -152,7 +228,11 @@
   },
   {
    "s": "B",
-   "t": "Varios, y aquí aparece el Instituto. Están adscritos el Instituto Valenciano de Seguridad Pública y Emergencias, el Gabinete Técnico de Coordinación de Policías Locales, el Centro de Coordinación de Emergencias, el Servicio de Bomberos Forestales y la Oficina Única Postemergencia. Y como órganos de participación, entre otros, la Comisión de Coordinación de Policías Locales y el Observatorio de la Seguridad."
+   "t": "Varios. Y aquí aparece el Instituto. Están adscritos el Instituto Valenciano de Seguridad Pública y Emergencias. El Gabinete Técnico de Coordinación de Policías Locales. El Centro de Coordinación de Emergencias. El Servicio de Bomberos Forestales. Y la Oficina Única Postemergencia."
+  },
+  {
+   "s": "B",
+   "t": "Y como órganos de participación, entre otros, la Comisión de Coordinación de Policías Locales y el Observatorio de la Seguridad."
   },
   {
    "s": "A",
@@ -160,7 +240,11 @@
   },
   {
    "s": "B",
-   "t": "Se rige por el Derecho administrativo. Los actos de sus órganos de gobierno ponen fin a la vía administrativa, así que cabe recurso potestativo de reposición o directamente el contencioso administrativo. La defiende en juicio la Abogacía General de la Generalitat. Su personal es funcionario o laboral, y los puestos con potestades públicas se reservan a funcionarios de carrera. Tiene tesorería y patrimonio propios."
+   "t": "Se rige por el Derecho administrativo. Los actos de sus órganos de gobierno ponen fin a la vía administrativa. Así que cabe recurso potestativo de reposición, o directamente el contencioso administrativo. La defiende en juicio la Abogacía General de la Generalitat."
+  },
+  {
+   "s": "B",
+   "t": "Su personal es funcionario o laboral. Y los puestos con potestades públicas se reservan a funcionarios de carrera. Tiene tesorería y patrimonio propios."
   },
   {
    "s": "A",
@@ -168,7 +252,11 @@
   },
   {
    "s": "B",
-   "t": "Según la Ley diecisiete de dos mil diecisiete, de Coordinación, es el órgano adscrito al órgano autonómico competente en seguridad al que corresponde la formación y el perfeccionamiento profesional de las policías locales y el desarrollo de la investigación en esta materia. Y la ley lo pone el primero en la lista de órganos con competencia en materia de Policía Local."
+   "t": "Según la Ley diecisiete de dos mil diecisiete, de Coordinación, es un órgano adscrito al órgano autonómico competente en seguridad. Le corresponde la formación y el perfeccionamiento profesional de las policías locales. Y el desarrollo de la investigación en esta materia."
+  },
+  {
+   "s": "B",
+   "t": "Y la ley lo pone el primero en la lista de órganos con competencia en materia de Policía Local."
   },
   {
    "s": "A",
@@ -176,7 +264,11 @@
   },
   {
    "s": "B",
-   "t": "No. El preámbulo de la ley le atribuye la formación, investigación y perfeccionamiento en materia de policía y emergencias. Por eso también forma a bomberos, personal de protección civil, voluntariado y personal de emergencias."
+   "t": "No. El preámbulo de la ley le atribuye la formación, investigación y perfeccionamiento en materia de policía y emergencias."
+  },
+  {
+   "s": "B",
+   "t": "Por eso también forma a bomberos, personal de protección civil, voluntariado y personal de emergencias."
   },
   {
    "s": "A",
@@ -184,7 +276,11 @@
   },
   {
    "s": "B",
-   "t": "Cuatro. Primera, información y asesoramiento a las entidades locales en materia de Policía Local. Segunda, crear el marco de apoyo y colaboración entre policías. Tercera, promover convenios y acuerdos con instituciones docentes. Y cuarta, participar en los procesos de selección, formación y promoción de las distintas escalas y categorías."
+   "t": "Cuatro. Primera, información y asesoramiento a las entidades locales en materia de Policía Local. Segunda, crear el marco de apoyo y colaboración entre policías."
+  },
+  {
+   "s": "B",
+   "t": "Tercera, promover convenios y acuerdos con instituciones docentes. Y cuarta, participar en los procesos de selección, formación y promoción de las distintas escalas y categorías."
   },
   {
    "s": "A",
@@ -192,7 +288,11 @@
   },
   {
    "s": "B",
-   "t": "Mantiene un sistema bibliográfico, documental y de información legislativa. Es referencia para los estudios académicos de seguridad pública, en colaboración con las universidades. Y la ley garantiza que haga pruebas y cursos en las tres provincias. Además, colabora con el Observatorio de Seguridad a través del Centro de Investigación de Seguridad y Emergencias."
+   "t": "Mantiene un sistema bibliográfico, documental y de información legislativa. Es referencia para los estudios académicos de seguridad pública, en colaboración con las universidades. Y la ley garantiza que haga pruebas y cursos en las tres provincias."
+  },
+  {
+   "s": "B",
+   "t": "Además, colabora con el Observatorio de Seguridad a través del Centro de Investigación de Seguridad y Emergencias."
   },
   {
    "s": "A",
@@ -208,7 +308,15 @@
   },
   {
    "s": "B",
-   "t": "Es el curso selectivo de ingreso y el curso básico de promoción. Mientras lo haces, eres funcionario en prácticas. Para ser funcionario de carrera tienes que superar, sucesivamente, el proceso selectivo que convoca el ayuntamiento y el curso selectivo en el Instituto. Se puede eximir del curso a quien ya lo superó al entrar en otro cuerpo de policía local valenciano."
+   "t": "Es el curso selectivo de ingreso y el curso básico de promoción. Mientras lo haces, eres funcionario en prácticas."
+  },
+  {
+   "s": "B",
+   "t": "Para ser funcionario de carrera tienes que superar, sucesivamente, dos cosas. El proceso selectivo que convoca el ayuntamiento. Y el curso selectivo en el Instituto."
+  },
+  {
+   "s": "B",
+   "t": "Se puede eximir del curso a quien ya lo superó al entrar en otro cuerpo de policía local valenciano."
   },
   {
    "s": "A",
@@ -216,7 +324,11 @@
   },
   {
    "s": "B",
-   "t": "Tiene dos modalidades. La actualización, para mantener al día la capacitación, sobre todo en materias que han cambiado mucho, y se hace dentro de la jornada laboral. Y la especialización, para formar especialistas en áreas concretas. Por ejemplo, un curso sobre una reforma de la ley de tráfico para los agentes de Elche se da en horario de trabajo."
+   "t": "Tiene dos modalidades. La actualización, para mantener al día la capacitación, sobre todo en materias que han cambiado mucho. Y ojo, se hace dentro de la jornada laboral."
+  },
+  {
+   "s": "B",
+   "t": "Y la especialización, para formar especialistas en áreas concretas. Por ejemplo, un curso sobre una reforma de la ley de tráfico para los agentes de Elche se da en horario de trabajo."
   },
   {
    "s": "A",
@@ -224,15 +336,19 @@
   },
   {
    "s": "B",
-   "t": "Son los que permiten obtener títulos de posgrado de interés policial, y la formación para funciones directivas de la escala superior o de las jefaturas de cuerpo."
+   "t": "Son los que permiten obtener títulos de posgrado de interés policial. Y la formación para funciones directivas de la escala superior o de las jefaturas de cuerpo."
   },
   {
    "s": "A",
-   "t": "¿Qué pasa con los cursos que hacen otras entidades?"
+   "t": "¿Y qué pasa con los cursos que hacen otras entidades?"
   },
   {
    "s": "B",
-   "t": "Es la homologación. Los diplomas de cursos de Policía Local hechos por otras entidades solo valen para promoción o movilidad si se han hecho en colaboración con el Instituto o los ha homologado él. Los ayuntamientos pueden organizar cursos de actualización y especialización y pedir su homologación."
+   "t": "Es la homologación. Los diplomas de cursos de Policía Local hechos por otras entidades solo valen para promoción o movilidad si se han hecho en colaboración con el Instituto. O si los ha homologado él."
+  },
+  {
+   "s": "B",
+   "t": "Los ayuntamientos pueden organizar cursos de actualización y especialización. Y pedir su homologación."
   },
   {
    "s": "A",
@@ -240,7 +356,11 @@
   },
   {
    "s": "B",
-   "t": "Se aplica el régimen disciplinario de la norma que regula el Instituto y, supletoriamente, el de los policías locales de carrera. Y lo inicia y resuelve el órgano autonómico competente en seguridad, no el alcalde."
+   "t": "Se aplica el régimen disciplinario de la norma que regula el Instituto. Y, supletoriamente, el de los policías locales de carrera."
+  },
+  {
+   "s": "B",
+   "t": "Y lo inicia y resuelve el órgano autonómico competente en seguridad. No el alcalde."
   },
   {
    "s": "A",
@@ -248,15 +368,19 @@
   },
   {
    "s": "B",
-   "t": "Sí. Para entrar en la bolsa de interinos hace falta un curso de al menos sesenta horas, realizado u homologado por el Instituto."
+   "t": "Sí. Para entrar en la bolsa de interinos hace falta un curso de al menos sesenta horas. Realizado u homologado por el Instituto."
   },
   {
    "s": "A",
-   "t": "Vamos con los trucos para memorizar."
+   "t": "Bueno, pues vamos con los trucos para memorizar."
   },
   {
    "s": "B",
-   "t": "Dos leyes de dos mil diecisiete: en febrero nace la Agencia, ley cuatro; en diciembre, la coordinación, ley diecisiete. Piensa: primero la casa, luego las normas de la casa. Para la Agencia, una idea: organismo autónomo con personalidad propia."
+   "t": "Dos leyes de dos mil diecisiete. En febrero nace la Agencia, ley cuatro. En diciembre, la coordinación, ley diecisiete. Piensa: primero la casa… luego las normas de la casa."
+  },
+  {
+   "s": "B",
+   "t": "Y para la Agencia, una idea: organismo autónomo con personalidad propia."
   },
   {
    "s": "A",
@@ -264,7 +388,11 @@
   },
   {
    "s": "B",
-   "t": "Fórmate en tres pasos: básica para entrar, permanente para seguir y altos estudios para mandar. Y la actualización, siempre dentro de la jornada. Para los cargos: conseller preside, secretario autonómico dirige."
+   "t": "Fórmate en tres pasos. Básica para entrar. Permanente para seguir. Y altos estudios para mandar. Y la actualización, siempre dentro de la jornada."
+  },
+  {
+   "s": "B",
+   "t": "Para los cargos: conseller preside, secretario autonómico dirige."
   },
   {
    "s": "A",
@@ -272,7 +400,11 @@
   },
   {
    "s": "B",
-   "t": "La Agencia Valenciana de Seguridad y Respuesta a las Emergencias se crea por la Ley cuatro de dos mil diecisiete, de tres de febrero, de la Generalitat. Es un organismo autónomo con personalidad jurídica propia. Gestiona el uno uno dos, el teléfono único de emergencias, a través del Centro de Coordinación de Emergencias. La ley valenciana de protección civil es la Ley trece de dos mil diez."
+   "t": "La Agencia Valenciana de Seguridad y Respuesta a las Emergencias se crea por la Ley cuatro de dos mil diecisiete, de tres de febrero, de la Generalitat. Es un organismo autónomo con personalidad jurídica propia."
+  },
+  {
+   "s": "B",
+   "t": "Gestiona el uno uno dos, el teléfono único de emergencias, a través del Centro de Coordinación de Emergencias. Y la ley valenciana de protección civil es la Ley trece de dos mil diez."
   },
   {
    "s": "A",
@@ -280,7 +412,11 @@
   },
   {
    "s": "B",
-   "t": "El Instituto Valenciano de Seguridad Pública y Emergencias es un órgano adscrito a la Agencia. Imparte el curso selectivo de agente, durante el cual eres funcionario en prácticas. Forma a policías locales, bomberos, protección civil, voluntariado y personal de emergencias. Y homologa los cursos de otras entidades, como las academias municipales."
+   "t": "El Instituto Valenciano de Seguridad Pública y Emergencias es un órgano adscrito a la Agencia. Imparte el curso selectivo de agente, durante el cual eres funcionario en prácticas."
+  },
+  {
+   "s": "B",
+   "t": "Forma a policías locales, bomberos, protección civil, voluntariado y personal de emergencias. Y homologa los cursos de otras entidades, como las academias municipales."
   },
   {
    "s": "A",
@@ -288,7 +424,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, de tres de febrero. La diecisiete es la de Coordinación y la trece de dos mil diez, la de protección civil."
+   "t": "Piénsalo… La B, de tres de febrero. La diecisiete es la de Coordinación. Y la trece de dos mil diez, la de protección civil."
   },
   {
    "s": "A",
@@ -296,7 +432,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A, según el artículo uno de su ley."
+   "t": "Piénsalo… La A. Según el artículo uno de su ley."
   },
   {
    "s": "A",
@@ -316,7 +452,11 @@
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema treinta. Ánimo con el estudio y nos oímos en el siguiente episodio."
+   "t": "Hasta aquí el tema treinta. Ánimo con el estudio, que ya queda menos."
+  },
+  {
+   "s": "B",
+   "t": "¡Nos oímos en el siguiente episodio!"
   }
  ]
 }

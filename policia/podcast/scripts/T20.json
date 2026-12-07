@@ -4,15 +4,15 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema veinte: la Ley de Enjuiciamiento Criminal, segunda parte. Detención, derechos del detenido, asistencia letrada, tratamiento de detenidos y habeas corpus. Soy Laura."
+   "t": "¡Hola! Bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema veinte: la Ley de Enjuiciamiento Criminal, segunda parte. Detención, derechos del detenido, asistencia letrada, tratamiento de detenidos y habeas corpus. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Este tema es oro para el examen y para la calle. Una detención mal hecha puede tumbar un caso entero y, además, meter al agente en un delito. Así que vamos con calma."
+   "t": "Y yo, Marcos. Este tema es oro. Para el examen y para la calle. Una detención mal hecha puede tumbar un caso entero. Y además, meter al agente en un delito. Así que vamos con calma."
   },
   {
    "s": "A",
-   "t": "Seguimos el esquema: la detención, los derechos del detenido, la defensa y el abogado, el tratamiento de los detenidos y el habeas corpus."
+   "t": "Seguimos el esquema. La detención. Los derechos del detenido. La defensa y el abogado. El tratamiento de los detenidos. Y el habeas corpus."
   },
   {
    "s": "A",
@@ -20,7 +20,15 @@
   },
   {
    "s": "B",
-   "t": "Una privación provisional de libertad, por razón de un delito, para poner a la persona a disposición judicial. Es una medida cautelar personal, excepcional y temporal. Y el artículo cuatrocientos ochenta y nueve de la Ley de Enjuiciamiento Criminal lo deja claro: nadie puede ser detenido sino en los casos y en la forma que prescriben las leyes."
+   "t": "Una privación provisional de libertad, por razón de un delito, para poner a la persona a disposición judicial. Es una medida cautelar personal, excepcional y temporal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y dónde se regula?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo cuatrocientos ochenta y nueve de la Ley de Enjuiciamiento Criminal lo deja claro. Nadie puede ser detenido sino en los casos y en la forma que prescriben las leyes."
   },
   {
    "s": "A",
@@ -28,7 +36,15 @@
   },
   {
    "s": "B",
-   "t": "Sí. El artículo cuatrocientos noventa dice que puede detener. Primero, al que intente cometer un delito en el momento de ir a cometerlo. Segundo, al delincuente in fraganti. Tercero, al fugado de un centro penitenciario o estando detenido o preso. Y cuarto, al procesado o condenado en rebeldía. Si se lo piden, debe justificar que tuvo motivos racionalmente suficientes."
+   "t": "Sí. El artículo cuatrocientos noventa dice que puede detener. Primero, al que intente cometer un delito en el momento de ir a cometerlo. Segundo, al delincuente in fraganti. Tercero, al fugado de un centro penitenciario, o estando detenido o preso. Y cuarto, al procesado o condenado en rebeldía."
+  },
+  {
+   "s": "A",
+   "t": "¿Y tiene que justificarlo?"
+  },
+  {
+   "s": "B",
+   "t": "Si se lo piden, sí. Debe justificar que tuvo motivos racionalmente suficientes."
   },
   {
    "s": "A",
@@ -36,7 +52,15 @@
   },
   {
    "s": "B",
-   "t": "Fíjate en el cambio de verbo. Para el particular es puede detener; para la autoridad o agente, el artículo cuatrocientos noventa y dos dice tendrá obligación de detener. En los casos anteriores, al procesado por delito con pena grave, y a quien no esté procesado cuando haya motivos racionalmente bastantes para creer que hay un delito y que esa persona ha participado."
+   "t": "Fíjate en el cambio de verbo. Para el particular es «puede detener». Para la autoridad o agente, el artículo cuatrocientos noventa y dos dice «tendrá obligación de detener». Puede, frente a tendrá obligación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y a quién?"
+  },
+  {
+   "s": "B",
+   "t": "En los casos anteriores. Al procesado por delito con pena grave. Y a quien no esté procesado, cuando haya motivos racionalmente bastantes para creer que hay un delito y que esa persona ha participado."
   },
   {
    "s": "A",
@@ -44,7 +68,15 @@
   },
   {
    "s": "B",
-   "t": "Por regla general, no. El artículo cuatrocientos noventa y cinco lo prohíbe, salvo que el autor no tenga domicilio conocido ni dé fianza bastante. Ejemplo: un turista sin domicilio en España hurta algo de poco valor en una tienda de Benidorm y no puede dar fianza. Ahí sí cabe."
+   "t": "Por regla general, no. El artículo cuatrocientos noventa y cinco lo prohíbe. Salvo que el autor no tenga domicilio conocido ni dé fianza bastante."
+  },
+  {
+   "s": "A",
+   "t": "¿Por ejemplo?"
+  },
+  {
+   "s": "B",
+   "t": "Un turista sin domicilio en España hurta algo de poco valor en una tienda de Benidorm. Y no puede dar fianza. Ahí sí cabe."
   },
   {
    "s": "A",
@@ -52,7 +84,7 @@
   },
   {
    "s": "B",
-   "t": "Vamos uno a uno. Artículo cuatrocientos noventa y seis: quien detiene debe poner al detenido en libertad o a disposición del juez dentro de las veinticuatro horas siguientes. Es un precepto antiguo que hoy se lee junto con la Constitución."
+   "t": "Vamos uno a uno. Artículo cuatrocientos noventa y seis. Quien detiene debe poner al detenido en libertad o a disposición del juez dentro de las veinticuatro horas siguientes. Es un precepto antiguo, que hoy se lee junto con la Constitución."
   },
   {
    "s": "A",
@@ -60,7 +92,15 @@
   },
   {
    "s": "B",
-   "t": "El artículo diecisiete punto dos: la detención preventiva no puede durar más del tiempo estrictamente necesario para el esclarecimiento de los hechos y, como máximo, setenta y dos horas. Lo repite el artículo quinientos veinte punto uno de la Ley de Enjuiciamiento Criminal. Ojo: setenta y dos horas es el máximo, no el plazo normal. Si terminas en seis horas, lo pasas a las seis horas."
+   "t": "El artículo diecisiete punto dos. La detención preventiva no puede durar más del tiempo estrictamente necesario para aclarar los hechos. Y como máximo… setenta y dos horas. Lo repite el artículo quinientos veinte punto uno de la Ley de Enjuiciamiento Criminal."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que tienes tres días."
+  },
+  {
+   "s": "B",
+   "t": "¡Ojo! Setenta y dos horas es el máximo, no el plazo normal. Si terminas en seis horas, lo pasas a las seis horas."
   },
   {
    "s": "A",
@@ -68,7 +108,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo cuatrocientos noventa y siete: el juez, en las setenta y dos horas siguientes a la entrega, eleva la detención a prisión o la deja sin efecto."
+   "t": "El artículo cuatrocientos noventa y siete. El juez, en las setenta y dos horas siguientes a la entrega, eleva la detención a prisión o la deja sin efecto."
   },
   {
    "s": "A",
@@ -76,7 +116,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos veinte bis: prórroga de cuarenta y ocho horas más, solicitada dentro de las primeras cuarenta y ocho, y el juez resuelve en veinticuatro horas mediante resolución motivada."
+   "t": "Artículo quinientos veinte bis. Prórroga de cuarenta y ocho horas más, pedida dentro de las primeras cuarenta y ocho. Y el juez resuelve en veinticuatro horas, con resolución motivada."
   },
   {
    "s": "A",
@@ -84,7 +124,7 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica cinco de dos mil, de responsabilidad penal de los menores, en su artículo diecisiete: máximo veinticuatro horas para ponerlo en libertad o a disposición del Ministerio Fiscal. Fiscal, no juez."
+   "t": "La Ley Orgánica cinco de dos mil, de responsabilidad penal de los menores, en su artículo diecisiete. Máximo veinticuatro horas para ponerlo en libertad o a disposición del Ministerio Fiscal. Fiscal, no juez."
   },
   {
    "s": "A",
@@ -92,7 +132,7 @@
   },
   {
    "s": "B",
-   "t": "De la forma que menos perjudique al detenido en su persona, su reputación y su patrimonio. Y en el atestado constará el lugar y la hora de la detención y de la puesta a disposición o en libertad."
+   "t": "De la forma que menos perjudique al detenido en su persona, su reputación y su patrimonio. Y en el atestado constará el lugar y la hora de la detención, y de la puesta a disposición o en libertad."
   },
   {
    "s": "A",
@@ -100,7 +140,7 @@
   },
   {
    "s": "B",
-   "t": "Por escrito, en lenguaje sencillo y accesible, en una lengua que comprenda y de forma inmediata. Se le informa de los hechos que se le atribuyen, de las razones de su detención y de sus derechos. Y puede conservar ese papel durante toda la detención."
+   "t": "Por escrito. En lenguaje sencillo y accesible. En una lengua que comprenda. Y de forma inmediata. Se le informa de los hechos que se le atribuyen, de las razones de su detención y de sus derechos. Y puede conservar ese papel durante toda la detención."
   },
   {
    "s": "A",
@@ -108,15 +148,19 @@
   },
   {
    "s": "B",
-   "t": "Los voy agrupando. Primero, guardar silencio, no contestar a alguna pregunta o declarar solo ante el juez. Segundo, no declarar contra sí mismo ni confesarse culpable. Tercero, designar abogado y ser asistido sin demora, o tener uno de oficio. Cuarto, acceder a los elementos esenciales de las actuaciones para impugnar la detención."
+   "t": "Los voy agrupando. Primero, guardar silencio, no contestar a alguna pregunta, o declarar solo ante el juez. Segundo, no declarar contra sí mismo ni confesarse culpable. Tercero, designar abogado y ser asistido sin demora, o tener uno de oficio. Cuarto, acceder a los elementos esenciales de las actuaciones para impugnar la detención."
+  },
+  {
+   "s": "A",
+   "t": "Sigue."
   },
   {
    "s": "B",
-   "t": "Quinto, que se comunique su detención a un familiar o persona que desee, y si es extranjero, a su consulado. Sexto, hacer una llamada telefónica a un tercero de su elección, en presencia de un funcionario. Séptimo, si es extranjero, ser visitado por su cónsul."
+   "t": "Quinto, que se comunique su detención a un familiar o a la persona que desee. Y si es extranjero, a su consulado. Sexto, hacer una llamada telefónica a un tercero que elija, delante de un funcionario. Séptimo, si es extranjero, ser visitado por su cónsul."
   },
   {
    "s": "B",
-   "t": "Octavo, intérprete gratuito. Noveno, ser reconocido por el médico forense. Décimo, pedir asistencia jurídica gratuita. Y undécimo, conocer el plazo máximo de la detención y cómo impugnarla, es decir, el habeas corpus."
+   "t": "Octavo, intérprete gratuito. Noveno, ser reconocido por el médico forense. Décimo, pedir asistencia jurídica gratuita. Y undécimo, conocer el plazo máximo de la detención y cómo impugnarla. Es decir, el habeas corpus."
   },
   {
    "s": "A",
@@ -124,7 +168,7 @@
   },
   {
    "s": "B",
-   "t": "Se comunica a quienes ejerzan la patria potestad, la tutela o la guarda y, si no se les localiza, al Ministerio Fiscal."
+   "t": "Se comunica a quienes tengan la patria potestad, la tutela o la guarda. Y si no se les localiza, al Ministerio Fiscal."
   },
   {
    "s": "A",
@@ -132,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Detenéis en Valencia a un ciudadano rumano por un robo con violencia. Le dais la hoja de derechos en rumano, avisáis al consulado si lo pide, le facilitáis intérprete y le dejáis llamar a su hermana delante de un agente."
+   "t": "Detenéis en Valencia a un ciudadano rumano por un robo con violencia. Le dais la hoja de derechos en rumano. Avisáis al consulado si lo pide. Le facilitáis intérprete. Y le dejáis llamar a su hermana delante de un agente."
   },
   {
    "s": "A",
@@ -140,7 +184,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo veinticuatro de la Constitución y el ciento dieciocho de la Ley de Enjuiciamiento Criminal reconocen el derecho de defensa desde que a alguien se le atribuye un hecho, se le detiene o se le impone una medida cautelar."
+   "t": "El artículo veinticuatro de la Constitución y el ciento dieciocho de la Ley de Enjuiciamiento Criminal reconocen el derecho de defensa. Desde que a alguien se le atribuye un hecho, se le detiene o se le impone una medida cautelar."
   },
   {
    "s": "A",
@@ -148,7 +192,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos veinte punto cinco: quien custodia al detenido comunica al Colegio de Abogados el nombre del elegido o la petición de uno de oficio. El abogado debe acudir con la máxima premura y, como máximo, en tres horas desde que recibe el encargo. Si no aparece, el Colegio designa otro."
+   "t": "Artículo quinientos veinte punto cinco. Quien custodia al detenido comunica al Colegio de Abogados el nombre del elegido, o la petición de uno de oficio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto tarda en llegar?"
+  },
+  {
+   "s": "B",
+   "t": "Debe acudir con la máxima premura. Y como máximo, en tres horas desde que recibe el encargo. Tres horas. Si no aparece, el Colegio designa otro."
   },
   {
    "s": "A",
@@ -156,7 +208,15 @@
   },
   {
    "s": "B",
-   "t": "Pide que se informe al detenido de sus derechos y que lo vea un médico. Interviene en la declaración, el reconocimiento y la reconstrucción de los hechos. Le explica las consecuencias de consentir o no diligencias, como una toma de muestras. Y se entrevista reservadamente con él, incluso antes de declarar ante la policía. Esas comunicaciones son confidenciales."
+   "t": "Pide que se informe al detenido de sus derechos y que lo vea un médico. Interviene en la declaración, el reconocimiento y la reconstrucción de los hechos. Y le explica las consecuencias de consentir o no diligencias, como una toma de muestras."
+  },
+  {
+   "s": "A",
+   "t": "¿Puede hablar a solas con él?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Se entrevista reservadamente con él, incluso antes de declarar ante la policía. Y esas comunicaciones son confidenciales."
   },
   {
    "s": "A",
@@ -164,7 +224,7 @@
   },
   {
    "s": "B",
-   "t": "Solo en un caso: si está detenido exclusivamente por delitos contra la seguridad del tráfico y se le ha informado bien. La renuncia es revocable. Por ejemplo, un conductor detenido en Alcoy solo por una alcoholemia penal."
+   "t": "Solo en un caso. Si está detenido exclusivamente por delitos contra la seguridad del tráfico, y se le ha informado bien. Y la renuncia es revocable. Por ejemplo, un conductor detenido en Alcoy solo por una alcoholemia penal."
   },
   {
    "s": "A",
@@ -172,7 +232,15 @@
   },
   {
    "s": "B",
-   "t": "La acuerda solo el juez, por auto. El incomunicado no puede elegir abogado de confianza, ni comunicar con familiares o terceros, ni entrevistarse reservadamente con su abogado. Dura como máximo cinco días, prorrogables otros cinco en terrorismo o delincuencia organizada."
+   "t": "La acuerda solo el juez, por auto. El incomunicado no puede elegir abogado de confianza. Ni comunicar con familiares o terceros. Ni entrevistarse reservadamente con su abogado."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuánto dura?"
+  },
+  {
+   "s": "B",
+   "t": "Como máximo, cinco días. Prorrogables otros cinco en terrorismo o delincuencia organizada."
   },
   {
    "s": "A",
@@ -180,7 +248,15 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica de Fuerzas y Cuerpos de Seguridad, en su artículo cinco punto tres, nos obliga a identificarnos debidamente al detener, a velar por la vida e integridad física de los detenidos, a respetar su honor y dignidad, y a cumplir con diligencia los trámites y plazos. Y el cinco punto dos exige actuar con congruencia, oportunidad y proporcionalidad, que es la base para usar los grilletes o la fuerza."
+   "t": "La Ley Orgánica de Fuerzas y Cuerpos de Seguridad, en su artículo cinco punto tres, nos obliga a varias cosas. Identificarnos debidamente al detener. Velar por la vida e integridad física de los detenidos. Respetar su honor y dignidad. Y cumplir con diligencia los trámites y plazos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el uso de la fuerza?"
+  },
+  {
+   "s": "B",
+   "t": "El cinco punto dos exige actuar con congruencia, oportunidad y proporcionalidad. Esa es la base para usar los grilletes o la fuerza."
   },
   {
    "s": "A",
@@ -188,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "El quinientos veintiuno: los detenidos estarán, si es posible, separados unos de otros. Y el quinientos veinticinco, muy importante: no se adoptarán medidas extraordinarias de seguridad, como las ligaduras, salvo desobediencia, violencia, rebelión o intento o preparativos de fuga, y solo el tiempo necesario."
+   "t": "El quinientos veintiuno: los detenidos estarán, si es posible, separados unos de otros. Y el quinientos veinticinco, muy importante. No se adoptarán medidas extraordinarias de seguridad, como las ligaduras, salvo desobediencia, violencia, rebelión, o intento o preparativos de fuga. Y solo el tiempo necesario."
   },
   {
    "s": "A",
@@ -196,7 +272,7 @@
   },
   {
    "s": "B",
-   "t": "Se les detiene de la forma que menos les perjudique, se les informa en lenguaje claro, se avisa a sus padres o tutores y al fiscal, declaran con abogado y con sus padres, o con el fiscal si faltan, y se les custodia en dependencias separadas de los adultos."
+   "t": "Se les detiene de la forma que menos les perjudique. Se les informa en lenguaje claro. Se avisa a sus padres o tutores y al fiscal. Declaran con abogado y con sus padres, o con el fiscal si faltan. Y se les custodia en dependencias separadas de los adultos."
   },
   {
    "s": "A",
@@ -212,15 +288,15 @@
   },
   {
    "s": "B",
-   "t": "Lo regula la Ley Orgánica seis de mil novecientos ochenta y cuatro, y se basa en el artículo diecisiete punto cuatro de la Constitución. Es un procedimiento para poner inmediatamente a disposición judicial a una persona detenida ilegalmente."
+   "t": "Lo regula la Ley Orgánica seis de mil novecientos ochenta y cuatro. Y se basa en el artículo diecisiete punto cuatro de la Constitución. Es un procedimiento para poner inmediatamente a disposición judicial a una persona detenida ilegalmente."
   },
   {
    "s": "A",
-   "t": "¿Cuándo es ilegal una detención?"
+   "t": "¿Y cuándo es ilegal una detención?"
   },
   {
    "s": "B",
-   "t": "El artículo primero da cuatro supuestos. Primero, detenidos sin que concurran los supuestos legales o sin las formalidades exigidas, aunque los detenga un particular. Segundo, los ilícitamente internados en cualquier lugar. Tercero, los detenidos por plazo superior al legal. Y cuarto, los detenidos a los que no se respetan sus derechos."
+   "t": "El artículo primero da cuatro supuestos. Primero, detenidos sin que se den los supuestos legales o sin las formalidades exigidas, aunque los detenga un particular. Segundo, los ilícitamente internados en cualquier lugar. Tercero, los detenidos más tiempo del legal. Y cuarto, los detenidos a los que no se respetan sus derechos."
   },
   {
    "s": "A",
@@ -228,7 +304,7 @@
   },
   {
    "s": "B",
-   "t": "El Juez de Instrucción del lugar donde se encuentre el detenido. Si no consta, el del lugar de la detención y, si no, el de las últimas noticias. En terrorismo, el Juez Central de Instrucción. Y en el ámbito militar, el Juez Togado Militar."
+   "t": "El Juez de Instrucción del lugar donde esté el detenido. Si no consta, el del lugar de la detención. Y si no, el de las últimas noticias. En terrorismo, el Juez Central de Instrucción. Y en el ámbito militar, el Juez Togado Militar."
   },
   {
    "s": "A",
@@ -236,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "El propio detenido, su cónyuge o pareja de hecho, descendientes, ascendientes y hermanos, y los representantes legales de menores y personas con discapacidad. También el Ministerio Fiscal, el Defensor del Pueblo y el juez de oficio."
+   "t": "El propio detenido. Su cónyuge o pareja de hecho, descendientes, ascendientes y hermanos. Y los representantes legales de menores y personas con discapacidad. También el Ministerio Fiscal, el Defensor del Pueblo… y el juez de oficio."
   },
   {
    "s": "A",
@@ -244,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "No. Se pide por escrito o de palabra, sin necesidad de abogado ni procurador. Basta indicar quién lo pide, quién está detenido, dónde, bajo la custodia de quién y por qué."
+   "t": "No. Se pide por escrito o de palabra, sin abogado ni procurador. Basta indicar quién lo pide, quién está detenido, dónde, bajo la custodia de quién y por qué."
   },
   {
    "s": "A",
@@ -252,7 +328,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinto: ponerlo inmediatamente en conocimiento del juez. No valoras tú si tiene razón. Si no lo haces, el juez te apercibe y puedes tener responsabilidad penal y disciplinaria. Ejemplo: un detenido en Ontinyent dice quiero un habeas corpus. Se llama al juzgado de guardia en ese momento."
+   "t": "Artículo quinto. Ponerlo inmediatamente en conocimiento del juez. Y ojo: no valoras tú si tiene razón. Si no lo haces, el juez te apercibe, y puedes tener responsabilidad penal y disciplinaria."
+  },
+  {
+   "s": "A",
+   "t": "Vale, ¿y en la práctica?"
+  },
+  {
+   "s": "B",
+   "t": "Un detenido en Ontinyent dice «quiero un habeas corpus». Se llama al juzgado de guardia en ese momento. Sin más."
   },
   {
    "s": "A",
@@ -260,7 +344,7 @@
   },
   {
    "s": "B",
-   "t": "El juez da traslado al fiscal y, por auto, admite o deniega la solicitud. Si la admite, ordena que le presenten al detenido o va él al lugar, oye al detenido, a su abogado si lo tiene, al fiscal y a los agentes, y admite pruebas. Todo en veinticuatro horas desde el auto de incoación."
+   "t": "El juez da traslado al fiscal y, por auto, admite o deniega la solicitud. Si la admite, ordena que le presenten al detenido, o va él al lugar. Oye al detenido, a su abogado si lo tiene, al fiscal y a los agentes. Y admite pruebas. Todo en veinticuatro horas desde el auto de incoación."
   },
   {
    "s": "A",
@@ -268,7 +352,7 @@
   },
   {
    "s": "B",
-   "t": "Por auto motivado. Si la detención es legal, archivo. Si es ilegal, puede acordar la libertad, que continúe la detención en otras condiciones o en otro lugar, o la puesta inmediata a disposición judicial si ya ha vencido el plazo."
+   "t": "Por auto motivado. Si la detención es legal, archivo. Si es ilegal, puede acordar la libertad. O que siga la detención en otras condiciones o en otro lugar. O la puesta inmediata a disposición judicial, si ya ha vencido el plazo."
   },
   {
    "s": "A",
@@ -280,15 +364,15 @@
   },
   {
    "s": "B",
-   "t": "Segundo, el abogado llega en tres horas: tres, como las tres llaves de la puerta del calabozo."
+   "t": "Segundo, el abogado llega en tres horas. Tres, como las tres llaves de la puerta del calabozo."
   },
   {
    "s": "B",
-   "t": "Tercero, la renuncia al abogado vive en la carretera: solo cabe cuando el detenido lo está exclusivamente por delitos contra la seguridad del tráfico."
+   "t": "Tercero, la renuncia al abogado vive en la carretera. Solo cabe cuando el detenido lo está exclusivamente por delitos contra la seguridad del tráfico."
   },
   {
    "s": "B",
-   "t": "Y cuarto, incomunicación cinco más cinco: los dedos de las dos manos."
+   "t": "Y cuarto, incomunicación cinco más cinco. Los dedos de las dos manos."
   },
   {
    "s": "A",
@@ -300,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Abogado: máximo tres horas. Renuncia solo en delitos contra la seguridad del tráfico. Información de derechos por escrito, inmediata y comprensible. Llamada a un tercero en presencia de funcionario. Incomunicación: cinco días más cinco."
+   "t": "Abogado: máximo tres horas. Renuncia solo en delitos contra la seguridad del tráfico. Información de derechos por escrito, inmediata y comprensible. Llamada a un tercero delante de un funcionario. Incomunicación: cinco días más cinco."
   },
   {
    "s": "B",
@@ -312,7 +396,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, setenta y dos horas, pero solo el tiempo estrictamente necesario."
+   "t": "Piénsalo… La C, setenta y dos horas. Pero solo el tiempo estrictamente necesario."
   },
   {
    "s": "A",
@@ -320,7 +404,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, tres horas desde el encargo, artículo quinientos veinte punto cinco."
+   "t": "Piénsalo… La B. Tres horas desde el encargo, artículo quinientos veinte punto cinco."
   },
   {
    "s": "A",
@@ -328,7 +412,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, y además la renuncia es revocable."
+   "t": "Piénsalo… La C. Y además, la renuncia es revocable."
   },
   {
    "s": "A",
@@ -336,11 +420,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, artículo cuarto de la Ley Orgánica seis de mil novecientos ochenta y cuatro."
+   "t": "Piénsalo… La B. Artículo cuarto de la Ley Orgánica seis de mil novecientos ochenta y cuatro."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema veinte. Gracias por escuchar y ánimo, que vais muy bien."
+   "t": "Hasta aquí el tema veinte. Gracias por escuchar, ¡y ánimo, que vais muy bien!"
   }
  ]
 }

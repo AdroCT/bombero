@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema nueve: las fuentes del Derecho. Jerarquía, leyes, costumbre, principios generales, normas con rango de ley, reglamentos y potestad reglamentaria local."
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema nueve: las fuentes del Derecho. Jerarquía, leyes, costumbre, principios generales, normas con rango de ley, reglamentos y potestad reglamentaria local. Soy Laura, y estoy con Marcos."
   },
   {
    "s": "B",
-   "t": "Hola a todos. Este tema responde a una pregunta muy práctica: qué norma manda sobre cuál. Cuando denuncias a alguien por una ordenanza, necesitas saber de dónde saca fuerza esa ordenanza y cuáles son sus límites."
+   "t": "¡Hola a todos! Este tema responde a una pregunta muy práctica: ¿qué norma manda sobre cuál? Piénsalo. Cuando denuncias a alguien por una ordenanza, necesitas saber de dónde saca su fuerza esa ordenanza. Y cuáles son sus límites."
   },
   {
    "s": "A",
@@ -16,23 +16,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo uno punto uno: las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho. Y se aplican en ese orden."
+   "t": "Artículo uno punto uno. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho. Y se aplican en ese orden."
   },
   {
    "s": "B",
-   "t": "Primero, la ley. Segundo, la costumbre, solo en defecto de ley aplicable. Y tercero, los principios generales del derecho, en defecto de ley o costumbre, sin perjuicio de su carácter informador."
+   "t": "Primero, la ley. Segundo, la costumbre, pero solo si no hay ley aplicable. Y tercero, los principios generales del derecho, si no hay ley ni costumbre. Sin perjuicio de su carácter informador."
   },
   {
    "s": "A",
-   "t": "¿Y qué pasa con la jurisprudencia?"
+   "t": "¿Y la jurisprudencia dónde queda?"
   },
   {
    "s": "B",
-   "t": "Según el artículo uno punto seis, complementa el ordenamiento jurídico con la doctrina que, de modo reiterado, establece el Tribunal Supremo. Complementa, pero no es fuente formal."
+   "t": "Según el artículo uno punto seis, complementa el ordenamiento jurídico. Con la doctrina que, de modo reiterado, establece el Tribunal Supremo. Complementa, ojo. Pero no es fuente formal."
   },
   {
    "s": "B",
-   "t": "Y el uno punto siete dice que los jueces tienen el deber inexcusable de resolver en todo caso los asuntos de que conozcan. Por eso el sistema está pensado para que siempre haya una respuesta."
+   "t": "Y el uno punto siete dice que los jueces tienen el deber inexcusable de resolver, en todo caso, los asuntos que conozcan. Por eso el sistema está pensado para que siempre haya una respuesta."
   },
   {
    "s": "A",
@@ -52,27 +52,31 @@
   },
   {
    "s": "B",
-   "t": "Y el Código Civil lo remata en el uno punto dos: carecen de validez las disposiciones que contradigan otra de rango superior."
+   "t": "Y el Código Civil lo remata en el uno punto dos. No valen las disposiciones que contradigan otra de rango superior."
   },
   {
    "s": "A",
-   "t": "¿Cómo es la escalera?"
+   "t": "¿Y cómo es la escalera?"
   },
   {
    "s": "B",
-   "t": "Arriba, la Constitución, norma suprema. Debajo, las normas con rango de ley: leyes orgánicas y ordinarias, Estatutos de Autonomía, leyes autonómicas, decretos legislativos y decretos leyes. Y debajo, los reglamentos: estatales, autonómicos y locales."
+   "t": "Arriba del todo, la Constitución. Norma suprema. Debajo, las normas con rango de ley: leyes orgánicas y ordinarias, Estatutos de Autonomía, leyes autonómicas, decretos legislativos y decretos leyes."
   },
   {
    "s": "B",
-   "t": "Entre los reglamentos del Estado, primero los reales decretos, del Presidente del Gobierno o acordados en Consejo de Ministros, y después las órdenes ministeriales. Lo dice el artículo veinticuatro de la Ley cincuenta de mil novecientos noventa y siete, del Gobierno."
+   "t": "Y más abajo, los reglamentos: estatales, autonómicos y locales."
+  },
+  {
+   "s": "B",
+   "t": "Entre los reglamentos del Estado, primero van los reales decretos, del Presidente del Gobierno o acordados en Consejo de Ministros. Y después, las órdenes ministeriales. Lo dice el artículo veinticuatro de la Ley cincuenta de mil novecientos noventa y siete, del Gobierno."
   },
   {
    "s": "A",
-   "t": "¿Una ley orgánica está por encima de una ordinaria?"
+   "t": "Oye, ¿una ley orgánica está por encima de una ordinaria?"
   },
   {
    "s": "B",
-   "t": "No. Ahí no hay jerarquía, hay reserva de materia. La ley orgánica solo regula lo que le reserva el artículo ochenta y uno. Y entre el Estado y las comunidades rige el principio de competencia."
+   "t": "No. Ahí no hay jerarquía. Hay reserva de materia. La ley orgánica solo regula lo que le reserva el artículo ochenta y uno. Y entre el Estado y las comunidades rige el principio de competencia."
   },
   {
    "s": "A",
@@ -80,7 +84,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo dos punto uno del Código Civil: a los veinte días de su completa publicación en el Boletín Oficial del Estado, si ella no dice otra cosa. Ese periodo se llama vacatio legis."
+   "t": "Artículo dos punto uno del Código Civil. A los veinte días de su completa publicación en el Boletín Oficial del Estado. Si ella no dice otra cosa. Ese periodo se llama vacatio legis."
   },
   {
    "s": "A",
@@ -88,7 +92,7 @@
   },
   {
    "s": "B",
-   "t": "Las leyes solo se derogan por otras posteriores. La derogación puede ser expresa o tácita. Y por la simple derogación de una ley no recobran vigencia las que ésta hubiera derogado. El desuso no deroga las leyes."
+   "t": "Las leyes solo se derogan por otras posteriores. La derogación puede ser expresa o tácita. Y si simplemente derogas una ley, no vuelven a estar vigentes las que esa ley había derogado. Ah, y el desuso no deroga las leyes."
   },
   {
    "s": "A",
@@ -96,7 +100,7 @@
   },
   {
    "s": "B",
-   "t": "No, salvo que dispongan lo contrario. Y la Constitución prohíbe siempre la retroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+   "t": "No. Salvo que digan lo contrario. Y la Constitución prohíbe siempre la retroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
   },
   {
    "s": "A",
@@ -104,7 +108,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo tres. Según el sentido propio de sus palabras, en relación con el contexto, los antecedentes históricos y legislativos y la realidad social del tiempo en que se aplican, atendiendo fundamentalmente a su espíritu y finalidad."
+   "t": "Artículo tres. Según el sentido propio de sus palabras. En relación con el contexto, los antecedentes históricos y legislativos y la realidad social del tiempo en que se aplican. Y atendiendo, sobre todo, a su espíritu y finalidad."
   },
   {
    "s": "A",
@@ -112,19 +116,19 @@
   },
   {
    "s": "B",
-   "t": "Procede cuando una norma no contempla un supuesto pero regula otro semejante con identidad de razón. Pero ojo, el artículo cuatro punto dos la prohíbe para las leyes penales, las excepcionales y las de ámbito temporal."
+   "t": "Se usa cuando una norma no contempla un supuesto pero regula otro parecido con identidad de razón. Pero ojo con esto. El artículo cuatro punto dos la prohíbe para las leyes penales, las excepcionales y las de ámbito temporal."
   },
   {
    "s": "B",
-   "t": "Para el policía significa esto: no puedes denunciar ni detener aplicando por analogía una infracción a una conducta que la norma no recoge."
+   "t": "Para el policía, esto significa una cosa. No puedes denunciar ni detener aplicando por analogía una infracción a una conducta que la norma no recoge."
   },
   {
    "s": "A",
-   "t": "Y una frase que todo el mundo conoce."
+   "t": "Y luego hay una frase que todo el mundo conoce."
   },
   {
    "s": "B",
-   "t": "La ignorancia de las leyes no excusa de su cumplimiento. Artículo seis punto uno. Además, los actos contrarios a normas imperativas son nulos de pleno derecho, y la ley no ampara el abuso del derecho."
+   "t": "La ignorancia de las leyes no excusa de su cumplimiento. Artículo seis punto uno. Además, los actos contrarios a normas imperativas son nulos de pleno derecho. Y la ley no ampara el abuso del derecho."
   },
   {
    "s": "A",
@@ -132,11 +136,11 @@
   },
   {
    "s": "B",
-   "t": "Es una norma que nace de la repetición de actos con la convicción de que son obligatorios. Según el artículo uno punto tres, solo rige en defecto de ley aplicable, si no es contraria a la moral o al orden público, y si resulta probada."
+   "t": "Es una norma que nace de repetir actos con la convicción de que son obligatorios. Según el artículo uno punto tres, solo rige si no hay ley aplicable. Si no es contraria a la moral o al orden público. Y si se prueba."
   },
   {
    "s": "B",
-   "t": "Tenemos un ejemplo valenciano precioso: el Tribunal de las Aguas de la Vega de Valencia, que aplica normas de riego consuetudinarias. La Constitución reconoce los tribunales consuetudinarios y tradicionales en su artículo ciento veinticinco."
+   "t": "Y tenemos un ejemplo valenciano precioso: el Tribunal de las Aguas de la Vega de Valencia. Aplica normas de riego consuetudinarias. La Constitución reconoce los tribunales consuetudinarios y tradicionales en su artículo ciento veinticinco."
   },
   {
    "s": "A",
@@ -144,7 +148,7 @@
   },
   {
    "s": "B",
-   "t": "Tienen doble función. Son fuente supletoria, la tercera, y además informan todo el ordenamiento. Muchos están ya en la Constitución, como la legalidad o la seguridad jurídica, y otros en el Código Civil, como la buena fe."
+   "t": "Tienen doble función. Son fuente supletoria, la tercera. Y además informan todo el ordenamiento. Muchos ya están en la Constitución, como la legalidad o la seguridad jurídica. Y otros, en el Código Civil, como la buena fe."
   },
   {
    "s": "A",
@@ -152,11 +156,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ochenta y uno de la Constitución. Son leyes orgánicas las relativas al desarrollo de los derechos fundamentales y las libertades públicas, las que aprueban los Estatutos de Autonomía y el régimen electoral general, y las demás previstas en la Constitución, como la de Fuerzas y Cuerpos de Seguridad."
+   "t": "Artículo ochenta y uno de la Constitución. Son leyes orgánicas las de desarrollo de los derechos fundamentales y las libertades públicas. Las que aprueban los Estatutos de Autonomía y el régimen electoral general."
   },
   {
    "s": "B",
-   "t": "Para aprobarlas, modificarlas o derogarlas hace falta mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto."
+   "t": "Y las demás previstas en la Constitución. Como la de Fuerzas y Cuerpos de Seguridad."
+  },
+  {
+   "s": "B",
+   "t": "Para aprobarlas, modificarlas o derogarlas hace falta mayoría absoluta del Congreso. En una votación final sobre el conjunto del proyecto."
   },
   {
    "s": "A",
@@ -164,7 +172,7 @@
   },
   {
    "s": "B",
-   "t": "Regulan lo que no está reservado a ley orgánica y se aprueban por mayoría simple. Pueden aprobarse incluso en comisión, salvo algunas materias como la reforma constitucional o los presupuestos."
+   "t": "Regulan lo que no está reservado a ley orgánica. Y se aprueban por mayoría simple. Se pueden aprobar incluso en comisión. Salvo algunas materias, como la reforma constitucional o los presupuestos."
   },
   {
    "s": "A",
@@ -172,11 +180,15 @@
   },
   {
    "s": "B",
-   "t": "El Gobierno, con proyectos de ley. El Congreso y el Senado, con proposiciones. Las asambleas de las comunidades autónomas. Y la iniciativa popular, con no menos de quinientas mil firmas, que no cabe en materias de ley orgánica, tributarias, internacionales ni en la prerrogativa de gracia."
+   "t": "El Gobierno, con proyectos de ley. El Congreso y el Senado, con proposiciones. Las asambleas de las comunidades autónomas. Y la iniciativa popular, con no menos de quinientas mil firmas."
   },
   {
    "s": "B",
-   "t": "El Senado tiene dos meses para vetar o enmendar, veinte días naturales si el proyecto es urgente. Y el Rey sanciona las leyes en quince días."
+   "t": "Pero la iniciativa popular no cabe en materias de ley orgánica, tributarias, internacionales… ni en la prerrogativa de gracia."
+  },
+  {
+   "s": "B",
+   "t": "El Senado tiene dos meses para vetar o enmendar. Veinte días naturales si el proyecto es urgente. Y el Rey sanciona las leyes en quince días."
   },
   {
    "s": "A",
@@ -188,19 +200,23 @@
   },
   {
    "s": "B",
-   "t": "Hay dos modalidades. Con una ley de bases, el Gobierno hace un texto articulado. Con una ley ordinaria, hace un texto refundido, que une varios textos en uno. Un ejemplo que usarás mucho: el texto refundido de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial."
+   "t": "Hay dos modalidades. Con una ley de bases, el Gobierno hace un texto articulado. Con una ley ordinaria, hace un texto refundido, que junta varios textos en uno."
+  },
+  {
+   "s": "B",
+   "t": "Un ejemplo que vas a usar muchísimo: el texto refundido de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial."
   },
   {
    "s": "A",
-   "t": "¿Qué requisitos tiene la delegación?"
+   "t": "¿Y qué requisitos tiene la delegación?"
   },
   {
    "s": "B",
-   "t": "Debe ser expresa, para materia concreta y con plazo. Se agota por el uso que haga el Gobierno al publicar la norma. No puede ser implícita ni por tiempo indeterminado, y no se puede subdelegar en otra autoridad, por ejemplo en un ministro."
+   "t": "Tiene que ser expresa, para materia concreta y con plazo. Se agota cuando el Gobierno la usa al publicar la norma. No puede ser implícita, ni por tiempo indefinido. Y no se puede subdelegar en otra autoridad. Por ejemplo, en un ministro."
   },
   {
    "s": "B",
-   "t": "Y las leyes de bases nunca pueden autorizar la modificación de la propia ley de bases, ni permitir normas con carácter retroactivo."
+   "t": "Y las leyes de bases nunca pueden autorizar a modificar la propia ley de bases. Ni permitir normas con carácter retroactivo."
   },
   {
    "s": "A",
@@ -208,11 +224,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo ochenta y seis. En caso de extraordinaria y urgente necesidad, el Gobierno puede dictar disposiciones legislativas provisionales, que toman la forma de decretos leyes."
+   "t": "Artículo ochenta y seis. En caso de extraordinaria y urgente necesidad, el Gobierno puede dictar disposiciones legislativas provisionales. Toman la forma de decretos leyes."
   },
   {
    "s": "B",
-   "t": "Tienen cuatro límites. No pueden afectar al ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades del Título primero, al régimen de las comunidades autónomas ni al Derecho electoral general."
+   "t": "Y tienen cuatro límites. No pueden afectar al ordenamiento de las instituciones básicas del Estado. Ni a los derechos, deberes y libertades del Título primero. Ni al régimen de las comunidades autónomas. Ni al Derecho electoral general."
   },
   {
    "s": "A",
@@ -220,11 +236,15 @@
   },
   {
    "s": "B",
-   "t": "El Congreso de los Diputados, no el Senado. Deben someterse a debate y votación de totalidad en los treinta días siguientes a su promulgación. El Congreso los convalida o los deroga. Y en ese plazo, las Cortes pueden tramitarlos como proyecto de ley por urgencia."
+   "t": "El Congreso de los Diputados. No el Senado. Tienen que someterse a debate y votación de totalidad en los treinta días siguientes a su promulgación. El Congreso los convalida o los deroga."
   },
   {
    "s": "B",
-   "t": "En la Comunitat, el Consell también puede dictar decretos legislativos y decretos leyes, según el artículo cuarenta y cuatro del Estatuto."
+   "t": "Y en ese plazo, las Cortes pueden tramitarlos como proyecto de ley por urgencia."
+  },
+  {
+   "s": "B",
+   "t": "Y aquí en la Comunitat, el Consell también puede dictar decretos legislativos y decretos leyes. Según el artículo cuarenta y cuatro del Estatuto."
   },
   {
    "s": "A",
@@ -232,7 +252,11 @@
   },
   {
    "s": "B",
-   "t": "Un reglamento es una disposición de carácter general dictada por la Administración, con rango inferior a la ley. Su base es el artículo noventa y siete de la Constitución: el Gobierno ejerce la potestad reglamentaria. También la tienen los gobiernos autonómicos y los órganos de gobierno locales."
+   "t": "Un reglamento es una disposición de carácter general que dicta la Administración. Con rango inferior a la ley."
+  },
+  {
+   "s": "B",
+   "t": "Su base es el artículo noventa y siete de la Constitución: el Gobierno ejerce la potestad reglamentaria. Y también la tienen los gobiernos autonómicos y los órganos de gobierno locales."
   },
   {
    "s": "A",
@@ -240,47 +264,59 @@
   },
   {
    "s": "B",
-   "t": "No pueden contradecir la Constitución ni las leyes. No pueden invadir materias reservadas a ley, ni tipificar delitos o infracciones, ni establecer penas, sanciones o tributos, salvo como desarrollo de una ley."
+   "t": "No pueden contradecir la Constitución ni las leyes. No pueden invadir materias reservadas a ley. Ni tipificar delitos o infracciones. Ni establecer penas, sanciones o tributos. Salvo como desarrollo de una ley."
   },
   {
    "s": "B",
-   "t": "Y rige la inderogabilidad singular: una resolución concreta no puede saltarse un reglamento, aunque la dicte un órgano de igual o superior jerarquía. Además, los tribunales controlan la potestad reglamentaria, según el artículo ciento seis. Un reglamento ilegal es nulo de pleno derecho."
+   "t": "Y rige la inderogabilidad singular. Una resolución concreta no puede saltarse un reglamento. Aunque la dicte un órgano de igual o superior jerarquía."
+  },
+  {
+   "s": "B",
+   "t": "Además, los tribunales controlan la potestad reglamentaria, según el artículo ciento seis. Y un reglamento ilegal es nulo de pleno derecho."
   },
   {
    "s": "A",
-   "t": "¿Qué clases hay?"
+   "t": "¿Y qué clases hay?"
   },
   {
    "s": "B",
-   "t": "Por su relación con la ley: ejecutivos, que desarrollan una ley y requieren dictamen del Consejo de Estado u órgano equivalente; independientes, que regulan materias sin ley, normalmente organizativas; y de necesidad, para emergencias."
+   "t": "Por su relación con la ley, tres. Ejecutivos, que desarrollan una ley y necesitan dictamen del Consejo de Estado u órgano equivalente. Independientes, que regulan materias sin ley, normalmente organizativas."
   },
   {
    "s": "B",
-   "t": "Por sus efectos: jurídicos, hacia fuera, que afectan a los ciudadanos; y organizativos, hacia dentro. Y por el órgano: estatales, autonómicos y locales."
+   "t": "Y de necesidad, para emergencias."
+  },
+  {
+   "s": "B",
+   "t": "Por sus efectos: jurídicos, hacia fuera, que afectan a los ciudadanos. Y organizativos, hacia dentro. Y por el órgano: estatales, autonómicos y locales."
   },
   {
    "s": "A",
-   "t": "Octavo apartado, el que más nos toca: la potestad reglamentaria local."
+   "t": "Octavo apartado. El que más nos toca: la potestad reglamentaria local."
   },
   {
    "s": "B",
-   "t": "La Ley de Bases de Régimen Local reconoce a municipios, provincias e islas la potestad reglamentaria y de autoorganización. Las normas locales son tres."
+   "t": "La Ley de Bases de Régimen Local reconoce a municipios, provincias e islas la potestad reglamentaria y de autoorganización. Y las normas locales son tres."
   },
   {
    "s": "B",
-   "t": "Primera, las ordenanzas, que regulan la vida de los vecinos: convivencia, tráfico urbano, ruidos, terrazas, venta ambulante. Las aprueba el pleno. Segunda, el reglamento orgánico, sobre la organización del propio ayuntamiento, que aprueba el pleno por mayoría absoluta del número legal. Y tercera, los bandos, que dicta el alcalde."
+   "t": "Primera, las ordenanzas. Regulan la vida de los vecinos: convivencia, tráfico urbano, ruidos, terrazas, venta ambulante. Las aprueba el pleno."
+  },
+  {
+   "s": "B",
+   "t": "Segunda, el reglamento orgánico. Va de la organización del propio ayuntamiento. Lo aprueba el pleno por mayoría absoluta del número legal. Y tercera, los bandos, que dicta el alcalde."
   },
   {
    "s": "A",
-   "t": "¿Cómo se aprueba una ordenanza?"
+   "t": "¿Y cómo se aprueba una ordenanza?"
   },
   {
    "s": "B",
-   "t": "Artículo cuarenta y nueve. Primero, aprobación inicial por el pleno. Segundo, información pública y audiencia a los interesados durante un mínimo de treinta días. Y tercero, resolución de reclamaciones y aprobación definitiva por el pleno."
+   "t": "Artículo cuarenta y nueve. Primero, aprobación inicial por el pleno. Segundo, información pública y audiencia a los interesados durante un mínimo de treinta días. Y tercero, se resuelven las reclamaciones y el pleno la aprueba definitivamente."
   },
   {
    "s": "B",
-   "t": "Si no hay ninguna reclamación, el acuerdo provisional se entiende definitivo, sin más trámites."
+   "t": "¿Y si no hay ninguna reclamación? Entonces el acuerdo provisional se entiende definitivo. Sin más trámites."
   },
   {
    "s": "A",
@@ -288,7 +324,7 @@
   },
   {
    "s": "B",
-   "t": "Se publica en el Boletín Oficial de la Provincia. No entra en vigor hasta que se publica completo su texto y pasan quince días hábiles desde que se comunica el acuerdo a la Administración del Estado y a la de la comunidad autónoma."
+   "t": "Se publica en el Boletín Oficial de la Provincia. Pero no entra en vigor hasta que se publica el texto completo. Y pasan quince días hábiles desde que se comunica el acuerdo a la Administración del Estado y a la de la comunidad autónoma."
   },
   {
    "s": "A",
@@ -296,11 +332,15 @@
   },
   {
    "s": "B",
-   "t": "Los dicta el alcalde y esa facultad es indelegable. Los ordinarios recuerdan normas vigentes o dan instrucciones, pero no pueden crear infracciones. Y en caso de catástrofe o grave riesgo, el alcalde adopta personalmente las medidas necesarias, dando cuenta inmediata al pleno."
+   "t": "Los dicta el alcalde. Y esa facultad es indelegable. Los ordinarios recuerdan normas vigentes o dan instrucciones. Pero no pueden crear infracciones."
   },
   {
    "s": "B",
-   "t": "Por ejemplo, ante una alerta roja por lluvias en Alzira, el alcalde puede dictar un bando que prohíba aparcar en zonas inundables. Y la Policía Local, bajo su jefatura, vela por su cumplimiento."
+   "t": "Y en caso de catástrofe o grave riesgo, el alcalde adopta personalmente las medidas necesarias. Dando cuenta inmediata al pleno."
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo. Alerta roja por lluvias en Alzira. El alcalde puede dictar un bando que prohíba aparcar en zonas inundables. Y la Policía Local, bajo su jefatura, vigila que se cumpla."
   },
   {
    "s": "A",
@@ -308,11 +348,15 @@
   },
   {
    "s": "B",
-   "t": "El artículo ciento treinta y nueve de la Ley de Bases permite a los entes locales, en defecto de normativa sectorial, tipificar infracciones y sanciones en sus ordenanzas. Es la habilitación legal que exige el principio de legalidad sancionadora."
+   "t": "El artículo ciento treinta y nueve de la Ley de Bases permite a los entes locales, si no hay normativa sectorial, tipificar infracciones y sanciones en sus ordenanzas. Es la habilitación legal que exige el principio de legalidad sancionadora."
   },
   {
    "s": "B",
-   "t": "Las infracciones son muy graves, graves y leves. Son muy graves, entre otras, la perturbación relevante de la convivencia, impedir el uso de un servicio o espacio público, obstruir gravemente su funcionamiento o deteriorarlos de forma grave."
+   "t": "Las infracciones son muy graves, graves y leves."
+  },
+  {
+   "s": "B",
+   "t": "Son muy graves, entre otras, la perturbación relevante de la convivencia. Impedir el uso de un servicio o espacio público. Obstruir gravemente su funcionamiento. O deteriorarlos de forma grave."
   },
   {
    "s": "A",
@@ -320,7 +364,7 @@
   },
   {
    "s": "B",
-   "t": "Salvo previsión legal distinta: muy graves, hasta tres mil euros. Graves, hasta mil quinientos. Leves, hasta setecientos cincuenta. Sanciona el alcalde, y en los municipios de gran población, la Junta de Gobierno Local."
+   "t": "Salvo que una ley diga otra cosa: muy graves, hasta tres mil euros. Graves, hasta mil quinientos. Leves, hasta setecientos cincuenta. Sanciona el alcalde. Y en los municipios de gran población, la Junta de Gobierno Local."
   },
   {
    "s": "A",
@@ -328,19 +372,23 @@
   },
   {
    "s": "B",
-   "t": "Primero, el orden de las fuentes es como un escalafón: ley, costumbre y principios. Si falta el jefe, manda el siguiente."
+   "t": "Primero: el orden de las fuentes es como un escalafón. Ley, costumbre y principios. Si falta el jefe, manda el siguiente."
   },
   {
    "s": "B",
-   "t": "Segundo, las multas se dividen por dos: tres mil, mil quinientos y setecientos cincuenta. Aprende la primera y parte por la mitad."
+   "t": "Segundo: las multas se dividen por dos. Tres mil, mil quinientos y setecientos cincuenta. Te aprendes la primera… y partes por la mitad."
   },
   {
    "s": "B",
-   "t": "Tercero, el decreto ley es el bombero del Gobierno: sale por urgencia, pero en treinta días tiene que pasar por el Congreso."
+   "t": "Tercero: el decreto ley es el bombero del Gobierno. Sale por urgencia. Pero en treinta días tiene que pasar por el Congreso."
   },
   {
    "s": "B",
-   "t": "Cuarto, en los decretos legislativos, la ley de bases da unas bases y el Gobierno las convierte en artículos: texto articulado. La ley ordinaria solo pide ordenar lo que ya existe en un único texto: texto refundido."
+   "t": "Cuarto, los decretos legislativos. La ley de bases da unas bases, y el Gobierno las convierte en artículos: texto articulado."
+  },
+  {
+   "s": "B",
+   "t": "La ley ordinaria solo pide ordenar en un único texto lo que ya existe: texto refundido."
   },
   {
    "s": "A",
@@ -352,11 +400,15 @@
   },
   {
    "s": "B",
-   "t": "Ley orgánica: mayoría absoluta del Congreso en votación final sobre el conjunto. Iniciativa popular: quinientas mil firmas. Decreto ley: convalidación por el Congreso en treinta días, y cuatro materias prohibidas."
+   "t": "Ley orgánica: mayoría absoluta del Congreso en votación final sobre el conjunto. Iniciativa popular: quinientas mil firmas. Decreto ley: convalidación por el Congreso en treinta días. Y cuatro materias prohibidas."
   },
   {
    "s": "B",
-   "t": "Texto articulado, con ley de bases. Texto refundido, con ley ordinaria. Ordenanzas: pleno, información pública mínima de treinta días, publicación en el Boletín Oficial de la Provincia. Bandos: alcalde, indelegable. Multas: tres mil, mil quinientos y setecientos cincuenta euros."
+   "t": "Texto articulado, con ley de bases. Texto refundido, con ley ordinaria. Ordenanzas: pleno, información pública mínima de treinta días, y publicación en el Boletín Oficial de la Provincia."
+  },
+  {
+   "s": "B",
+   "t": "Bandos: alcalde, indelegable. Y multas: tres mil, mil quinientos y setecientos cincuenta euros."
   },
   {
    "s": "A",
@@ -364,7 +416,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La segunda, a los veinte días. Es la vacatio legis del artículo dos punto uno del Código Civil."
+   "t": "Piénsalo… La segunda. A los veinte días. Es la vacatio legis del artículo dos punto uno del Código Civil."
   },
   {
    "s": "A",
@@ -372,15 +424,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La tercera, el Congreso, en treinta días desde su promulgación. El Senado no interviene en la convalidación."
+   "t": "Piénsalo… La tercera. El Congreso, en treinta días desde su promulgación. El Senado no pinta nada en la convalidación."
   },
   {
    "s": "A",
-   "t": "Pregunta tres. ¿Cuál es la multa máxima por una infracción grave de una ordenanza, salvo ley distinta? Primera opción, setecientos cincuenta euros. Segunda, mil quinientos euros. Tercera, tres mil euros."
+   "t": "Pregunta tres. Salvo ley distinta, ¿cuál es la multa máxima por una infracción grave de una ordenanza? Primera opción, setecientos cincuenta euros. Segunda, mil quinientos euros. Tercera, tres mil euros."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Mil quinientos, la segunda. Tres mil es para las muy graves y setecientos cincuenta para las leves."
+   "t": "Piénsalo… Mil quinientos. La segunda. Tres mil es para las muy graves. Y setecientos cincuenta, para las leves."
   },
   {
    "s": "A",
@@ -392,7 +444,7 @@
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema nueve. Ley, costumbre y principios, y las multas partidas por la mitad. Nos oímos en el siguiente."
+   "t": "Hasta aquí el tema nueve. Ley, costumbre y principios. Y las multas, partidas por la mitad. ¡Nos oímos en el siguiente!"
   }
  ]
 }

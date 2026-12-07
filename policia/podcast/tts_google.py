@@ -2,8 +2,11 @@
 Uso: python policia/podcast/tts_google.py T01 [T02 ...]   (sin argumentos: los que han cambiado)"""
 import json, os, re, sys, base64, glob, hashlib, subprocess, tempfile, urllib.request, urllib.error, time
 KEY = os.environ['GOOGLE_API_KEY']
-D = os.path.dirname(os.path.abspath(__file__)); IDX = os.path.join(D, 'index.json')
-REPO = os.environ.get('GITHUB_REPOSITORY', 'AdroCT/bombero'); REL = 'podcast-pl'
+APP = os.environ.get('APP', 'policia')   # policia | urjc
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+D = os.path.join(ROOT, APP, 'podcast'); IDX = os.path.join(D, 'index.json')
+REPO = os.environ.get('GITHUB_REPOSITORY', 'AdroCT/bombero'); REL = {'policia': 'podcast-pl', 'urjc': 'podcast-urjc'}[APP]
+ARTIST = {'policia': 'Opopodcast Policía Local CV', 'urjc': 'Opopodcast URJC Escala Administrativa'}[APP]
 VOZ = {'A': 'es-ES-Chirp3-HD-Despina', 'B': 'es-ES-Chirp3-HD-Algieba'}   # Laura y Marcos
 idx = json.load(open(IDX)) if os.path.exists(IDX) else {}
 
@@ -38,7 +41,7 @@ for f in sorted(glob.glob(os.path.join(D, 'scripts', 'T*.json'))):
         open(f'{tmp}/l.txt', 'w').write(''.join(f"file '{p}'\n" for p in lst))
         out = f'{tmp}/{tid}.mp3'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/l.txt', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9',
-                        '-ac', '1', '-ar', '24000', '-b:a', '56k', '-metadata', f"title={tid} · {ep['title']}", '-metadata', 'artist=Opopodcast Policía Local CV', out], check=True)
+                        '-ac', '1', '-ar', '24000', '-b:a', '56k', '-metadata', f"title={tid} · {ep['title']}", '-metadata', f'artist={ARTIST}', out], check=True)
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout)
         subprocess.run(['gh', 'release', 'upload', REL, out, '--clobber', '-R', REPO], check=True)
     idx[tid] = {'title': ep['title'], 'dur': round(dur), 'hash': h, 'v': 'google', 'url': f'https://github.com/{REPO}/releases/download/{REL}/{tid}.mp3'}

@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema dieciocho: delitos contra los derechos fundamentales y contra la autoridad. Soy Laura."
+   "t": "¡Hola! Bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema dieciocho: delitos contra los derechos fundamentales y contra la autoridad. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Este tema tiene dos caras. En una, el policía es quien puede cometer el delito, por ejemplo al detener o al entrar en un domicilio sin garantías. En la otra, el policía es la víctima: el atentado, la resistencia y la desobediencia."
+   "t": "Y yo, Marcos. Este tema tiene dos caras. En una, el policía es quien puede cometer el delito. Por ejemplo, al detener o al entrar en un domicilio sin garantías. En la otra, el policía es la víctima: el atentado, la resistencia y la desobediencia."
   },
   {
    "s": "A",
@@ -20,7 +20,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos diez. El punto uno castiga fomentar, promover o incitar públicamente al odio, la hostilidad, la discriminación o la violencia contra un grupo o una persona por motivos racistas, antisemitas, antigitanos, de ideología, religión, sexo, orientación o identidad sexual, razones de género, aporofobia, enfermedad o discapacidad. Prisión de uno a cuatro años y multa de seis a doce meses."
+   "t": "Artículo quinientos diez. El punto uno castiga fomentar, promover o incitar públicamente al odio, la hostilidad, la discriminación o la violencia contra un grupo o una persona. Prisión de uno a cuatro años y multa de seis a doce meses."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué motivos?"
+  },
+  {
+   "s": "B",
+   "t": "Racistas, antisemitas, antigitanos. De ideología, religión, sexo, orientación o identidad sexual. Razones de género, aporofobia, enfermedad o discapacidad."
   },
   {
    "s": "A",
@@ -28,7 +36,15 @@
   },
   {
    "s": "B",
-   "t": "Lesionar la dignidad de las personas con acciones de humillación o menosprecio de esos grupos, o enaltecer delitos cometidos contra ellos. Prisión de seis meses a dos años. Y en ambos casos, mitad superior si se hace por internet, redes sociales o medios que lleguen a mucha gente."
+   "t": "Lesionar la dignidad de las personas con acciones de humillación o menosprecio de esos grupos. O enaltecer delitos cometidos contra ellos. Prisión de seis meses a dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si es por redes?"
+  },
+  {
+   "s": "B",
+   "t": "En los dos casos, mitad superior si se hace por internet, redes sociales o medios que lleguen a mucha gente."
   },
   {
    "s": "A",
@@ -36,7 +52,7 @@
   },
   {
    "s": "B",
-   "t": "Alguien difunde en redes un vídeo llamando a echar a golpes a las personas sin hogar de un barrio de Valencia. Incitación pública al odio por aporofobia, y además por internet."
+   "t": "Alguien difunde en redes un vídeo llamando a echar a golpes a las personas sin hogar de un barrio de Valencia. Incitación pública al odio por aporofobia. Y además, por internet."
   },
   {
    "s": "A",
@@ -44,7 +60,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos once: el particular encargado de un servicio público que deniegue a una persona una prestación a la que tiene derecho por motivos discriminatorios. Prisión de seis meses a dos años. Si lo hace un funcionario, mitad superior. Y el quinientos doce lo castiga en actividades profesionales o empresariales, por ejemplo, un local que no deja entrar a alguien por su origen."
+   "t": "Artículo quinientos once. El particular encargado de un servicio público que niega a una persona una prestación a la que tiene derecho, por motivos discriminatorios. Prisión de seis meses a dos años. Si lo hace un funcionario, mitad superior."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en el ámbito privado?"
+  },
+  {
+   "s": "B",
+   "t": "El quinientos doce lo castiga en actividades profesionales o empresariales. Por ejemplo, un local que no deja entrar a alguien por su origen."
   },
   {
    "s": "A",
@@ -52,7 +76,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo quinientos trece dice que son ilícitas dos tipos. Primero, las que se celebren con el fin de cometer algún delito. Y segundo, aquellas a las que acudan personas con armas, explosivos u objetos contundentes o peligrosos."
+   "t": "El artículo quinientos trece dice que son ilícitas dos tipos. Primero, las que se celebren para cometer algún delito. Y segundo, aquellas a las que acudan personas con armas, explosivos u objetos contundentes o peligrosos."
   },
   {
    "s": "A",
@@ -60,7 +84,15 @@
   },
   {
    "s": "B",
-   "t": "Los promotores o directores, prisión de uno a tres años. Los asistentes que portan armas u objetos peligrosos, prisión de uno a dos años. Y si hay actos de violencia contra la autoridad, personas o propiedades, la pena de ese delito en su mitad superior. También se castiga a quien impida el ejercicio legítimo del derecho de reunión o perturbe gravemente una reunión lícita."
+   "t": "Los promotores o directores, prisión de uno a tres años. Los asistentes que llevan armas u objetos peligrosos, prisión de uno a dos años. Y si hay actos de violencia contra la autoridad, personas o propiedades, la pena de ese delito en su mitad superior."
+  },
+  {
+   "s": "A",
+   "t": "¿Y al revés, si alguien impide una reunión?"
+  },
+  {
+   "s": "B",
+   "t": "También se castiga. Al que impida el ejercicio legítimo del derecho de reunión, o perturbe gravemente una reunión lícita."
   },
   {
    "s": "A",
@@ -68,11 +100,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos quince. Son ilícitas las que tienen por objeto cometer delitos o promueven su comisión; las que usan medios violentos o de alteración o control de la personalidad; las organizaciones paramilitares; y las que incitan al odio o a la violencia contra personas o grupos."
+   "t": "Artículo quinientos quince. Son ilícitas las que tienen por objeto cometer delitos o promueven que se cometan. Las que usan medios violentos o de alteración o control de la personalidad. Las organizaciones paramilitares. Y las que incitan al odio o a la violencia contra personas o grupos."
   },
   {
    "s": "B",
-   "t": "Penas del quinientos diecisiete: fundadores, directores y presidentes, prisión de dos a cuatro años e inhabilitación especial de seis a doce. Miembros activos, prisión de uno a tres años. Y el juez acordará la disolución de la asociación."
+   "t": "Penas del quinientos diecisiete. Fundadores, directores y presidentes: prisión de dos a cuatro años e inhabilitación especial de seis a doce. Miembros activos: prisión de uno a tres años. Y el juez acordará la disolución de la asociación."
   },
   {
    "s": "A",
@@ -80,7 +112,15 @@
   },
   {
    "s": "B",
-   "t": "Resumen breve. Impedir con violencia o intimidación los actos de culto de una confesión inscrita, artículo quinientos veintidós. Interrumpir o perturbar ceremonias religiosas, el quinientos veintitrés, con prisión de seis meses a seis años si es en un lugar de culto. La profanación, el quinientos veinticuatro. Y violar sepulturas o profanar cadáveres, el quinientos veintiséis."
+   "t": "Resumen breve. Impedir con violencia o intimidación los actos de culto de una confesión inscrita: artículo quinientos veintidós. Interrumpir o perturbar ceremonias religiosas: el quinientos veintitrés, con prisión de seis meses a seis años si es en un lugar de culto."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los difuntos?"
+  },
+  {
+   "s": "B",
+   "t": "La profanación, el quinientos veinticuatro. Y violar sepulturas o profanar cadáveres, el quinientos veintiséis."
   },
   {
    "s": "A",
@@ -88,7 +128,15 @@
   },
   {
    "s": "B",
-   "t": "La frase mediando causa por delito. Estos artículos se aplican cuando el funcionario actúa dentro de una investigación por delito, pero sin respetar las garantías. Si actúa sin que haya causa por delito, se aplican los tipos comunes agravados: detención ilegal del artículo ciento sesenta y siete, descubrimiento de secretos del ciento noventa y ocho y allanamiento de morada del doscientos cuatro."
+   "t": "La frase… «mediando causa por delito». Estos artículos se aplican cuando el funcionario actúa dentro de una investigación por delito, pero sin respetar las garantías."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no hay causa por delito?"
+  },
+  {
+   "s": "B",
+   "t": "Entonces se aplican los tipos comunes agravados. Detención ilegal del artículo ciento sesenta y siete. Descubrimiento de secretos del ciento noventa y ocho. Y allanamiento de morada del doscientos cuatro."
   },
   {
    "s": "A",
@@ -96,7 +144,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos treinta: la autoridad o funcionario que, mediando causa por delito, acuerde, practique o prolongue una privación de libertad violando los plazos o demás garantías. Inhabilitación especial para empleo o cargo público de cuatro a ocho años."
+   "t": "Artículo quinientos treinta. La autoridad o funcionario que, mediando causa por delito, acuerde, practique o prolongue una privación de libertad violando los plazos o demás garantías. Inhabilitación especial para empleo o cargo público de cuatro a ocho años."
   },
   {
    "s": "A",
@@ -104,7 +152,7 @@
   },
   {
    "s": "B",
-   "t": "Detenéis a un sospechoso de robo en Castellón y, por pura dejadez, lo tenéis en calabozos más de setenta y dos horas sin pasarlo al juez. Eso es el quinientos treinta. Si lo hubierais detenido sin ningún motivo de delito, sería el ciento sesenta y siete."
+   "t": "Detenéis a un sospechoso de robo en Castellón. Y, por pura dejadez, lo tenéis en calabozos más de setenta y dos horas sin pasarlo al juez. Eso es el quinientos treinta. Si lo hubierais detenido sin ningún motivo de delito, sería el ciento sesenta y siete."
   },
   {
    "s": "A",
@@ -112,7 +160,15 @@
   },
   {
    "s": "B",
-   "t": "El quinientos treinta y uno, prolongar la incomunicación violando plazos o garantías: inhabilitación de dos a seis años. El quinientos treinta y dos, cuando los anteriores se cometen por imprudencia grave: suspensión de seis meses a dos años. Y el quinientos treinta y tres, el funcionario penitenciario o de centros de menores que impone sanciones indebidas o un rigor innecesario."
+   "t": "El quinientos treinta y uno: prolongar la incomunicación violando plazos o garantías. Inhabilitación de dos a seis años. El quinientos treinta y dos: cuando los anteriores se cometen por imprudencia grave. Suspensión de seis meses a dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el quinientos treinta y tres?"
+  },
+  {
+   "s": "B",
+   "t": "El funcionario penitenciario, o de centros de menores, que impone sanciones indebidas o un rigor innecesario."
   },
   {
    "s": "A",
@@ -120,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos treinta y cuatro. La autoridad o funcionario que, mediando causa por delito y sin respetar las garantías, entre en un domicilio sin consentimiento del morador, registre papeles o efectos sin consentimiento, o no los devuelva inmediatamente después del registro. Multa de seis a doce meses e inhabilitación especial de dos a seis años."
+   "t": "Artículo quinientos treinta y cuatro. La autoridad o funcionario que, mediando causa por delito y sin respetar las garantías, entra en un domicilio sin consentimiento del morador. O registra papeles o efectos sin consentimiento. O no los devuelve inmediatamente después del registro. Multa de seis a doce meses e inhabilitación especial de dos a seis años."
   },
   {
    "s": "A",
@@ -136,7 +192,7 @@
   },
   {
    "s": "B",
-   "t": "El quinientos treinta y cinco, interceptar correspondencia privada violando garantías. Y el quinientos treinta y seis, interceptar telecomunicaciones o usar artificios de escucha, grabación o reproducción del sonido o la imagen. En ambos, inhabilitación especial de dos a seis años, y si se divulga lo obtenido, más pena."
+   "t": "El quinientos treinta y cinco: interceptar correspondencia privada violando garantías. Y el quinientos treinta y seis: interceptar telecomunicaciones, o usar artificios de escucha, grabación o reproducción del sonido o la imagen. En los dos, inhabilitación especial de dos a seis años. Y si se divulga lo obtenido, más pena."
   },
   {
    "s": "A",
@@ -144,7 +200,15 @@
   },
   {
    "s": "B",
-   "t": "El quinientos treinta y siete. La autoridad o funcionario que impida u obstaculice el derecho del detenido a la asistencia de abogado, procure o favorezca su renuncia, o no le informe de forma inmediata y comprensible de sus derechos y de las razones de su detención. Multa de cuatro a diez meses e inhabilitación especial de dos a cuatro años."
+   "t": "El quinientos treinta y siete. La autoridad o funcionario que impida u obstaculice el derecho del detenido a la asistencia de abogado. O que procure o favorezca su renuncia. O que no le informe de forma inmediata y comprensible de sus derechos y de las razones de su detención."
+  },
+  {
+   "s": "A",
+   "t": "¿Pena?"
+  },
+  {
+   "s": "B",
+   "t": "Multa de cuatro a diez meses e inhabilitación especial de dos a cuatro años."
   },
   {
    "s": "A",
@@ -152,7 +216,7 @@
   },
   {
    "s": "B",
-   "t": "Exacto. Decirle al detenido no te hace falta abogado, que esto es una tontería, es justo procurar su renuncia."
+   "t": "Exacto. Decirle al detenido «no te hace falta abogado, que esto es una tontería»… eso es justo procurar su renuncia."
   },
   {
    "s": "A",
@@ -160,11 +224,11 @@
   },
   {
    "s": "B",
-   "t": "En orden. Quinientos treinta y ocho, establecer censura previa o secuestrar publicaciones fuera de los casos legales. Quinientos treinta y nueve, disolver o suspender una asociación legal sin resolución judicial."
+   "t": "En orden. Quinientos treinta y ocho: establecer censura previa o secuestrar publicaciones fuera de los casos legales. Quinientos treinta y nueve: disolver o suspender una asociación legal sin resolución judicial."
   },
   {
    "s": "B",
-   "t": "Quinientos cuarenta, prohibir o disolver una reunión pacífica fuera de los casos legales. Quinientos cuarenta y uno, expropiar sin requisitos. Y quinientos cuarenta y dos, la cláusula residual: impedir a sabiendas el ejercicio de otros derechos cívicos."
+   "t": "Quinientos cuarenta: prohibir o disolver una reunión pacífica fuera de los casos legales. Quinientos cuarenta y uno: expropiar sin requisitos. Y quinientos cuarenta y dos, la cláusula residual: impedir a sabiendas el ejercicio de otros derechos cívicos."
   },
   {
    "s": "A",
@@ -172,7 +236,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos cincuenta. Son reos de atentado los que agredan o, con intimidación grave o violencia, opongan resistencia grave a la autoridad, a sus agentes o funcionarios públicos, o los acometan, cuando estén en el ejercicio de sus funciones o con ocasión de ellas."
+   "t": "Artículo quinientos cincuenta. Son reos de atentado los que agredan a la autoridad, a sus agentes o funcionarios públicos. O los que, con intimidación grave o violencia, les opongan resistencia grave. O los que los acometan. Siempre que estén en el ejercicio de sus funciones o con ocasión de ellas."
   },
   {
    "s": "A",
@@ -180,7 +244,7 @@
   },
   {
    "s": "B",
-   "t": "No exactamente. Acometer es lanzarse al ataque, aunque no llegue a golpear. Si alguien se abalanza sobre ti con el puño levantado y lo esquivas, ya hay acometimiento. Y además el autor debe saber que eres agente."
+   "t": "No exactamente. Acometer es lanzarse al ataque, aunque no llegue a golpear. Si alguien se abalanza sobre ti con el puño levantado y lo esquivas… ya hay acometimiento. Y además el autor tiene que saber que eres agente."
   },
   {
    "s": "A",
@@ -196,7 +260,15 @@
   },
   {
    "s": "B",
-   "t": "Contra la autoridad, prisión de uno a cuatro años y multa de tres a seis meses. Contra agentes de la autoridad o funcionarios, prisión de seis meses a tres años. Y contra autoridades cualificadas, como miembros del Gobierno, parlamentarios, miembros de Corporaciones locales, jueces o fiscales, prisión de uno a seis años."
+   "t": "Contra la autoridad, prisión de uno a cuatro años y multa de tres a seis meses. Contra agentes de la autoridad o funcionarios, prisión de seis meses a tres años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si es una autoridad importante?"
+  },
+  {
+   "s": "B",
+   "t": "Contra autoridades cualificadas, prisión de uno a seis años. Hablamos de miembros del Gobierno, parlamentarios, miembros de Corporaciones locales, jueces o fiscales."
   },
   {
    "s": "A",
@@ -204,7 +276,7 @@
   },
   {
    "s": "B",
-   "t": "El quinientos cincuenta y uno impone la pena superior en grado en cuatro casos. Primero, usando armas u objetos peligrosos. Segundo, con violencia potencialmente peligrosa para la vida, como lanzar objetos contundentes, líquidos inflamables o explosivos. Tercero, acometiendo con un vehículo de motor. Y cuarto, en un motín o incidente colectivo en un centro penitenciario."
+   "t": "El quinientos cincuenta y uno pone la pena superior en grado en cuatro casos. Primero, usando armas u objetos peligrosos. Segundo, con violencia que puede poner en peligro la vida, como lanzar objetos contundentes, líquidos inflamables o explosivos. Tercero, acometiendo con un vehículo de motor. Y cuarto, en un motín o incidente colectivo en un centro penitenciario."
   },
   {
    "s": "A",
@@ -212,7 +284,7 @@
   },
   {
    "s": "B",
-   "t": "Control en una entrada de Paterna. Un conductor acelera contra el agente que le da el alto. Atentado agravado por acometer con vehículo de motor, además de las lesiones si las hay, porque se castigan por separado."
+   "t": "Control en una entrada de Paterna. Un conductor acelera contra el agente que le da el alto. Atentado agravado por acometer con vehículo de motor. Y además las lesiones, si las hay, porque se castigan por separado."
   },
   {
    "s": "A",
@@ -228,7 +300,7 @@
   },
   {
    "s": "B",
-   "t": "Porque el artículo siete de la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad, nos da esa condición a todos los efectos legales en el ejercicio de nuestras funciones. Y también fuera de servicio si intervenimos por razón del cargo."
+   "t": "Por el artículo siete de la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad. Nos da esa condición a todos los efectos legales en el ejercicio de nuestras funciones. Y también fuera de servicio, si intervenimos por razón del cargo."
   },
   {
    "s": "A",
@@ -236,7 +308,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo quinientos cincuenta y seis punto uno: los que, sin llegar al atentado, resistan o desobedezcan gravemente a la autoridad o a sus agentes, o al personal de seguridad privada identificado bajo mando policial. Prisión de tres meses a un año o multa de seis a dieciocho meses."
+   "t": "Artículo quinientos cincuenta y seis punto uno. Los que, sin llegar al atentado, resistan o desobedezcan gravemente a la autoridad o a sus agentes. O al personal de seguridad privada identificado bajo mando policial. Prisión de tres meses a un año o multa de seis a dieciocho meses."
   },
   {
    "s": "A",
@@ -244,15 +316,23 @@
   },
   {
    "s": "B",
-   "t": "El punto dos: faltar al respeto y consideración debida a la autoridad en el ejercicio de sus funciones. Multa de uno a tres meses. Ojo, solo protege a la autoridad, no a los agentes."
+   "t": "El punto dos. Faltar al respeto y consideración debida a la autoridad en el ejercicio de sus funciones. Multa de uno a tres meses. Ojo: solo protege a la autoridad, no a los agentes."
   },
   {
    "s": "A",
-   "t": "¿Cómo distingo atentado de resistencia?"
+   "t": "¡Anda! ¿Y cómo distingo atentado de resistencia?"
   },
   {
    "s": "B",
-   "t": "Atentado es agresión, acometimiento, intimidación grave o resistencia activa grave. Resistencia del quinientos cincuenta y seis es la resistencia pasiva o la activa no grave. Por ejemplo, el detenido que se tira al suelo y se agarra a una farola para que no lo metáis en el coche. Y desobediencia grave es negarse de forma abierta y terminante a una orden directa, clara y legítima, después de haber sido requerido."
+   "t": "Atentado es agresión, acometimiento, intimidación grave o resistencia activa grave. La resistencia del quinientos cincuenta y seis es la pasiva, o la activa no grave. Por ejemplo, el detenido que se tira al suelo y se agarra a una farola para que no lo metáis en el coche."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la desobediencia grave?"
+  },
+  {
+   "s": "B",
+   "t": "Es negarse de forma abierta y terminante a una orden directa, clara y legítima, después de haber sido requerido."
   },
   {
    "s": "A",
@@ -260,7 +340,7 @@
   },
   {
    "s": "B",
-   "t": "Entonces puede ser una infracción administrativa de la Ley de Protección de la Seguridad Ciudadana, que se tramita como sanción y no como delito."
+   "t": "Entonces puede ser una infracción administrativa de la Ley de Protección de la Seguridad Ciudadana. Se tramita como sanción, no como delito."
   },
   {
    "s": "A",
@@ -268,19 +348,19 @@
   },
   {
    "s": "B",
-   "t": "Primero, la frase mediando causa por delito. Con causa, garantías del quinientos treinta en adelante. Sin causa, los clásicos: ciento sesenta y siete, ciento noventa y ocho y doscientos cuatro."
+   "t": "Primero, la frase «mediando causa por delito». Con causa, garantías del quinientos treinta en adelante. Sin causa, los clásicos: ciento sesenta y siete, ciento noventa y ocho y doscientos cuatro."
   },
   {
    "s": "B",
-   "t": "Segundo, el quinientos treinta es el de la detención: treinta, como los minutos que un detenido mira el reloj del calabozo. Cuatro a ocho años de inhabilitación. Y el quinientos treinta y siete, el del abogado y los derechos: siete letras tiene la palabra abogado."
+   "t": "Segundo, el quinientos treinta es el de la detención. Treinta, como los minutos que un detenido mira el reloj del calabozo. Cuatro a ocho años de inhabilitación. Y el quinientos treinta y siete, el del abogado y los derechos: siete letras tiene la palabra abogado."
   },
   {
    "s": "B",
-   "t": "Tercero, atentado: autoridad, uno a cuatro; agente, seis meses a tres años. El agente empieza más bajo, pero la autoridad cualificada sube hasta seis."
+   "t": "Tercero, atentado. Autoridad, uno a cuatro. Agente, seis meses a tres años. El agente empieza más bajo, pero la autoridad cualificada sube hasta seis."
   },
   {
    "s": "B",
-   "t": "Y cuarto, agravantes del atentado con la imagen de una manifestación: alguien con un palo, otro tirando un cóctel incendiario, un coche que embiste y un motín en la cárcel. Armas, peligro para la vida, vehículo y prisión."
+   "t": "Y cuarto, las agravantes del atentado, con la imagen de una manifestación. Alguien con un palo. Otro tirando un cóctel incendiario. Un coche que embiste. Y un motín en la cárcel. Armas, peligro para la vida, vehículo y prisión."
   },
   {
    "s": "A",
@@ -288,15 +368,27 @@
   },
   {
    "s": "B",
-   "t": "Incitación pública al odio: prisión de uno a cuatro años y multa de seis a doce meses. Reunión ilícita: para cometer delito o con asistentes armados o con objetos peligrosos. Fundadores de asociación ilícita: dos a cuatro años."
+   "t": "Incitación pública al odio: prisión de uno a cuatro años y multa de seis a doce meses. Reunión ilícita: para cometer delito, o con asistentes armados o con objetos peligrosos. Fundadores de asociación ilícita: dos a cuatro años."
   },
   {
    "s": "B",
-   "t": "Prolongar la detención violando plazos, mediando causa por delito: quinientos treinta, inhabilitación de cuatro a ocho años. Sin causa por delito: ciento sesenta y siete. Entrar en domicilio sin consentimiento: quinientos treinta y cuatro. Interceptar telecomunicaciones: quinientos treinta y seis. No informar de sus derechos: quinientos treinta y siete, multa de cuatro a diez meses e inhabilitación de dos a cuatro años."
+   "t": "Prolongar la detención violando plazos, mediando causa por delito: quinientos treinta, inhabilitación de cuatro a ocho años. Sin causa por delito: ciento sesenta y siete. Entrar en domicilio sin consentimiento: quinientos treinta y cuatro. Interceptar telecomunicaciones: quinientos treinta y seis."
+  },
+  {
+   "s": "A",
+   "t": "¿Y no informar de sus derechos?"
   },
   {
    "s": "B",
-   "t": "Atentado contra agentes: seis meses a tres años. Contra autoridad: uno a cuatro años y multa de tres a seis meses. Docentes y sanitarios, siempre atentado. Con vehículo de motor, pena superior en grado. Vigilante de seguridad protegido si está identificado y bajo mando policial. Resistencia o desobediencia grave: tres meses a un año o multa de seis a dieciocho meses. Falta de respeto a la autoridad: multa de uno a tres meses."
+   "t": "Quinientos treinta y siete. Multa de cuatro a diez meses e inhabilitación de dos a cuatro años."
+  },
+  {
+   "s": "B",
+   "t": "Atentado contra agentes: seis meses a tres años. Contra autoridad: uno a cuatro años y multa de tres a seis meses. Docentes y sanitarios, siempre atentado. Con vehículo de motor, pena superior en grado. Y el vigilante de seguridad, protegido si está identificado y bajo mando policial."
+  },
+  {
+   "s": "B",
+   "t": "Resistencia o desobediencia grave: tres meses a un año o multa de seis a dieciocho meses. Falta de respeto a la autoridad: multa de uno a tres meses."
   },
   {
    "s": "A",
@@ -304,7 +396,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Hay causa por delito y se violan los plazos: quinientos treinta. El ciento sesenta y siete es sin causa, y el quinientos treinta y siete, para derechos y abogado."
+   "t": "Piénsalo… La B. Hay causa por delito y se violan los plazos: quinientos treinta. El ciento sesenta y siete es sin causa. Y el quinientos treinta y siete, para derechos y abogado."
   },
   {
    "s": "A",
@@ -312,7 +404,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Uno a cuatro es contra la autoridad, y tres meses a un año es la resistencia grave."
+   "t": "Piénsalo… La B. Uno a cuatro es contra la autoridad. Y tres meses a un año es la resistencia grave."
   },
   {
    "s": "A",
@@ -328,11 +420,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A, artículo quinientos cincuenta y seis punto dos."
+   "t": "Piénsalo… La A. Artículo quinientos cincuenta y seis punto dos."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema dieciocho. Gracias por escuchar y a por el siguiente."
+   "t": "Hasta aquí el tema dieciocho. Gracias por escuchar, ¡y a por el siguiente!"
   }
  ]
 }

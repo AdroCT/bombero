@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema doce: delitos contra la vida, las lesiones, los delitos contra la libertad y contra la integridad moral. Soy Laura."
+   "t": "¡Hola! Bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema doce: delitos contra la vida, las lesiones, los delitos contra la libertad y contra la integridad moral. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Este tema es pura calle: una pelea a la salida de un bar, una amenaza por teléfono, alguien encerrado contra su voluntad. Si sabes distinguir cada delito, sabrás cómo actuar y qué poner en el atestado."
+   "t": "Y yo, Marcos. Este tema es pura calle. Una pelea a la salida de un bar. Una amenaza por teléfono. Alguien encerrado contra su voluntad. Si sabes distinguir cada delito, sabrás cómo actuar… y qué poner en el atestado."
   },
   {
    "s": "A",
@@ -16,7 +16,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento treinta y ocho: el que mate a otro, prisión de diez a quince años. Y se castiga con la pena superior en grado si concurre alguna circunstancia del asesinato agravado o si además es un atentado contra la autoridad."
+   "t": "Artículo ciento treinta y ocho. El que mate a otro, prisión de diez a quince años. Y se castiga con la pena superior en grado si concurre alguna circunstancia del asesinato agravado. O si además es un atentado contra la autoridad."
   },
   {
    "s": "A",
@@ -24,7 +24,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento treinta y nueve, cuando se mata con alguna de estas cuatro circunstancias: primera, alevosía; segunda, precio, recompensa o promesa; tercera, ensañamiento; y cuarta, para facilitar la comisión de otro delito o evitar que se descubra. La pena es de quince a veinticinco años. Si concurren dos o más, mitad superior."
+   "t": "Artículo ciento treinta y nueve. Cuando se mata con alguna de estas cuatro circunstancias. Primera, alevosía. Segunda, precio, recompensa o promesa. Tercera, ensañamiento. Y cuarta, para facilitar otro delito o evitar que se descubra."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la pena?"
+  },
+  {
+   "s": "B",
+   "t": "De quince a veinticinco años. Y si concurren dos o más circunstancias, mitad superior."
   },
   {
    "s": "A",
@@ -32,15 +40,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta. Cuando la víctima es menor de dieciséis años o especialmente vulnerable; cuando el asesinato sigue a un delito contra la libertad sexual; cuando el autor pertenece a una organización o grupo criminal; y cuando el asesino ha matado a más de dos personas."
+   "t": "Artículo ciento cuarenta. Cuando la víctima es menor de dieciséis años o especialmente vulnerable. Cuando el asesinato sigue a un delito contra la libertad sexual. Cuando el autor pertenece a una organización o grupo criminal. Y cuando el asesino ha matado a más de dos personas."
   },
   {
    "s": "A",
-   "t": "Vamos con el homicidio imprudente."
+   "t": "Vale. Vamos con el homicidio imprudente."
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y dos, reformado por la Ley Orgánica dos de dos mil diecinueve. Por imprudencia grave, prisión de uno a cuatro años; si fue con vehículo, además, privación del derecho a conducir de uno a seis años."
+   "t": "Artículo ciento cuarenta y dos, reformado por la Ley Orgánica dos de dos mil diecinueve. Por imprudencia grave, prisión de uno a cuatro años. Y si fue con vehículo, además, privación del derecho a conducir de uno a seis años."
   },
   {
    "s": "A",
@@ -48,7 +56,15 @@
   },
   {
    "s": "B",
-   "t": "Multa de tres a dieciocho meses, y solo se persigue mediante denuncia del agraviado o su representante. Eso cae mucho. Piensa en un atropello mortal en una rotonda de Paterna por un despiste: según la gravedad de la imprudencia, cambia todo."
+   "t": "Multa de tres a dieciocho meses. Y ojo, que esto cae mucho: solo se persigue por denuncia del agraviado o de su representante."
+  },
+  {
+   "s": "A",
+   "t": "¿Me pones un ejemplo?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en un atropello mortal en una rotonda de Paterna por un despiste. Según lo grave que sea la imprudencia… cambia todo."
   },
   {
    "s": "A",
@@ -64,7 +80,15 @@
   },
   {
    "s": "B",
-   "t": "Si se causa la muerte de quien sufre una enfermedad grave e incurable, o un padecimiento grave, crónico e imposibilitante, a petición expresa, seria e inequívoca, la pena baja uno o dos grados. Y no hay ninguna responsabilidad si se hace cumpliendo la Ley Orgánica tres de dos mil veintiuno, de regulación de la eutanasia."
+   "t": "Mira, si se causa la muerte de quien sufre una enfermedad grave e incurable, o un padecimiento grave, crónico e imposibilitante… y lo pide de forma expresa, seria e inequívoca… la pena baja uno o dos grados."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si se hace dentro de la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Entonces no hay ninguna responsabilidad. Siempre que se cumpla la Ley Orgánica tres de dos mil veintiuno, de regulación de la eutanasia."
   },
   {
    "s": "A",
@@ -72,15 +96,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y siete punto uno. Causar una lesión que menoscabe la integridad corporal o la salud física o mental, y que requiera objetivamente, además de una primera asistencia facultativa, tratamiento médico o quirúrgico. Prisión de tres meses a tres años o multa de seis a doce meses."
+   "t": "Artículo ciento cuarenta y siete punto uno. Causar una lesión que menoscabe la integridad corporal o la salud física o mental. Y que requiera objetivamente, además de una primera asistencia facultativa, tratamiento médico o quirúrgico. Prisión de tres meses a tres años o multa de seis a doce meses."
   },
   {
    "s": "A",
-   "t": "La clave es el tratamiento."
+   "t": "O sea, que la clave es el tratamiento."
   },
   {
    "s": "B",
-   "t": "Exacto. Primera asistencia más tratamiento. La simple vigilancia o seguimiento médico no es tratamiento. Si solo hay primera asistencia, es lesión leve, con multa de uno a tres meses. Y si golpeas sin causar lesión, es maltrato de obra, multa de uno a dos meses. Estos dos últimos solo se persiguen por denuncia del agraviado."
+   "t": "Exacto. Primera asistencia más tratamiento. Ojo: la simple vigilancia o seguimiento médico no es tratamiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si solo hay primera asistencia?"
+  },
+  {
+   "s": "B",
+   "t": "Es lesión leve, con multa de uno a tres meses. Y si golpeas sin causar lesión, es maltrato de obra: multa de uno a dos meses. Estos dos últimos solo se persiguen por denuncia del agraviado."
   },
   {
    "s": "A",
@@ -88,7 +120,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y ocho, prisión de dos a cinco años, cuando se usan armas u objetos peligrosos; cuando hay ensañamiento o alevosía; cuando la víctima es menor de doce años o persona con discapacidad necesitada de especial protección; cuando la víctima es o ha sido esposa o mujer ligada al autor por relación análoga, aun sin convivencia; o cuando es persona especialmente vulnerable que convive con él."
+   "t": "Artículo ciento cuarenta y ocho. Prisión de dos a cinco años. Cuando se usan armas u objetos peligrosos. Cuando hay ensañamiento o alevosía. O cuando la víctima es menor de doce años, o persona con discapacidad necesitada de especial protección."
+  },
+  {
+   "s": "A",
+   "t": "¿Algún caso más?"
+  },
+  {
+   "s": "B",
+   "t": "Dos más. Cuando la víctima es o ha sido esposa, o mujer ligada al autor por una relación análoga, aunque no convivan. Y cuando es una persona especialmente vulnerable que convive con él."
   },
   {
    "s": "A",
@@ -96,7 +136,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y nueve: pérdida o inutilidad de un órgano o miembro principal, o de un sentido, impotencia, esterilidad, grave deformidad o grave enfermedad, de seis a doce años. La mutilación genital tiene la misma pena, seis a doce años, en el ciento cuarenta y nueve punto dos. Y el ciento cincuenta, órgano o miembro no principal o deformidad, de tres a seis años."
+   "t": "Artículo ciento cuarenta y nueve. Pérdida o inutilidad de un órgano o miembro principal, o de un sentido. Impotencia, esterilidad, grave deformidad o grave enfermedad. De seis a doce años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la mutilación genital?"
+  },
+  {
+   "s": "B",
+   "t": "La misma pena, seis a doce años, en el ciento cuarenta y nueve punto dos. Y el ciento cincuenta: órgano o miembro no principal, o deformidad, de tres a seis años."
   },
   {
    "s": "A",
@@ -104,7 +152,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cincuenta y cuatro. Varias personas se acometen entre sí de forma confusa, usando medios que ponen en peligro la vida o la integridad. Prisión de tres meses a un año o multa. Es la típica pelea masiva en unas fiestas patronales, donde no se sabe quién le dio a quién, pero alguien sacó una botella rota."
+   "t": "Artículo ciento cincuenta y cuatro. Varias personas se acometen entre sí de forma confusa, usando medios que ponen en peligro la vida o la integridad. Prisión de tres meses a un año o multa."
+  },
+  {
+   "s": "A",
+   "t": "A ver si lo pillo…"
+  },
+  {
+   "s": "B",
+   "t": "Es la típica pelea masiva en unas fiestas patronales. No se sabe quién le dio a quién… pero alguien sacó una botella rota."
   },
   {
    "s": "A",
@@ -112,7 +168,7 @@
   },
   {
    "s": "B",
-   "t": "Si es válido, libre, espontáneo y expreso, atenúa la pena uno o dos grados. No vale el de menores. Y exime en trasplantes de órganos, esterilizaciones y cirugía transexual hechas por un facultativo conforme a la ley."
+   "t": "Si es válido, libre, espontáneo y expreso, atenúa la pena uno o dos grados. El de los menores no vale. Y exime en trasplantes de órganos, esterilizaciones y cirugía transexual hechas por un facultativo conforme a la ley."
   },
   {
    "s": "A",
@@ -120,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento sesenta y tres. El particular que encierra o detiene a otro, privándole de libertad, prisión de cuatro a seis años. Si lo suelta dentro de los tres primeros días sin lograr su objetivo, pena inferior en grado. Si dura más de quince días, de cinco a ocho años."
+   "t": "Artículo ciento sesenta y tres. El particular que encierra o detiene a otro, privándole de libertad: prisión de cuatro a seis años. Si lo suelta en los tres primeros días sin lograr su objetivo, pena inferior en grado. Y si dura más de quince días, de cinco a ocho años."
   },
   {
    "s": "A",
@@ -128,15 +184,23 @@
   },
   {
    "s": "B",
-   "t": "El ciento sesenta y tres punto cuatro. El particular que, fuera de los casos permitidos por la ley, aprehende a una persona para presentarla inmediatamente a la autoridad, multa de tres a seis meses. Si un vecino de Benidorm retiene a alguien sin que se dé ninguno de los supuestos legales de detención por particular, puede cometer este delito."
+   "t": "El ciento sesenta y tres punto cuatro. El particular que, fuera de los casos permitidos por la ley, aprehende a una persona para presentarla inmediatamente a la autoridad. Multa de tres a seis meses."
   },
   {
    "s": "A",
-   "t": "¿Qué diferencia el secuestro?"
+   "t": "¿Por ejemplo?"
   },
   {
    "s": "B",
-   "t": "Que se exige una condición para liberar a la víctima. Artículo ciento sesenta y cuatro, prisión de seis a diez años. Y el ciento sesenta y cinco agrava a la mitad superior si se simula ser autoridad, o la víctima es menor, persona con discapacidad o funcionario en el ejercicio de sus funciones."
+   "t": "Un vecino de Benidorm retiene a alguien sin que se dé ninguno de los supuestos legales de detención por particular. Pues puede cometer este delito."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué diferencia el secuestro?"
+  },
+  {
+   "s": "B",
+   "t": "Que se exige una condición para liberar a la víctima. Artículo ciento sesenta y cuatro: prisión de seis a diez años. Y el ciento sesenta y cinco agrava a la mitad superior si se simula ser autoridad. O si la víctima es menor, persona con discapacidad o funcionario en el ejercicio de sus funciones."
   },
   {
    "s": "A",
@@ -144,15 +208,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento sesenta y seis. No dar razón del paradero: en la detención ilegal, de diez a quince años; en el secuestro, de quince a veinte años."
+   "t": "Artículo ciento sesenta y seis. No dar razón del paradero. En la detención ilegal, de diez a quince años. En el secuestro, de quince a veinte."
   },
   {
    "s": "A",
-   "t": "¿Y si detiene un funcionario?"
+   "t": "¿Y si el que detiene es un funcionario?"
   },
   {
    "s": "B",
-   "t": "Artículo ciento sesenta y siete. La autoridad o funcionario que detiene fuera de los casos permitidos y sin mediar causa por delito recibe las mismas penas en su mitad superior, más inhabilitación absoluta de ocho a doce años. Si sí media causa por delito, se aplica otro artículo, el quinientos treinta, que se ve en otro tema."
+   "t": "Artículo ciento sesenta y siete. La autoridad o funcionario que detiene fuera de los casos permitidos, y sin que haya causa por delito, recibe las mismas penas en su mitad superior. Más inhabilitación absoluta de ocho a doce años."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si sí hay causa por delito?"
+  },
+  {
+   "s": "B",
+   "t": "Entonces va a otro artículo, el quinientos treinta. Ese lo vemos en otro tema."
   },
   {
    "s": "A",
@@ -160,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento sesenta y nueve: amenazar con un mal que constituya delito, a la víctima, su familia u otras personas vinculadas. Si la amenaza es condicional y consigue su propósito, de uno a cinco años; si no lo consigue, de seis meses a tres años. Si no es condicional, de seis meses a dos años."
+   "t": "Artículo ciento sesenta y nueve. Amenazar con un mal que sea delito, a la víctima, a su familia o a otras personas vinculadas. Si la amenaza es condicional y consigue su propósito, de uno a cinco años. Si no lo consigue, de seis meses a tres años. Y si no es condicional, de seis meses a dos años."
   },
   {
    "s": "A",
@@ -168,7 +240,7 @@
   },
   {
    "s": "B",
-   "t": "Sí, mitad superior si se hace por escrito, por teléfono u otro medio de comunicación, o en nombre de grupos reales o supuestos."
+   "t": "Sí. Mitad superior si se hace por escrito, por teléfono u otro medio de comunicación. O en nombre de grupos, reales o supuestos."
   },
   {
    "s": "A",
@@ -176,7 +248,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y uno: amenaza condicional de un mal no constitutivo de delito, prisión de tres meses a un año o multa. Aquí entra el chantaje, que es exigir dinero bajo amenaza de revelar hechos de la vida privada. Y la amenaza leve, multa de uno a tres meses, solo perseguible por denuncia, salvo que la víctima sea del entorno familiar."
+   "t": "Artículo ciento setenta y uno. Amenaza condicional de un mal que no es delito: prisión de tres meses a un año o multa. Aquí entra el chantaje, que es exigir dinero bajo amenaza de revelar hechos de la vida privada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la amenaza leve?"
+  },
+  {
+   "s": "B",
+   "t": "Multa de uno a tres meses. Solo se persigue por denuncia, salvo que la víctima sea del entorno familiar."
   },
   {
    "s": "A",
@@ -184,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y dos: impedir a otro con violencia hacer lo que la ley no prohíbe, u obligarle a hacer lo que no quiere, sea justo o injusto. Prisión de seis meses a tres años o multa de doce a veinticuatro meses. La palabra clave es violencia."
+   "t": "Artículo ciento setenta y dos. Impedir a otro con violencia hacer lo que la ley no prohíbe. U obligarle a hacer lo que no quiere, sea justo o injusto. Prisión de seis meses a tres años o multa de doce a veinticuatro meses. La palabra clave es… violencia."
   },
   {
    "s": "A",
@@ -196,11 +276,11 @@
   },
   {
    "s": "A",
-   "t": "¿Y el matrimonio forzado?"
+   "t": "¡Anda! ¿Y el matrimonio forzado?"
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y dos bis: obligar con violencia o intimidación grave a casarse, prisión de seis meses a tres años y seis meses, o multa."
+   "t": "Artículo ciento setenta y dos bis. Obligar a casarse con violencia o intimidación grave. Prisión de seis meses a tres años y seis meses, o multa."
   },
   {
    "s": "A",
@@ -208,7 +288,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y dos ter, el acoso de forma insistente y reiterada, sin estar autorizado, alterando el normal desarrollo de la vida cotidiana de la víctima: vigilarla, perseguirla o buscar su cercanía; contactar con ella por cualquier medio o a través de otros; usar sus datos para comprar cosas o hacer que otros la contacten; o atentar contra su libertad o patrimonio. Prisión de tres meses a dos años o multa."
+   "t": "Artículo ciento setenta y dos ter. Es acosar de forma insistente y reiterada, sin estar autorizado, alterando el normal desarrollo de la vida cotidiana de la víctima. Prisión de tres meses a dos años o multa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué conductas son?"
+  },
+  {
+   "s": "B",
+   "t": "Vigilarla, perseguirla o buscar su cercanía. Contactar con ella por cualquier medio o a través de otros. Usar sus datos para comprar cosas o hacer que otros la contacten. O atentar contra su libertad o su patrimonio."
   },
   {
    "s": "A",
@@ -216,7 +304,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y tres punto uno: infligir un trato degradante menoscabando gravemente la integridad moral, prisión de seis meses a dos años. Con la misma pena se castiga el acoso laboral y el acoso inmobiliario."
+   "t": "Artículo ciento setenta y tres punto uno. Infligir un trato degradante que menoscabe gravemente la integridad moral: prisión de seis meses a dos años. Y con la misma pena se castigan el acoso laboral y el acoso inmobiliario."
   },
   {
    "s": "A",
@@ -224,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y cuatro. Solo puede cometerla una autoridad o funcionario público que, abusando de su cargo, somete a alguien a sufrimientos físicos o mentales con una de estas finalidades: obtener una confesión o información, castigarle por algo que hizo o se sospecha que hizo, o por cualquier razón de discriminación."
+   "t": "Artículo ciento setenta y cuatro. Solo puede cometerla una autoridad o funcionario público que, abusando de su cargo, somete a alguien a sufrimientos físicos o mentales. Y con una finalidad: sacar una confesión o información, castigarle por algo que hizo o que se sospecha que hizo, o cualquier razón de discriminación."
   },
   {
    "s": "A",
@@ -232,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "De dos a seis años si es grave, de uno a tres si no lo es, y siempre inhabilitación absoluta de ocho a doce años. También responden funcionarios de prisiones y de centros de menores respecto de los internos."
+   "t": "De dos a seis años si es grave. De uno a tres si no lo es. Y siempre inhabilitación absoluta de ocho a doce años. También responden los funcionarios de prisiones y de centros de menores respecto de los internos."
   },
   {
    "s": "A",
@@ -248,7 +336,7 @@
   },
   {
    "s": "B",
-   "t": "Es el ciento setenta y cinco: de dos a cuatro años si es grave, de seis meses a dos años si no, más inhabilitación especial. Y por el ciento setenta y siete, si además hay lesiones u otros daños, se castigan por separado."
+   "t": "Es el ciento setenta y cinco. De dos a cuatro años si es grave, de seis meses a dos años si no, más inhabilitación especial. Y por el ciento setenta y siete, si además hay lesiones u otros daños, se castigan por separado."
   },
   {
    "s": "A",
@@ -256,7 +344,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y siete bis. Tiene tres piezas: una conducta, que es captar, transportar, trasladar, acoger o recibir personas; unos medios, como violencia, intimidación, engaño o abuso de una situación de necesidad o vulnerabilidad; y una finalidad, como trabajos forzados, mendicidad, explotación sexual, actividades delictivas, extracción de órganos o matrimonios forzados."
+   "t": "Artículo ciento setenta y siete bis. Tiene tres piezas. Una conducta: captar, transportar, trasladar, acoger o recibir personas. Unos medios: violencia, intimidación, engaño, o abuso de una situación de necesidad o vulnerabilidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la tercera pieza?"
+  },
+  {
+   "s": "B",
+   "t": "La finalidad. Trabajos forzados, mendicidad, explotación sexual, actividades delictivas, extracción de órganos o matrimonios forzados."
   },
   {
    "s": "A",
@@ -264,7 +360,7 @@
   },
   {
    "s": "B",
-   "t": "Prisión de cinco a ocho años. Con menores hay trata aunque no se usen esos medios. Y si se emplearon los medios, el consentimiento de la víctima no sirve de nada."
+   "t": "Prisión de cinco a ocho años. Con menores hay trata aunque no se usen esos medios. Y si se usaron los medios, el consentimiento de la víctima no sirve de nada."
   },
   {
    "s": "A",
@@ -272,7 +368,7 @@
   },
   {
    "s": "B",
-   "t": "Para homicidio y asesinato: diez, quince, veinticinco. El homicidio va de diez a quince, y el asesinato empieza donde acaba el homicidio, de quince a veinticinco. Como una escalera."
+   "t": "Para homicidio y asesinato: diez, quince, veinticinco. El homicidio va de diez a quince. Y el asesinato empieza donde acaba el homicidio, de quince a veinticinco. Como una escalera."
   },
   {
    "s": "A",
@@ -280,7 +376,7 @@
   },
   {
    "s": "B",
-   "t": "Piensa en «APE más ocultar»: Alevosía, Precio, Ensañamiento, y matar para facilitar u ocultar otro delito."
+   "t": "Piensa en «APE más ocultar». Alevosía, Precio, Ensañamiento… y matar para facilitar u ocultar otro delito."
   },
   {
    "s": "A",
@@ -288,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Primera asistencia más tratamiento igual a delito del ciento cuarenta y siete. Y en el ciento cuarenta y ocho, el niño es menor de doce; en la prisión permanente revisable, menor de dieciséis. Doce lesiones, dieciséis asesinato."
+   "t": "Primera asistencia más tratamiento igual a delito del ciento cuarenta y siete. Y otra: en el ciento cuarenta y ocho, el niño es menor de doce. En la prisión permanente revisable, menor de dieciséis. Doce lesiones, dieciséis asesinato."
   },
   {
    "s": "A",
@@ -296,7 +392,7 @@
   },
   {
    "s": "B",
-   "t": "Cuatro a seis detener, seis a diez secuestrar. El secuestro empieza donde acaba la detención. Y si no aparece la víctima, diez a quince y quince a veinte."
+   "t": "Cuatro a seis, detener. Seis a diez, secuestrar. El secuestro empieza donde acaba la detención. Y si no aparece la víctima, diez a quince y quince a veinte."
   },
   {
    "s": "A",
@@ -304,7 +400,7 @@
   },
   {
    "s": "B",
-   "t": "Homicidio doloso, de diez a quince años. Asesinato, de quince a veinticinco. Asesinato de menor de dieciséis, prisión permanente revisable. Homicidio por imprudencia menos grave, multa de tres a dieciocho meses y solo por denuncia. La eutanasia conforme a la Ley Orgánica tres de dos mil veintiuno no es delito."
+   "t": "Homicidio doloso, de diez a quince años. Asesinato, de quince a veinticinco. Asesinato de menor de dieciséis, prisión permanente revisable. Homicidio por imprudencia menos grave, multa de tres a dieciocho meses, y solo por denuncia. Y la eutanasia conforme a la Ley Orgánica tres de dos mil veintiuno no es delito."
   },
   {
    "s": "A",
@@ -312,7 +408,7 @@
   },
   {
    "s": "B",
-   "t": "El ciento cuarenta y siete punto uno exige primera asistencia más tratamiento médico o quirúrgico. Lesiones agravadas si la víctima es menor de doce años. Mutilación genital, de seis a doce años. Detención ilegal por particular, de cuatro a seis años. Aprehender a alguien para presentarlo a la autoridad fuera de los casos permitidos, multa de tres a seis meses."
+   "t": "El ciento cuarenta y siete punto uno exige primera asistencia más tratamiento médico o quirúrgico. Lesiones agravadas si la víctima es menor de doce años. Mutilación genital, de seis a doce años. Detención ilegal por particular, de cuatro a seis años. Y aprehender a alguien para presentarlo a la autoridad fuera de los casos permitidos, multa de tres a seis meses."
   },
   {
    "s": "A",
@@ -320,11 +416,11 @@
   },
   {
    "s": "B",
-   "t": "No dar razón del paradero del secuestrado, de quince a veinte años. El medio típico de las coacciones es la violencia. La tortura lleva inhabilitación absoluta de ocho a doce años. Trata, de cinco a ocho años, y con menores no hacen falta medios."
+   "t": "No dar razón del paradero del secuestrado, de quince a veinte años. El medio típico de las coacciones es la violencia. La tortura lleva inhabilitación absoluta de ocho a doce años. Trata, de cinco a ocho años. Y con menores no hacen falta medios."
   },
   {
    "s": "A",
-   "t": "Mini test. Pregunta uno: el asesinato se castiga con prisión de: A, diez a quince años. B, quince a veinticinco años. C, veinte a treinta años."
+   "t": "Mini test. Pregunta uno. El asesinato se castiga con prisión de… A, diez a quince años. B, quince a veinticinco años. C, veinte a treinta años."
   },
   {
    "s": "B",
@@ -332,23 +428,23 @@
   },
   {
    "s": "A",
-   "t": "Pregunta dos: para que haya delito de lesiones del artículo ciento cuarenta y siete punto uno hace falta: A, solo primera asistencia. B, primera asistencia y tratamiento médico o quirúrgico. C, baja laboral de más de quince días."
+   "t": "Pregunta dos. Para que haya delito de lesiones del artículo ciento cuarenta y siete punto uno hace falta… A, solo primera asistencia. B, primera asistencia y tratamiento médico o quirúrgico. C, baja laboral de más de quince días."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. La baja laboral no aparece en el tipo, y la sola primera asistencia es lesión leve."
+   "t": "Piénsalo… La B. La baja laboral no aparece en el tipo. Y la sola primera asistencia es lesión leve."
   },
   {
    "s": "A",
-   "t": "Pregunta tres: ¿quién puede cometer el delito de tortura del artículo ciento setenta y cuatro? A, cualquier persona. B, solo autoridad o funcionario público abusando de su cargo. C, solo funcionarios de prisiones."
+   "t": "Pregunta tres. ¿Quién puede cometer el delito de tortura del artículo ciento setenta y cuatro? A, cualquier persona. B, solo autoridad o funcionario público abusando de su cargo. C, solo funcionarios de prisiones."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Los de prisiones y centros de menores están incluidos, pero no son los únicos."
+   "t": "Piénsalo… La B. Los de prisiones y centros de menores están incluidos, sí. Pero no son los únicos."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro: el medio típico de las coacciones es: A, la violencia. B, el engaño. C, el anuncio de un mal futuro."
+   "t": "Pregunta cuatro. El medio típico de las coacciones es… A, la violencia. B, el engaño. C, el anuncio de un mal futuro."
   },
   {
    "s": "B",
@@ -356,7 +452,7 @@
   },
   {
    "s": "A",
-   "t": "Perfecto. Esto ha sido el tema doce; vuelve a escucharlo mañana y verás cómo se queda."
+   "t": "¡Perfecto! Esto ha sido el tema doce. Vuelve a escucharlo mañana y verás cómo se queda."
   },
   {
    "s": "B",

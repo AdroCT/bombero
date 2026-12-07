@@ -8,31 +8,39 @@
   },
   {
    "s": "B",
-   "t": "Hola. Hoy vemos el Título cuarto de la Constitución, artículos noventa y siete a ciento siete, y el Título quinto, del ciento ocho al ciento dieciséis. Además, la Ley cincuenta de mil novecientos noventa y siete, de veintisiete de noviembre, del Gobierno."
-  },
-  {
-   "s": "A",
-   "t": "¿Por qué le importa esto a un policía local?"
+   "t": "¡Hola! Hoy vemos el Título cuarto de la Constitución, artículos noventa y siete a ciento siete. Y el Título quinto, del ciento ocho al ciento dieciséis."
   },
   {
    "s": "B",
-   "t": "Por dos cosas. El artículo ciento cuatro es el que crea las Fuerzas y Cuerpos de Seguridad. Y el ciento dieciséis regula los estados de alarma, excepción y sitio. En un estado de alarma, la Policía Local queda bajo las órdenes directas de la autoridad competente. Lo vivimos en la pandemia."
+   "t": "Y además, la Ley cincuenta de mil novecientos noventa y siete, de veintisiete de noviembre. La Ley del Gobierno."
   },
   {
    "s": "A",
-   "t": "El esquema tiene dos ramas: el Gobierno y sus relaciones con las Cortes. Empezamos por las funciones, artículo noventa y siete."
+   "t": "¿Y esto a un policía local por qué le importa?"
   },
   {
    "s": "B",
-   "t": "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Y ejerce la función ejecutiva y la potestad reglamentaria, de acuerdo con la Constitución y las leyes."
+   "t": "Por dos cosas. Una: el artículo ciento cuatro es el que crea las Fuerzas y Cuerpos de Seguridad. Y dos: el ciento dieciséis regula los estados de alarma, excepción y sitio."
+  },
+  {
+   "s": "B",
+   "t": "En un estado de alarma, la Policía Local queda bajo las órdenes directas de la autoridad competente. Lo vivimos en la pandemia."
   },
   {
    "s": "A",
-   "t": "¿Quién lo compone?"
+   "t": "El esquema tiene dos ramas. El Gobierno, y sus relaciones con las Cortes. Empezamos por las funciones. Artículo noventa y siete."
   },
   {
    "s": "B",
-   "t": "Artículo noventa y ocho: el Presidente, los Vicepresidentes, en su caso, los Ministros y los demás miembros que establezca la ley. La Ley del Gobierno no ha añadido a nadie más. Ojo: los Secretarios de Estado no son miembros del Gobierno, son órganos de colaboración."
+   "t": "El Gobierno dirige la política interior y exterior. La Administración civil y militar. Y la defensa del Estado. Además, ejerce la función ejecutiva y la potestad reglamentaria. De acuerdo con la Constitución y las leyes, claro."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién lo forma?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo noventa y ocho. El Presidente. Los Vicepresidentes, en su caso. Los Ministros. Y los demás miembros que establezca la ley. La Ley del Gobierno no ha añadido a nadie más. Ojo con esto: los Secretarios de Estado no son miembros del Gobierno. Son órganos de colaboración."
   },
   {
    "s": "A",
@@ -40,15 +48,15 @@
   },
   {
    "s": "B",
-   "t": "Ser español, mayor de edad, tener los derechos de sufragio activo y pasivo y no estar inhabilitado para cargo público por sentencia firme. No hace falta ser diputado."
+   "t": "Ser español. Mayor de edad. Tener los derechos de sufragio activo y pasivo. Y no estar inhabilitado para cargo público por sentencia firme. ¿Hace falta ser diputado? No."
   },
   {
    "s": "A",
-   "t": "¿E incompatibilidades?"
+   "t": "¿Y las incompatibilidades?"
   },
   {
    "s": "B",
-   "t": "No pueden ejercer otras funciones representativas que las del mandato parlamentario, ni otra función pública que no derive de su cargo, ni actividad profesional o mercantil. Así que un ministro puede ser diputado, pero no concejal ni abogado en ejercicio."
+   "t": "No pueden ejercer otras funciones representativas que las del mandato parlamentario. Ni otra función pública que no venga de su cargo. Ni actividad profesional o mercantil. O sea: un ministro puede ser diputado. Pero no concejal, ni abogado en ejercicio."
   },
   {
    "s": "A",
@@ -56,7 +64,11 @@
   },
   {
    "s": "B",
-   "t": "En Consejo de Ministros y en Comisiones Delegadas del Gobierno. El Consejo lo convoca y preside el Presidente, y hace de secretario el Ministro de la Presidencia. Sus deliberaciones son secretas. Además hay órganos de apoyo, como la Comisión General de Secretarios de Estado y Subsecretarios, que prepara los asuntos del Consejo pero nunca decide por delegación."
+   "t": "En Consejo de Ministros y en Comisiones Delegadas del Gobierno. El Consejo lo convoca y lo preside el Presidente. El secretario es el Ministro de la Presidencia. Y sus deliberaciones son secretas."
+  },
+  {
+   "s": "B",
+   "t": "Además hay órganos de apoyo. Por ejemplo, la Comisión General de Secretarios de Estado y Subsecretarios. Prepara los asuntos del Consejo. Pero nunca decide por delegación."
   },
   {
    "s": "A",
@@ -64,19 +76,35 @@
   },
   {
    "s": "B",
-   "t": "Dirige la acción del Gobierno y coordina a los demás miembros, sin perjuicio de la responsabilidad directa de cada uno. Entre sus funciones están proponer la disolución de las Cámaras, plantear la cuestión de confianza, proponer el referéndum consultivo, interponer el recurso de inconstitucionalidad y crear o suprimir ministerios."
+   "t": "Dirige la acción del Gobierno y coordina a los demás miembros. Sin perjuicio de la responsabilidad directa de cada uno."
+  },
+  {
+   "s": "B",
+   "t": "Entre sus funciones: proponer la disolución de las Cámaras, plantear la cuestión de confianza, proponer el referéndum consultivo, interponer el recurso de inconstitucionalidad… y crear o suprimir ministerios."
   },
   {
    "s": "A",
-   "t": "Y cómo llega al cargo: la investidura, artículo noventa y nueve."
+   "t": "¿Y cómo llega al cargo? La investidura. Artículo noventa y nueve."
   },
   {
    "s": "B",
-   "t": "Va por pasos. Primero, tras cada renovación del Congreso, el Rey consulta con los representantes de los grupos políticos con representación parlamentaria y, a través del Presidente del Congreso, propone un candidato. Segundo, el candidato expone su programa y pide la confianza."
+   "t": "Va por pasos. Primero: tras cada renovación del Congreso, el Rey consulta con los representantes de los grupos políticos con representación parlamentaria. Y, a través del Presidente del Congreso, propone un candidato."
   },
   {
    "s": "B",
-   "t": "Tercero, en la primera votación necesita mayoría absoluta. Si no la logra, se vota otra vez cuarenta y ocho horas después y basta la mayoría simple. Cuarto, si tampoco, se tramitan nuevas propuestas. Y quinto, si pasan dos meses desde la primera votación sin que nadie obtenga la confianza, el Rey disuelve las dos Cámaras y convoca elecciones, con el refrendo del Presidente del Congreso."
+   "t": "Segundo: el candidato expone su programa y pide la confianza."
+  },
+  {
+   "s": "B",
+   "t": "Tercero: en la primera votación necesita mayoría absoluta. Si no la logra, se vota otra vez cuarenta y ocho horas después. Dos días. Y ahí basta la mayoría simple."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si tampoco sale?"
+  },
+  {
+   "s": "B",
+   "t": "Cuarto: se tramitan nuevas propuestas. Y quinto: si pasan dos meses desde la primera votación sin que nadie obtenga la confianza, el Rey disuelve las dos Cámaras y convoca elecciones. Con el refrendo del Presidente del Congreso."
   },
   {
    "s": "A",
@@ -84,7 +112,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cien: los nombra y separa el Rey, a propuesta del Presidente. Y desde la reforma de la Ley del Gobierno de dos mil veinticuatro, entre vicepresidentes y ministros cada sexo debe suponer al menos el cuarenta por ciento."
+   "t": "Artículo cien. Los nombra y los separa el Rey, a propuesta del Presidente. Y desde la reforma de la Ley del Gobierno de dos mil veinticuatro, entre vicepresidentes y ministros, cada sexo tiene que suponer al menos el cuarenta por ciento."
   },
   {
    "s": "A",
@@ -92,7 +120,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento uno, cuatro causas. Tras celebrarse elecciones generales. Por pérdida de la confianza parlamentaria, es decir, cuestión de confianza negada o moción de censura aprobada. Por dimisión del Presidente. Y por fallecimiento del Presidente. Si cae el Presidente, cae todo el Gobierno."
+   "t": "Artículo ciento uno. Cuatro causas. Uno: tras celebrarse elecciones generales. Dos: por pérdida de la confianza parlamentaria. Es decir, cuestión de confianza negada o moción de censura aprobada. Tres: por dimisión del Presidente. Y cuatro: por fallecimiento del Presidente. Si cae el Presidente… cae todo el Gobierno."
   },
   {
    "s": "A",
@@ -100,31 +128,47 @@
   },
   {
    "s": "B",
-   "t": "Se limita al despacho ordinario de los asuntos, salvo urgencia o interés general acreditados. El Gobierno en funciones no puede aprobar el proyecto de Presupuestos ni presentar proyectos de ley. Y el Presidente en funciones no puede proponer la disolución, ni plantear la cuestión de confianza, ni proponer un referéndum consultivo."
-  },
-  {
-   "s": "A",
-   "t": "La responsabilidad penal, artículo ciento dos."
+   "t": "Se limita al despacho ordinario de los asuntos. Salvo urgencia o interés general acreditados. El Gobierno en funciones no puede aprobar el proyecto de Presupuestos. Ni presentar proyectos de ley."
   },
   {
    "s": "B",
-   "t": "El Presidente y los miembros del Gobierno responden ante la Sala de lo Penal del Tribunal Supremo. Si la acusación es por traición o por un delito contra la seguridad del Estado cometido en el ejercicio de sus funciones, solo puede plantearla una cuarta parte del Congreso y debe aprobarla la mayoría absoluta. Y en esos casos no cabe el indulto."
+   "t": "Y el Presidente en funciones no puede proponer la disolución. Ni plantear la cuestión de confianza. Ni proponer un referéndum consultivo."
   },
   {
    "s": "A",
-   "t": "Ahora la Administración, artículos ciento tres a ciento siete."
+   "t": "Vale. La responsabilidad penal. Artículo ciento dos."
   },
   {
    "s": "B",
-   "t": "Artículo ciento tres punto uno: la Administración sirve con objetividad los intereses generales y actúa según los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho. Y el acceso a la función pública, por mérito y capacidad."
+   "t": "El Presidente y los miembros del Gobierno responden ante la Sala de lo Penal del Tribunal Supremo."
+  },
+  {
+   "s": "B",
+   "t": "¿Y si la acusación es por traición, o por un delito contra la seguridad del Estado cometido en el ejercicio de sus funciones? Entonces solo puede plantearla una cuarta parte del Congreso. Y tiene que aprobarla la mayoría absoluta. Y en esos casos no cabe el indulto."
   },
   {
    "s": "A",
-   "t": "Y el artículo nuestro."
+   "t": "Ahora la Administración. Artículos ciento tres a ciento siete."
   },
   {
    "s": "B",
-   "t": "El ciento cuatro. Las Fuerzas y Cuerpos de Seguridad, bajo la dependencia del Gobierno, tienen como misión proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana. Su régimen se regula por ley orgánica: la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad."
+   "t": "Artículo ciento tres punto uno. La Administración sirve con objetividad los intereses generales. Y actúa según los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación."
+  },
+  {
+   "s": "B",
+   "t": "Con sometimiento pleno a la ley y al Derecho. Y el acceso a la función pública, por mérito y capacidad."
+  },
+  {
+   "s": "A",
+   "t": "Y ahora… el artículo nuestro."
+  },
+  {
+   "s": "B",
+   "t": "¡El ciento cuatro! Las Fuerzas y Cuerpos de Seguridad, bajo la dependencia del Gobierno, tienen una misión. Proteger el libre ejercicio de los derechos y libertades. Y garantizar la seguridad ciudadana."
+  },
+  {
+   "s": "B",
+   "t": "Su régimen se regula por ley orgánica. En concreto, la Ley Orgánica dos de mil novecientos ochenta y seis, de Fuerzas y Cuerpos de Seguridad."
   },
   {
    "s": "A",
@@ -132,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "El ciento cinco, audiencia de los ciudadanos y acceso a archivos. El ciento seis, control judicial de la Administración y responsabilidad patrimonial. Y el ciento siete, el Consejo de Estado, supremo órgano consultivo del Gobierno."
+   "t": "El ciento cinco: audiencia de los ciudadanos y acceso a archivos. El ciento seis: control judicial de la Administración y responsabilidad patrimonial. Y el ciento siete: el Consejo de Estado, supremo órgano consultivo del Gobierno."
   },
   {
    "s": "A",
@@ -140,7 +184,7 @@
   },
   {
    "s": "B",
-   "t": "El Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados. Solidariamente quiere decir todos juntos. Y solo ante el Congreso: el Senado puede preguntar y controlar, pero no puede tumbar al Gobierno."
+   "t": "El Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados. Solidariamente quiere decir todos juntos. Y solo ante el Congreso. El Senado puede preguntar y controlar, sí. Pero no puede tumbar al Gobierno."
   },
   {
    "s": "A",
@@ -148,15 +192,19 @@
   },
   {
    "s": "B",
-   "t": "Las Cámaras pueden pedir información al Gobierno y a cualquier autoridad. Pueden exigir que comparezcan los ministros, que a su vez pueden asistir y hablar en las sesiones. Y hay preguntas e interpelaciones, con un tiempo mínimo semanal. Toda interpelación puede acabar en una moción en la que la Cámara fija su posición."
-  },
-  {
-   "s": "A",
-   "t": "Vamos con la cuestión de confianza, artículo ciento doce."
+   "t": "Las Cámaras pueden pedir información al Gobierno y a cualquier autoridad. Pueden exigir que comparezcan los ministros. Y los ministros, a su vez, pueden asistir y hablar en las sesiones."
   },
   {
    "s": "B",
-   "t": "La plantea el Presidente del Gobierno, previa deliberación del Consejo de Ministros, ante el Congreso. Sobre su programa o sobre una declaración de política general. Y se entiende otorgada con la mayoría simple."
+   "t": "Y luego están las preguntas y las interpelaciones, con un tiempo mínimo semanal. Toda interpelación puede acabar en una moción, en la que la Cámara fija su posición."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con la cuestión de confianza. Artículo ciento doce."
+  },
+  {
+   "s": "B",
+   "t": "La plantea el Presidente del Gobierno ante el Congreso. Previa deliberación del Consejo de Ministros. Sobre su programa, o sobre una declaración de política general. Y se entiende otorgada con mayoría simple."
   },
   {
    "s": "A",
@@ -164,23 +212,27 @@
   },
   {
    "s": "B",
-   "t": "El Gobierno presenta su dimisión al Rey y se abre una nueva investidura por el artículo noventa y nueve."
+   "t": "El Gobierno presenta su dimisión al Rey. Y se abre una nueva investidura por el artículo noventa y nueve."
   },
   {
    "s": "A",
-   "t": "La moción de censura, artículo ciento trece."
+   "t": "La moción de censura. Artículo ciento trece."
   },
   {
    "s": "B",
-   "t": "Es el Congreso quien exige la responsabilidad política del Gobierno. Necesita mayoría absoluta para aprobarse. La tiene que proponer al menos una décima parte de los diputados, treinta y cinco de trescientos cincuenta. Y es constructiva: tiene que incluir un candidato a Presidente."
+   "t": "Aquí es el Congreso quien exige la responsabilidad política del Gobierno. Necesita mayoría absoluta para aprobarse."
+  },
+  {
+   "s": "B",
+   "t": "La tiene que proponer al menos una décima parte de los diputados. Treinta y cinco de trescientos cincuenta. Y es constructiva: tiene que incluir un candidato a Presidente."
   },
   {
    "s": "A",
-   "t": "¿Plazos?"
+   "t": "¿Y los plazos?"
   },
   {
    "s": "B",
-   "t": "No se puede votar hasta pasados cinco días desde que se presenta. Durante los dos primeros días de ese plazo se pueden presentar mociones alternativas. Si no se aprueba, quienes la firmaron no pueden presentar otra en el mismo periodo de sesiones."
+   "t": "No se puede votar hasta que pasen cinco días desde que se presenta. En los dos primeros días de ese plazo se pueden presentar mociones alternativas. ¿Y si no se aprueba? Quienes la firmaron no pueden presentar otra en el mismo periodo de sesiones."
   },
   {
    "s": "A",
@@ -188,39 +240,39 @@
   },
   {
    "s": "B",
-   "t": "El Gobierno dimite y el candidato se entiende investido de la confianza. El Rey lo nombra Presidente directamente, sin otra votación."
+   "t": "El Gobierno dimite. Y el candidato se entiende investido de la confianza. El Rey lo nombra Presidente directamente. Sin otra votación."
   },
   {
    "s": "A",
-   "t": "La disolución anticipada, artículo ciento quince."
+   "t": "¡Anda, directo! Vale. La disolución anticipada. Artículo ciento quince."
   },
   {
    "s": "B",
-   "t": "El Presidente, previa deliberación del Consejo de Ministros y bajo su exclusiva responsabilidad, puede proponer la disolución del Congreso, del Senado o de las Cortes Generales. La decreta el Rey, y el decreto fija la fecha de las elecciones."
+   "t": "El Presidente, previa deliberación del Consejo de Ministros y bajo su exclusiva responsabilidad, puede proponer la disolución del Congreso, del Senado o de las Cortes Generales. La decreta el Rey. Y el decreto fija la fecha de las elecciones."
   },
   {
    "s": "A",
-   "t": "¿Límites?"
+   "t": "¿Tiene límites?"
   },
   {
    "s": "B",
-   "t": "No se puede proponer mientras esté en trámite una moción de censura. No puede haber nueva disolución antes de que pase un año desde la anterior, salvo la del artículo noventa y nueve por investidura fallida. Y no se puede disolver el Congreso mientras esté declarado un estado de alarma, excepción o sitio."
+   "t": "Tres. No se puede proponer mientras esté en trámite una moción de censura. No puede haber nueva disolución antes de que pase un año desde la anterior. Salvo la del artículo noventa y nueve, por investidura fallida. Y no se puede disolver el Congreso mientras esté declarado un estado de alarma, excepción o sitio."
   },
   {
    "s": "A",
-   "t": "Y el final del tema, los estados del artículo ciento dieciséis, que desarrolla la Ley Orgánica cuatro de mil novecientos ochenta y uno."
+   "t": "Y el final del tema: los estados del artículo ciento dieciséis. Los desarrolla la Ley Orgánica cuatro de mil novecientos ochenta y uno."
   },
   {
    "s": "B",
-   "t": "Estado de alarma. Lo declara el Gobierno por decreto en Consejo de Ministros, dando cuenta al Congreso. Dura como máximo quince días, y la prórroga necesita autorización del Congreso. Si afecta solo a una Comunidad, puede pedirlo su Presidente."
+   "t": "Estado de alarma. Lo declara el Gobierno, por decreto en Consejo de Ministros, dando cuenta al Congreso. Dura como máximo quince días. La prórroga necesita autorización del Congreso. Y si afecta solo a una Comunidad, puede pedirlo su Presidente."
   },
   {
    "s": "B",
-   "t": "Estado de excepción. Lo declara el Gobierno, pero con autorización previa del Congreso. Máximo treinta días, prorrogables por otros treinta."
+   "t": "Estado de excepción. Lo declara el Gobierno. Pero con autorización previa del Congreso. Máximo treinta días. Prorrogables por otros treinta."
   },
   {
    "s": "B",
-   "t": "Estado de sitio. Lo declara el Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno. El Congreso fija su ámbito, duración y condiciones."
+   "t": "Y estado de sitio. Lo declara el Congreso, por mayoría absoluta, a propuesta exclusiva del Gobierno. Y el Congreso fija su ámbito, su duración y sus condiciones."
   },
   {
    "s": "A",
@@ -228,15 +280,15 @@
   },
   {
    "s": "B",
-   "t": "En la alarma no se suspenden derechos fundamentales, solo se limitan. La suspensión del artículo cincuenta y cinco cabe en excepción y sitio. Y declarar cualquiera de estos estados no cambia la responsabilidad del Gobierno ni de sus agentes."
+   "t": "En la alarma no se suspenden derechos fundamentales. Solo se limitan. La suspensión del artículo cincuenta y cinco cabe en excepción y en sitio. Y declarar cualquiera de estos estados no cambia la responsabilidad del Gobierno ni de sus agentes."
   },
   {
    "s": "A",
-   "t": "Un ejemplo de servicio."
+   "t": "Dame un ejemplo de servicio."
   },
   {
    "s": "B",
-   "t": "Durante el estado de alarma de dos mil veinte, una patrulla en Castellón controlaba los desplazamientos según el decreto. Lo hacía bajo las órdenes de la autoridad competente designada, y respondiendo de su actuación como siempre. El estado de alarma da más poder, pero no da impunidad."
+   "t": "Estado de alarma de dos mil veinte. Una patrulla en Castellón controla los desplazamientos según el decreto. Lo hace bajo las órdenes de la autoridad competente designada. Y responde de su actuación, como siempre. El estado de alarma da más poder… pero no da impunidad."
   },
   {
    "s": "A",
@@ -244,15 +296,19 @@
   },
   {
    "s": "B",
-   "t": "Para la investidura: absoluta, cuarenta y ocho horas, simple, y dos meses. Imagina un fin de semana de cuarenta y ocho horas entre votación y votación, y dos meses de calendario antes de volver a las urnas."
+   "t": "Para la investidura: absoluta, cuarenta y ocho horas, simple, y dos meses. Imagina un fin de semana de cuarenta y ocho horas entre votación y votación. Y dos meses de calendario antes de volver a las urnas."
   },
   {
    "s": "A",
-   "t": "¿Y para no confundir confianza y censura?"
+   "t": "¿Y para no liar confianza y censura?"
   },
   {
    "s": "B",
-   "t": "La confianza la pide el Presidente, y como es suya, le basta poco: mayoría simple. La censura la piden otros contra él, y como es para echarle, hace falta mucho: mayoría absoluta. Y una décima parte para presentarla, cinco días para votarla, dos para alternativas."
+   "t": "La confianza la pide el Presidente. Como es suya, le basta poco: mayoría simple. La censura la piden otros contra él. Y como es para echarle, hace falta mucho: mayoría absoluta."
+  },
+  {
+   "s": "B",
+   "t": "Y para la censura: una décima parte para presentarla, cinco días para votarla, dos para alternativas."
   },
   {
    "s": "A",
@@ -260,7 +316,7 @@
   },
   {
    "s": "B",
-   "t": "Alarma, quince. Excepción, treinta más treinta. Sitio, lo decide el Congreso. Cuanto más grave, más manda el Congreso: en la alarma solo se le informa, en la excepción autoriza y en el sitio declara."
+   "t": "Alarma, quince. Excepción, treinta más treinta. Sitio, lo decide el Congreso. Fíjate: cuanto más grave, más manda el Congreso. En la alarma, solo se le informa. En la excepción, autoriza. Y en el sitio, declara."
   },
   {
    "s": "A",
@@ -268,7 +324,7 @@
   },
   {
    "s": "B",
-   "t": "La Ley del Gobierno es la Ley cincuenta de mil novecientos noventa y siete, de veintisiete de noviembre. Investidura: mayoría absoluta en la primera votación, y cuarenta y ocho horas después, mayoría simple. Dos meses desde la primera votación para disolver, con refrendo del Presidente del Congreso."
+   "t": "La Ley del Gobierno es la Ley cincuenta de mil novecientos noventa y siete, de veintisiete de noviembre. Investidura: mayoría absoluta en la primera votación. Cuarenta y ocho horas después, mayoría simple. Y dos meses desde la primera votación para disolver, con refrendo del Presidente del Congreso."
   },
   {
    "s": "A",
@@ -284,7 +340,7 @@
   },
   {
    "s": "B",
-   "t": "Un año mínimo entre disoluciones. Alarma, quince días, con prórroga autorizada por el Congreso. Excepción, treinta más treinta. Sitio, el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno. Y el supremo órgano consultivo del Gobierno es el Consejo de Estado."
+   "t": "Un año mínimo entre disoluciones. Alarma: quince días, con prórroga autorizada por el Congreso. Excepción: treinta más treinta. Sitio: el Congreso, por mayoría absoluta, a propuesta exclusiva del Gobierno. Y el supremo órgano consultivo del Gobierno es el Consejo de Estado."
   },
   {
    "s": "A",
@@ -292,15 +348,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la B, mayoría simple, cuarenta y ocho horas después de la primera votación."
+   "t": "Piénsalo… La respuesta es… la B. Mayoría simple. Cuarenta y ocho horas después de la primera votación."
   },
   {
    "s": "A",
-   "t": "Pregunta dos. ¿Cuántos diputados, como mínimo, deben proponer una moción de censura? A, una décima parte. B, una cuarta parte. C, cincuenta diputados."
+   "t": "Pregunta dos. ¿Cuántos diputados, como mínimo, tienen que proponer una moción de censura? A, una décima parte. B, una cuarta parte. C, cincuenta diputados."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la A, una décima parte, que son treinta y cinco. La cuarta parte es para acusar al Gobierno por traición, y cincuenta es para el recurso de inconstitucionalidad."
+   "t": "Piénsalo… Es la A. Una décima parte, que son treinta y cinco. La cuarta parte es para acusar al Gobierno por traición. Y cincuenta es para el recurso de inconstitucionalidad."
   },
   {
    "s": "A",
@@ -308,19 +364,19 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La correcta es la B. Quince días es la alarma, y el sitio lo fija el Congreso."
+   "t": "Piénsalo… La correcta es la B. Quince días es la alarma. Y el sitio lo fija el Congreso."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. El Presidente del Gobierno en funciones: A, puede proponer la disolución de las Cortes. B, puede plantear la cuestión de confianza. C, no puede proponer la convocatoria de un referéndum consultivo."
+   "t": "Pregunta cuatro. El Presidente del Gobierno en funciones… A, puede proponer la disolución de las Cortes. B, puede plantear la cuestión de confianza. C, no puede proponer la convocatoria de un referéndum consultivo."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la C. El Presidente en funciones no puede proponer la disolución, ni plantear la cuestión de confianza, ni proponer un referéndum consultivo."
+   "t": "Piénsalo… Es la C. El Presidente en funciones no puede proponer la disolución. Ni plantear la cuestión de confianza. Ni proponer un referéndum consultivo."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema cuatro. Repasa la diferencia entre confianza y censura, que es la que más cae. Nos oímos en el tema cinco."
+   "t": "Hasta aquí el tema cuatro. Repasa la diferencia entre confianza y censura, que es lo que más cae. ¡Nos oímos en el tema cinco!"
   }
  ]
 }

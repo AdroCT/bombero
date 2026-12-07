@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, esto es Opopodcast, Policía Local de la Comunitat Valenciana. Hoy, tema treinta y cuatro: el Reglamento General de Vehículos y la inspección técnica. Soy Laura."
+   "t": "¡Hola! Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Hoy, tema treinta y cuatro: el Reglamento General de Vehículos y la inspección técnica. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Si en el tema anterior hablábamos del conductor, hoy hablamos del vehículo. En un control pides dos cosas: los papeles del conductor y los del coche. Saber si un vehículo está matriculado, asegurado y con la inspección técnica al día es básico para un policía local."
+   "t": "Y yo, Marcos. En el tema anterior hablábamos del conductor. Hoy, del vehículo. En un control pides dos cosas: los papeles del conductor y los del coche. ¿Está matriculado? ¿Asegurado? ¿Con la inspección técnica al día? Eso es básico para un policía local."
   },
   {
    "s": "A",
@@ -16,15 +16,23 @@
   },
   {
    "s": "B",
-   "t": "El Reglamento General de Vehículos, aprobado por el Real Decreto dos mil ochocientos veintidós de mil novecientos noventa y ocho, de veintitrés de diciembre. Y la inspección técnica tiene su propia norma: el Real Decreto novecientos veinte de dos mil diecisiete, de veintitrés de octubre."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué regula exactamente el Reglamento General de Vehículos?"
+   "t": "El Reglamento General de Vehículos. Lo aprueba el Real Decreto dos mil ochocientos veintidós de mil novecientos noventa y ocho, de veintitrés de diciembre."
   },
   {
    "s": "B",
-   "t": "Las características técnicas, la homologación, la inspección y las autorizaciones de circulación de los vehículos. También las placas de matrícula y el Registro de Vehículos de la Dirección General de Tráfico. Tiene muchos anexos: el segundo, con definiciones y categorías de vehículos, y el decimoctavo, con las placas de matrícula."
+   "t": "Y la inspección técnica tiene su propia norma: el Real Decreto novecientos veinte de dos mil diecisiete, de veintitrés de octubre."
+  },
+  {
+   "s": "A",
+   "t": "Vale. ¿Y qué regula exactamente el Reglamento General de Vehículos?"
+  },
+  {
+   "s": "B",
+   "t": "Las características técnicas, la homologación, la inspección y las autorizaciones de circulación de los vehículos. También las placas de matrícula. Y el Registro de Vehículos de la Dirección General de Tráfico."
+  },
+  {
+   "s": "B",
+   "t": "Tiene muchos anexos. El segundo, con definiciones y categorías de vehículos. Y el decimoctavo, con las placas de matrícula."
   },
   {
    "s": "A",
@@ -32,7 +40,11 @@
   },
   {
    "s": "B",
-   "t": "Que un vehículo, para circular, tiene que estar homologado, cumplir las condiciones técnicas y tener autorización administrativa, que es el permiso de circulación. Igual que el conductor necesita su permiso de conducir, el coche necesita el suyo."
+   "t": "Que un vehículo, para circular, tiene que estar homologado. Tiene que cumplir las condiciones técnicas. Y tiene que tener autorización administrativa, que es el permiso de circulación."
+  },
+  {
+   "s": "B",
+   "t": "Míralo así: igual que el conductor necesita su permiso de conducir, el coche necesita el suyo."
   },
   {
    "s": "A",
@@ -40,7 +52,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo veinticinco. Es el documento que habilita al vehículo para circular e identifica a su titular. Lo expide la Jefatura Provincial de Tráfico. Ojo con la diferencia: el permiso de conducir es de la persona, y el permiso de circulación es del vehículo."
+   "t": "Artículo veinticinco. Es el documento que habilita al vehículo para circular, e identifica a su titular. Lo expide la Jefatura Provincial de Tráfico."
+  },
+  {
+   "s": "B",
+   "t": "Ojo con la diferencia. El permiso de conducir es de la persona. El permiso de circulación es del vehículo."
   },
   {
    "s": "A",
@@ -48,7 +64,15 @@
   },
   {
    "s": "B",
-   "t": "Se pide en la Jefatura Provincial del domicilio del titular, a partir del artículo veintiocho. Hay que aportar tres cosas clave: la tarjeta de inspección técnica, o ficha técnica; el justificante del Impuesto Especial sobre Determinados Medios de Transporte, que es el impuesto de matriculación; y el del Impuesto sobre Vehículos de Tracción Mecánica, que es el impuesto municipal de circulación. Además del documento de identidad y la prueba de que el coche es suyo."
+   "t": "Se pide en la Jefatura Provincial del domicilio del titular, a partir del artículo veintiocho. Hay que aportar tres cosas clave. La primera, la tarjeta de inspección técnica, o ficha técnica."
+  },
+  {
+   "s": "B",
+   "t": "La segunda, el justificante del Impuesto Especial sobre Determinados Medios de Transporte. Que es el impuesto de matriculación. Y la tercera, el del Impuesto sobre Vehículos de Tracción Mecánica. O sea, el impuesto municipal de circulación."
+  },
+  {
+   "s": "B",
+   "t": "Además, claro, del documento de identidad. Y la prueba de que el coche es suyo."
   },
   {
    "s": "A",
@@ -56,11 +80,11 @@
   },
   {
    "s": "B",
-   "t": "La matrícula ordinaria tiene cuatro cifras y tres letras, sin vocales y sin la eñe ni la cu. Fondo blanco, letras negras y, a la izquierda, la franja azul europea con la letra e de España. Los ciclomotores llevan placa de fondo amarillo y empiezan por la letra ce."
+   "t": "La matrícula ordinaria tiene cuatro cifras y tres letras. Sin vocales, y sin la eñe ni la cu. Fondo blanco, letras negras. Y a la izquierda, la franja azul europea, con la letra e de España."
   },
   {
    "s": "B",
-   "t": "Los remolques y semirremolques de más de setecientos cincuenta kilos llevan placa de fondo rojo con la letra erre. Los vehículos especiales llevan la letra e delante. Y los vehículos históricos, la letra hache."
+   "t": "Los ciclomotores llevan placa de fondo amarillo, y empiezan por la letra ce. Los remolques y semirremolques de más de setecientos cincuenta kilos, placa de fondo rojo con la letra erre. Los vehículos especiales llevan la letra e delante. Y los históricos, la letra hache."
   },
   {
    "s": "A",
@@ -68,7 +92,11 @@
   },
   {
    "s": "B",
-   "t": "En Vila-real ves un tractor agrícola circulando por un camino urbano. Su placa empieza por e: es un vehículo especial. Y si ves un remolque grande con placa roja y una erre, sabes que pasa de setecientos cincuenta kilos y necesita su propia matrícula."
+   "t": "En Vila-real ves un tractor agrícola por un camino urbano. Su placa empieza por e: es un vehículo especial."
+  },
+  {
+   "s": "B",
+   "t": "Y si ves un remolque grande con placa roja y una erre, ya lo sabes. Pasa de setecientos cincuenta kilos y necesita su propia matrícula."
   },
   {
    "s": "A",
@@ -76,15 +104,27 @@
   },
   {
    "s": "B",
-   "t": "Artículos treinta y dos a treinta y cuatro. El vendedor, el transmitente, debe notificar la venta a Tráfico en diez días. Si no lo hace, sigue respondiendo como titular. Y el comprador, el adquirente, debe pedir el cambio de titularidad en treinta días. Hay que estar al corriente del impuesto municipal de circulación y no tener cargas que lo impidan."
-  },
-  {
-   "s": "A",
-   "t": "Ejemplo."
+   "t": "Artículos treinta y dos a treinta y cuatro. El vendedor, el transmitente, debe notificar la venta a Tráfico en diez días. Si no lo hace, sigue respondiendo como titular."
   },
   {
    "s": "B",
-   "t": "Un vecino de Ontinyent vende su coche a un amigo y no lo notifica. El amigo aparca mal todos los días. ¿A quién le llegan las multas? Al vendedor, que sigue figurando como titular. Por eso hay que notificar en diez días."
+   "t": "Y el comprador, el adquirente, debe pedir el cambio de titularidad en treinta días. Eso sí, hay que estar al corriente del impuesto municipal de circulación. Y no tener cargas que lo impidan."
+  },
+  {
+   "s": "A",
+   "t": "Dame un ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Un vecino de Ontinyent vende su coche a un amigo. Y no lo notifica. El amigo aparca mal todos los días. ¿A quién le llegan las multas?"
+  },
+  {
+   "s": "A",
+   "t": "Al vendedor, me imagino."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Al vendedor, que sigue figurando como titular. Por eso hay que notificar en diez días."
   },
   {
    "s": "A",
@@ -92,7 +132,11 @@
   },
   {
    "s": "B",
-   "t": "Hay de dos tipos principales. La baja definitiva, artículo treinta y cinco: el vehículo se entrega en un Centro Autorizado de Tratamiento, que es el desguace autorizado. Ese centro expide el certificado de destrucción y tramita la baja. Y la baja temporal, artículo treinta y seis: voluntaria, cuando el dueño deja de usar el coche un tiempo; por sustracción, con denuncia de robo; o por entrega a un compraventa. La temporal se puede levantar."
+   "t": "Hay dos tipos principales. La baja definitiva, artículo treinta y cinco. El vehículo se entrega en un Centro Autorizado de Tratamiento, que es el desguace autorizado. Ese centro expide el certificado de destrucción y tramita la baja."
+  },
+  {
+   "s": "B",
+   "t": "Y la baja temporal, artículo treinta y seis. Puede ser voluntaria, cuando el dueño deja de usar el coche un tiempo. Por sustracción, con denuncia de robo. O por entrega a un compraventa. La temporal se puede levantar."
   },
   {
    "s": "A",
@@ -100,7 +144,15 @@
   },
   {
    "s": "B",
-   "t": "Del vehículo: el permiso de circulación y la tarjeta de inspección técnica en vigor. Del conductor: su permiso de conducir. ¿Y el seguro obligatorio? No hace falta llevar el recibo. Los agentes comprueban si está en vigor consultando el Fichero Informativo de Vehículos Asegurados, el FIVA, que se dice fiva."
+   "t": "Del vehículo: el permiso de circulación y la tarjeta de inspección técnica en vigor. Del conductor: su permiso de conducir."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el seguro obligatorio?"
+  },
+  {
+   "s": "B",
+   "t": "No hace falta llevar el recibo. Los agentes comprueban si está en vigor consultando el Fichero Informativo de Vehículos Asegurados. El FIVA, que se dice fiva."
   },
   {
    "s": "A",
@@ -108,15 +160,15 @@
   },
   {
    "s": "B",
-   "t": "Es infracción grave, con multa de doscientos euros. Y si la inspección técnica ha salido desfavorable o negativa, la cosa se complica: puede ser grave o muy grave según el caso, y el vehículo puede quedar inmovilizado."
+   "t": "Es infracción grave. Multa de doscientos euros. Y si la inspección técnica ha salido desfavorable o negativa, la cosa se complica. Puede ser grave o muy grave según el caso. Y el vehículo puede quedar inmovilizado."
   },
   {
    "s": "A",
-   "t": "Pasamos a la inspección técnica de vehículos, la famosa i-te-uve."
+   "t": "Pasamos a la inspección técnica de vehículos. La famosa i-te-uve."
   },
   {
    "s": "B",
-   "t": "Su objeto es comprobar de forma periódica que los vehículos cumplen las condiciones técnicas de seguridad y medioambientales. La hacen las estaciones de inspección técnica autorizadas por las comunidades autónomas."
+   "t": "Su objeto es comprobar, de forma periódica, que los vehículos cumplen las condiciones técnicas de seguridad y medioambientales. La hacen las estaciones de inspección técnica autorizadas por las comunidades autónomas."
   },
   {
    "s": "A",
@@ -132,7 +184,7 @@
   },
   {
    "s": "B",
-   "t": "Se puede pasar la inspección hasta treinta días naturales antes de que venza, y se conserva la fecha original. O sea, no pierdes días por adelantarte."
+   "t": "Se puede pasar la inspección hasta treinta días naturales antes de que venza. Y se conserva la fecha original. O sea, no pierdes días por adelantarte."
   },
   {
    "s": "A",
@@ -140,11 +192,19 @@
   },
   {
    "s": "B",
-   "t": "Vamos por vehículos. Turismo de uso particular: exento hasta los cuatro años. De cuatro a diez años, cada dos años. Y con más de diez años, cada año. Motocicletas: exentas hasta los cuatro años y después cada dos años. Ciclomotores: exentos hasta los tres años, y después cada dos años."
+   "t": "Vamos por vehículos. Turismo de uso particular: exento hasta los cuatro años. De cuatro a diez años, cada dos años. Y con más de diez años… cada año."
   },
   {
    "s": "B",
-   "t": "Furgonetas y camiones ligeros, hasta tres mil quinientos kilos: exentos hasta los dos años, cada dos años hasta los seis, anual hasta los diez, y cada seis meses a partir de diez años. Camiones de más de tres mil quinientos kilos: anual hasta los diez años y semestral después."
+   "t": "Motocicletas: exentas hasta los cuatro años, y después cada dos años. Ciclomotores: exentos hasta los tres años, y después cada dos años."
+  },
+  {
+   "s": "B",
+   "t": "Furgonetas y camiones ligeros, hasta tres mil quinientos kilos: exentos hasta los dos años. Cada dos años hasta los seis. Anual hasta los diez. Y cada seis meses a partir de diez años."
+  },
+  {
+   "s": "B",
+   "t": "Camiones de más de tres mil quinientos kilos: anual hasta los diez años. Y semestral después."
   },
   {
    "s": "A",
@@ -152,19 +212,23 @@
   },
   {
    "s": "B",
-   "t": "Autobuses, taxis, ambulancias y vehículos de alquiler con conductor: anual hasta los cinco años y semestral a partir de los cinco. Tiene lógica: llevan pasajeros y hacen muchos kilómetros, así que se revisan más."
+   "t": "Autobuses, taxis, ambulancias y vehículos de alquiler con conductor: anual hasta los cinco años. Y semestral a partir de los cinco. Tiene lógica. Llevan pasajeros y hacen muchos kilómetros, así que se revisan más."
   },
   {
    "s": "A",
-   "t": "Hablemos de los resultados, artículo diez."
+   "t": "Hablemos de los resultados. Artículo diez."
   },
   {
    "s": "B",
-   "t": "Hay tres. Favorable: sin defectos o solo con defectos leves. Hay que arreglarlos, pero no hace falta volver. Desfavorable: hay defectos graves. Se tienen dos meses como máximo para arreglarlos y volver a la estación, y mientras tanto el vehículo solo puede circular para ir al taller y volver a la inspección."
+   "t": "Hay tres. Favorable: sin defectos, o solo con defectos leves. Hay que arreglarlos, pero no hace falta volver."
   },
   {
    "s": "B",
-   "t": "Y negativa: hay defectos muy graves. El vehículo no puede circular por sus propios medios. Tiene que ir en grúa al taller y luego a la estación. Si no se subsanan los defectos en plazo, la estación lo comunica a Tráfico."
+   "t": "Desfavorable: hay defectos graves. Hay dos meses como máximo para arreglarlos y volver a la estación. Y mientras tanto, el vehículo solo puede circular para ir al taller y volver a la inspección."
+  },
+  {
+   "s": "B",
+   "t": "Y negativa: hay defectos muy graves. El vehículo no puede circular por sus propios medios. Tiene que ir en grúa al taller, y luego a la estación. Si no se subsanan los defectos en plazo, la estación lo comunica a Tráfico."
   },
   {
    "s": "A",
@@ -172,7 +236,11 @@
   },
   {
    "s": "B",
-   "t": "En un control en Benidorm paras una furgoneta. Consultas y ves que su inspección salió negativa la semana pasada. Ese vehículo no podía circular por sus medios: denuncia e inmovilización. Si fuera desfavorable y el conductor te enseña la cita del taller, podría ir justo de camino."
+   "t": "Control en Benidorm. Paras una furgoneta. Consultas, y ves que su inspección salió negativa la semana pasada. Ese vehículo no podía circular por sus medios. Denuncia e inmovilización."
+  },
+  {
+   "s": "B",
+   "t": "Ahora bien, si fuera desfavorable y el conductor te enseña la cita del taller… podría ir justo de camino."
   },
   {
    "s": "A",
@@ -180,7 +248,11 @@
   },
   {
    "s": "B",
-   "t": "El distintivo de inspección técnica se pone en el ángulo superior derecho del parabrisas. Por último, existe la inspección técnica en carretera, regulada por el Real Decreto quinientos sesenta y tres de dos mil diecisiete. Son controles sin previo aviso a camiones y autobuses en la vía pública."
+   "t": "El distintivo de inspección técnica va en el ángulo superior derecho del parabrisas."
+  },
+  {
+   "s": "B",
+   "t": "Y por último, existe la inspección técnica en carretera. La regula el Real Decreto quinientos sesenta y tres de dos mil diecisiete. Son controles sin previo aviso a camiones y autobuses en la vía pública."
   },
   {
    "s": "A",
@@ -188,7 +260,7 @@
   },
   {
    "s": "B",
-   "t": "Para el turismo, piensa en cuatro y diez. Cuatro años de libertad, de cuatro a diez cada dos años, y a partir de diez, cada año. El coche, cuanto más viejo, más va al médico."
+   "t": "Para el turismo, piensa en cuatro y diez. Cuatro años de libertad. De cuatro a diez, cada dos años. Y a partir de diez, cada año. El coche, cuanto más viejo, más va al médico."
   },
   {
    "s": "A",
@@ -204,7 +276,7 @@
   },
   {
    "s": "B",
-   "t": "Diez y treinta: el vendedor tiene prisa, diez días; el comprador tiene un mes, treinta días. Y para las placas: ce amarilla de ciclomotor, erre roja de remolque, e de especial y hache de histórico."
+   "t": "Diez y treinta. El vendedor tiene prisa: diez días. El comprador tiene un mes: treinta días. Y para las placas: ce amarilla de ciclomotor, erre roja de remolque, e de especial y hache de histórico."
   },
   {
    "s": "A",
@@ -212,7 +284,7 @@
   },
   {
    "s": "B",
-   "t": "Favorable, sigues. Desfavorable, dos meses para arreglarlo y solo al taller. Negativa, en grúa. Cuanto peor el defecto, menos te mueves."
+   "t": "Favorable, sigues. Desfavorable, dos meses para arreglarlo, y solo al taller. Negativa, en grúa. Cuanto peor el defecto, menos te mueves."
   },
   {
    "s": "A",
@@ -220,11 +292,11 @@
   },
   {
    "s": "B",
-   "t": "La inspección técnica la regula el Real Decreto novecientos veinte de dos mil diecisiete. Primera inspección de un turismo particular: a los cuatro años. Turismo de más de diez años: anual. Autobús de más de cinco años: semestral. Ciclomotor: primera a los tres años y luego cada dos."
+   "t": "La inspección técnica la regula el Real Decreto novecientos veinte de dos mil diecisiete. Primera inspección de un turismo particular: a los cuatro años. Turismo de más de diez años: anual. Autobús de más de cinco años: semestral. Ciclomotor: primera a los tres años, y luego cada dos."
   },
   {
    "s": "B",
-   "t": "Plazo para arreglar defectos graves: dos meses. Defectos muy graves: resultado negativo, no puede circular por sus medios. Se puede adelantar la inspección treinta días naturales sin perder la fecha. El vendedor notifica la venta en diez días, y el comprador pide el cambio en treinta."
+   "t": "Plazo para arreglar defectos graves: dos meses. Defectos muy graves: resultado negativo, no puede circular por sus medios. Se puede adelantar la inspección treinta días naturales sin perder la fecha. El vendedor notifica la venta en diez días. Y el comprador pide el cambio en treinta."
   },
   {
    "s": "B",
@@ -236,7 +308,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, a los cuatro años. Luego cada dos años hasta los diez, y después cada año."
+   "t": "Piénsalo… La B, a los cuatro años. Luego cada dos años hasta los diez. Y después, cada año."
   },
   {
    "s": "A",
@@ -244,7 +316,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, dos meses. Y mientras tanto solo puede circular para ir al taller y volver a la estación."
+   "t": "Piénsalo… La B, dos meses. Y mientras tanto, solo puede circular para ir al taller y volver a la estación."
   },
   {
    "s": "A",
@@ -260,11 +332,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. El conductor no está obligado a llevar el recibo: la vigencia del seguro se consulta en el fiva."
+   "t": "Piénsalo… La B. El conductor no está obligado a llevar el recibo. La vigencia del seguro se consulta en el fiva."
   },
   {
    "s": "A",
-   "t": "Esto ha sido el tema treinta y cuatro: ponle a tu estudio la misma revisión que a un coche, y llegarás al examen sin defectos. Hasta pronto."
+   "t": "Esto ha sido el tema treinta y cuatro. Ponle a tu estudio la misma revisión que a un coche… y llegarás al examen sin defectos. ¡Hasta pronto!"
   }
  ]
 }

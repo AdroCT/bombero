@@ -4,11 +4,19 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema veintinueve. Primera parte de la Policía Local valenciana: las declaraciones internacionales sobre policía y la Ley de Coordinación, con su estructura, escalas, uniforme, acreditación, armamento, derechos y deberes."
+   "t": "Hola, bienvenidos. Esto es Opopodcast, Policía Local de la Comunitat Valenciana, tema veintinueve. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Este tema es el retrato de tu futuro cuerpo: en qué escala entras, qué uniforme llevas, cuándo te pueden retirar el arma y qué derechos tienes. Y las declaraciones internacionales caen casi siempre con fechas y números."
+   "t": "Y yo Marcos."
+  },
+  {
+   "s": "A",
+   "t": "Hoy, primera parte de la Policía Local valenciana. Las declaraciones internacionales sobre policía. Y la Ley de Coordinación, con su estructura, escalas, uniforme, acreditación, armamento, derechos y deberes."
+  },
+  {
+   "s": "B",
+   "t": "Este tema es el retrato de tu futuro cuerpo. En qué escala entras, qué uniforme llevas, cuándo te pueden retirar el arma y qué derechos tienes. Y las declaraciones internacionales caen casi siempre… con fechas y números."
   },
   {
    "s": "A",
@@ -16,15 +24,19 @@
   },
   {
    "s": "B",
-   "t": "El Código de Conducta para Funcionarios Encargados de Hacer Cumplir la Ley, de Naciones Unidas. Lo aprobó la Asamblea General en la resolución treinta y cuatro, ciento sesenta y nueve, de diecisiete de diciembre de mil novecientos setenta y nueve. Tiene ocho artículos, cada uno con comentarios."
-  },
-  {
-   "s": "A",
-   "t": "¿Quién es funcionario encargado de hacer cumplir la ley?"
+   "t": "El Código de Conducta para Funcionarios Encargados de Hacer Cumplir la Ley, de Naciones Unidas. Lo aprobó la Asamblea General en la resolución treinta y cuatro, ciento sesenta y nueve. De diecisiete de diciembre de mil novecientos setenta y nueve."
   },
   {
    "s": "B",
-   "t": "Todos los agentes que ejercen funciones de policía, especialmente las facultades de arresto o detención. Incluso militares, si las ejercen. Así que un agente de Torrevieja está incluido."
+   "t": "Tiene ocho artículos. Cada uno con comentarios."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién es funcionario encargado de hacer cumplir la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Todos los agentes que ejercen funciones de policía. Especialmente las facultades de arresto o detención. Incluso militares, si las ejercen. Así que un agente de Torrevieja está incluido."
   },
   {
    "s": "A",
@@ -32,7 +44,11 @@
   },
   {
    "s": "B",
-   "t": "Uno, cumplir los deberes que impone la ley, sirviendo a la comunidad. Dos, respetar y proteger la dignidad humana y los derechos humanos. Tres, usar la fuerza solo cuando sea estrictamente necesario y en la medida que lo requiera la tarea. Cuatro, mantener en secreto las cuestiones confidenciales, salvo que el deber o la justicia exijan lo contrario."
+   "t": "Uno, cumplir los deberes que impone la ley, sirviendo a la comunidad. Dos, respetar y proteger la dignidad humana y los derechos humanos."
+  },
+  {
+   "s": "B",
+   "t": "Tres, usar la fuerza solo cuando sea estrictamente necesario, y en la medida que lo requiera la tarea. Cuatro, mantener en secreto las cuestiones confidenciales. Salvo que el deber o la justicia exijan lo contrario."
   },
   {
    "s": "A",
@@ -40,7 +56,11 @@
   },
   {
    "s": "B",
-   "t": "Cinco, prohibición absoluta de la tortura y los tratos crueles, inhumanos o degradantes, sin que puedan invocarse órdenes superiores ni circunstancias especiales, como guerra o emergencia pública. Seis, proteger la salud de las personas bajo custodia y darles atención médica. Siete, no cometer actos de corrupción y combatirlos. Y ocho, respetar la ley y el Código, y denunciar las violaciones a los superiores."
+   "t": "Cinco, prohibición absoluta de la tortura y los tratos crueles, inhumanos o degradantes. Sin que puedan invocarse órdenes superiores ni circunstancias especiales, como guerra o emergencia pública."
+  },
+  {
+   "s": "B",
+   "t": "Seis, proteger la salud de las personas bajo custodia, y darles atención médica. Siete, no cometer actos de corrupción, y combatirlos. Y ocho, respetar la ley y el Código, y denunciar las violaciones a los superiores."
   },
   {
    "s": "A",
@@ -48,7 +68,15 @@
   },
   {
    "s": "B",
-   "t": "La Declaración sobre la Policía, resolución seiscientos noventa de la Asamblea Parlamentaria del Consejo de Europa, de ocho de mayo de mil novecientos setenta y nueve. Mismo año que la de Naciones Unidas, pero unos meses antes. Tiene tres partes: A, Ética; B, Estatuto; y C, guerra y otras situaciones de emergencia, y ocupación por una potencia extranjera."
+   "t": "La Declaración sobre la Policía. Resolución seiscientos noventa de la Asamblea Parlamentaria del Consejo de Europa, de ocho de mayo de mil novecientos setenta y nueve."
+  },
+  {
+   "s": "A",
+   "t": "¡Anda! El mismo año que la de Naciones Unidas."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Pero unos meses antes. Tiene tres partes. A, Ética. B, Estatuto. Y C, guerra y otras situaciones de emergencia, y ocupación por una potencia extranjera."
   },
   {
    "s": "A",
@@ -56,7 +84,11 @@
   },
   {
    "s": "B",
-   "t": "Que el policía actúa con integridad, imparcialidad y dignidad, y rechaza la corrupción. Que no ejecutará órdenes ilegales ni será sancionado por negarse. Que está prohibida la tortura. Que no colaborará en detener a personas buscadas por su raza, religión o ideas políticas. Y que responde personalmente de sus actos y omisiones, incluidas las órdenes ilegales que dé."
+   "t": "Que el policía actúa con integridad, imparcialidad y dignidad, y rechaza la corrupción. Que no ejecutará órdenes ilegales, ni será sancionado por negarse. Que está prohibida la tortura."
+  },
+  {
+   "s": "B",
+   "t": "Que no colaborará en detener a personas buscadas por su raza, religión o ideas políticas. Y que responde personalmente de sus actos y omisiones. Incluidas las órdenes ilegales que dé."
   },
   {
    "s": "A",
@@ -64,7 +96,11 @@
   },
   {
    "s": "B",
-   "t": "El estatuto reconoce el derecho a formación, incluida en derechos humanos, a una remuneración justa, a asociarse en organizaciones profesionales, a la defensa en procesos derivados del servicio y a ser indemnizado por daños sufridos en acto de servicio. Y la parte C dice que en caso de guerra u ocupación el policía sigue protegiendo a la población civil y no tiene la condición de combatiente."
+   "t": "El estatuto reconoce el derecho a formación, incluida en derechos humanos. A una remuneración justa. A asociarse en organizaciones profesionales. A la defensa en procesos derivados del servicio. Y a ser indemnizado por daños sufridos en acto de servicio."
+  },
+  {
+   "s": "B",
+   "t": "Y la parte C dice que, en caso de guerra u ocupación, el policía sigue protegiendo a la población civil. Y no tiene la condición de combatiente."
   },
   {
    "s": "A",
@@ -72,7 +108,11 @@
   },
   {
    "s": "B",
-   "t": "El Código Europeo de Ética de la Policía, recomendación del Comité de Ministros del Consejo de Europa, de diecinueve de septiembre de dos mil uno. Fíjate: la Declaración es de la Asamblea Parlamentaria, y el Código Europeo, del Comité de Ministros."
+   "t": "El Código Europeo de Ética de la Policía. Recomendación del Comité de Ministros del Consejo de Europa, de diecinueve de septiembre de dos mil uno."
+  },
+  {
+   "s": "B",
+   "t": "Y fíjate, que aquí se lía la gente. La Declaración es de la Asamblea Parlamentaria. El Código Europeo, del Comité de Ministros."
   },
   {
    "s": "A",
@@ -88,7 +128,11 @@
   },
   {
    "s": "B",
-   "t": "Que la policía debe estar claramente separada de jueces y fiscales, tener una organización civil, usar la fuerza solo en caso de absoluta necesidad, identificarse, respetar la presunción de inocencia y someterse a control. La idea central es ganarse la confianza de la población."
+   "t": "Que la policía debe estar claramente separada de jueces y fiscales. Tener una organización civil. Usar la fuerza solo en caso de absoluta necesidad. Identificarse. Respetar la presunción de inocencia. Y someterse a control."
+  },
+  {
+   "s": "B",
+   "t": "La idea central es… ganarse la confianza de la población."
   },
   {
    "s": "A",
@@ -96,7 +140,11 @@
   },
   {
    "s": "B",
-   "t": "Ley diecisiete de dos mil diecisiete, de trece de diciembre, de la Generalitat, de Coordinación de Policías Locales de la Comunitat Valenciana. Derogó la anterior, la Ley seis de mil novecientos noventa y nueve. Se apoya en el artículo ciento cuarenta y ocho de la Constitución, que permite a las comunidades autónomas coordinar las policías locales."
+   "t": "Ley diecisiete de dos mil diecisiete, de trece de diciembre, de la Generalitat, de Coordinación de Policías Locales de la Comunitat Valenciana. Derogó la anterior, la Ley seis de mil novecientos noventa y nueve."
+  },
+  {
+   "s": "B",
+   "t": "Se apoya en el artículo ciento cuarenta y ocho de la Constitución, que permite a las comunidades autónomas coordinar las policías locales."
   },
   {
    "s": "A",
@@ -104,15 +152,23 @@
   },
   {
    "s": "B",
-   "t": "Establecer los criterios básicos para coordinar las policías locales de la Comunitat Valenciana, sin perjuicio de su dependencia de las autoridades municipales. Y sus objetivos son adecuar la formación y la organización a sus cometidos, garantizar la homogeneidad de medios personales, técnicos y materiales, y mejorar la profesionalidad y la eficacia."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué hace la Generalitat al coordinar?"
+   "t": "Establecer los criterios básicos para coordinar las policías locales de la Comunitat Valenciana. Sin perjuicio de su dependencia de las autoridades municipales."
   },
   {
    "s": "B",
-   "t": "Fija una norma marco a la que se ajustan los reglamentos municipales de Policía Local. Establece bases uniformes de formación, selección, promoción y movilidad, desarrolladas por el Decreto ciento setenta y nueve de dos mil veintiuno del Consell. Homogeneiza uniformidad, medios técnicos, vehículos y comunicaciones. Y regula derechos, deberes y régimen disciplinario. La formación la da el Instituto Valenciano de Seguridad Pública y Emergencias, que verás en el tema treinta."
+   "t": "¿Y sus objetivos? Adecuar la formación y la organización a sus cometidos. Garantizar la homogeneidad de medios personales, técnicos y materiales. Y mejorar la profesionalidad y la eficacia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hace la Generalitat al coordinar?"
+  },
+  {
+   "s": "B",
+   "t": "Fija una norma marco a la que se ajustan los reglamentos municipales de Policía Local. Establece bases uniformes de formación, selección, promoción y movilidad, desarrolladas por el Decreto ciento setenta y nueve de dos mil veintiuno del Consell."
+  },
+  {
+   "s": "B",
+   "t": "Homogeneiza uniformidad, medios técnicos, vehículos y comunicaciones. Y regula derechos, deberes y régimen disciplinario. La formación la da el Instituto Valenciano de Seguridad Pública y Emergencias, que verás en el tema treinta."
   },
   {
    "s": "A",
@@ -120,7 +176,11 @@
   },
   {
    "s": "B",
-   "t": "La Comisión de Coordinación de Policías Locales de la Comunitat Valenciana es el máximo órgano de participación institucional, de naturaleza consultiva y deliberante. En ella están la Generalitat, los municipios a través de la Federación Valenciana de Municipios y Provincias, y los sindicatos."
+   "t": "La Comisión de Coordinación de Policías Locales de la Comunitat Valenciana es el máximo órgano de participación institucional. De naturaleza consultiva y deliberante."
+  },
+  {
+   "s": "B",
+   "t": "En ella están la Generalitat. Los municipios, a través de la Federación Valenciana de Municipios y Provincias. Y los sindicatos."
   },
   {
    "s": "A",
@@ -136,7 +196,11 @@
   },
   {
    "s": "B",
-   "t": "Institutos armados de naturaleza civil, con estructura jerarquizada, como dice la ley estatal. Sus miembros son funcionarios de carrera y agentes de la autoridad. La autoridad superior es el alcalde o el concejal en quien delegue, y la jefatura inmediata y operativa la tiene el funcionario de mayor categoría de la plantilla, el jefe del cuerpo."
+   "t": "Institutos armados de naturaleza civil, con estructura jerarquizada. Como dice la ley estatal. Sus miembros son funcionarios de carrera y agentes de la autoridad."
+  },
+  {
+   "s": "B",
+   "t": "La autoridad superior es el alcalde, o el concejal en quien delegue. Y la jefatura inmediata y operativa la tiene el funcionario de mayor categoría de la plantilla. El jefe del cuerpo."
   },
   {
    "s": "A",
@@ -144,7 +208,15 @@
   },
   {
    "s": "B",
-   "t": "El término municipal, salvo emergencias. Y el servicio se presta de forma directa por funcionarios: no cabe la gestión indirecta. Un ayuntamiento no puede contratar una empresa privada para hacer de Policía Local."
+   "t": "El término municipal, salvo emergencias. Y el servicio se presta de forma directa por funcionarios. No cabe la gestión indirecta."
+  },
+  {
+   "s": "A",
+   "t": "O sea, nada de privatizarlo."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Un ayuntamiento no puede contratar una empresa privada para hacer de Policía Local."
   },
   {
    "s": "A",
@@ -152,15 +224,23 @@
   },
   {
    "s": "B",
-   "t": "Cuatro escalas. La escala superior, con las categorías de comisario principal y comisario, grupo A uno. La escala técnica, con intendente e inspector, grupo A dos. La escala ejecutiva, con la categoría de oficial, grupo B. Y la escala básica, con la categoría de agente, grupo C uno."
-  },
-  {
-   "s": "A",
-   "t": "O sea, que tú entras como agente, escala básica, C uno."
+   "t": "Cuatro escalas. La escala superior, con las categorías de comisario principal y comisario. Grupo A uno. La escala técnica, con intendente e inspector. Grupo A dos."
   },
   {
    "s": "B",
-   "t": "Exacto. Y la titulación va en paralelo: para agente, bachiller o técnico; para oficial, técnico superior; para la técnica, grado o diplomatura; y para la superior, grado o licenciatura. Una curiosidad: los antiguos intendente general e intendente principal de la ley anterior hoy se llaman comisario principal y comisario."
+   "t": "La escala ejecutiva, con la categoría de oficial. Grupo B. Y la escala básica, con la categoría de agente. Grupo C uno."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que tú entras como agente. Escala básica, C uno."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y la titulación va en paralelo. Para agente, bachiller o técnico. Para oficial, técnico superior. Para la técnica, grado o diplomatura. Y para la superior, grado o licenciatura."
+  },
+  {
+   "s": "B",
+   "t": "Una curiosidad. Los antiguos intendente general e intendente principal de la ley anterior hoy se llaman comisario principal y comisario."
   },
   {
    "s": "A",
@@ -168,7 +248,7 @@
   },
   {
    "s": "B",
-   "t": "Sí. En cada municipio hay un cuerpo único llamado cuerpo de Policía Local. La existencia de una categoría exige la de la inmediatamente inferior: no puede haber inspector sin oficial. Y los cuerpos estarán integrados, al menos, por cinco agentes."
+   "t": "Sí. En cada municipio hay un cuerpo único, llamado cuerpo de Policía Local. La existencia de una categoría exige la de la inmediatamente inferior: no puede haber inspector sin oficial. Y los cuerpos estarán integrados, al menos, por cinco agentes."
   },
   {
    "s": "A",
@@ -176,7 +256,11 @@
   },
   {
    "s": "B",
-   "t": "A la categoría de agente, por turno libre mediante oposición. Después, curso selectivo en el Instituto Valenciano de Seguridad Pública y Emergencias, y mientras tanto eres funcionario en prácticas de tu ayuntamiento. A las demás categorías se llega por promoción interna, por movilidad entre cuerpos de la Comunitat o por turno libre, según el Decreto ciento setenta y nueve de dos mil veintiuno."
+   "t": "A la categoría de agente, por turno libre mediante oposición. Después, curso selectivo en el Instituto Valenciano de Seguridad Pública y Emergencias. Y mientras tanto, eres funcionario en prácticas de tu ayuntamiento."
+  },
+  {
+   "s": "B",
+   "t": "A las demás categorías se llega por promoción interna, por movilidad entre cuerpos de la Comunitat, o por turno libre. Según el Decreto ciento setenta y nueve de dos mil veintiuno."
   },
   {
    "s": "A",
@@ -184,7 +268,11 @@
   },
   {
    "s": "B",
-   "t": "El uniforme es homogéneo para todos los cuerpos de la Comunitat y lo establece el Consell por reglamento. Su uso en servicio es obligatorio. Solo la alcaldía puede autorizar servicios sin uniforme en casos concretos o por necesidades del servicio, y entonces el agente se identifica con su documento de acreditación."
+   "t": "El uniforme es homogéneo para todos los cuerpos de la Comunitat. Lo establece el Consell por reglamento. Y su uso en servicio es obligatorio."
+  },
+  {
+   "s": "B",
+   "t": "Solo la alcaldía puede autorizar servicios sin uniforme. En casos concretos o por necesidades del servicio. Y entonces el agente se identifica con su documento de acreditación."
   },
   {
    "s": "A",
@@ -192,7 +280,11 @@
   },
   {
    "s": "B",
-   "t": "Es el carné profesional, de modelo homogéneo, con la identificación, la categoría y el número de registro del agente. Hay que mostrarlo cuando lo pida el ciudadano. Si vas uniformado, basta con el número visible en la placa. Si vas sin uniforme o fuera de servicio, te identificas enseñándolo."
+   "t": "Es el carné profesional, de modelo homogéneo. Con la identificación, la categoría y el número de registro del agente. Hay que mostrarlo cuando lo pida el ciudadano."
+  },
+  {
+   "s": "B",
+   "t": "Si vas uniformado, basta con el número visible en la placa. Si vas sin uniforme, o fuera de servicio, te identificas enseñándolo."
   },
   {
    "s": "A",
@@ -200,15 +292,19 @@
   },
   {
    "s": "B",
-   "t": "Los policías locales disponen del arma reglamentaria asignada, y la usan solo según los principios de congruencia, oportunidad y proporcionalidad de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Hay que custodiarla, conservarla y hacer prácticas de tiro."
+   "t": "Los policías locales disponen del arma reglamentaria asignada. Y la usan solo según los principios de congruencia, oportunidad y proporcionalidad de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Hay que custodiarla, conservarla y hacer prácticas de tiro."
   },
   {
    "s": "A",
-   "t": "¿Cuándo se puede retirar el arma?"
+   "t": "¿Y cuándo se puede retirar el arma?"
   },
   {
    "s": "B",
-   "t": "Por resolución motivada de la alcaldía, previo expediente contradictorio, en estos casos: inestabilidad emocional o alteración psíquica con riesgo, informe psicotécnico que lo recomiende, negligencia o impericia grave en el servicio, no superar o negarse a las pruebas de habilitación, e incapacidad temporal de más de quince días sin certificado médico de que no se han alterado las condiciones psíquicas."
+   "t": "Por resolución motivada de la alcaldía, previo expediente contradictorio. En estos casos. Inestabilidad emocional o alteración psíquica con riesgo. Informe psicotécnico que lo recomiende. Negligencia o impericia grave en el servicio."
+  },
+  {
+   "s": "B",
+   "t": "No superar, o negarse a, las pruebas de habilitación. E incapacidad temporal de más de quince días sin certificado médico de que no se han alterado las condiciones psíquicas."
   },
   {
    "s": "A",
@@ -216,7 +312,11 @@
   },
   {
    "s": "B",
-   "t": "Sí, los dos últimos: no superar las pruebas y la baja de más de quince días sin ese certificado. Por ejemplo, un agente de Villarreal vuelve de una baja de un mes sin el certificado: se le retira el arma automáticamente hasta que lo aporte."
+   "t": "Sí, los dos últimos. No superar las pruebas. Y la baja de más de quince días sin ese certificado."
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo, un agente de Villarreal vuelve de una baja de un mes sin el certificado. Se le retira el arma automáticamente, hasta que lo aporte."
   },
   {
    "s": "A",
@@ -224,7 +324,11 @@
   },
   {
    "s": "B",
-   "t": "También se homogeneizan por reglamento, previo informe de la Comisión de Coordinación, para que sean eficaces y compatibles entre cuerpos: vehículos, transmisiones, defensas y chalecos. Además, existe un Registro de Policías Locales de la Comunitat Valenciana, que gestiona la Generalitat."
+   "t": "También se homogeneizan por reglamento, previo informe de la Comisión de Coordinación. Para que sean eficaces y compatibles entre cuerpos: vehículos, transmisiones, defensas y chalecos."
+  },
+  {
+   "s": "B",
+   "t": "Además, existe un Registro de Policías Locales de la Comunitat Valenciana. Lo gestiona la Generalitat."
   },
   {
    "s": "A",
@@ -232,7 +336,11 @@
   },
   {
    "s": "B",
-   "t": "Además de los del Estatuto Básico del Empleado Público y la ley estatal, la ley valenciana destaca: formación y promoción profesional; jornada adaptada a la función policial; remuneración justa, que tenga en cuenta el riesgo, la turnicidad y la nocturnidad; asistencia y defensa letrada; inamovilidad; vestuario y equipo adecuados; y premios y distinciones de la Generalitat y del ayuntamiento."
+   "t": "Además de los del Estatuto Básico del Empleado Público y la ley estatal, la ley valenciana destaca varios. Formación y promoción profesional. Jornada adaptada a la función policial. Remuneración justa, que tenga en cuenta el riesgo, la turnicidad y la nocturnidad."
+  },
+  {
+   "s": "B",
+   "t": "Asistencia y defensa letrada. Inamovilidad. Vestuario y equipo adecuados. Y premios y distinciones de la Generalitat y del ayuntamiento."
   },
   {
    "s": "A",
@@ -240,7 +348,11 @@
   },
   {
    "s": "B",
-   "t": "Revisión médica anual, y seguros obligatorios de vida, accidentes y responsabilidad civil. Y protección en el embarazo y la lactancia: se adaptan las condiciones de trabajo, por ejemplo eximiendo de turnos de noche, conservando las retribuciones del puesto."
+   "t": "Revisión médica anual. Y seguros obligatorios de vida, accidentes y responsabilidad civil."
+  },
+  {
+   "s": "B",
+   "t": "Y protección en el embarazo y la lactancia. Se adaptan las condiciones de trabajo, por ejemplo eximiendo de turnos de noche. Conservando las retribuciones del puesto."
   },
   {
    "s": "A",
@@ -256,7 +368,7 @@
   },
   {
    "s": "B",
-   "t": "Los de la ley estatal y, en particular: jurar o prometer la Constitución y el Estatuto de Autonomía; neutralidad e imparcialidad; oponerse a la corrupción; secreto profesional, también sobre la identidad de los denunciantes; e intervenir siempre, en cualquier tiempo y lugar."
+   "t": "Los de la ley estatal. Y en particular, jurar o prometer la Constitución y el Estatuto de Autonomía. Neutralidad e imparcialidad. Oponerse a la corrupción. Secreto profesional, también sobre la identidad de los denunciantes. E intervenir siempre, en cualquier tiempo y lugar."
   },
   {
    "s": "A",
@@ -264,7 +376,11 @@
   },
   {
    "s": "B",
-   "t": "Mantener el uniforme en perfecto estado, puntualidad y cumplimiento de la jornada. Informar a los detenidos de sus derechos y de los motivos de la detención. Portar el arma y usarla conforme a los principios. Saludar a autoridades, mandos, símbolos e himnos y a la ciudadanía. Obedecer a los superiores, salvo órdenes contrarias al ordenamiento. Y no consumir alcohol ni drogas durante el servicio."
+   "t": "Mantener el uniforme en perfecto estado. Puntualidad y cumplimiento de la jornada. Informar a los detenidos de sus derechos y de los motivos de la detención. Portar el arma y usarla conforme a los principios."
+  },
+  {
+   "s": "B",
+   "t": "Saludar a autoridades, mandos, símbolos e himnos, y a la ciudadanía. Obedecer a los superiores, salvo órdenes contrarias al ordenamiento. Y no consumir alcohol ni drogas durante el servicio."
   },
   {
    "s": "A",
@@ -272,15 +388,23 @@
   },
   {
    "s": "B",
-   "t": "El funcionario de mayor categoría presente asume la iniciativa y la responsabilidad del servicio. Y existe la segunda actividad, una situación especial para garantizar la aptitud psicofísica, a la que se pasa por edad o por enfermedad."
-  },
-  {
-   "s": "A",
-   "t": "Trucos para memorizar."
+   "t": "El funcionario de mayor categoría presente asume la iniciativa y la responsabilidad del servicio."
   },
   {
    "s": "B",
-   "t": "Las fechas de mil novecientos setenta y nueve: primero Europa, en mayo, con la resolución seiscientos noventa; luego Naciones Unidas, en diciembre, con la treinta y cuatro, ciento sesenta y nueve, y ocho artículos. Y en dos mil uno, el Código Europeo, del Comité de Ministros. Para las partes de la Declaración, A B C: Ética, Estatuto y Conflicto."
+   "t": "Y existe la segunda actividad. Una situación especial para garantizar la aptitud psicofísica. Se pasa a ella por edad o por enfermedad."
+  },
+  {
+   "s": "A",
+   "t": "Bueno, pues trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Las fechas de mil novecientos setenta y nueve. Primero Europa, en mayo, con la resolución seiscientos noventa. Luego Naciones Unidas, en diciembre, con la treinta y cuatro, ciento sesenta y nueve, y ocho artículos."
+  },
+  {
+   "s": "B",
+   "t": "Y en dos mil uno, el Código Europeo, del Comité de Ministros. Para las partes de la Declaración, A, B, C: Ética, Estatuto y Conflicto."
   },
   {
    "s": "A",
@@ -288,7 +412,11 @@
   },
   {
    "s": "B",
-   "t": "De arriba abajo: Superior, Técnica, Ejecutiva y Básica. Los grupos bajan igual: A uno, A dos, B y C uno. Y cada escala de arriba tiene dos categorías; las dos de abajo, una sola: oficial y agente."
+   "t": "De arriba abajo: Superior, Técnica, Ejecutiva y Básica. Los grupos bajan igual: A uno, A dos, B y C uno."
+  },
+  {
+   "s": "B",
+   "t": "Y cada escala de arriba tiene dos categorías. Las dos de abajo, una sola: oficial y agente."
   },
   {
    "s": "A",
@@ -296,7 +424,11 @@
   },
   {
    "s": "B",
-   "t": "Código de Conducta de Naciones Unidas: resolución treinta y cuatro, ciento sesenta y nueve, de diecisiete de diciembre de mil novecientos setenta y nueve, ocho artículos. La fuerza, solo cuando sea estrictamente necesario, artículo tres. Las órdenes superiores nunca justifican la tortura, artículo cinco. Declaración sobre la Policía: Asamblea Parlamentaria del Consejo de Europa, resolución seiscientos noventa, de ocho de mayo de mil novecientos setenta y nueve, con partes A, B y C."
+   "t": "Código de Conducta de Naciones Unidas: resolución treinta y cuatro, ciento sesenta y nueve, de diecisiete de diciembre de mil novecientos setenta y nueve. Ocho artículos. La fuerza, solo cuando sea estrictamente necesario, artículo tres. Las órdenes superiores nunca justifican la tortura, artículo cinco."
+  },
+  {
+   "s": "B",
+   "t": "Declaración sobre la Policía: Asamblea Parlamentaria del Consejo de Europa, resolución seiscientos noventa, de ocho de mayo de mil novecientos setenta y nueve. Con partes A, B y C."
   },
   {
    "s": "A",
@@ -304,7 +436,11 @@
   },
   {
    "s": "B",
-   "t": "Código Europeo de Ética de la Policía: Comité de Ministros, diecinueve de septiembre de dos mil uno. Ley diecisiete de dos mil diecisiete, de trece de diciembre, que derogó la Ley seis de mil novecientos noventa y nueve. Agente, escala básica, C uno. Intendente e inspector, escala técnica, A dos. Comisión de Coordinación: consultiva, deliberante y de participación. Autoridad superior, el alcalde. Selección, Decreto ciento setenta y nueve de dos mil veintiuno."
+   "t": "Código Europeo de Ética de la Policía: Comité de Ministros, diecinueve de septiembre de dos mil uno. Ley diecisiete de dos mil diecisiete, de trece de diciembre, que derogó la Ley seis de mil novecientos noventa y nueve."
+  },
+  {
+   "s": "B",
+   "t": "Agente: escala básica, C uno. Intendente e inspector: escala técnica, A dos. Comisión de Coordinación: consultiva, deliberante y de participación. Autoridad superior, el alcalde. Selección, Decreto ciento setenta y nueve de dos mil veintiuno."
   },
   {
    "s": "A",
@@ -320,7 +456,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C. El Comité de Ministros aprobó el Código Europeo de Ética de dos mil uno, y la Asamblea General, el Código de Conducta."
+   "t": "Piénsalo… La C. El Comité de Ministros aprobó el Código Europeo de Ética de dos mil uno. Y la Asamblea General, el Código de Conducta."
   },
   {
    "s": "A",
@@ -332,15 +468,19 @@
   },
   {
    "s": "A",
-   "t": "Cuarta: ¿qué ley derogó la Ley diecisiete de dos mil diecisiete? A, la Ley seis de mil novecientos noventa y nueve. B, la Ley Orgánica dos de mil novecientos ochenta y seis. C, la Ley cuatro de dos mil veintiuno."
+   "t": "Cuarta: ¿qué ley quedó derogada por la Ley diecisiete de dos mil diecisiete? A, la Ley seis de mil novecientos noventa y nueve. B, la Ley Orgánica dos de mil novecientos ochenta y seis. C, la Ley cuatro de dos mil veintiuno."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A. La ley estatal sigue vigente, y la cuatro de dos mil veintiuno es la de función pública."
+   "t": "Piénsalo… La A. La ley estatal sigue vigente. Y la cuatro de dos mil veintiuno es la de función pública."
   },
   {
    "s": "A",
    "t": "Hasta aquí el tema veintinueve. En el próximo episodio, la segunda parte de la Policía Local valenciana."
+  },
+  {
+   "s": "B",
+   "t": "¡No te lo pierdas!"
   }
  ]
 }

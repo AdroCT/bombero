@@ -8,15 +8,19 @@
   },
   {
    "s": "B",
-   "t": "Hola. Hoy vemos el Título sexto de la Constitución, artículos ciento diecisiete a ciento veintisiete, la organización de los tribunales y el Tribunal Constitucional, Título noveno. Y este tema es muy de policía, porque cada atestado que haces acaba en un juzgado y porque la Policía Local también es policía judicial."
-  },
-  {
-   "s": "A",
-   "t": "Seguimos el esquema: primero, el Poder Judicial en la Constitución. Segundo, la planta judicial, es decir, qué tribunales hay. Y tercero, el Tribunal Constitucional."
+   "t": "¡Hola! Hoy vemos el Título sexto de la Constitución, artículos ciento diecisiete a ciento veintisiete. Luego, cómo se organizan los tribunales. Y el Tribunal Constitucional, Título noveno."
   },
   {
    "s": "B",
-   "t": "Empezamos por el artículo ciento diecisiete punto uno. La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial, independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley."
+   "t": "Y este tema es muy de policía. ¿Por qué? Porque cada atestado que haces acaba en un juzgado. Y porque la Policía Local también es policía judicial."
+  },
+  {
+   "s": "A",
+   "t": "Vamos por orden. Primero, el Poder Judicial en la Constitución. Segundo, la planta judicial, o sea, qué tribunales hay. Y tercero, el Tribunal Constitucional."
+  },
+  {
+   "s": "B",
+   "t": "Empezamos por el artículo ciento diecisiete punto uno. La justicia emana del pueblo. Y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial. Independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley."
   },
   {
    "s": "A",
@@ -24,23 +28,27 @@
   },
   {
    "s": "B",
-   "t": "Independientes, inamovibles, responsables y sometidos solo a la ley. Inamovibles significa que no se les puede separar, suspender, trasladar ni jubilar salvo por las causas y con las garantías de la ley."
+   "t": "Independientes. Inamovibles. Responsables. Y sometidos solo a la ley. ¿Inamovibles qué significa? Que no se les puede separar, suspender, trasladar ni jubilar. Salvo por las causas y con las garantías de la ley."
   },
   {
    "s": "A",
-   "t": "Más principios."
+   "t": "Vale. Más principios."
   },
   {
    "s": "B",
-   "t": "Exclusividad: juzgar y hacer ejecutar lo juzgado corresponde solo a los juzgados y tribunales. Unidad jurisdiccional: la jurisdicción es única, y la militar queda limitada al ámbito estrictamente castrense y al estado de sitio. Y se prohíben los tribunales de excepción."
+   "t": "Exclusividad: juzgar y hacer ejecutar lo juzgado es cosa solo de los juzgados y tribunales."
+  },
+  {
+   "s": "B",
+   "t": "Unidad jurisdiccional: la jurisdicción es única. La militar queda limitada al ámbito estrictamente castrense y al estado de sitio. Y se prohíben los tribunales de excepción."
   },
   {
    "s": "A",
-   "t": "¿Qué obligaciones nos afectan directamente?"
+   "t": "¿Y qué obligaciones nos tocan directamente?"
   },
   {
    "s": "B",
-   "t": "El artículo ciento dieciocho obliga a cumplir las sentencias y resoluciones firmes y a prestar la colaboración que pidan jueces y tribunales. Cuando un juzgado de Valencia te pide localizar a alguien o ejecutar un lanzamiento, ahí está el fundamento."
+   "t": "El artículo ciento dieciocho. Obliga a cumplir las sentencias y resoluciones firmes. Y a prestar la colaboración que pidan jueces y tribunales. Mira: cuando un juzgado de Valencia te pide localizar a alguien, o ejecutar un lanzamiento… ahí está el fundamento."
   },
   {
    "s": "A",
@@ -48,15 +56,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento diecinueve: la justicia es gratuita cuando lo diga la ley y, en todo caso, para quien acredite insuficiencia de recursos. Ciento veinte: las actuaciones son públicas, el procedimiento es predominantemente oral, sobre todo en lo penal, y las sentencias son siempre motivadas. Ciento veintiuno: los daños por error judicial o funcionamiento anormal de la justicia los indemniza el Estado."
-  },
-  {
-   "s": "A",
-   "t": "Y el ciento veinticinco nos toca muy de cerca en la Comunitat."
+   "t": "Artículo ciento diecinueve: la justicia es gratuita cuando lo diga la ley. Y, en todo caso, para quien acredite insuficiencia de recursos."
   },
   {
    "s": "B",
-   "t": "Regula la participación ciudadana: la acción popular, el Jurado y los tribunales consuetudinarios y tradicionales. Y el ejemplo más famoso es nuestro: el Tribunal de las Aguas de Valencia, que se reúne cada jueves en la puerta de los Apóstoles de la Catedral."
+   "t": "Ciento veinte: las actuaciones son públicas. El procedimiento es predominantemente oral, sobre todo en lo penal. Y las sentencias, siempre motivadas."
+  },
+  {
+   "s": "B",
+   "t": "Y ciento veintiuno: los daños por error judicial o por funcionamiento anormal de la justicia los indemniza el Estado."
+  },
+  {
+   "s": "A",
+   "t": "Y el ciento veinticinco aquí en la Comunitat nos toca muy de cerca."
+  },
+  {
+   "s": "B",
+   "t": "Regula la participación ciudadana. La acción popular, el Jurado y los tribunales consuetudinarios y tradicionales. Y el ejemplo más famoso es nuestro: ¡el Tribunal de las Aguas de Valencia! Se reúne cada jueves en la puerta de los Apóstoles de la Catedral."
   },
   {
    "s": "A",
@@ -64,7 +80,11 @@
   },
   {
    "s": "B",
-   "t": "Es el nuestro. La policía judicial depende de los Jueces, de los Tribunales y del Ministerio Fiscal en sus funciones de averiguación del delito y descubrimiento y aseguramiento del delincuente. La Ley Orgánica del Poder Judicial lo concreta: esa función corresponde, cuando sean requeridos, a todos los miembros de las Fuerzas y Cuerpos de Seguridad, también a los de las entidades locales."
+   "t": "Ese es el nuestro. La policía judicial depende de los Jueces, de los Tribunales y del Ministerio Fiscal. En sus funciones de averiguación del delito y descubrimiento y aseguramiento del delincuente."
+  },
+  {
+   "s": "B",
+   "t": "La Ley Orgánica del Poder Judicial lo concreta. Esa función corresponde, cuando sean requeridos, a todos los miembros de las Fuerzas y Cuerpos de Seguridad. También a los de las entidades locales. O sea, a nosotros."
   },
   {
    "s": "A",
@@ -72,59 +92,67 @@
   },
   {
    "s": "B",
-   "t": "Jueces, magistrados y fiscales en activo no pueden desempeñar otros cargos públicos ni pertenecer a partidos políticos o sindicatos. Pueden, eso sí, formar asociaciones profesionales."
+   "t": "Jueces, magistrados y fiscales en activo no pueden desempeñar otros cargos públicos. Ni pertenecer a partidos políticos o sindicatos. Eso sí, pueden formar asociaciones profesionales."
   },
   {
    "s": "A",
-   "t": "El gobierno de los jueces. Consejo General del Poder Judicial, artículo ciento veintidós."
+   "t": "El gobierno de los jueces. El Consejo General del Poder Judicial, artículo ciento veintidós."
   },
   {
    "s": "B",
-   "t": "Es el órgano de gobierno del Poder Judicial. Se ocupa de nombramientos, ascensos, inspección y régimen disciplinario. Lo preside el Presidente del Tribunal Supremo, y tiene veinte miembros más, nombrados por el Rey por cinco años."
+   "t": "Es el órgano de gobierno del Poder Judicial. Se ocupa de nombramientos, ascensos, inspección y régimen disciplinario. Lo preside el Presidente del Tribunal Supremo. Y tiene veinte miembros más, nombrados por el Rey por cinco años."
   },
   {
    "s": "A",
-   "t": "¿Cómo se reparten esos veinte?"
+   "t": "¿Y cómo se reparten esos veinte?"
   },
   {
    "s": "B",
-   "t": "Doce entre jueces y magistrados de todas las categorías. Y ocho juristas: cuatro a propuesta del Congreso y cuatro a propuesta del Senado, elegidos por tres quintos, entre abogados y otros juristas de reconocida competencia con más de quince años de ejercicio."
+   "t": "Doce, entre jueces y magistrados de todas las categorías. Y ocho juristas: cuatro a propuesta del Congreso y cuatro a propuesta del Senado. Elegidos por tres quintos. Entre abogados y otros juristas de reconocida competencia, con más de quince años de ejercicio."
   },
   {
    "s": "A",
-   "t": "El Tribunal Supremo, artículo ciento veintitrés."
+   "t": "El Tribunal Supremo. Artículo ciento veintitrés."
   },
   {
    "s": "B",
-   "t": "Tiene sede en Madrid y jurisdicción en toda España. Es el órgano jurisdiccional superior en todos los órdenes, salvo en materia de garantías constitucionales, que es cosa del Tribunal Constitucional. Su Presidente lo nombra el Rey a propuesta del Consejo General del Poder Judicial."
-  },
-  {
-   "s": "A",
-   "t": "Sus Salas."
+   "t": "Sede en Madrid y jurisdicción en toda España. Es el órgano jurisdiccional superior en todos los órdenes. Salvo en garantías constitucionales, que eso es cosa del Tribunal Constitucional."
   },
   {
    "s": "B",
-   "t": "Cinco. Primera, Civil. Segunda, Penal. Tercera, Contencioso administrativo. Cuarta, Social. Y quinta, Militar. La Sala Segunda, la de lo Penal, es la que juzga a los aforados nacionales, como diputados, senadores y miembros del Gobierno."
+   "t": "Y a su Presidente lo nombra el Rey, a propuesta del Consejo General del Poder Judicial."
   },
   {
    "s": "A",
-   "t": "El Ministerio Fiscal, artículo ciento veinticuatro."
+   "t": "¿Y sus Salas?"
   },
   {
    "s": "B",
-   "t": "Promueve la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público. Actúa por los principios de unidad de actuación y dependencia jerárquica, con sujeción a la legalidad y la imparcialidad. El Fiscal General del Estado lo nombra el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial."
+   "t": "Cinco. Primera, Civil. Segunda, Penal. Tercera, Contencioso administrativo. Cuarta, Social. Y quinta, Militar. Ojo con la Sala Segunda, la de lo Penal. Es la que juzga a los aforados nacionales: diputados, senadores, miembros del Gobierno…"
   },
   {
    "s": "A",
-   "t": "Segundo bloque, la planta judicial. Primero, los órdenes jurisdiccionales."
+   "t": "El Ministerio Fiscal. Artículo ciento veinticuatro."
   },
   {
    "s": "B",
-   "t": "Cuatro órdenes más el militar. Civil, que es el residual: todo lo que no tenga otro orden. Penal, causas criminales. Contencioso administrativo, la actuación de las Administraciones, incluida la responsabilidad patrimonial. Y social, lo laboral y la Seguridad Social."
+   "t": "Promueve la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público. Actúa por los principios de unidad de actuación y dependencia jerárquica. Con sujeción a la legalidad y la imparcialidad."
+  },
+  {
+   "s": "B",
+   "t": "Al Fiscal General del Estado lo nombra el Rey. A propuesta del Gobierno, oído el Consejo General del Poder Judicial."
   },
   {
    "s": "A",
-   "t": "¿Y territorialmente?"
+   "t": "Segundo bloque: la planta judicial. Primero, los órdenes jurisdiccionales."
+  },
+  {
+   "s": "B",
+   "t": "Cuatro órdenes, más el militar. Civil, que es el residual: todo lo que no tenga otro orden. Penal: causas criminales. Contencioso administrativo: la actuación de las Administraciones, también la responsabilidad patrimonial. Y social: lo laboral y la Seguridad Social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en el territorio?"
   },
   {
    "s": "B",
@@ -132,11 +160,15 @@
   },
   {
    "s": "A",
-   "t": "Aquí hubo un cambio grande."
+   "t": "Y aquí hubo un cambio gordo, ¿no?"
   },
   {
    "s": "B",
-   "t": "Sí. La Ley Orgánica uno de dos mil veinticinco, de eficiencia del Servicio Público de Justicia, sustituyó los antiguos juzgados unipersonales por Tribunales de Instancia. Hay un Tribunal de Instancia en cada partido judicial, con sede en su capital, organizado en secciones: civil, instrucción, penal, familia, violencia sobre la mujer, mercantil, menores, contencioso, social y otras."
+   "t": "Sí. La Ley Orgánica uno de dos mil veinticinco, de eficiencia del Servicio Público de Justicia. Sustituyó los antiguos juzgados unipersonales por Tribunales de Instancia."
+  },
+  {
+   "s": "B",
+   "t": "Hay un Tribunal de Instancia en cada partido judicial, con sede en su capital. Y se organiza en secciones: civil, instrucción, penal, familia, violencia sobre la mujer, mercantil, menores, contencioso, social y otras."
   },
   {
    "s": "A",
@@ -144,15 +176,19 @@
   },
   {
    "s": "B",
-   "t": "Hoy es la Sección de Instrucción del Tribunal de Instancia, o la Sección Única de Civil y de Instrucción en los partidos pequeños. Ahí van tus detenidos, tus atestados por delito, los habeas corpus y las órdenes de protección cuando está de guardia. Los antiguos juzgados centrales de Madrid se convierten en el Tribunal Central de Instancia."
-  },
-  {
-   "s": "A",
-   "t": "Los órganos colegiados. La Audiencia Provincial."
+   "t": "Hoy es la Sección de Instrucción del Tribunal de Instancia. O la Sección Única de Civil y de Instrucción, en los partidos pequeños. Ahí van tus detenidos, tus atestados por delito, los habeas corpus… y las órdenes de protección, cuando está de guardia."
   },
   {
    "s": "B",
-   "t": "Tiene sede en la capital de la provincia y conoce de los órdenes civil y penal. Enjuicia los delitos más graves y resuelve recursos. En la Comunitat hay tres: Alicante, con una sección en Elche, Castellón y Valencia."
+   "t": "Y los antiguos juzgados centrales de Madrid pasan a ser el Tribunal Central de Instancia."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Los órganos colegiados. La Audiencia Provincial."
+  },
+  {
+   "s": "B",
+   "t": "Tiene sede en la capital de la provincia. Y conoce de los órdenes civil y penal. Enjuicia los delitos más graves y resuelve recursos. En la Comunitat hay tres: Alicante, con una sección en Elche, Castellón y Valencia."
   },
   {
    "s": "A",
@@ -160,7 +196,7 @@
   },
   {
    "s": "B",
-   "t": "Culmina la organización judicial en la Comunidad Autónoma, como dice el artículo ciento cincuenta y dos de la Constitución. El nuestro es el Tribunal Superior de Justicia de la Comunitat Valenciana, con sede en Valencia. Tiene tres Salas: de lo Civil y Penal, de lo Contencioso administrativo y de lo Social."
+   "t": "Culmina la organización judicial en la Comunidad Autónoma. Lo dice el artículo ciento cincuenta y dos de la Constitución. El nuestro es el Tribunal Superior de Justicia de la Comunitat Valenciana, con sede en Valencia. Tiene tres Salas: de lo Civil y Penal, de lo Contencioso administrativo y de lo Social."
   },
   {
    "s": "A",
@@ -168,7 +204,7 @@
   },
   {
    "s": "B",
-   "t": "Sí. Si alguien recurre una ordenanza municipal, una disposición general, el recurso lo resuelve la Sala de lo Contencioso del Tribunal Superior de Justicia."
+   "t": "Sí. Si alguien recurre una ordenanza municipal, que es una disposición general, ¿quién lo resuelve? La Sala de lo Contencioso del Tribunal Superior de Justicia."
   },
   {
    "s": "A",
@@ -176,39 +212,51 @@
   },
   {
    "s": "B",
-   "t": "Sede en Madrid y jurisdicción en toda España. Tiene Salas de Apelación, de lo Penal, de lo Contencioso administrativo y de lo Social. No tiene Sala de lo Civil. Su Sala de lo Penal juzga, entre otros, los delitos contra la Corona, el terrorismo y el narcotráfico de bandas organizadas con efectos en varias provincias."
-  },
-  {
-   "s": "A",
-   "t": "Y los jueces de paz, que en muchos pueblos son los que más vemos."
+   "t": "Sede en Madrid y jurisdicción en toda España. Tiene Salas de Apelación, de lo Penal, de lo Contencioso administrativo y de lo Social. Y fíjate: no tiene Sala de lo Civil."
   },
   {
    "s": "B",
-   "t": "Hay uno en cada municipio donde no exista Tribunal de Instancia. Los elige el Pleno del Ayuntamiento por mayoría absoluta y los nombra la Sala de Gobierno del Tribunal Superior de Justicia, por cuatro años. No hace falta que sean licenciados en Derecho."
+   "t": "Su Sala de lo Penal juzga, entre otros, los delitos contra la Corona, el terrorismo, y el narcotráfico de bandas organizadas con efectos en varias provincias."
   },
   {
    "s": "A",
-   "t": "Ejemplo de servicio."
+   "t": "Y los jueces de paz. Que en muchos pueblos son los que más vemos."
   },
   {
    "s": "B",
-   "t": "En un municipio pequeño de la comarca de Els Ports, un vecino quiere tramitar una cuestión de menor importancia y te pregunta dónde ir. Al juez de paz del propio pueblo. Pero si detienes a alguien por un robo, lo llevas a la Sección de Instrucción del Tribunal de Instancia del partido judicial."
+   "t": "Hay uno en cada municipio donde no haya Tribunal de Instancia. Los elige el Pleno del Ayuntamiento, por mayoría absoluta. Y los nombra la Sala de Gobierno del Tribunal Superior de Justicia, por cuatro años. ¿Tienen que ser licenciados en Derecho? No hace falta."
   },
   {
    "s": "A",
-   "t": "Tercer bloque, el Tribunal Constitucional. ¿Qué es?"
+   "t": "¡Anda! No lo sabía. Dame un ejemplo de servicio."
   },
   {
    "s": "B",
-   "t": "El intérprete supremo de la Constitución. Es independiente, solo está sometido a la Constitución y a su Ley Orgánica, la dos de mil novecientos setenta y nueve. Y ojo: no forma parte del Poder Judicial."
+   "t": "Un municipio pequeño de la comarca de Els Ports. Un vecino quiere tramitar una cuestión de menor importancia y te pregunta adónde ir. Pues al juez de paz del propio pueblo."
+  },
+  {
+   "s": "B",
+   "t": "Pero si detienes a alguien por un robo, no. Lo llevas a la Sección de Instrucción del Tribunal de Instancia del partido judicial."
   },
   {
    "s": "A",
-   "t": "Composición, artículo ciento cincuenta y nueve."
+   "t": "Tercer bloque: el Tribunal Constitucional. ¿Qué es?"
   },
   {
    "s": "B",
-   "t": "Doce magistrados nombrados por el Rey. Cuatro a propuesta del Congreso por tres quintos. Cuatro a propuesta del Senado por tres quintos, entre candidatos que presentan los parlamentos autonómicos. Dos a propuesta del Gobierno. Y dos a propuesta del Consejo General del Poder Judicial."
+   "t": "El intérprete supremo de la Constitución. Es independiente. Solo está sometido a la Constitución y a su Ley Orgánica, la dos de mil novecientos setenta y nueve. Y ojo con esto: no forma parte del Poder Judicial."
+  },
+  {
+   "s": "A",
+   "t": "Composición. Artículo ciento cincuenta y nueve."
+  },
+  {
+   "s": "B",
+   "t": "Doce magistrados, nombrados por el Rey. Cuatro a propuesta del Congreso, por tres quintos. Cuatro a propuesta del Senado, por tres quintos, entre candidatos que presentan los parlamentos autonómicos."
+  },
+  {
+   "s": "B",
+   "t": "Dos a propuesta del Gobierno. Y dos a propuesta del Consejo General del Poder Judicial."
   },
   {
    "s": "A",
@@ -216,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "Pueden ser magistrados, fiscales, profesores de universidad, funcionarios públicos y abogados, juristas de reconocida competencia con más de quince años de ejercicio. El mandato es de nueve años, y se renuevan por terceras partes cada tres años."
+   "t": "Pueden ser magistrados, fiscales, profesores de universidad, funcionarios públicos y abogados. Juristas de reconocida competencia, con más de quince años de ejercicio. El mandato es de nueve años. Y se renuevan por terceras partes cada tres años."
   },
   {
    "s": "A",
@@ -224,7 +272,7 @@
   },
   {
    "s": "B",
-   "t": "Lo nombra el Rey entre sus miembros, a propuesta del Pleno, por tres años. Hay también un Vicepresidente. El Tribunal funciona en Pleno, en dos Salas de seis magistrados y en Secciones de tres."
+   "t": "Lo nombra el Rey entre sus miembros, a propuesta del Pleno, por tres años. También hay un Vicepresidente. Y el Tribunal funciona en Pleno, en dos Salas de seis magistrados y en Secciones de tres."
   },
   {
    "s": "A",
@@ -232,7 +280,7 @@
   },
   {
    "s": "B",
-   "t": "Con todo mandato representativo, cargos políticos o administrativos, funciones directivas en partidos o sindicatos, la carrera judicial y fiscal y cualquier actividad profesional o mercantil. Y son independientes e inamovibles."
+   "t": "Con todo mandato representativo. Con cargos políticos o administrativos. Con funciones directivas en partidos o sindicatos. Con la carrera judicial y fiscal. Y con cualquier actividad profesional o mercantil. Y son independientes e inamovibles."
   },
   {
    "s": "A",
@@ -240,7 +288,7 @@
   },
   {
    "s": "B",
-   "t": "Va contra leyes y normas con fuerza de ley. Pueden presentarlo el Presidente del Gobierno, el Defensor del Pueblo, cincuenta diputados, cincuenta senadores, y los gobiernos y parlamentos autonómicos. El plazo es de tres meses desde la publicación de la ley."
+   "t": "Va contra leyes y normas con fuerza de ley. ¿Quién puede presentarlo? El Presidente del Gobierno, el Defensor del Pueblo, cincuenta diputados, cincuenta senadores, y los gobiernos y parlamentos autonómicos. Plazo: tres meses desde la publicación de la ley."
   },
   {
    "s": "A",
@@ -248,7 +296,7 @@
   },
   {
    "s": "B",
-   "t": "La plantea un juez o tribunal cuando cree que una ley que tiene que aplicar en un caso, y de la que depende el fallo, puede ser inconstitucional. No suspende la ley."
+   "t": "La plantea un juez o tribunal. Cuando cree que una ley que tiene que aplicar en un caso, y de la que depende el fallo, puede ser inconstitucional. Y no suspende la ley."
   },
   {
    "s": "A",
@@ -256,15 +304,23 @@
   },
   {
    "s": "B",
-   "t": "Protege los derechos de los artículos catorce a veintinueve, más la objeción de conciencia del treinta punto dos. Pueden presentarlo la persona con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal. Hay que agotar antes la vía judicial y justificar la especial trascendencia constitucional."
+   "t": "Protege los derechos de los artículos catorce a veintinueve. Más la objeción de conciencia del treinta punto dos. Pueden presentarlo la persona con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal. Antes hay que agotar la vía judicial. Y justificar la especial trascendencia constitucional."
   },
   {
    "s": "A",
-   "t": "¿Algo más que deba saber?"
+   "t": "¿Algo más que tenga que saber?"
   },
   {
    "s": "B",
-   "t": "Resuelve conflictos de competencia entre el Estado y las Comunidades, y conflictos en defensa de la autonomía local. Además, si el Gobierno impugna una norma autonómica por el artículo ciento sesenta y uno punto dos, la norma queda suspendida, y el Tribunal tiene que ratificar o levantar esa suspensión en un plazo no superior a cinco meses. Y sus sentencias se publican en el Boletín Oficial del Estado, tienen valor de cosa juzgada y contra ellas no cabe recurso alguno."
+   "t": "Resuelve conflictos de competencia entre el Estado y las Comunidades. Y conflictos en defensa de la autonomía local."
+  },
+  {
+   "s": "B",
+   "t": "Otra cosa. Si el Gobierno impugna una norma autonómica por el artículo ciento sesenta y uno punto dos, la norma queda suspendida. Y el Tribunal tiene que ratificar o levantar esa suspensión en un plazo no superior a cinco meses."
+  },
+  {
+   "s": "B",
+   "t": "Y sus sentencias se publican en el Boletín Oficial del Estado. Tienen valor de cosa juzgada. Y contra ellas no cabe recurso alguno."
   },
   {
    "s": "A",
@@ -272,7 +328,7 @@
   },
   {
    "s": "B",
-   "t": "Para los jueces, cuenta con los dedos: dos que empiezan por in, independientes e inamovibles; luego responsables; y al final, sometidos únicamente al imperio de la ley."
+   "t": "Para los jueces, cuenta con los dedos. Dos que empiezan por in: independientes e inamovibles. Luego, responsables. Y al final, sometidos únicamente al imperio de la ley."
   },
   {
    "s": "A",
@@ -280,7 +336,7 @@
   },
   {
    "s": "B",
-   "t": "Veinte más uno, cinco años. Y piensa en doce más cuatro más cuatro. Doce jueces y ocho juristas, mitad Congreso, mitad Senado."
+   "t": "Veinte más uno, cinco años. Y piensa en doce más cuatro más cuatro. Doce jueces y ocho juristas: mitad Congreso, mitad Senado."
   },
   {
    "s": "A",
@@ -288,7 +344,11 @@
   },
   {
    "s": "B",
-   "t": "Doce, nueve, tres. Doce magistrados, nueve años de mandato, renovación cada tres. Y el reparto es cuatro, cuatro, dos, dos: las Cámaras ponen cuatro cada una, Gobierno y Consejo General dos cada uno. Para el recurso, cincuenta y tres: cincuenta parlamentarios y tres meses."
+   "t": "Doce, nueve, tres. Doce magistrados, nueve años de mandato, renovación cada tres. Y el reparto: cuatro, cuatro, dos, dos. Las Cámaras ponen cuatro cada una. Gobierno y Consejo General, dos cada uno."
+  },
+  {
+   "s": "B",
+   "t": "Y para el recurso, cincuenta y tres: cincuenta parlamentarios y tres meses."
   },
   {
    "s": "A",
@@ -296,7 +356,7 @@
   },
   {
    "s": "B",
-   "t": "Jueces y magistrados: independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley. Consejo General del Poder Judicial: veinte vocales más el Presidente del Tribunal Supremo, cinco años, cuatro vocales propuestos por cada Cámara por tres quintos."
+   "t": "Jueces y magistrados: independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley. Consejo General del Poder Judicial: veinte vocales más el Presidente del Tribunal Supremo. Cinco años. Y cuatro vocales propuestos por cada Cámara, por tres quintos."
   },
   {
    "s": "A",
@@ -304,7 +364,7 @@
   },
   {
    "s": "B",
-   "t": "El Fiscal General lo nombra el Rey a propuesta del Gobierno, oído el Consejo General del Poder Judicial. La policía judicial depende de jueces, tribunales y Ministerio Fiscal. El juez de paz lo elige el Pleno por mayoría absoluta y lo nombra la Sala de Gobierno del Tribunal Superior de Justicia."
+   "t": "El Fiscal General lo nombra el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial. La policía judicial depende de jueces, tribunales y Ministerio Fiscal. Y el juez de paz lo elige el Pleno por mayoría absoluta y lo nombra la Sala de Gobierno del Tribunal Superior de Justicia."
   },
   {
    "s": "A",
@@ -312,15 +372,15 @@
   },
   {
    "s": "B",
-   "t": "Doce miembros. Nueve años y renovación por tercios cada tres. Dos propuestos por el Gobierno. Presidente por tres años. Cincuenta diputados o senadores para recurrir una ley, en tres meses. Suspensión del ciento sesenta y uno punto dos, como mucho cinco meses. Y contra sus sentencias, ningún recurso."
+   "t": "Doce miembros. Nueve años, y renovación por tercios cada tres. Dos propuestos por el Gobierno. Presidente por tres años. Cincuenta diputados o senadores para recurrir una ley, en tres meses. Suspensión del ciento sesenta y uno punto dos, como mucho cinco meses. Y contra sus sentencias, ningún recurso."
   },
   {
    "s": "A",
-   "t": "Mini test oral. Pregunta uno. ¿De quién depende la policía judicial según el artículo ciento veintiséis? A, del Ministerio del Interior. B, de los Jueces, Tribunales y Ministerio Fiscal. C, del Alcalde."
+   "t": "Mini test oral. Pregunta uno. Según el artículo ciento veintiséis, ¿de quién depende la policía judicial? A, del Ministerio del Interior. B, de los Jueces, Tribunales y Ministerio Fiscal. C, del Alcalde."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la B. En sus funciones de averiguación del delito y aseguramiento del delincuente, depende de Jueces, Tribunales y Ministerio Fiscal."
+   "t": "Piénsalo… La respuesta es… la B. En sus funciones de averiguación del delito y aseguramiento del delincuente, depende de Jueces, Tribunales y Ministerio Fiscal."
   },
   {
    "s": "A",
@@ -336,19 +396,19 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La correcta es la B. Lo elige el Pleno por mayoría absoluta y lo nombra la Sala de Gobierno del Tribunal Superior de Justicia, por cuatro años."
+   "t": "Piénsalo… La correcta es la B. Lo elige el Pleno por mayoría absoluta. Y lo nombra la Sala de Gobierno del Tribunal Superior de Justicia, por cuatro años."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. ¿Cuál es el plazo para interponer el recurso de inconstitucionalidad? A, veinte días. B, tres meses desde la publicación de la ley. C, un año."
+   "t": "Pregunta cuatro. ¿Qué plazo hay para interponer el recurso de inconstitucionalidad? A, veinte días. B, tres meses desde la publicación de la ley. C, un año."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la B, tres meses desde la publicación. Y pueden presentarlo, entre otros, cincuenta diputados o cincuenta senadores."
+   "t": "Piénsalo… Es la B. Tres meses desde la publicación. Y pueden presentarlo, entre otros, cincuenta diputados o cincuenta senadores."
   },
   {
    "s": "A",
-   "t": "Y con esto cerramos el tema cinco y el bloque de las grandes instituciones del Estado. Buen trabajo. Nos oímos en el próximo episodio."
+   "t": "Y con esto cerramos el tema cinco. Y el bloque de las grandes instituciones del Estado. ¡Buen trabajo! Nos oímos en el próximo episodio."
   }
  ]
 }

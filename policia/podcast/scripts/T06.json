@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema seis: la organización territorial del Estado. Municipios, provincias y comunidades autónomas."
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema seis: la organización territorial del Estado. Municipios, provincias y comunidades autónomas. Soy Laura, y estoy con Marcos."
   },
   {
    "s": "B",
-   "t": "Hola a todos. Este tema es casa nuestra. El policía local trabaja para un ayuntamiento, depende de un alcalde y aplica competencias que vienen de aquí. Si entiendes este tema, entiendes de dónde sale tu propio cuerpo."
+   "t": "¡Hola a todos! Este tema es casa nuestra. El policía local trabaja para un ayuntamiento. Depende de un alcalde. Y aplica competencias que salen de aquí. Si entiendes este tema, entiendes de dónde sale tu propio cuerpo."
   },
   {
    "s": "A",
@@ -16,7 +16,11 @@
   },
   {
    "s": "B",
-   "t": "Primero, el Título octavo de la Constitución Española, artículos ciento treinta y siete a ciento cincuenta y ocho. Segundo, la Ley siete de mil novecientos ochenta y cinco, de dos de abril, Reguladora de las Bases del Régimen Local. Y tercero, la Ley Orgánica del Régimen Electoral General, que fija cuántos concejales tiene cada municipio."
+   "t": "Tres. Primero, el Título octavo de la Constitución Española, artículos ciento treinta y siete a ciento cincuenta y ocho. Segundo, la Ley siete de mil novecientos ochenta y cinco, de dos de abril, Reguladora de las Bases del Régimen Local."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, la Ley Orgánica del Régimen Electoral General. Que es la que fija cuántos concejales tiene cada municipio."
   },
   {
    "s": "A",
@@ -24,23 +28,23 @@
   },
   {
    "s": "B",
-   "t": "Dice que el Estado se organiza territorialmente en municipios, en provincias y en las comunidades autónomas que se constituyan. Y que todas esas entidades gozan de autonomía para la gestión de sus respectivos intereses."
+   "t": "El Estado se organiza territorialmente en municipios, en provincias y en las comunidades autónomas que se constituyan. Y todas esas entidades tienen autonomía para gestionar sus respectivos intereses."
   },
   {
    "s": "A",
-   "t": "Autonomía, pero no soberanía."
+   "t": "Autonomía… pero no soberanía."
   },
   {
    "s": "B",
-   "t": "Exacto. Luego vienen dos artículos más. El ciento treinta y ocho garantiza el principio de solidaridad, y dice que las diferencias entre Estatutos no pueden suponer privilegios económicos o sociales."
+   "t": "Exacto. Luego vienen dos artículos más. El ciento treinta y ocho garantiza el principio de solidaridad. Y dice que las diferencias entre Estatutos no pueden suponer privilegios económicos o sociales."
   },
   {
    "s": "B",
-   "t": "Y el ciento treinta y nueve dice que todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio. Ninguna autoridad puede obstaculizar la libre circulación de personas y bienes."
+   "t": "Y el ciento treinta y nueve: todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio. Ninguna autoridad puede obstaculizar la libre circulación de personas y bienes."
   },
   {
    "s": "A",
-   "t": "Así que tres ideas: autonomía, solidaridad e igualdad."
+   "t": "Vale. Tres ideas, entonces: autonomía, solidaridad e igualdad."
   },
   {
    "s": "B",
@@ -52,7 +56,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo ciento cuarenta garantiza la autonomía de los municipios, que tienen personalidad jurídica plena. Su gobierno y administración corresponden a los ayuntamientos, integrados por alcaldes y concejales."
+   "t": "El artículo ciento cuarenta garantiza la autonomía de los municipios. Tienen personalidad jurídica plena. Su gobierno y administración son de los ayuntamientos. Y los ayuntamientos los forman alcaldes y concejales."
   },
   {
    "s": "B",
@@ -60,19 +64,19 @@
   },
   {
    "s": "A",
-   "t": "¿Y cuáles son los elementos del municipio?"
+   "t": "¿Y qué elementos tiene el municipio?"
   },
   {
    "s": "B",
-   "t": "Lo dice el artículo once de la Ley de Bases de Régimen Local: territorio, población y organización. Tres elementos."
+   "t": "Lo dice el artículo once de la Ley de Bases de Régimen Local. Tres elementos: territorio, población y organización."
   },
   {
    "s": "A",
-   "t": "Empecemos por el territorio."
+   "t": "Empezamos por el territorio."
   },
   {
    "s": "B",
-   "t": "Es el término municipal, el espacio donde el ayuntamiento ejerce sus competencias. Y un dato que cae: cada municipio pertenece a una sola provincia. Torrent está en la provincia de Valencia y no puede estar a la vez en otra."
+   "t": "Es el término municipal. El espacio donde el ayuntamiento ejerce sus competencias. Y un dato que cae: cada municipio pertenece a una sola provincia. Torrent está en la provincia de Valencia. Y no puede estar a la vez en otra."
   },
   {
    "s": "A",
@@ -80,11 +84,11 @@
   },
   {
    "s": "B",
-   "t": "Toda persona que viva en España está obligada a inscribirse en el padrón del municipio donde resida habitualmente. Si vive en varios, en el que habite más tiempo al año. Los inscritos son los vecinos."
+   "t": "Toda persona que viva en España tiene que inscribirse en el padrón del municipio donde resida habitualmente. ¿Y si vive en varios? En el que habite más tiempo al año. Los inscritos son los vecinos."
   },
   {
    "s": "B",
-   "t": "El padrón es el registro administrativo de los vecinos, y sus datos son prueba de la residencia y del domicilio habitual."
+   "t": "El padrón es el registro administrativo de los vecinos. Y sus datos son prueba de la residencia y del domicilio habitual."
   },
   {
    "s": "A",
@@ -92,11 +96,11 @@
   },
   {
    "s": "B",
-   "t": "En todos los ayuntamientos existen el alcalde, los tenientes de alcalde y el pleno. Esos tres siempre."
+   "t": "En todos los ayuntamientos hay alcalde, tenientes de alcalde y pleno. Esos tres, siempre."
   },
   {
    "s": "B",
-   "t": "La Junta de Gobierno Local existe en los municipios de más de cinco mil habitantes. En los de menos, solo si lo dice el reglamento orgánico o lo acuerda el pleno."
+   "t": "La Junta de Gobierno Local existe en los municipios de más de cinco mil habitantes. ¿Y en los de menos? Solo si lo dice el reglamento orgánico o lo acuerda el pleno."
   },
   {
    "s": "A",
@@ -104,7 +108,7 @@
   },
   {
    "s": "B",
-   "t": "Es un régimen especial para municipios que lo tengan por tradición o lo decidan por su singularidad. Allí gobiernan el alcalde y una asamblea vecinal, formada por los propios vecinos."
+   "t": "Es un régimen especial. Para municipios que lo tengan por tradición, o que lo decidan por su singularidad. Ahí gobiernan el alcalde y una asamblea vecinal, formada por los propios vecinos."
   },
   {
    "s": "A",
@@ -128,7 +132,7 @@
   },
   {
    "s": "B",
-   "t": "Se suma un concejal más por cada cien mil residentes o fracción, y si el resultado es par, se añade otro. Siempre sale un número impar, para evitar empates."
+   "t": "Se suma un concejal más por cada cien mil residentes o fracción. Y si el resultado es par, se añade otro. Siempre sale impar. ¿Para qué? Para evitar empates."
   },
   {
    "s": "A",
@@ -136,27 +140,27 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y seis. Pueden ser candidatos los concejales que encabezan sus listas. Sale elegido quien obtiene la mayoría absoluta de los votos de los concejales."
+   "t": "Artículo ciento noventa y seis. Pueden ser candidatos los concejales que encabezan sus listas. Y sale elegido quien saca la mayoría absoluta de los votos de los concejales."
   },
   {
    "s": "B",
-   "t": "Si nadie la obtiene, es alcalde el que encabeza la lista más votada en el municipio. Y si hay empate, se resuelve por sorteo."
+   "t": "¿Y si nadie la saca? Entonces es alcalde el que encabeza la lista más votada en el municipio. Y si hay empate… se resuelve por sorteo."
   },
   {
    "s": "A",
-   "t": "¿Y se le puede quitar?"
+   "t": "¿Por sorteo? ¡Anda! ¿Y se le puede quitar?"
   },
   {
    "s": "B",
-   "t": "Sí, con la moción de censura del artículo ciento noventa y siete. La propone la mayoría absoluta del número legal de concejales, incluye un candidato y se aprueba en pleno por mayoría absoluta."
+   "t": "Sí, con la moción de censura del artículo ciento noventa y siete. La propone la mayoría absoluta del número legal de concejales. Incluye un candidato. Y se aprueba en pleno por mayoría absoluta."
   },
   {
    "s": "A",
-   "t": "Ahora las competencias. Aquí aparecemos nosotros."
+   "t": "Ahora las competencias. Aquí salimos nosotros."
   },
   {
    "s": "B",
-   "t": "El artículo veinticinco punto dos de la Ley de Bases enumera las competencias propias del municipio. Urbanismo, medio ambiente urbano, agua, cementerios, ferias y mercados, cultura, deporte y muchas más."
+   "t": "El artículo veinticinco punto dos de la Ley de Bases enumera las competencias propias del municipio. Urbanismo, medio ambiente urbano, agua, cementerios, ferias y mercados, cultura, deporte… y muchas más."
   },
   {
    "s": "B",
@@ -176,19 +180,19 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintiséis. Depende de la población. Todos los municipios deben prestar alumbrado público, cementerio, recogida de residuos, limpieza viaria, agua potable a domicilio, alcantarillado, acceso a los núcleos de población y pavimentación de las vías públicas."
+   "t": "Artículo veintiséis. Va por población. Todos los municipios tienen que prestar alumbrado público, cementerio, recogida de residuos, limpieza viaria, agua potable a domicilio, alcantarillado, acceso a los núcleos de población y pavimentación de las vías públicas."
   },
   {
    "s": "B",
-   "t": "Los de más de cinco mil habitantes, además, parque público, biblioteca pública y tratamiento de residuos."
+   "t": "Los de más de cinco mil habitantes, además: parque público, biblioteca pública y tratamiento de residuos."
   },
   {
    "s": "B",
-   "t": "Los de más de veinte mil, además, protección civil, prevención y extinción de incendios, evaluación e información de situaciones de necesidad social y atención a personas en riesgo de exclusión, e instalaciones deportivas de uso público."
+   "t": "Los de más de veinte mil, además: protección civil, prevención y extinción de incendios, evaluación e información de situaciones de necesidad social y atención a personas en riesgo de exclusión. E instalaciones deportivas de uso público."
   },
   {
    "s": "B",
-   "t": "Y los de más de cincuenta mil, además, transporte colectivo urbano de viajeros y medio ambiente urbano."
+   "t": "Y los de más de cincuenta mil, además: transporte colectivo urbano de viajeros y medio ambiente urbano."
   },
   {
    "s": "A",
@@ -200,7 +204,7 @@
   },
   {
    "s": "B",
-   "t": "Y los de más de setenta y cinco mil con circunstancias especiales, por ley autonómica a iniciativa del ayuntamiento."
+   "t": "Y los de más de setenta y cinco mil con circunstancias especiales. Por ley autonómica, a iniciativa del ayuntamiento."
   },
   {
    "s": "A",
@@ -208,19 +212,19 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y uno de la Constitución. La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios, y es también división territorial para cumplir las actividades del Estado."
+   "t": "Artículo ciento cuarenta y uno de la Constitución. La provincia es una entidad local con personalidad jurídica propia. Se forma por la agrupación de municipios. Y es también división territorial para cumplir las actividades del Estado."
   },
   {
    "s": "B",
-   "t": "Un dato clave: cualquier alteración de los límites provinciales tienen que aprobarla las Cortes Generales mediante ley orgánica."
+   "t": "Y un dato clave. Cualquier cambio de los límites provinciales lo tienen que aprobar las Cortes Generales. Mediante ley orgánica."
   },
   {
    "s": "A",
-   "t": "¿Quién gobierna la provincia?"
+   "t": "¿Y quién gobierna la provincia?"
   },
   {
    "s": "B",
-   "t": "Las diputaciones u otras corporaciones representativas. Y en los archipiélagos, las islas tienen su administración propia en forma de cabildos o consejos."
+   "t": "Las diputaciones, u otras corporaciones representativas. Y en los archipiélagos, las islas tienen su administración propia: cabildos o consejos."
   },
   {
    "s": "A",
@@ -228,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "Cincuenta, desde la división de mil ochocientos treinta y tres. En la Comunitat Valenciana, tres: Alicante, Castellón y Valencia."
+   "t": "Cincuenta. Desde la división de mil ochocientos treinta y tres. En la Comunitat Valenciana, tres: Alicante, Castellón y Valencia."
   },
   {
    "s": "A",
@@ -236,11 +240,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta y dos de la Ley de Bases: presidente, vicepresidentes, junta de gobierno y pleno, más las comisiones informativas."
+   "t": "Artículo treinta y dos de la Ley de Bases. Presidente, vicepresidentes, junta de gobierno y pleno. Más las comisiones informativas."
   },
   {
    "s": "B",
-   "t": "Y ojo: los diputados provinciales no los votamos directamente. Se eligen de forma indirecta, por y entre los concejales de cada partido judicial. Luego el pleno de la diputación elige al presidente entre sus miembros."
+   "t": "Y ojo con esto: a los diputados provinciales no los votamos directamente. Se eligen de forma indirecta, por y entre los concejales de cada partido judicial. Y luego el pleno de la diputación elige al presidente entre sus miembros."
   },
   {
    "s": "A",
@@ -248,7 +252,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta y seis. La idea es ayudar a los municipios. Coordinar los servicios municipales y dar asistencia y cooperación jurídica, económica y técnica, sobre todo a los de menor capacidad, en especial a los de menos de veinte mil habitantes."
+   "t": "Artículo treinta y seis. La idea es ayudar a los municipios. Coordinar los servicios municipales. Y dar asistencia y cooperación jurídica, económica y técnica. Sobre todo a los de menor capacidad. En especial, a los de menos de veinte mil habitantes."
   },
   {
    "s": "A",
@@ -256,19 +260,19 @@
   },
   {
    "s": "B",
-   "t": "En España hay diecisiete comunidades autónomas y dos ciudades autónomas, Ceuta y Melilla. Sus Estatutos se aprobaron por las Leyes Orgánicas uno y dos de mil novecientos noventa y cinco."
+   "t": "En España hay diecisiete comunidades autónomas. Y dos ciudades autónomas, Ceuta y Melilla. Sus Estatutos se aprobaron por las Leyes Orgánicas uno y dos de mil novecientos noventa y cinco."
   },
   {
    "s": "A",
-   "t": "¿Cómo se accede a la autonomía?"
+   "t": "¿Y cómo se llega a la autonomía?"
   },
   {
    "s": "B",
-   "t": "Hay dos vías. La ordinaria, o lenta, del artículo ciento cuarenta y tres. La iniciativa corresponde a todas las diputaciones interesadas y a las dos terceras partes de los municipios, cuya población sea la mayoría del censo electoral de cada provincia."
+   "t": "Hay dos vías. La ordinaria, o lenta, del artículo ciento cuarenta y tres. La iniciativa es de todas las diputaciones interesadas y de las dos terceras partes de los municipios. Y esos municipios tienen que sumar la mayoría del censo electoral de cada provincia."
   },
   {
    "s": "B",
-   "t": "Hay un plazo de seis meses desde el primer acuerdo. Y si la iniciativa no prospera, no se puede repetir hasta pasados cinco años."
+   "t": "Hay un plazo de seis meses desde el primer acuerdo. Y si la iniciativa no sale adelante, no se puede repetir hasta pasados cinco años."
   },
   {
    "s": "A",
@@ -276,7 +280,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento cincuenta y uno. Además de lo anterior, exige la iniciativa de tres cuartas partes de los municipios de cada provincia que representen la mayoría del censo, y la ratificación en referéndum por la mayoría absoluta de los electores de cada provincia. Fue la vía de Andalucía."
+   "t": "Artículo ciento cincuenta y uno. Además de lo anterior, exige la iniciativa de tres cuartas partes de los municipios de cada provincia que representen la mayoría del censo."
+  },
+  {
+   "s": "B",
+   "t": "Y la ratificación en referéndum por la mayoría absoluta de los electores de cada provincia. Fue la vía de Andalucía."
   },
   {
    "s": "A",
@@ -284,15 +292,19 @@
   },
   {
    "s": "B",
-   "t": "No. El artículo ciento cuarenta y cinco prohíbe la federación de comunidades autónomas. Los convenios entre ellas se comunican a las Cortes, y los acuerdos de cooperación necesitan su autorización."
+   "t": "No. El artículo ciento cuarenta y cinco prohíbe la federación de comunidades autónomas. Los convenios entre ellas se comunican a las Cortes. Y los acuerdos de cooperación necesitan su autorización."
   },
   {
    "s": "A",
-   "t": "Hablemos del Estatuto de Autonomía."
+   "t": "Vale. Hablemos del Estatuto de Autonomía."
   },
   {
    "s": "B",
-   "t": "Artículo ciento cuarenta y siete. Es la norma institucional básica de cada comunidad y se aprueba por ley orgánica. Debe contener, como mínimo, la denominación, la delimitación del territorio, la denominación, organización y sede de las instituciones propias, y las competencias asumidas."
+   "t": "Artículo ciento cuarenta y siete. Es la norma institucional básica de cada comunidad. Y se aprueba por ley orgánica."
+  },
+  {
+   "s": "B",
+   "t": "¿Qué tiene que llevar como mínimo? La denominación. La delimitación del territorio. La denominación, organización y sede de las instituciones propias. Y las competencias asumidas."
   },
   {
    "s": "A",
@@ -300,15 +312,23 @@
   },
   {
    "s": "B",
-   "t": "Según el artículo ciento cincuenta y dos: una Asamblea Legislativa, elegida por sufragio universal con representación proporcional; un Consejo de Gobierno; y un Presidente, elegido por la Asamblea y nombrado por el Rey. Además, un Tribunal Superior de Justicia, que culmina la organización judicial en su territorio."
-  },
-  {
-   "s": "A",
-   "t": "Llegamos a las competencias, que es donde nos jugamos puntos."
+   "t": "Según el artículo ciento cincuenta y dos: una Asamblea Legislativa, elegida por sufragio universal con representación proporcional. Un Consejo de Gobierno. Y un Presidente, elegido por la Asamblea y nombrado por el Rey."
   },
   {
    "s": "B",
-   "t": "El artículo ciento cuarenta y ocho punto uno enumera lo que pueden asumir las comunidades. Su apartado veintidós es nuestro: vigilancia y protección de sus edificios e instalaciones, y coordinación y demás facultades en relación con las policías locales, en los términos de una ley orgánica."
+   "t": "Además, un Tribunal Superior de Justicia, que culmina la organización judicial en su territorio."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a las competencias. Aquí nos jugamos puntos."
+  },
+  {
+   "s": "B",
+   "t": "El artículo ciento cuarenta y ocho punto uno enumera lo que pueden asumir las comunidades. Y su apartado veintidós es nuestro."
+  },
+  {
+   "s": "B",
+   "t": "Vigilancia y protección de sus edificios e instalaciones. Y coordinación y demás facultades en relación con las policías locales, en los términos de una ley orgánica."
   },
   {
    "s": "B",
@@ -320,19 +340,27 @@
   },
   {
    "s": "B",
-   "t": "El ciento cuarenta y nueve punto uno recoge las competencias exclusivas del Estado. Su apartado veintinueve es la seguridad pública, sin perjuicio de que las comunidades creen policías propias según sus Estatutos, en el marco de una ley orgánica."
+   "t": "El ciento cuarenta y nueve punto uno recoge las competencias exclusivas del Estado. Su apartado veintinueve es la seguridad pública. Sin perjuicio de que las comunidades creen policías propias según sus Estatutos, en el marco de una ley orgánica."
   },
   {
    "s": "B",
-   "t": "Y el ciento cuarenta y nueve punto tres es la cláusula residual. Lo no atribuido expresamente al Estado puede asumirlo la comunidad en su Estatuto. Lo no asumido es del Estado. El Derecho estatal prevalece en caso de conflicto en lo que no sea exclusivo de las comunidades, y es supletorio."
+   "t": "Y el ciento cuarenta y nueve punto tres es la cláusula residual. Lo que no se atribuye expresamente al Estado lo puede asumir la comunidad en su Estatuto. Lo no asumido, es del Estado."
+  },
+  {
+   "s": "B",
+   "t": "Y si hay conflicto, el Derecho estatal prevalece en lo que no sea exclusivo de las comunidades. Y además es supletorio."
   },
   {
    "s": "A",
-   "t": "¿Quién controla a las comunidades?"
+   "t": "¿Y quién controla a las comunidades?"
   },
   {
    "s": "B",
-   "t": "Artículo ciento cincuenta y tres. El Tribunal Constitucional, sobre sus normas con fuerza de ley. El Gobierno, previo dictamen del Consejo de Estado, en las funciones delegadas. La jurisdicción contencioso-administrativa, sobre la administración autonómica y sus reglamentos. Y el Tribunal de Cuentas, en lo económico y presupuestario."
+   "t": "Artículo ciento cincuenta y tres. El Tribunal Constitucional, sobre sus normas con fuerza de ley. El Gobierno, previo dictamen del Consejo de Estado, en las funciones delegadas."
+  },
+  {
+   "s": "B",
+   "t": "La jurisdicción contencioso-administrativa, sobre la administración autonómica y sus reglamentos. Y el Tribunal de Cuentas, en lo económico y presupuestario."
   },
   {
    "s": "A",
@@ -340,7 +368,11 @@
   },
   {
    "s": "B",
-   "t": "Si una comunidad no cumple sus obligaciones constitucionales o legales, o atenta gravemente contra el interés general, el Gobierno le hace un requerimiento previo a su Presidente. Si no lo atiende, con la aprobación por mayoría absoluta del Senado, puede adoptar las medidas necesarias."
+   "t": "Si una comunidad no cumple sus obligaciones constitucionales o legales, o atenta gravemente contra el interés general… el Gobierno le hace un requerimiento previo a su Presidente."
+  },
+  {
+   "s": "B",
+   "t": "¿Y si no lo atiende? Entonces, con la aprobación por mayoría absoluta del Senado, puede adoptar las medidas necesarias."
   },
   {
    "s": "A",
@@ -348,19 +380,23 @@
   },
   {
    "s": "B",
-   "t": "Primero, los servicios mínimos: cinco, veinte y cincuenta mil. Piensa en billetes: cinco, veinte y cincuenta. Con el de veinte llegan los bomberos y protección civil. Con el de cincuenta llega el autobús urbano."
+   "t": "Primero, los servicios mínimos: cinco, veinte y cincuenta mil. Piensa en billetes. Cinco, veinte y cincuenta. Con el de veinte llegan los bomberos y protección civil. Con el de cincuenta, el autobús urbano."
   },
   {
    "s": "B",
-   "t": "Segundo, los concejales. Son impares: tres, cinco, siete, nueve, once y trece. A partir de ahí saltan de cuatro en cuatro: diecisiete, veintiuno y veinticinco."
+   "t": "Segundo, los concejales. Son impares: tres, cinco, siete, nueve, once y trece. Y a partir de ahí saltan de cuatro en cuatro: diecisiete, veintiuno y veinticinco."
   },
   {
    "s": "B",
-   "t": "Tercero, ciento cuarenta y ocho y ciento cuarenta y nueve. El ocho va antes que el nueve: primero lo que puede coger la comunidad, y después lo que se queda el Estado. Y para el apartado veintidós piensa en dos patrullas locales que la Generalitat coordina. Para el veintinueve, el Estado y la seguridad pública."
+   "t": "Tercero, ciento cuarenta y ocho y ciento cuarenta y nueve. El ocho va antes que el nueve. Primero, lo que puede coger la comunidad. Después, lo que se queda el Estado."
   },
   {
    "s": "B",
-   "t": "Cuarto, el acceso a la autonomía. La vía lenta pide dos tercios; la rápida pide más, tres cuartos y además referéndum. Quien quiere ir rápido tiene que convencer a más gente."
+   "t": "Para el apartado veintidós, piensa en dos patrullas locales que coordina la Generalitat. Y para el veintinueve, el Estado y la seguridad pública."
+  },
+  {
+   "s": "B",
+   "t": "Cuarto, el acceso a la autonomía. La vía lenta pide dos tercios. La rápida pide más: tres cuartos, y además referéndum. El que quiere ir rápido tiene que convencer a más gente."
   },
   {
    "s": "A",
@@ -380,7 +416,7 @@
   },
   {
    "s": "B",
-   "t": "Alteración de límites provinciales: ley orgánica de las Cortes. Gran población, regla general: más de doscientos cincuenta mil habitantes."
+   "t": "Cambio de límites provinciales: ley orgánica de las Cortes. Gran población, regla general: más de doscientos cincuenta mil habitantes."
   },
   {
    "s": "B",
@@ -388,7 +424,7 @@
   },
   {
    "s": "B",
-   "t": "Ciento cincuenta y cinco: mayoría absoluta del Senado. Ciudades autónomas: Ceuta y Melilla."
+   "t": "Ciento cincuenta y cinco: mayoría absoluta del Senado. Y ciudades autónomas: Ceuta y Melilla."
   },
   {
    "s": "A",
@@ -396,7 +432,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la segunda, más de veinte mil habitantes. Recuerda el billete de veinte: llegan protección civil y la extinción de incendios."
+   "t": "Piénsalo… La respuesta es… la segunda. Más de veinte mil habitantes. Acuérdate del billete de veinte: llegan protección civil y la extinción de incendios."
   },
   {
    "s": "A",
@@ -404,7 +440,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… Diecisiete, la segunda. Está en el tramo de diez mil uno a veinte mil. Trece es de cinco mil uno a diez mil, y veintiuno de veinte mil uno a cincuenta mil."
+   "t": "Piénsalo… Diecisiete. La segunda. Está en el tramo de diez mil uno a veinte mil. Trece es de cinco mil uno a diez mil. Y veintiuno, de veinte mil uno a cincuenta mil."
   },
   {
    "s": "A",
@@ -412,19 +448,19 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… Mayoría absoluta, la segunda. Y antes, siempre, un requerimiento al Presidente de la comunidad."
+   "t": "Piénsalo… Mayoría absoluta. La segunda. Y antes, siempre, un requerimiento al Presidente de la comunidad."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. ¿Qué precepto atribuye a las comunidades la coordinación de las policías locales? Primera opción, el ciento cuarenta y nueve punto uno, apartado veintinueve. Segunda, el ciento cuarenta y ocho punto uno, apartado veintidós. Tercera, el artículo ciento cuarenta y uno."
+   "t": "Pregunta cuatro. ¿Qué precepto da a las comunidades la coordinación de las policías locales? Primera opción, el ciento cuarenta y nueve punto uno, apartado veintinueve. Segunda, el ciento cuarenta y ocho punto uno, apartado veintidós. Tercera, el artículo ciento cuarenta y uno."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La segunda, el ciento cuarenta y ocho punto uno, apartado veintidós. El veintinueve del ciento cuarenta y nueve es la seguridad pública, que es del Estado. Y el ciento cuarenta y uno es la provincia."
+   "t": "Piénsalo… La segunda: el ciento cuarenta y ocho punto uno, apartado veintidós. El veintinueve del ciento cuarenta y nueve es la seguridad pública, que es del Estado. Y el ciento cuarenta y uno es la provincia."
   },
   {
    "s": "A",
-   "t": "Eso es todo por hoy. Repasa los billetes de cinco, veinte y cincuenta, y nos oímos en el tema siete."
+   "t": "Eso es todo por hoy. Repasa los billetes de cinco, veinte y cincuenta. ¡Nos oímos en el tema siete!"
   }
  ]
 }

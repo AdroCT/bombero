@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema diez: la Unión Europea, sus instituciones y su Derecho, y cómo se aplica en España."
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema diez: la Unión Europea, sus instituciones y su Derecho. Y cómo se aplica en España. Soy Laura, y estoy con Marcos."
   },
   {
    "s": "B",
-   "t": "Hola a todos. Puede parecer un tema lejano, pero no lo es. Cuando controlas los tiempos de conducción de un camionero en la autovía, o tratas datos personales en un atestado, estás aplicando normas europeas."
+   "t": "¡Hola a todos! Puede parecer un tema lejano. Pero no lo es. Cuando controlas los tiempos de conducción de un camionero en la autovía… o tratas datos personales en un atestado… estás aplicando normas europeas."
   },
   {
    "s": "A",
@@ -16,11 +16,15 @@
   },
   {
    "s": "B",
-   "t": "En mil novecientos cincuenta y uno, el Tratado de París crea la Comunidad Europea del Carbón y del Acero. En mil novecientos cincuenta y siete, los Tratados de Roma crean la Comunidad Económica Europea y la Comunidad Europea de la Energía Atómica. Seis fundadores: Alemania, Francia, Italia, Bélgica, Países Bajos y Luxemburgo."
+   "t": "Mil novecientos cincuenta y uno: el Tratado de París crea la Comunidad Europea del Carbón y del Acero. Mil novecientos cincuenta y siete: los Tratados de Roma crean la Comunidad Económica Europea y la Comunidad Europea de la Energía Atómica."
   },
   {
    "s": "B",
-   "t": "En mil novecientos noventa y dos, el Tratado de Maastricht crea la Unión Europea. Y el Tratado de Lisboa, firmado el trece de diciembre de dos mil siete, está en vigor desde el uno de diciembre de dos mil nueve."
+   "t": "Seis fundadores: Alemania, Francia, Italia, Bélgica, Países Bajos y Luxemburgo."
+  },
+  {
+   "s": "B",
+   "t": "Mil novecientos noventa y dos: el Tratado de Maastricht crea la Unión Europea. Y el Tratado de Lisboa, firmado el trece de diciembre de dos mil siete, está en vigor desde el uno de diciembre de dos mil nueve."
   },
   {
    "s": "A",
@@ -28,19 +32,19 @@
   },
   {
    "s": "B",
-   "t": "Firmó la adhesión el doce de junio de mil novecientos ochenta y cinco y es miembro desde el uno de enero de mil novecientos ochenta y seis. La adhesión la autorizó la Ley Orgánica diez de mil novecientos ochenta y cinco, con base en el artículo noventa y tres de la Constitución."
+   "t": "Firmó la adhesión el doce de junio de mil novecientos ochenta y cinco. Y es miembro desde el uno de enero de mil novecientos ochenta y seis. La adhesión la autorizó la Ley Orgánica diez de mil novecientos ochenta y cinco. Con base en el artículo noventa y tres de la Constitución."
   },
   {
    "s": "B",
-   "t": "Tras la salida del Reino Unido, el treinta y uno de enero de dos mil veinte, la Unión tiene veintisiete Estados miembros."
+   "t": "Y desde la salida del Reino Unido, el treinta y uno de enero de dos mil veinte, la Unión tiene veintisiete Estados miembros."
   },
   {
    "s": "A",
-   "t": "¿En qué tratados se basa hoy?"
+   "t": "¿Y en qué tratados se basa hoy?"
   },
   {
    "s": "B",
-   "t": "En dos, con el mismo valor jurídico: el Tratado de la Unión Europea y el Tratado de Funcionamiento de la Unión Europea. La Unión tiene personalidad jurídica. Y la Carta de los Derechos Fundamentales de la Unión tiene el mismo valor que los Tratados."
+   "t": "En dos, con el mismo valor jurídico. El Tratado de la Unión Europea. Y el Tratado de Funcionamiento de la Unión Europea. La Unión tiene personalidad jurídica. Y la Carta de los Derechos Fundamentales de la Unión vale lo mismo que los Tratados."
   },
   {
    "s": "A",
@@ -48,11 +52,15 @@
   },
   {
    "s": "B",
-   "t": "El artículo dos del Tratado de la Unión los enumera: dignidad humana, libertad, democracia, igualdad, Estado de Derecho y respeto de los derechos humanos, incluidos los de las minorías."
+   "t": "Los enumera el artículo dos del Tratado de la Unión. Dignidad humana, libertad, democracia, igualdad, Estado de Derecho y respeto de los derechos humanos. Incluidos los de las minorías."
   },
   {
    "s": "B",
-   "t": "Y entre sus objetivos hay uno muy nuestro: ofrecer un espacio de libertad, seguridad y justicia sin fronteras interiores. Ahí entran agencias como Europol, para la cooperación policial, con sede en La Haya, y la orden europea de detención y entrega."
+   "t": "Y entre sus objetivos hay uno muy nuestro. Ofrecer un espacio de libertad, seguridad y justicia sin fronteras interiores."
+  },
+  {
+   "s": "B",
+   "t": "Ahí entran agencias como Europol, para la cooperación policial, con sede en La Haya. Y la orden europea de detención y entrega."
   },
   {
    "s": "A",
@@ -60,11 +68,15 @@
   },
   {
    "s": "B",
-   "t": "Es ciudadano de la Unión toda persona con la nacionalidad de un Estado miembro. Se añade a la nacional, no la sustituye. Da derecho a circular y residir libremente, a votar y ser elegido en las municipales y europeas del país donde se reside, y a la protección diplomática y consular."
+   "t": "Es ciudadano de la Unión toda persona con la nacionalidad de un Estado miembro. Se suma a la nacional. No la sustituye."
   },
   {
    "s": "B",
-   "t": "Por ejemplo, un ciudadano alemán que vive en Xàbia puede votar en las elecciones municipales de Xàbia."
+   "t": "¿Qué derechos da? Circular y residir libremente. Votar y ser elegido en las municipales y europeas del país donde vives. Y la protección diplomática y consular."
+  },
+  {
+   "s": "B",
+   "t": "Por ejemplo: un ciudadano alemán que vive en Xàbia puede votar en las elecciones municipales de Xàbia."
   },
   {
    "s": "A",
@@ -72,23 +84,27 @@
   },
   {
    "s": "B",
-   "t": "Siete, según el artículo trece del Tratado de la Unión. El Parlamento Europeo, el Consejo Europeo, el Consejo, la Comisión Europea, el Tribunal de Justicia de la Unión Europea, el Banco Central Europeo y el Tribunal de Cuentas."
+   "t": "Siete, según el artículo trece del Tratado de la Unión. El Parlamento Europeo. El Consejo Europeo. El Consejo. La Comisión Europea. El Tribunal de Justicia de la Unión Europea. El Banco Central Europeo. Y el Tribunal de Cuentas."
   },
   {
    "s": "B",
-   "t": "El Consejo Europeo y el Banco Central Europeo pasaron a ser instituciones con el Tratado de Lisboa. Y ojo: el Comité Económico y Social, el Comité de las Regiones, el Banco Europeo de Inversiones o el Defensor del Pueblo Europeo no son instituciones."
+   "t": "El Consejo Europeo y el Banco Central Europeo pasaron a ser instituciones con el Tratado de Lisboa. Y ojo con esto: el Comité Económico y Social, el Comité de las Regiones, el Banco Europeo de Inversiones o el Defensor del Pueblo Europeo… no son instituciones."
   },
   {
    "s": "A",
-   "t": "Empecemos por el Parlamento Europeo."
+   "t": "Empezamos por el Parlamento Europeo."
   },
   {
    "s": "B",
-   "t": "Representa a los ciudadanos de la Unión. Sus diputados se eligen por sufragio universal directo, libre y secreto, para cinco años. No pueden ser más de setecientos cincuenta, más el Presidente, con un mínimo de seis por Estado y un máximo de noventa y seis."
+   "t": "Representa a los ciudadanos de la Unión. Sus diputados se eligen por sufragio universal directo, libre y secreto. Para cinco años."
   },
   {
    "s": "B",
-   "t": "En la legislatura de dos mil veinticuatro a dos mil veintinueve hay setecientos veinte diputados, y a España le corresponden sesenta y uno. En España se vota en circunscripción única para todo el país."
+   "t": "No pueden ser más de setecientos cincuenta, más el Presidente. Con un mínimo de seis por Estado y un máximo de noventa y seis."
+  },
+  {
+   "s": "B",
+   "t": "En la legislatura de dos mil veinticuatro a dos mil veintinueve hay setecientos veinte diputados. A España le tocan sesenta y uno. Y en España se vota en circunscripción única para todo el país."
   },
   {
    "s": "A",
@@ -100,11 +116,19 @@
   },
   {
    "s": "B",
-   "t": "Elige al Presidente de la Comisión a propuesta del Consejo Europeo, da su aprobación al colegio de comisarios y puede aprobar una moción de censura contra la Comisión. Esa moción exige dos tercios de los votos emitidos, que además sean mayoría de los diputados. Si sale, la Comisión dimite en bloque."
+   "t": "Elige al Presidente de la Comisión, a propuesta del Consejo Europeo. Da su aprobación al colegio de comisarios. Y puede aprobar una moción de censura contra la Comisión."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué mayoría hace falta para esa moción?"
   },
   {
    "s": "B",
-   "t": "También elige al Defensor del Pueblo Europeo, que atiende quejas por mala administración de las instituciones de la Unión. Sus plenos se celebran en Estrasburgo."
+   "t": "Dos tercios de los votos emitidos. Que además sean mayoría de los diputados. Y si sale, la Comisión dimite en bloque."
+  },
+  {
+   "s": "B",
+   "t": "También elige al Defensor del Pueblo Europeo, que atiende quejas por mala administración de las instituciones de la Unión. Y sus plenos se celebran en Estrasburgo."
   },
   {
    "s": "A",
@@ -112,11 +136,15 @@
   },
   {
    "s": "B",
-   "t": "Lo forman los Jefes de Estado o de Gobierno, su Presidente y el Presidente de la Comisión. Por España va el Presidente del Gobierno. Da a la Unión los impulsos necesarios y define sus orientaciones políticas generales. Y una frase clave: no ejerce función legislativa alguna."
+   "t": "Lo forman los Jefes de Estado o de Gobierno, su Presidente y el Presidente de la Comisión. Por España va el Presidente del Gobierno."
   },
   {
    "s": "B",
-   "t": "Se reúne dos veces por semestre y normalmente decide por consenso. Su Presidente se elige por mayoría cualificada para dos años y medio, renovable una sola vez."
+   "t": "Da a la Unión los impulsos necesarios y define sus orientaciones políticas generales. Y una frase clave: no ejerce función legislativa alguna."
+  },
+  {
+   "s": "B",
+   "t": "Se reúne dos veces por semestre. Y normalmente decide por consenso. Su Presidente se elige por mayoría cualificada, para dos años y medio. Renovable una sola vez."
   },
   {
    "s": "A",
@@ -124,27 +152,39 @@
   },
   {
    "s": "B",
-   "t": "Es el Consejo de la Unión Europea, el de los ministros. Lo forma un representante de rango ministerial por cada Estado. Legisla y aprueba el presupuesto junto con el Parlamento. Se reúne en formaciones según la materia; la de seguridad y cooperación policial es el Consejo de Justicia y Asuntos de Interior."
+   "t": "Es el Consejo de la Unión Europea. El de los ministros. Lo forma un representante de rango ministerial por cada Estado. Y legisla y aprueba el presupuesto junto con el Parlamento."
   },
   {
    "s": "B",
-   "t": "La presidencia rota entre los Estados cada seis meses, salvo la de Asuntos Exteriores, que preside el Alto Representante. España la ejerció por última vez en el segundo semestre de dos mil veintitrés."
+   "t": "Se reúne en formaciones según la materia. La de seguridad y cooperación policial es el Consejo de Justicia y Asuntos de Interior."
+  },
+  {
+   "s": "B",
+   "t": "La presidencia rota entre los Estados cada seis meses. Salvo la de Asuntos Exteriores, que la preside el Alto Representante. España la tuvo por última vez en el segundo semestre de dos mil veintitrés."
   },
   {
    "s": "A",
-   "t": "¿Cómo vota el Consejo?"
+   "t": "¿Y cómo vota el Consejo?"
   },
   {
    "s": "B",
-   "t": "Por regla general, por mayoría cualificada. Es una doble mayoría: al menos el cincuenta y cinco por ciento de los Estados, como mínimo quince, que representen al menos el sesenta y cinco por ciento de la población. Una minoría de bloqueo exige al menos cuatro Estados. En materias sensibles, como fiscalidad o política exterior, se exige unanimidad."
+   "t": "Por regla general, por mayoría cualificada. Es una doble mayoría. Al menos el cincuenta y cinco por ciento de los Estados, como mínimo quince. Y que representen al menos el sesenta y cinco por ciento de la población."
+  },
+  {
+   "s": "B",
+   "t": "Una minoría de bloqueo exige al menos cuatro Estados. Y en materias sensibles, como fiscalidad o política exterior, hace falta unanimidad."
   },
   {
    "s": "A",
-   "t": "Y no confundamos tres cosas."
+   "t": "Y aquí no hay que liar tres cosas."
   },
   {
    "s": "B",
-   "t": "Exacto. Consejo Europeo: jefes de Estado o de Gobierno, orientaciones, no legisla. Consejo: ministros, legisla. Y Consejo de Europa: es otra organización distinta, de mil novecientos cuarenta y nueve, en Estrasburgo, autora del Convenio Europeo de Derechos Humanos."
+   "t": "¡Exacto! Consejo Europeo: jefes de Estado o de Gobierno. Orientaciones. No legisla. Consejo: ministros. Legisla."
+  },
+  {
+   "s": "B",
+   "t": "Y Consejo de Europa: es otra organización distinta. De mil novecientos cuarenta y nueve, en Estrasburgo. Y es la autora del Convenio Europeo de Derechos Humanos."
   },
   {
    "s": "A",
@@ -152,19 +192,27 @@
   },
   {
    "s": "B",
-   "t": "Promueve el interés general de la Unión. Vela por la aplicación de los Tratados, por eso se la llama la guardiana de los Tratados, y puede llevar a un Estado ante el Tribunal por incumplimiento. Ejecuta el presupuesto. Y tiene casi el monopolio de la iniciativa legislativa: los actos legislativos se adoptan, en principio, a propuesta de la Comisión."
+   "t": "Promueve el interés general de la Unión. Vela por la aplicación de los Tratados. Por eso la llaman la guardiana de los Tratados. Y puede llevar a un Estado ante el Tribunal por incumplimiento."
   },
   {
    "s": "B",
-   "t": "Hoy tiene un comisario por Estado, veintisiete, incluidos su Presidente y el Alto Representante, que es vicepresidente. Su mandato es de cinco años y actúa con plena independencia."
+   "t": "Ejecuta el presupuesto. Y tiene casi el monopolio de la iniciativa legislativa: los actos legislativos se adoptan, en principio, a propuesta de la Comisión."
+  },
+  {
+   "s": "B",
+   "t": "Hoy tiene un comisario por Estado. Veintisiete, incluidos su Presidente y el Alto Representante, que es vicepresidente. Mandato de cinco años. Y actúa con plena independencia."
   },
   {
    "s": "A",
-   "t": "¿Cómo se nombra?"
+   "t": "¿Y cómo se nombra?"
   },
   {
    "s": "B",
-   "t": "El Consejo Europeo propone un candidato a Presidente teniendo en cuenta las elecciones europeas. El Parlamento lo elige por mayoría de sus miembros. El Consejo, de acuerdo con el Presidente electo, adopta la lista de comisarios. El Parlamento vota a todo el colegio. Y finalmente lo nombra el Consejo Europeo por mayoría cualificada."
+   "t": "Va por pasos. El Consejo Europeo propone un candidato a Presidente, teniendo en cuenta las elecciones europeas. El Parlamento lo elige por mayoría de sus miembros."
+  },
+  {
+   "s": "B",
+   "t": "Luego el Consejo, de acuerdo con el Presidente electo, adopta la lista de comisarios. El Parlamento vota a todo el colegio. Y al final lo nombra el Consejo Europeo, por mayoría cualificada."
   },
   {
    "s": "A",
@@ -172,7 +220,7 @@
   },
   {
    "s": "B",
-   "t": "Tiene sede en Luxemburgo y comprende el Tribunal de Justicia y el Tribunal General. El Tribunal de Justicia tiene un juez por Estado, asistido por once abogados generales. El Tribunal General, dos jueces por Estado. Todos con mandatos de seis años renovables."
+   "t": "Sede en Luxemburgo. Y comprende dos: el Tribunal de Justicia y el Tribunal General. El Tribunal de Justicia tiene un juez por Estado, asistido por once abogados generales. El Tribunal General, dos jueces por Estado. Todos con mandatos de seis años, renovables."
   },
   {
    "s": "A",
@@ -180,11 +228,11 @@
   },
   {
    "s": "B",
-   "t": "Primero, el recurso por incumplimiento, normalmente de la Comisión contra un Estado, por ejemplo por no transponer una directiva. Segundo, el recurso de anulación contra actos de las instituciones, en el plazo de dos meses. Tercero, el recurso por omisión."
+   "t": "Primero, el recurso por incumplimiento. Normalmente, de la Comisión contra un Estado. Por ejemplo, por no transponer una directiva. Segundo, el recurso de anulación contra actos de las instituciones, en dos meses. Tercero, el recurso por omisión."
   },
   {
    "s": "B",
-   "t": "Y cuarto, la cuestión prejudicial. Cuando un juez nacional tiene dudas sobre cómo interpretar el Derecho de la Unión, pregunta al Tribunal. Y si contra su decisión no cabe recurso, está obligado a preguntar."
+   "t": "Y cuarto, la cuestión prejudicial. Un juez nacional tiene dudas sobre cómo interpretar el Derecho de la Unión. ¿Qué hace? Pregunta al Tribunal. Y si contra su decisión no cabe recurso, está obligado a preguntar."
   },
   {
    "s": "A",
@@ -192,19 +240,19 @@
   },
   {
    "s": "B",
-   "t": "El Banco Central Europeo, con sede en Fráncfort. Su objetivo principal es mantener la estabilidad de precios, es el único que autoriza la emisión del euro y es independiente. Los miembros de su Comité Ejecutivo tienen un mandato de ocho años no renovable."
+   "t": "El Banco Central Europeo, con sede en Fráncfort. Su objetivo principal: mantener la estabilidad de precios. Es el único que autoriza la emisión del euro. Y es independiente. Los miembros de su Comité Ejecutivo tienen un mandato de ocho años, no renovable."
   },
   {
    "s": "B",
-   "t": "Y el Tribunal de Cuentas, en Luxemburgo. Fiscaliza las cuentas de la Unión, con un nacional por Estado nombrado por el Consejo para seis años. No juzga: si detecta irregularidades, las comunica a quien corresponda."
+   "t": "Y el Tribunal de Cuentas, en Luxemburgo. Fiscaliza las cuentas de la Unión. Hay un nacional por Estado, nombrado por el Consejo para seis años. Pero no juzga. Si detecta irregularidades, las comunica a quien corresponda."
   },
   {
    "s": "B",
-   "t": "Un dato valenciano: el President de la Generalitat representa a la Comunitat en el Comité de las Regiones, que es órgano consultivo."
+   "t": "Y un dato valenciano. El President de la Generalitat representa a la Comunitat en el Comité de las Regiones, que es órgano consultivo."
   },
   {
    "s": "A",
-   "t": "Pasamos al ordenamiento jurídico de la Unión."
+   "t": "Vale. Pasamos al ordenamiento jurídico de la Unión."
   },
   {
    "s": "B",
@@ -212,19 +260,27 @@
   },
   {
    "s": "B",
-   "t": "Segundo, el Derecho derivado, del artículo doscientos ochenta y ocho del Tratado de Funcionamiento. El reglamento tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable en cada Estado. La directiva obliga al Estado en cuanto al resultado, pero deja la forma y los medios a las autoridades nacionales."
+   "t": "Segundo, el Derecho derivado. Artículo doscientos ochenta y ocho del Tratado de Funcionamiento. El reglamento tiene alcance general. Es obligatorio en todos sus elementos. Y es directamente aplicable en cada Estado."
   },
   {
    "s": "B",
-   "t": "La decisión es obligatoria en todos sus elementos, y si tiene destinatarios, solo para ellos. Y las recomendaciones y los dictámenes no son vinculantes."
+   "t": "La directiva, en cambio, obliga al Estado en cuanto al resultado. Pero deja la forma y los medios a las autoridades nacionales."
+  },
+  {
+   "s": "B",
+   "t": "La decisión es obligatoria en todos sus elementos. Y si tiene destinatarios, solo para ellos. Y las recomendaciones y los dictámenes no son vinculantes."
   },
   {
    "s": "A",
-   "t": "Un ejemplo de cada para la calle."
+   "t": "Dame un ejemplo de cada, para la calle."
   },
   {
    "s": "B",
-   "t": "Reglamento: el de tiempos de conducción y descanso, o el Reglamento General de Protección de Datos. Te obligan directamente, sin ley española en medio. Directiva: la de protección de datos en el ámbito policial y penal, que España incorporó con la Ley Orgánica siete de dos mil veintiuno."
+   "t": "Reglamento: el de tiempos de conducción y descanso. O el Reglamento General de Protección de Datos. Te obligan directamente, sin ley española en medio."
+  },
+  {
+   "s": "B",
+   "t": "Directiva: la de protección de datos en el ámbito policial y penal. España la incorporó con la Ley Orgánica siete de dos mil veintiuno."
   },
   {
    "s": "A",
@@ -232,7 +288,7 @@
   },
   {
    "s": "B",
-   "t": "Se publican en el Diario Oficial de la Unión Europea y entran en vigor en la fecha que fijen o, si no dicen nada, a los veinte días de su publicación. Igual que en el Código Civil."
+   "t": "Se publican en el Diario Oficial de la Unión Europea. Y entran en vigor en la fecha que fijen. O, si no dicen nada, a los veinte días de su publicación. Igual que en el Código Civil."
   },
   {
    "s": "A",
@@ -240,11 +296,19 @@
   },
   {
    "s": "B",
-   "t": "Con tres principios del artículo cinco del Tratado de la Unión. Atribución: la Unión solo tiene las competencias que le dan los Estados. Subsidiariedad: fuera de sus competencias exclusivas, solo actúa si los Estados no pueden alcanzar el objetivo por sí solos. Y proporcionalidad: no ir más allá de lo necesario."
+   "t": "Con tres principios del artículo cinco del Tratado de la Unión. Atribución: la Unión solo tiene las competencias que le dan los Estados."
   },
   {
    "s": "B",
-   "t": "Hay competencias exclusivas, como la unión aduanera o la política monetaria del euro. Compartidas, como el espacio de libertad, seguridad y justicia. Y de apoyo, como la protección civil. Y la seguridad nacional sigue siendo responsabilidad exclusiva de cada Estado."
+   "t": "Subsidiariedad: fuera de sus competencias exclusivas, solo actúa si los Estados no pueden alcanzar el objetivo por sí solos. Y proporcionalidad: no ir más allá de lo necesario."
+  },
+  {
+   "s": "B",
+   "t": "Hay competencias exclusivas, como la unión aduanera o la política monetaria del euro. Compartidas, como el espacio de libertad, seguridad y justicia. Y de apoyo, como la protección civil."
+  },
+  {
+   "s": "B",
+   "t": "Y la seguridad nacional sigue siendo responsabilidad exclusiva de cada Estado."
   },
   {
    "s": "A",
@@ -252,19 +316,23 @@
   },
   {
    "s": "B",
-   "t": "La base es el artículo noventa y tres de la Constitución, que permite, mediante ley orgánica, ceder a una organización internacional el ejercicio de competencias derivadas de la Constitución."
+   "t": "La base es el artículo noventa y tres de la Constitución. Permite, mediante ley orgánica, ceder a una organización internacional el ejercicio de competencias derivadas de la Constitución."
   },
   {
    "s": "B",
-   "t": "Y hay principios clave. Primacía: el Derecho de la Unión prevalece sobre la norma nacional que lo contradiga, y el juez o la administración deben inaplicar la norma interna. Lo fijó la sentencia Costa contra Enel, de mil novecientos sesenta y cuatro."
+   "t": "Y hay principios clave. Primero, primacía. El Derecho de la Unión prevalece sobre la norma nacional que lo contradiga. Y el juez o la administración tienen que dejar sin aplicar la norma interna."
   },
   {
    "s": "B",
-   "t": "Efecto directo: las normas europeas claras, precisas e incondicionales dan derechos que se pueden invocar ante los jueces. Sentencia Van Gend en Loos, de mil novecientos sesenta y tres."
+   "t": "Lo fijó la sentencia Costa contra Enel, de mil novecientos sesenta y cuatro."
   },
   {
    "s": "B",
-   "t": "Y responsabilidad del Estado: si un Estado viola el Derecho de la Unión y causa daños, debe indemnizar. Sentencia Francovich, de mil novecientos noventa y uno."
+   "t": "Segundo, efecto directo. Las normas europeas claras, precisas e incondicionales dan derechos que se pueden invocar ante los jueces. Sentencia Van Gend en Loos, de mil novecientos sesenta y tres."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, responsabilidad del Estado. Si un Estado viola el Derecho de la Unión y causa daños, tiene que indemnizar. Sentencia Francovich, de mil novecientos noventa y uno."
   },
   {
    "s": "A",
@@ -272,7 +340,7 @@
   },
   {
    "s": "B",
-   "t": "Quien tenga la competencia según el reparto interno, el Estado o las comunidades autónomas. Pero ante la Unión, el responsable de un incumplimiento es siempre el Estado miembro."
+   "t": "Quien tenga la competencia según el reparto interno. El Estado o las comunidades autónomas. Pero ojo: ante la Unión, el responsable de un incumplimiento es siempre el Estado miembro."
   },
   {
    "s": "A",
@@ -280,19 +348,19 @@
   },
   {
    "s": "B",
-   "t": "Primero, las siete instituciones son cuatro, más dos, más una. Cuatro políticas: Parlamento, Consejo Europeo, Consejo y Comisión. Dos tribunales: el de Justicia y el de Cuentas. Y un banco: el Banco Central."
+   "t": "Primero: las siete instituciones son cuatro, más dos, más una. Cuatro políticas: Parlamento, Consejo Europeo, Consejo y Comisión. Dos tribunales: el de Justicia y el de Cuentas. Y un banco: el Banco Central."
   },
   {
    "s": "B",
-   "t": "Segundo, el reglamento es como un uniforme: igual para todos y listo para ponerse. La directiva es como un objetivo de servicio: te dicen qué conseguir, y tú eliges cómo."
+   "t": "Segundo: el reglamento es como un uniforme. Igual para todos y listo para ponérselo. La directiva es como un objetivo de servicio. Te dicen qué conseguir… y tú eliges cómo."
   },
   {
    "s": "B",
-   "t": "Tercero, las sentencias por orden: Van Gend en Loos, sesenta y tres, efecto directo. Costa contra Enel, sesenta y cuatro, primacía. Primero la puerta, luego quién manda."
+   "t": "Tercero, las sentencias, por orden. Van Gend en Loos, sesenta y tres: efecto directo. Costa contra Enel, sesenta y cuatro: primacía. Primero la puerta, luego quién manda."
   },
   {
    "s": "B",
-   "t": "Cuarto, las sedes: Fráncfort es el dinero, el Banco Central. Luxemburgo, los jueces y las cuentas. Estrasburgo, los plenos del Parlamento. Y Bruselas, la Comisión y el Consejo."
+   "t": "Cuarto, las sedes. Fráncfort es el dinero: el Banco Central. Luxemburgo: los jueces y las cuentas. Estrasburgo: los plenos del Parlamento. Y Bruselas: la Comisión y el Consejo."
   },
   {
    "s": "A",
@@ -300,15 +368,15 @@
   },
   {
    "s": "B",
-   "t": "España, miembro desde el uno de enero de mil novecientos ochenta y seis, por la Ley Orgánica diez de mil novecientos ochenta y cinco y el artículo noventa y tres. Lisboa, en vigor desde el uno de diciembre de dos mil nueve. Veintisiete Estados."
+   "t": "España, miembro desde el uno de enero de mil novecientos ochenta y seis. Por la Ley Orgánica diez de mil novecientos ochenta y cinco y el artículo noventa y tres. Lisboa, en vigor desde el uno de diciembre de dos mil nueve. Veintisiete Estados."
   },
   {
    "s": "B",
-   "t": "Siete instituciones. Parlamento: cinco años, setecientos veinte diputados, sesenta y uno españoles. El Consejo Europeo no legisla; el Consejo y el Parlamento sí. La Comisión es la guardiana de los Tratados y tiene la iniciativa legislativa."
+   "t": "Siete instituciones. Parlamento: cinco años, setecientos veinte diputados, sesenta y uno españoles. El Consejo Europeo no legisla. El Consejo y el Parlamento, sí. Y la Comisión es la guardiana de los Tratados y tiene la iniciativa legislativa."
   },
   {
    "s": "B",
-   "t": "Mayoría cualificada: cincuenta y cinco por ciento de los Estados y sesenta y cinco por ciento de la población. Reglamento: directamente aplicable. Directiva: obliga al resultado y necesita transposición. Primacía y efecto directo."
+   "t": "Mayoría cualificada: cincuenta y cinco por ciento de los Estados y sesenta y cinco por ciento de la población. Reglamento: directamente aplicable. Directiva: obliga al resultado y necesita transposición. Y primacía y efecto directo."
   },
   {
    "s": "A",
@@ -316,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La tercera, el Consejo Europeo. Da orientaciones políticas, pero no legisla. Legislan el Parlamento y el Consejo."
+   "t": "Piénsalo… La tercera. El Consejo Europeo. Da orientaciones políticas, pero no legisla. Legislan el Parlamento y el Consejo."
   },
   {
    "s": "A",
@@ -324,7 +392,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La segunda, el reglamento. La directiva obliga solo al resultado y la recomendación no es vinculante."
+   "t": "Piénsalo… La segunda. El reglamento. La directiva obliga solo al resultado. Y la recomendación no es vinculante."
   },
   {
    "s": "A",
@@ -332,7 +400,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La primera. El doce de junio de mil novecientos ochenta y cinco es la firma del Tratado de Adhesión, una trampa típica."
+   "t": "Piénsalo… La primera. El doce de junio de mil novecientos ochenta y cinco es la firma del Tratado de Adhesión. Una trampa típica."
   },
   {
    "s": "A",
@@ -340,11 +408,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La segunda, Costa contra Enel. Van Gend en Loos es el efecto directo, y Francovich la responsabilidad del Estado."
+   "t": "Piénsalo… La segunda. Costa contra Enel. Van Gend en Loos es el efecto directo. Y Francovich, la responsabilidad del Estado."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema diez. Uniforme para el reglamento y objetivo para la directiva. Nos oímos en el siguiente."
+   "t": "Hasta aquí el tema diez. Uniforme para el reglamento, y objetivo para la directiva. ¡Nos oímos en el siguiente!"
   }
  ]
 }

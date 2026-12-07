@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema diecisiete: delitos contra la Administración Pública. Soy Laura."
+   "t": "¡Hola! Bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema diecisiete: delitos contra la Administración Pública. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Este tema os interesa doblemente. Primero, porque podéis detectar estos delitos en vuestro ayuntamiento. Y segundo, porque vosotros sois funcionarios públicos, así que muchos de estos delitos los podría cometer un policía."
+   "t": "Y yo, Marcos. Este tema os interesa por partida doble. Primero, porque podéis detectar estos delitos en vuestro ayuntamiento. Y segundo, porque vosotros sois funcionarios públicos. Así que muchos de estos delitos… los podría cometer un policía."
   },
   {
    "s": "A",
@@ -20,7 +20,15 @@
   },
   {
    "s": "B",
-   "t": "Lo dice el artículo veinticuatro. Autoridad es quien, por sí solo o como miembro de una corporación, tribunal u órgano colegiado, tenga mando o ejerza jurisdicción propia. En todo caso, los diputados y senadores, los miembros de las Asambleas Legislativas autonómicas y del Parlamento Europeo, y los funcionarios del Ministerio Fiscal."
+   "t": "Lo dice el artículo veinticuatro. Autoridad es quien, por sí solo o como miembro de una corporación, tribunal u órgano colegiado, tenga mando o ejerza jurisdicción propia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y hay alguien que lo sea siempre?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. En todo caso, los diputados y senadores. Los miembros de las Asambleas Legislativas autonómicas y del Parlamento Europeo. Y los funcionarios del Ministerio Fiscal."
   },
   {
    "s": "A",
@@ -28,15 +36,23 @@
   },
   {
    "s": "B",
-   "t": "Todo el que, por disposición inmediata de la ley, por elección o por nombramiento de autoridad competente, participe en el ejercicio de funciones públicas. Es un concepto más amplio que el administrativo: un interino también lo es a efectos penales. Y los policías locales somos agentes de la autoridad y funcionarios públicos."
+   "t": "Todo el que participe en el ejercicio de funciones públicas por disposición inmediata de la ley, por elección o por nombramiento de autoridad competente. Es un concepto más amplio que el administrativo. Un interino también lo es a efectos penales."
   },
   {
    "s": "A",
-   "t": "Casi todos estos delitos son especiales."
+   "t": "¿Y nosotros?"
   },
   {
    "s": "B",
-   "t": "Sí: solo los comete la autoridad o funcionario. El particular puede participar como inductor o cooperador."
+   "t": "Los policías locales somos agentes de la autoridad y funcionarios públicos. Las dos cosas."
+  },
+  {
+   "s": "A",
+   "t": "Casi todos estos delitos son especiales, ¿no?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Solo los comete la autoridad o el funcionario. El particular puede participar como inductor o cooperador."
   },
   {
    "s": "A",
@@ -44,7 +60,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos cuatro. La autoridad o funcionario que, a sabiendas de su injusticia, dicte una resolución arbitraria en un asunto administrativo. Pena: inhabilitación especial para empleo o cargo público y para el derecho de sufragio pasivo de nueve a quince años."
+   "t": "Artículo cuatrocientos cuatro. La autoridad o funcionario que, a sabiendas de su injusticia, dicte una resolución arbitraria en un asunto administrativo. La pena: inhabilitación especial para empleo o cargo público y para el derecho de sufragio pasivo, de nueve a quince años."
   },
   {
    "s": "A",
@@ -52,7 +68,15 @@
   },
   {
    "s": "B",
-   "t": "Tres. Una resolución, es decir, un acto que decide. Que sea arbitraria, contraria al Derecho sin una interpretación razonable que la explique. Y dolo, el a sabiendas. Ojo: la prevaricación administrativa solo es dolosa. La imprudente solo existe en la judicial."
+   "t": "Tres. Una resolución, es decir, un acto que decide. Que sea arbitraria: contraria al Derecho, sin una interpretación razonable que la explique. Y dolo, el famoso «a sabiendas»."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si es por imprudencia?"
+  },
+  {
+   "s": "B",
+   "t": "Ojo, que esto cae. La prevaricación administrativa solo es dolosa. La imprudente solo existe en la judicial."
   },
   {
    "s": "A",
@@ -60,7 +84,7 @@
   },
   {
    "s": "B",
-   "t": "Un concejal de un pueblo de la Safor concede una licencia sabiendo que el informe técnico la prohíbe, para favorecer a un amigo. Eso es prevaricación."
+   "t": "Un concejal de un pueblo de la Safor concede una licencia para favorecer a un amigo. Y sabe que el informe técnico la prohíbe. Eso es prevaricación."
   },
   {
    "s": "A",
@@ -68,7 +92,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos cinco: nombrar o dar posesión a sabiendas a quien no reúne los requisitos legales, multa de tres a ocho meses y suspensión de uno a tres años. Y el cuatrocientos seis castiga a quien acepta el cargo sabiendo que no los reúne."
+   "t": "Artículo cuatrocientos cinco. Nombrar o dar posesión, a sabiendas, a quien no reúne los requisitos legales. Multa de tres a ocho meses y suspensión de uno a tres años. Y el cuatrocientos seis castiga al que acepta el cargo sabiendo que no los reúne."
   },
   {
    "s": "A",
@@ -76,7 +100,15 @@
   },
   {
    "s": "B",
-   "t": "El abandono de destino, artículo cuatrocientos siete, es abandonar el puesto con el propósito de no impedir o no perseguir delitos. Si son delitos contra la Constitución, el orden público, traición o contra la comunidad internacional, prisión de uno a cuatro años e inhabilitación absoluta de seis a diez años. Para cualquier otro delito, inhabilitación especial de uno a tres años."
+   "t": "El abandono de destino, artículo cuatrocientos siete. Es abandonar el puesto con el propósito de no impedir o no perseguir delitos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la pena?"
+  },
+  {
+   "s": "B",
+   "t": "Depende del delito. Si son delitos contra la Constitución, el orden público, traición o contra la comunidad internacional, prisión de uno a cuatro años e inhabilitación absoluta de seis a diez años. Para cualquier otro delito, inhabilitación especial de uno a tres años."
   },
   {
    "s": "A",
@@ -84,7 +116,7 @@
   },
   {
    "s": "B",
-   "t": "La omisión del deber de perseguir delitos. La autoridad o funcionario que, faltando a la obligación de su cargo, deje intencionadamente de promover la persecución de los delitos de que tenga noticia o de sus responsables. Inhabilitación especial para empleo o cargo público de seis meses a dos años."
+   "t": "La omisión del deber de perseguir delitos. La autoridad o funcionario que, faltando a la obligación de su cargo, deja intencionadamente de promover la persecución de los delitos que conoce, o de sus responsables. Inhabilitación especial para empleo o cargo público de seis meses a dos años."
   },
   {
    "s": "A",
@@ -92,7 +124,7 @@
   },
   {
    "s": "B",
-   "t": "Una patrulla ve a un conocido del barrio robando en un coche y mira para otro lado porque es amigo del cuñado de un agente. Eso es el cuatrocientos ocho. Nosotros tenemos obligación de actuar."
+   "t": "Una patrulla ve a un conocido del barrio robando en un coche. Y mira para otro lado porque es amigo del cuñado de un agente. Eso es el cuatrocientos ocho. Nosotros tenemos obligación de actuar."
   },
   {
    "s": "A",
@@ -100,7 +132,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos nueve: promover, dirigir u organizar el abandono colectivo y manifiestamente ilegal de un servicio público. Y quienes solo participan, si es un servicio público esencial con grave perjuicio, multa."
+   "t": "Artículo cuatrocientos nueve. Promover, dirigir u organizar el abandono colectivo y manifiestamente ilegal de un servicio público. Y los que solo participan, si es un servicio público esencial con grave perjuicio, multa."
   },
   {
    "s": "A",
@@ -108,15 +140,15 @@
   },
   {
    "s": "B",
-   "t": "La desobediencia, artículo cuatrocientos diez punto uno: autoridades o funcionarios que se nieguen abiertamente a cumplir resoluciones judiciales, decisiones u órdenes de la autoridad superior, dictadas dentro de su competencia y con las formalidades legales. Multa de tres a doce meses e inhabilitación especial de seis meses a dos años."
+   "t": "La desobediencia, artículo cuatrocientos diez punto uno. Autoridades o funcionarios que se nieguen abiertamente a cumplir resoluciones judiciales, o decisiones u órdenes de la autoridad superior, dictadas dentro de su competencia y con las formalidades legales. Multa de tres a doce meses e inhabilitación especial de seis meses a dos años."
   },
   {
    "s": "A",
-   "t": "¿Hay que obedecer siempre?"
+   "t": "¿Y hay que obedecer siempre?"
   },
   {
    "s": "B",
-   "t": "No. El punto dos dice que no hay responsabilidad por no cumplir un mandato que constituya una infracción manifiesta, clara y terminante de una ley. Si tu jefe te ordena falsear un atestado, no tienes que hacerlo."
+   "t": "No. El punto dos dice que no hay responsabilidad por no cumplir un mandato que sea una infracción manifiesta, clara y terminante de una ley. Mira, si tu jefe te ordena falsear un atestado… no tienes que hacerlo."
   },
   {
    "s": "A",
@@ -124,7 +156,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos doce. Tiene tres escalones. Primero, el funcionario que, requerido por autoridad competente, no presta el auxilio debido para la Administración de Justicia u otro servicio público: multa de tres a doce meses y suspensión de seis meses a dos años."
+   "t": "Artículo cuatrocientos doce. Tiene tres escalones. Primero, el funcionario que, requerido por autoridad competente, no presta el auxilio debido para la Administración de Justicia u otro servicio público. Multa de tres a doce meses y suspensión de seis meses a dos años."
   },
   {
    "s": "B",
@@ -136,7 +168,7 @@
   },
   {
    "s": "B",
-   "t": "Una vecina de Alzira os para en la calle gritando que un hombre está apuñalando a otro en el portal, y la patrulla sigue de largo. Denegación de auxilio en su forma más grave."
+   "t": "Una vecina de Alzira os para en la calle gritando que un hombre está apuñalando a otro en el portal. Y la patrulla sigue de largo. Denegación de auxilio en su forma más grave."
   },
   {
    "s": "A",
@@ -144,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos trece: la autoridad o funcionario que, a sabiendas, sustraiga, destruya, inutilice u oculte documentos cuya custodia tenga encomendada por su cargo. Prisión de uno a cuatro años, multa e inhabilitación especial de tres a seis años. Por ejemplo, hacer desaparecer una denuncia de la jefatura."
+   "t": "Artículo cuatrocientos trece. La autoridad o funcionario que, a sabiendas, sustraiga, destruya, inutilice u oculte documentos cuya custodia tenga encomendada por su cargo. Prisión de uno a cuatro años, multa e inhabilitación especial de tres a seis años. Por ejemplo, hacer desaparecer una denuncia de la jefatura."
   },
   {
    "s": "A",
@@ -152,15 +184,31 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos diecisiete: revelar secretos o informaciones conocidos por razón del cargo que no deban divulgarse. Multa de doce a dieciocho meses e inhabilitación especial de uno a tres años. Si causa grave daño, prisión de uno a tres años. Y si son secretos de un particular, prisión de dos a cuatro años. Pasarle a un amigo los datos de una persona consultados en la base policial es exactamente esto."
+   "t": "Artículo cuatrocientos diecisiete. Revelar secretos o informaciones que conoces por tu cargo y que no deben divulgarse. Multa de doce a dieciocho meses e inhabilitación especial de uno a tres años."
   },
   {
    "s": "A",
-   "t": "Capítulo quinto: el cohecho, es decir, el soborno."
+   "t": "¿Y si el daño es grave?"
   },
   {
    "s": "B",
-   "t": "Hay varias modalidades. Cohecho pasivo propio, artículo cuatrocientos diecinueve: la autoridad o funcionario que recibe o solicita dádiva, favor o retribución, o acepta un ofrecimiento o promesa, para realizar un acto contrario a los deberes de su cargo, o para no realizar o retrasar el que debe hacer. Prisión de tres a seis años, multa e inhabilitación especial de nueve a doce años."
+   "t": "Si causa grave daño, prisión de uno a tres años. Y si son secretos de un particular, prisión de dos a cuatro años. Pasarle a un amigo los datos de una persona consultados en la base policial… es exactamente esto."
+  },
+  {
+   "s": "A",
+   "t": "Capítulo quinto: el cohecho. Es decir, el soborno."
+  },
+  {
+   "s": "B",
+   "t": "Hay varias modalidades. Cohecho pasivo propio, artículo cuatrocientos diecinueve. La autoridad o funcionario que recibe o pide dádiva, favor o retribución, o acepta un ofrecimiento o promesa. ¿Para qué? Para hacer un acto contrario a los deberes de su cargo. O para no hacer, o retrasar, el que debe hacer."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la pena?"
+  },
+  {
+   "s": "B",
+   "t": "Prisión de tres a seis años, multa e inhabilitación especial de nueve a doce años."
   },
   {
    "s": "A",
@@ -168,7 +216,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos veinte: lo mismo, pero para realizar un acto propio de su cargo, algo que ya debía hacer. Prisión de dos a cuatro años. Y el cuatrocientos veintiuno, el subsiguiente, es cuando se recibe como recompensa por lo ya hecho."
+   "t": "Artículo cuatrocientos veinte. Lo mismo, pero para hacer un acto propio de su cargo, algo que ya debía hacer. Prisión de dos a cuatro años. Y el cuatrocientos veintiuno, el subsiguiente, es cuando se recibe como recompensa por lo ya hecho."
   },
   {
    "s": "A",
@@ -176,7 +224,7 @@
   },
   {
    "s": "B",
-   "t": "El cuatrocientos veintidós: admitir dádiva o regalo ofrecido en consideración al cargo o función. Prisión de seis meses a un año. El jamón que un comerciante regala al agente por ser agente."
+   "t": "El cuatrocientos veintidós. Admitir dádiva o regalo ofrecido en consideración al cargo o función. Prisión de seis meses a un año. Vamos, el jamón que un comerciante le regala al agente por ser agente."
   },
   {
    "s": "A",
@@ -184,7 +232,15 @@
   },
   {
    "s": "B",
-   "t": "Cohecho activo, artículo cuatrocientos veinticuatro: el particular que ofrece o entrega la dádiva tiene las mismas penas de prisión y multa que el funcionario corrompido. Ejemplo: un conductor en un control de Benidorm ofrece cien euros para que no le hagáis la prueba. Cohecho activo, y a detenerlo."
+   "t": "Cohecho activo, artículo cuatrocientos veinticuatro. El particular que ofrece o entrega la dádiva tiene las mismas penas de prisión y multa que el funcionario corrompido."
+  },
+  {
+   "s": "A",
+   "t": "¿Por ejemplo?"
+  },
+  {
+   "s": "B",
+   "t": "Un conductor en un control de Benidorm ofrece cien euros para que no le hagáis la prueba. Cohecho activo. Y a detenerlo."
   },
   {
    "s": "A",
@@ -192,7 +248,7 @@
   },
   {
    "s": "B",
-   "t": "La excusa absolutoria del artículo cuatrocientos veintiséis. Queda exento el particular que accede ocasionalmente a la solicitud de un funcionario y lo denuncia antes de que se abra el procedimiento, siempre que no hayan pasado más de dos meses desde los hechos."
+   "t": "La excusa absolutoria del artículo cuatrocientos veintiséis. Queda exento el particular que accede ocasionalmente a lo que le pide un funcionario y lo denuncia antes de que se abra el procedimiento. Siempre que no hayan pasado más de dos meses desde los hechos."
   },
   {
    "s": "A",
@@ -200,7 +256,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos veintiocho: el funcionario que influye en otro prevaliéndose de su cargo o de su relación personal o jerárquica, para conseguir una resolución que le genere un beneficio económico a él o a un tercero. Prisión de seis meses a dos años y multa del tanto al duplo del beneficio. Si lo obtiene, mitad superior."
+   "t": "Artículo cuatrocientos veintiocho. El funcionario que influye en otro, prevaliéndose de su cargo o de su relación personal o jerárquica, para conseguir una resolución que le dé un beneficio económico a él o a un tercero. Prisión de seis meses a dos años, y multa del tanto al duplo del beneficio. Si lo obtiene, mitad superior."
   },
   {
    "s": "B",
@@ -208,11 +264,11 @@
   },
   {
    "s": "A",
-   "t": "Capítulo séptimo: la malversación, reformada por la Ley Orgánica catorce de dos mil veintidós, de veintidós de diciembre."
+   "t": "¡Venta de humo! Qué nombre más gráfico. Capítulo séptimo: la malversación, reformada por la Ley Orgánica catorce de dos mil veintidós, de veintidós de diciembre."
   },
   {
    "s": "B",
-   "t": "La apropiativa, artículo cuatrocientos treinta y dos: la autoridad o funcionario que, con ánimo de lucro, se apropie o consienta que un tercero se apropie del patrimonio público que tenga a su cargo. Prisión de dos a seis años e inhabilitación especial de seis a diez años."
+   "t": "La apropiativa, artículo cuatrocientos treinta y dos. La autoridad o funcionario que, con ánimo de lucro, se apropia del patrimonio público que tiene a su cargo, o consiente que un tercero se lo apropie. Prisión de dos a seis años e inhabilitación especial de seis a diez años."
   },
   {
    "s": "A",
@@ -220,7 +276,7 @@
   },
   {
    "s": "B",
-   "t": "Si causa grave daño al servicio público o lo apropiado supera los cincuenta mil euros: prisión de cuatro a ocho años e inhabilitación absoluta de diez a veinte. Y si supera los doscientos cincuenta mil euros, mitad superior."
+   "t": "Si causa grave daño al servicio público, o lo apropiado supera los cincuenta mil euros: prisión de cuatro a ocho años e inhabilitación absoluta de diez a veinte. Y si supera los doscientos cincuenta mil euros, mitad superior."
   },
   {
    "s": "A",
@@ -228,7 +284,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos treinta y dos bis: destinar a usos privados, sin ánimo de quedárselo, el patrimonio público. Prisión de seis meses a tres años. Usar el coche patrulla para la mudanza de tu hermano, por ejemplo. Y el cuatrocientos treinta y tres castiga dar a los fondos una aplicación pública diferente de la prevista."
+   "t": "Artículo cuatrocientos treinta y dos bis. Destinar a usos privados el patrimonio público, sin ánimo de quedárselo. Prisión de seis meses a tres años. Usar el coche patrulla para la mudanza de tu hermano, por ejemplo."
+  },
+  {
+   "s": "A",
+   "t": "¿Algún tipo más?"
+  },
+  {
+   "s": "B",
+   "t": "El cuatrocientos treinta y tres castiga dar a los fondos una aplicación pública diferente de la prevista."
   },
   {
    "s": "A",
@@ -236,7 +300,7 @@
   },
   {
    "s": "B",
-   "t": "Sí, el cuatrocientos treinta y cuatro: pena inferior en uno o dos grados si se repara de forma efectiva e íntegra el perjuicio o se colabora con las autoridades. Y el cuatrocientos treinta y cinco extiende el delito a particulares encargados de fondos públicos o depositarios de bienes embargados."
+   "t": "Sí, el cuatrocientos treinta y cuatro. Pena inferior en uno o dos grados si se repara de forma efectiva e íntegra el perjuicio, o se colabora con las autoridades. Y el cuatrocientos treinta y cinco extiende el delito a particulares encargados de fondos públicos o depositarios de bienes embargados."
   },
   {
    "s": "A",
@@ -244,11 +308,11 @@
   },
   {
    "s": "B",
-   "t": "El fraude, artículo cuatrocientos treinta y seis: el funcionario que interviene en una contratación pública y se concierta con los interesados para defraudar a un ente público. Prisión de dos a seis años. Basta el concierto, no hace falta perjuicio efectivo."
+   "t": "El fraude, artículo cuatrocientos treinta y seis. El funcionario que interviene en una contratación pública y se pone de acuerdo con los interesados para defraudar a un ente público. Prisión de dos a seis años. Basta el concierto. No hace falta perjuicio efectivo."
   },
   {
    "s": "B",
-   "t": "Las exacciones ilegales, artículo cuatrocientos treinta y siete: exigir derechos, tarifas o aranceles que no son debidos, o en cuantía mayor a la legal. Y el cuatrocientos treinta y ocho castiga la estafa o apropiación indebida cometida por funcionario abusando de su cargo, en mitad superior."
+   "t": "Las exacciones ilegales, artículo cuatrocientos treinta y siete. Exigir derechos, tarifas o aranceles que no se deben, o en cuantía mayor a la legal. Y el cuatrocientos treinta y ocho castiga la estafa o apropiación indebida cometida por funcionario abusando de su cargo, en mitad superior."
   },
   {
    "s": "A",
@@ -256,11 +320,15 @@
   },
   {
    "s": "B",
-   "t": "Negociaciones y actividades prohibidas y abusos en la función, artículos cuatrocientos treinta y nueve a cuatrocientos cuarenta y cuatro."
+   "t": "Negociaciones y actividades prohibidas, y abusos en la función. Artículos cuatrocientos treinta y nueve a cuatrocientos cuarenta y cuatro."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué conductas entran?"
   },
   {
    "s": "B",
-   "t": "Aprovechar la intervención en un contrato para participar en él, realizar actividades profesionales privadas en asuntos que llevas por tu cargo, usar información privilegiada para obtener beneficio, y el cuatrocientos cuarenta y tres: solicitar sexualmente a una persona que tiene un asunto pendiente de tu resolución."
+   "t": "Aprovechar la intervención en un contrato para participar en él. Hacer actividades profesionales privadas en asuntos que llevas por tu cargo. Usar información privilegiada para sacar beneficio. Y el cuatrocientos cuarenta y tres: solicitar sexualmente a una persona que tiene un asunto pendiente de tu resolución."
   },
   {
    "s": "A",
@@ -268,19 +336,19 @@
   },
   {
    "s": "B",
-   "t": "Primero, prevaricación: nueve a quince. Piensa en las nueve de la mañana, cuando se firman resoluciones, y en el quince del mes, cuando se cobra."
+   "t": "Primero, prevaricación: nueve a quince. Piensa en las nueve de la mañana, cuando se firman resoluciones. Y en el quince del mes, cuando se cobra."
   },
   {
    "s": "B",
-   "t": "Segundo, cohecho por escalones: propio, contrario a deberes, tres a seis años; impropio, acto debido, dos a cuatro; regalo por el cargo, seis meses a un año. Cuanto más traiciona el deber, más pena."
+   "t": "Segundo, el cohecho por escalones. Propio, contrario a deberes: tres a seis años. Impropio, acto debido: dos a cuatro. Regalo por el cargo: seis meses a un año. Cuanto más traiciona el deber, más pena."
   },
   {
    "s": "B",
-   "t": "Tercero, el cuatrocientos ocho es el de la omisión: ocho y omisión empiezan por la misma letra, la o."
+   "t": "Tercero, el cuatrocientos ocho es el de la omisión. Ocho y omisión empiezan por la misma letra, la o."
   },
   {
    "s": "B",
-   "t": "Y cuarto, malversación: cincuenta mil, la primera barrera; doscientos cincuenta mil, la segunda. Y la excusa del cohecho: dos meses para denunciar."
+   "t": "Y cuarto, malversación. Cincuenta mil, la primera barrera. Doscientos cincuenta mil, la segunda. Y la excusa del cohecho: dos meses para denunciar."
   },
   {
    "s": "A",
@@ -288,11 +356,11 @@
   },
   {
    "s": "B",
-   "t": "Concepto penal de autoridad y funcionario: artículo veinticuatro. Prevaricación administrativa: inhabilitación especial de nueve a quince años, y no cabe imprudente."
+   "t": "Concepto penal de autoridad y funcionario: artículo veinticuatro. Prevaricación administrativa: inhabilitación especial de nueve a quince años. Y no cabe la imprudente."
   },
   {
    "s": "B",
-   "t": "Omisión del deber de perseguir delitos: artículo cuatrocientos ocho, seis meses a dos años de inhabilitación especial. Desobediencia: multa de tres a doce meses e inhabilitación de seis meses a dos años; no se obedece la orden que infringe de forma manifiesta, clara y terminante la ley."
+   "t": "Omisión del deber de perseguir delitos: artículo cuatrocientos ocho, de seis meses a dos años de inhabilitación especial. Desobediencia: multa de tres a doce meses e inhabilitación de seis meses a dos años. Y no se obedece la orden que infringe la ley de forma manifiesta, clara y terminante."
   },
   {
    "s": "B",
@@ -300,7 +368,7 @@
   },
   {
    "s": "B",
-   "t": "Cohecho propio, cuatrocientos diecinueve, tres a seis años. Regalos por el cargo, cuatrocientos veintidós. Excusa del particular, dos meses. Tráfico de influencias, multa del tanto al duplo. Malversación agravada por encima de cincuenta mil euros. Y cobrar tarifas indebidas, exacciones ilegales, cuatrocientos treinta y siete."
+   "t": "Cohecho propio, cuatrocientos diecinueve, tres a seis años. Regalos por el cargo, cuatrocientos veintidós. Excusa del particular, dos meses. Tráfico de influencias, multa del tanto al duplo. Malversación agravada, por encima de cincuenta mil euros. Y cobrar tarifas indebidas son exacciones ilegales, cuatrocientos treinta y siete."
   },
   {
    "s": "A",
@@ -308,7 +376,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. El cuatrocientos cuatro solo prevé inhabilitación especial, de nueve a quince años, sin prisión."
+   "t": "Piénsalo… La B. El cuatrocientos cuatro solo prevé inhabilitación especial, de nueve a quince años. Sin prisión."
   },
   {
    "s": "A",
@@ -316,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. El cuatrocientos diecinueve es para actos contrarios a deberes y el cuatrocientos veinticuatro castiga al particular que paga."
+   "t": "Piénsalo… La B. El cuatrocientos diecinueve es para actos contrarios a deberes. Y el cuatrocientos veinticuatro castiga al particular que paga."
   },
   {
    "s": "A",
@@ -324,11 +392,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. No más de dos meses desde los hechos y antes de que se abra el procedimiento."
+   "t": "Piénsalo… La B. No más de dos meses desde los hechos, y antes de que se abra el procedimiento."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. Un policía deja intencionadamente de perseguir un delito del que tiene noticia. A, desobediencia. B, omisión del deber de perseguir delitos. C, abandono de destino."
+   "t": "Pregunta cuatro. Un policía deja intencionadamente de perseguir un delito del que tiene noticia. ¿Qué comete? A, desobediencia. B, omisión del deber de perseguir delitos. C, abandono de destino."
   },
   {
    "s": "B",

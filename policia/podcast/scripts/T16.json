@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Esto es el tema dieciséis: violencia doméstica y de género. Soy Laura."
+   "t": "¡Hola! Bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Esto es el tema dieciséis: violencia doméstica y de género. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo soy Marcos. Este tema lo vais a vivir en la calle. Muchas intervenciones empiezan con una llamada por gritos en un piso o con una mujer que entra en jefatura a pedir ayuda."
+   "t": "Y yo soy Marcos. Este tema lo vais a vivir en la calle. Muchas intervenciones empiezan con una llamada por gritos en un piso. O con una mujer que entra en jefatura a pedir ayuda."
   },
   {
    "s": "A",
@@ -20,7 +20,7 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica uno de dos mil cuatro, de veintiocho de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Veintiocho de diciembre, el día de los Inocentes, pero esta ley va muy en serio."
+   "t": "La Ley Orgánica uno de dos mil cuatro, de veintiocho de diciembre, de Medidas de Protección Integral contra la Violencia de Género. Veintiocho de diciembre… el día de los Inocentes. Pero esta ley va muy en serio."
   },
   {
    "s": "A",
@@ -28,7 +28,15 @@
   },
   {
    "s": "B",
-   "t": "Su artículo primero dice que es la violencia que, como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre las mujeres, ejercen sobre estas quienes sean o hayan sido sus cónyuges, o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia."
+   "t": "Su artículo primero dice que es la violencia que se ejerce sobre las mujeres como manifestación de la discriminación, la desigualdad y las relaciones de poder de los hombres sobre ellas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién la ejerce?"
+  },
+  {
+   "s": "B",
+   "t": "Quienes sean o hayan sido sus cónyuges. O quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia."
   },
   {
    "s": "A",
@@ -36,7 +44,15 @@
   },
   {
    "s": "B",
-   "t": "Exacto. Y la clave que cae siempre: no hace falta convivencia. Un novio que no vive con ella también entra. Comprende la violencia física y psicológica, incluidas agresiones sexuales, amenazas, coacciones y privación arbitraria de libertad."
+   "t": "Exacto. Y la clave que cae siempre: no hace falta convivencia. Un novio que no vive con ella también entra."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué tipo de violencia comprende?"
+  },
+  {
+   "s": "B",
+   "t": "La física y la psicológica. Incluidas agresiones sexuales, amenazas, coacciones y privación arbitraria de libertad."
   },
   {
    "s": "A",
@@ -52,11 +68,11 @@
   },
   {
    "s": "B",
-   "t": "Es la que se ejerce sobre cualquiera de las personas del artículo ciento setenta y tres punto dos del Código Penal, sin necesidad de elemento de género. Primero, el cónyuge o pareja, actual o pasada, aun sin convivencia."
+   "t": "Es la que se ejerce sobre cualquiera de las personas del artículo ciento setenta y tres punto dos del Código Penal. Aquí no hace falta elemento de género. Primero, el cónyuge o pareja, actual o pasada, aun sin convivencia."
   },
   {
    "s": "B",
-   "t": "Segundo, descendientes, ascendientes o hermanos, propios o del cónyuge o conviviente. Tercero, menores o personas con discapacidad que convivan con el autor o estén bajo su guarda. Y cuarto, otras personas del núcleo familiar y personas vulnerables custodiadas en centros."
+   "t": "Segundo, descendientes, ascendientes o hermanos, propios o del cónyuge o conviviente. Tercero, menores o personas con discapacidad que convivan con el autor o estén bajo su guarda. Y cuarto, otras personas del núcleo familiar, y personas vulnerables custodiadas en centros."
   },
   {
    "s": "A",
@@ -64,15 +80,23 @@
   },
   {
    "s": "B",
-   "t": "En un piso de Gandía, un chico de veinte años empuja a su padre: violencia doméstica. Si el agresor es el novio de la hija y la agrede a ella, violencia de género, aunque no vivan juntos."
+   "t": "Un piso de Gandía. Un chico de veinte años empuja a su padre: violencia doméstica. Ahora, si el agresor es el novio de la hija y la agrede a ella… violencia de género. Aunque no vivan juntos."
   },
   {
    "s": "A",
-   "t": "Pasamos a los delitos. El más frecuente."
+   "t": "Vale. Pasamos a los delitos. ¿Cuál es el más frecuente?"
   },
   {
    "s": "B",
-   "t": "El maltrato ocasional del artículo ciento cincuenta y tres. El punto uno castiga causar un menoscabo psíquico o una lesión leve, o golpear o maltratar de obra sin causar lesión, a quien sea o haya sido esposa o pareja, aun sin convivencia, o a una persona especialmente vulnerable que conviva con el autor."
+   "t": "El maltrato ocasional del artículo ciento cincuenta y tres. El punto uno castiga causar un menoscabo psíquico o una lesión leve. O golpear o maltratar de obra sin causar lesión."
+  },
+  {
+   "s": "A",
+   "t": "¿A quién?"
+  },
+  {
+   "s": "B",
+   "t": "A quien sea o haya sido esposa o pareja, aun sin convivencia. O a una persona especialmente vulnerable que conviva con el autor."
   },
   {
    "s": "A",
@@ -80,7 +104,7 @@
   },
   {
    "s": "B",
-   "t": "Prisión de seis meses a un año, o trabajos en beneficio de la comunidad de treinta y uno a ochenta días. Y en todo caso, privación del derecho a la tenencia y porte de armas de un año y un día a tres años."
+   "t": "Prisión de seis meses a un año. O trabajos en beneficio de la comunidad de treinta y uno a ochenta días. Y en todo caso, privación del derecho a la tenencia y porte de armas de un año y un día a tres años."
   },
   {
    "s": "A",
@@ -88,7 +112,7 @@
   },
   {
    "s": "B",
-   "t": "Entonces es el ciento cincuenta y tres punto dos: prisión de tres meses a un año, o los mismos trabajos, más la privación de armas. En género el mínimo es seis meses; en doméstica, tres."
+   "t": "Entonces es el ciento cincuenta y tres punto dos. Prisión de tres meses a un año, o los mismos trabajos, más la privación de armas. Fíjate: en género el mínimo es seis meses. En doméstica, tres."
   },
   {
    "s": "A",
@@ -96,7 +120,15 @@
   },
   {
    "s": "B",
-   "t": "El punto tres impone la mitad superior en cuatro casos. Primero, en presencia de menores. Segundo, utilizando armas. Tercero, en el domicilio común o en el de la víctima. Y cuarto, quebrantando una pena o medida cautelar. Y el punto cuatro permite al juez bajar un grado según las circunstancias."
+   "t": "El punto tres impone la mitad superior en cuatro casos. Primero, en presencia de menores. Segundo, utilizando armas. Tercero, en el domicilio común o en el de la víctima. Y cuarto, quebrantando una pena o medida cautelar."
+  },
+  {
+   "s": "A",
+   "t": "¿Y puede bajar?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. El punto cuatro permite al juez bajar un grado según las circunstancias."
   },
   {
    "s": "A",
@@ -104,7 +136,7 @@
   },
   {
    "s": "B",
-   "t": "Lo que entre desconocidos sería un delito leve, aquí es delito menos grave y se persigue de oficio. Aunque la víctima no quiera denunciar, nosotros actuamos."
+   "t": "Ojo con esto. Lo que entre desconocidos sería un delito leve, aquí es delito menos grave. Y se persigue de oficio. Aunque la víctima no quiera denunciar, nosotros actuamos."
   },
   {
    "s": "A",
@@ -112,15 +144,23 @@
   },
   {
    "s": "B",
-   "t": "Lesiones agravadas del artículo ciento cuarenta y ocho punto cuatro, sobre la esposa o mujer pareja o ex pareja: prisión de dos a cinco años."
+   "t": "Lesiones agravadas del artículo ciento cuarenta y ocho punto cuatro, sobre la esposa, o la mujer pareja o ex pareja. Prisión de dos a cinco años."
   },
   {
    "s": "A",
-   "t": "¿Amenazas, coacciones y acoso?"
+   "t": "¿Y amenazas, coacciones y acoso?"
   },
   {
    "s": "B",
-   "t": "Amenaza leve a la mujer pareja, artículo ciento setenta y uno punto cuatro, y coacción leve, artículo ciento setenta y dos punto dos: en ambos, prisión de seis meses a un año o trabajos de treinta y uno a ochenta días. Y el acoso a personas del ciento setenta y tres punto dos, artículo ciento setenta y dos ter punto dos: prisión de uno a dos años, sin necesidad de denuncia."
+   "t": "Amenaza leve a la mujer pareja, artículo ciento setenta y uno punto cuatro. Y coacción leve, artículo ciento setenta y dos punto dos. En las dos, prisión de seis meses a un año o trabajos de treinta y uno a ochenta días."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el acoso?"
+  },
+  {
+   "s": "B",
+   "t": "El acoso a las personas del ciento setenta y tres punto dos está en el artículo ciento setenta y dos ter punto dos. Prisión de uno a dos años. Y sin necesidad de denuncia."
   },
   {
    "s": "A",
@@ -128,15 +168,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y tres punto dos. Castiga ejercer habitualmente violencia física o psíquica sobre las personas de la lista. Prisión de seis meses a tres años y privación de armas de tres a cinco años, sin perjuicio de las penas por cada acto concreto."
+   "t": "Artículo ciento setenta y tres punto dos. Castiga ejercer habitualmente violencia física o psíquica sobre las personas de la lista. Prisión de seis meses a tres años, y privación de armas de tres a cinco años. Y eso, sin perjuicio de las penas por cada acto concreto."
   },
   {
    "s": "A",
-   "t": "¿Cuándo hay habitualidad?"
+   "t": "¿Y cuándo hay habitualidad?"
   },
   {
    "s": "B",
-   "t": "Lo dice el ciento setenta y tres punto tres: se atiende al número de actos acreditados y a su proximidad temporal. Da igual que sea la misma víctima o varias, y que esos actos se hayan juzgado antes o no."
+   "t": "Lo dice el ciento setenta y tres punto tres. Se mira el número de actos acreditados y su proximidad temporal. Da igual que sea la misma víctima o varias. Y da igual que esos actos se hayan juzgado antes o no."
   },
   {
    "s": "A",
@@ -144,7 +184,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuatrocientos sesenta y ocho punto dos. Quebrantar una pena o medida cautelar en procesos por delitos contra personas del ciento setenta y tres punto dos: prisión de seis meses a un año. Siempre prisión. Y el punto tres castiga inutilizar o perturbar los dispositivos telemáticos, las pulseras."
+   "t": "Artículo cuatrocientos sesenta y ocho punto dos. Quebrantar una pena o medida cautelar en procesos por delitos contra personas del ciento setenta y tres punto dos. Prisión de seis meses a un año. Siempre prisión."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las pulseras?"
+  },
+  {
+   "s": "B",
+   "t": "El punto tres castiga inutilizar o perturbar los dispositivos telemáticos. Las pulseras, sí."
   },
   {
    "s": "A",
@@ -152,15 +200,23 @@
   },
   {
    "s": "B",
-   "t": "Patrulla en Elche. Aviso de que un hombre con orden de alejamiento está en el portal de su ex pareja. Lo detenéis por quebrantamiento. Da igual que diga que ella le ha abierto: la medida le obliga a él."
+   "t": "Patrulla en Elche. Aviso de que un hombre con orden de alejamiento está en el portal de su ex pareja. Lo detenéis por quebrantamiento. Y da igual que diga que ella le ha abierto. La medida le obliga a él."
   },
   {
    "s": "A",
-   "t": "Y particularidades de la ejecución."
+   "t": "¡Anda! Eso es importante. ¿Y particularidades de la ejecución?"
   },
   {
    "s": "B",
-   "t": "Dos clave. El alejamiento es obligatorio: el artículo cincuenta y siete punto dos lo impone en todo caso. Y la multa solo cabe si consta que no hay relaciones económicas entre agresor y víctima, artículo ochenta y cuatro punto dos. Así la multa no la acaba pagando la propia familia."
+   "t": "Dos clave. Una: el alejamiento es obligatorio. El artículo cincuenta y siete punto dos lo impone en todo caso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la otra?"
+  },
+  {
+   "s": "B",
+   "t": "La multa solo cabe si consta que no hay relaciones económicas entre agresor y víctima. Artículo ochenta y cuatro punto dos. ¿Y eso por qué? Para que la multa no la acabe pagando la propia familia."
   },
   {
    "s": "A",
@@ -180,11 +236,19 @@
   },
   {
    "s": "A",
-   "t": "¿Quién la acuerda y dónde se pide?"
+   "t": "¿Quién la acuerda?"
   },
   {
    "s": "B",
-   "t": "La acuerda el juez, de oficio o a instancia de la víctima, de un familiar de la lista o del Ministerio Fiscal. Se pide ante el juez o el Fiscal, o ante las Fuerzas y Cuerpos de Seguridad, incluida la Policía Local, las oficinas de atención a la víctima o los servicios sociales, que la remiten de inmediato al juez."
+   "t": "El juez. De oficio, o a instancia de la víctima, de un familiar de la lista o del Ministerio Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y dónde se pide?"
+  },
+  {
+   "s": "B",
+   "t": "Ante el juez o el Fiscal. Ante las Fuerzas y Cuerpos de Seguridad, incluida la Policía Local. Ante las oficinas de atención a la víctima. O ante los servicios sociales. Y estos la remiten de inmediato al juez."
   },
   {
    "s": "A",
@@ -192,7 +256,7 @@
   },
   {
    "s": "B",
-   "t": "Audiencia urgente de la víctima, el agresor con abogado y el Fiscal, en un plazo máximo de setenta y dos horas desde la solicitud, evitando la confrontación. Se resuelve por auto."
+   "t": "Audiencia urgente de la víctima, el agresor con abogado y el Fiscal. En un plazo máximo de setenta y dos horas desde la solicitud. Tres días, vamos. Evitando la confrontación. Y se resuelve por auto."
   },
   {
    "s": "A",
@@ -200,7 +264,15 @@
   },
   {
    "s": "B",
-   "t": "Tres tipos. Primero, penales: alejamiento, prohibición de comunicación, incluso prisión provisional. Segundo, civiles: vivienda, custodia, visitas y alimentos, que duran treinta días, y si se inicia un proceso de familia, treinta días más. Y tercero, asistenciales y de protección social."
+   "t": "Tres tipos. Primero, penales: alejamiento, prohibición de comunicación, incluso prisión provisional. Segundo, civiles: vivienda, custodia, visitas y alimentos. Y tercero, asistenciales y de protección social."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuánto duran las civiles?"
+  },
+  {
+   "s": "B",
+   "t": "Treinta días. Y si se inicia un proceso de familia, treinta días más."
   },
   {
    "s": "A",
@@ -208,15 +280,23 @@
   },
   {
    "s": "B",
-   "t": "Acredita la condición de víctima, se comunica a las Administraciones y se inscribe en el Registro Central para la Protección de las Víctimas de la Violencia Doméstica y de Género. La víctima debe ser informada siempre de la situación del agresor."
+   "t": "Acredita la condición de víctima. Se comunica a las Administraciones. Y se inscribe en el Registro Central para la Protección de las Víctimas de la Violencia Doméstica y de Género. Además, la víctima debe ser informada siempre de la situación del agresor."
   },
   {
    "s": "A",
-   "t": "¿Nuestro papel?"
+   "t": "¿Y nuestro papel?"
   },
   {
    "s": "B",
-   "t": "Recoger la denuncia y la solicitud, valorar el riesgo en el sistema VioGén, proteger a la víctima y controlar el cumplimiento de las medidas en colaboración con las Fuerzas y Cuerpos de Seguridad del Estado. En Torrent, una mujer viene a jefatura: le recogéis la solicitud, la remitís de inmediato al juzgado y activáis su protección."
+   "t": "Recoger la denuncia y la solicitud. Valorar el riesgo en el sistema VioGén. Proteger a la víctima. Y controlar que se cumplan las medidas, en colaboración con las Fuerzas y Cuerpos de Seguridad del Estado."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo sería en la práctica?"
+  },
+  {
+   "s": "B",
+   "t": "En Torrent, una mujer viene a jefatura. Le recogéis la solicitud. La remitís de inmediato al juzgado. Y activáis su protección."
   },
   {
    "s": "A",
@@ -224,15 +304,23 @@
   },
   {
    "s": "B",
-   "t": "Fue la primera ley integral: prevención, asistencia, protección y respuesta penal y judicial. Se aprobó por unanimidad. Tiene cinco títulos."
+   "t": "Fue la primera ley integral: prevención, asistencia, protección y respuesta penal y judicial. Se aprobó por unanimidad. Y tiene cinco títulos."
   },
   {
    "s": "B",
-   "t": "Título primero, sensibilización y prevención en educación, publicidad y sanidad. Título segundo, derechos de las víctimas: información, asistencia social, asistencia jurídica gratuita, derechos laborales y económicos."
+   "t": "Título primero, sensibilización y prevención en educación, publicidad y sanidad. Título segundo, derechos de las víctimas: información, asistencia social, asistencia jurídica gratuita, y derechos laborales y económicos."
   },
   {
    "s": "B",
-   "t": "Título tercero, tutela institucional, con la Delegación del Gobierno y el Observatorio Estatal. Y su artículo treinta y uno dice que las Policías Locales colaboran en garantizar el cumplimiento de las medidas judiciales. Título cuarto, tutela penal. Y título quinto, tutela judicial: creó los Juzgados de Violencia sobre la Mujer y el Fiscal contra la Violencia sobre la Mujer."
+   "t": "Título tercero, tutela institucional, con la Delegación del Gobierno y el Observatorio Estatal. Y ojo, su artículo treinta y uno dice que las Policías Locales colaboran en garantizar que se cumplan las medidas judiciales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los dos últimos títulos?"
+  },
+  {
+   "s": "B",
+   "t": "Título cuarto, tutela penal. Y título quinto, tutela judicial. Este creó los Juzgados de Violencia sobre la Mujer y el Fiscal contra la Violencia sobre la Mujer."
   },
   {
    "s": "A",
@@ -252,15 +340,15 @@
   },
   {
    "s": "B",
-   "t": "Segundo, treinta y uno a ochenta días de trabajos: imagina a una abuela de ochenta años celebrando el treinta y uno de diciembre."
+   "t": "Segundo, treinta y uno a ochenta días de trabajos. Imagina a una abuela de ochenta años celebrando el treinta y uno de diciembre."
   },
   {
    "s": "B",
-   "t": "Tercero, las agravantes. Entras en un piso y ves cuatro cosas: niños mirando, un cuchillo, la casa de la víctima y una orden incumplida. Menores, armas, domicilio y quebrantamiento."
+   "t": "Tercero, las agravantes. Entras en un piso y ves cuatro cosas. Niños mirando. Un cuchillo. La casa de la víctima. Y una orden incumplida. Menores, armas, domicilio y quebrantamiento."
   },
   {
    "s": "B",
-   "t": "Y cuarto, la orden de protección: setenta y dos horas para la audiencia, como el máximo de una detención, y treinta días para las medidas civiles, como un mes."
+   "t": "Y cuarto, la orden de protección. Setenta y dos horas para la audiencia, como el máximo de una detención. Y treinta días para las medidas civiles, como un mes."
   },
   {
    "s": "A",
@@ -272,11 +360,11 @@
   },
   {
    "s": "B",
-   "t": "Violencia habitual: seis meses a tres años; habitualidad por número de actos y proximidad temporal. Quebrantamiento: prisión de seis meses a un año. Multa solo sin relaciones económicas, artículo ochenta y cuatro punto dos."
+   "t": "Violencia habitual: seis meses a tres años. Habitualidad por número de actos y proximidad temporal. Quebrantamiento: prisión de seis meses a un año. Y multa solo sin relaciones económicas, artículo ochenta y cuatro punto dos."
   },
   {
    "s": "B",
-   "t": "Orden de protección: artículo quinientos cuarenta y cuatro ter, audiencia en setenta y dos horas, medidas civiles de treinta días prorrogables otros treinta. Se puede pedir ante la Policía Local. Y la violencia vicaria llegó con la Ley Orgánica ocho de dos mil veintiuno."
+   "t": "Orden de protección: artículo quinientos cuarenta y cuatro ter. Audiencia en setenta y dos horas. Medidas civiles de treinta días, prorrogables otros treinta. Se puede pedir ante la Policía Local. Y la violencia vicaria llegó con la Ley Orgánica ocho de dos mil veintiuno."
   },
   {
    "s": "A",
@@ -284,7 +372,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la B. La ley dice expresamente aun sin convivencia."
+   "t": "Piénsalo… Es la B. La ley lo dice expresamente: aun sin convivencia."
   },
   {
    "s": "A",
@@ -292,7 +380,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, setenta y dos horas desde la solicitud."
+   "t": "Piénsalo… La C. Setenta y dos horas desde la solicitud."
   },
   {
    "s": "A",
@@ -308,11 +396,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La A. Número de actos y proximidad temporal, sea la misma víctima o no."
+   "t": "Piénsalo… La A. Número de actos y proximidad temporal. Sea la misma víctima o no."
   },
   {
    "s": "A",
-   "t": "Esto ha sido el tema dieciséis. Gracias por escuchar, y recuerda que detrás de cada aviso hay una persona a la que vais a proteger."
+   "t": "Esto ha sido el tema dieciséis. Gracias por escuchar. Y recuerda: detrás de cada aviso hay una persona a la que vais a proteger."
+  },
+  {
+   "s": "B",
+   "t": "¡Mucho ánimo!"
   }
  ]
 }

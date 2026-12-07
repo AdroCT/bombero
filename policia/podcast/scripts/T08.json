@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema ocho: la organización institucional de la Comunitat Valenciana."
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema ocho: la organización institucional de la Comunitat Valenciana. Soy Laura, y conmigo está Marcos."
   },
   {
    "s": "B",
-   "t": "Hola a todos. Este es nuestro tema autonómico. La Generalitat coordina a las policías locales, aprueba leyes que vas a aplicar en la calle y organiza las instituciones de nuestra tierra. En el examen, además, es un tema muy de datos."
+   "t": "¡Hola a todos! Este es nuestro tema autonómico. La Generalitat coordina a las policías locales. Aprueba leyes que vas a aplicar en la calle. Y organiza las instituciones de nuestra tierra. Y en el examen… es un tema muy de datos."
   },
   {
    "s": "A",
@@ -16,11 +16,11 @@
   },
   {
    "s": "B",
-   "t": "El Estatuto de Autonomía de la Comunitat Valenciana. Se aprobó por la Ley Orgánica cinco de mil novecientos ochenta y dos, de uno de julio, y se reformó a fondo por la Ley Orgánica uno de dos mil seis, de diez de abril."
+   "t": "El Estatuto de Autonomía de la Comunitat Valenciana. Se aprobó por la Ley Orgánica cinco de mil novecientos ochenta y dos, de uno de julio. Y se reformó a fondo por la Ley Orgánica uno de dos mil seis, de diez de abril."
   },
   {
    "s": "B",
-   "t": "También aparecen la Ley cinco de mil novecientos ochenta y tres, del Consell, y la Ley diecisiete de dos mil diecisiete, de trece de diciembre, de coordinación de policías locales de la Comunitat Valenciana."
+   "t": "También salen la Ley cinco de mil novecientos ochenta y tres, del Consell. Y la Ley diecisiete de dos mil diecisiete, de trece de diciembre, de coordinación de policías locales de la Comunitat Valenciana."
   },
   {
    "s": "A",
@@ -28,19 +28,19 @@
   },
   {
    "s": "B",
-   "t": "La Comunitat accedió a la autonomía por la vía del artículo ciento cuarenta y tres de la Constitución, y recibió competencias del nivel del ciento cincuenta y uno mediante una ley orgánica de transferencia de mil novecientos ochenta y dos."
+   "t": "La Comunitat llegó a la autonomía por la vía del artículo ciento cuarenta y tres de la Constitución. Y recibió competencias del nivel del ciento cincuenta y uno. ¿Cómo? Mediante una ley orgánica de transferencia de mil novecientos ochenta y dos."
   },
   {
    "s": "B",
-   "t": "Como todo Estatuto, es la norma institucional básica de la comunidad y se aprueba por ley orgánica."
+   "t": "Como todo Estatuto, es la norma institucional básica de la comunidad. Y se aprueba por ley orgánica."
   },
   {
    "s": "A",
-   "t": "¿Qué trajo la reforma de dos mil seis?"
+   "t": "¿Y qué trajo la reforma de dos mil seis?"
   },
   {
    "s": "B",
-   "t": "Varias cosas. La denominación de nacionalidad histórica, una Carta de derechos en el Título segundo, la facultad del President de disolver anticipadamente Les Corts, y los decretos leyes del Consell."
+   "t": "Varias cosas. La denominación de nacionalidad histórica. Una Carta de derechos, en el Título segundo. La facultad del President de disolver anticipadamente Les Corts. Y los decretos leyes del Consell."
   },
   {
    "s": "A",
@@ -48,11 +48,15 @@
   },
   {
    "s": "B",
-   "t": "Un preámbulo, diez títulos y ochenta y un artículos, más las disposiciones adicionales, transitorias, derogatoria y finales."
+   "t": "Un preámbulo, diez títulos y ochenta y un artículos. Más las disposiciones adicionales, transitorias, derogatoria y finales."
   },
   {
    "s": "B",
-   "t": "Título primero, la Comunitat Valenciana. Segundo, los derechos de los valencianos y valencianas. Tercero, la Generalitat. Cuarto, las competencias. Quinto, relaciones con el Estado y otras comunidades. Sexto, relaciones con la Unión Europea. Séptimo, acción exterior. Octavo, administración local. Noveno, economía y hacienda. Y décimo, la reforma del Estatuto."
+   "t": "Título primero: la Comunitat Valenciana. Segundo: los derechos de los valencianos y valencianas. Tercero: la Generalitat. Cuarto: las competencias. Quinto: relaciones con el Estado y otras comunidades."
+  },
+  {
+   "s": "B",
+   "t": "Sexto: relaciones con la Unión Europea. Séptimo: acción exterior. Octavo: administración local. Noveno: economía y hacienda. Y décimo: la reforma del Estatuto."
   },
   {
    "s": "A",
@@ -60,11 +64,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo uno dice que el pueblo valenciano, históricamente organizado como Reino de Valencia, se constituye en comunidad autónoma como expresión de su identidad diferenciada como nacionalidad histórica. Y su autogobierno se llama Generalitat."
+   "t": "Artículo uno. El pueblo valenciano, históricamente organizado como Reino de Valencia, se constituye en comunidad autónoma. Como expresión de su identidad diferenciada como nacionalidad histórica. Y su autogobierno se llama Generalitat."
   },
   {
    "s": "B",
-   "t": "El artículo dos fija el territorio: el de los municipios de las provincias de Alicante, Castellón y Valencia."
+   "t": "Y el artículo dos fija el territorio: el de los municipios de las provincias de Alicante, Castellón y Valencia."
   },
   {
    "s": "A",
@@ -72,23 +76,27 @@
   },
   {
    "s": "B",
-   "t": "Artículo tres. Tienen la condición política de valencianos los españoles con vecindad administrativa en cualquier municipio de la Comunitat. También los españoles residentes en el extranjero cuya última vecindad fue aquí, y sus descendientes inscritos como españoles, si lo solicitan."
+   "t": "Artículo tres. Tienen la condición política de valencianos los españoles con vecindad administrativa en cualquier municipio de la Comunitat."
   },
   {
    "s": "B",
-   "t": "Un ejemplo. Una vecina empadronada en Benidorm, que nació en Sevilla, tiene la condición política de valenciana. Lo que cuenta es la vecindad administrativa, no el lugar de nacimiento."
+   "t": "Y también los españoles residentes en el extranjero cuya última vecindad fue aquí. Y sus descendientes inscritos como españoles, si lo solicitan."
+  },
+  {
+   "s": "B",
+   "t": "Un ejemplo. Una vecina empadronada en Benidorm que nació en Sevilla. ¿Es valenciana a efectos políticos? Sí. Lo que cuenta es la vecindad administrativa. No dónde naciste."
   },
   {
    "s": "A",
-   "t": "Símbolos y lenguas."
+   "t": "Vale. Símbolos y lenguas."
   },
   {
    "s": "B",
-   "t": "Artículo cuatro. La bandera es la Real Senyera: cuatro barras rojas sobre fondo amarillo, coronadas por una franja azul junto al asta. El himno es el de la Exposición Regional de mil novecientos nueve. Y la fiesta de la Comunitat es el nueve de octubre."
+   "t": "Artículo cuatro. La bandera es la Real Senyera: cuatro barras rojas sobre fondo amarillo, coronadas por una franja azul junto al asta. El himno, el de la Exposición Regional de mil novecientos nueve. Y la fiesta de la Comunitat… el nueve de octubre."
   },
   {
    "s": "B",
-   "t": "Artículo seis. Las lenguas oficiales son el valenciano, que es la lengua propia, y el castellano. Todos tienen derecho a conocerlas y usarlas, y nadie puede ser discriminado por razón de lengua."
+   "t": "Artículo seis. Las lenguas oficiales son el valenciano, que es la lengua propia, y el castellano. Todos tienen derecho a conocerlas y usarlas. Y nadie puede ser discriminado por razón de lengua."
   },
   {
    "s": "A",
@@ -96,7 +104,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ochenta y uno. Pueden proponerlo el Consell, un tercio de los diputados de Les Corts, dos grupos parlamentarios o las Cortes Generales. Les Corts lo aprueban por dos tercios, y después las Cortes Generales mediante ley orgánica."
+   "t": "Artículo ochenta y uno. Pueden proponerlo el Consell, un tercio de los diputados de Les Corts, dos grupos parlamentarios o las Cortes Generales. Les Corts lo aprueban por dos tercios. Y después, las Cortes Generales, mediante ley orgánica."
   },
   {
    "s": "A",
@@ -104,11 +112,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo veinte. La Generalitat es el conjunto de instituciones de autogobierno de la Comunitat. La integran tres: Les Corts, el President y el Consell."
+   "t": "Artículo veinte. La Generalitat es el conjunto de instituciones de autogobierno de la Comunitat. La forman tres: Les Corts, el President y el Consell."
   },
   {
    "s": "B",
-   "t": "Además, son también instituciones de la Generalitat la Sindicatura de Comptes, el Síndic de Greuges, el Consell Valencià de Cultura, la Acadèmia Valenciana de la Llengua, el Consell Jurídic Consultiu y el Comité Econòmic i Social."
+   "t": "Además, también son instituciones de la Generalitat la Sindicatura de Comptes, el Síndic de Greuges, el Consell Valencià de Cultura, la Acadèmia Valenciana de la Llengua, el Consell Jurídic Consultiu y el Comité Econòmic i Social."
   },
   {
    "s": "A",
@@ -116,7 +124,11 @@
   },
   {
    "s": "B",
-   "t": "Representan al pueblo valenciano. Ejercen la potestad legislativa, aprueban los presupuestos de la Generalitat e impulsan y controlan la acción del Consell. Son inviolables. Su sede es el Palau dels Borja, en Valencia, aunque pueden reunirse en otros lugares."
+   "t": "Representan al pueblo valenciano. Ejercen la potestad legislativa. Aprueban los presupuestos de la Generalitat. E impulsan y controlan la acción del Consell."
+  },
+  {
+   "s": "B",
+   "t": "Son inviolables. Y su sede es el Palau dels Borja, en Valencia. Aunque pueden reunirse en otros sitios."
   },
   {
    "s": "A",
@@ -124,19 +136,23 @@
   },
   {
    "s": "B",
-   "t": "El artículo veintitrés dice que no menos de noventa y nueve. Se eligen para cuatro años por sufragio universal, libre, igual, directo y secreto, con representación proporcional. Y la circunscripción es la provincia."
+   "t": "El artículo veintitrés dice: no menos de noventa y nueve. Se eligen para cuatro años, por sufragio universal, libre, igual, directo y secreto. Con representación proporcional. Y la circunscripción es la provincia."
   },
   {
    "s": "B",
-   "t": "Los diputados son inviolables por los votos y opiniones que emitan, y no están ligados por mandato imperativo."
+   "t": "Los diputados son inviolables por los votos y opiniones que emitan. Y no están ligados por mandato imperativo."
   },
   {
    "s": "A",
-   "t": "¿Qué funciones tienen?"
+   "t": "¿Y qué funciones tienen?"
   },
   {
    "s": "B",
-   "t": "Hacen leyes, designan a los senadores que corresponden a la Comunitat, eligen al President, controlan al Consell, aprueban los presupuestos, pueden presentar proposiciones de ley ante el Congreso y recursos de inconstitucionalidad, y eligen a los titulares de instituciones como el Síndic de Greuges."
+   "t": "Hacen leyes. Designan a los senadores que le tocan a la Comunitat. Eligen al President. Controlan al Consell. Y aprueban los presupuestos."
+  },
+  {
+   "s": "B",
+   "t": "Además, pueden presentar proposiciones de ley ante el Congreso y recursos de inconstitucionalidad. Y eligen a los titulares de instituciones como el Síndic de Greuges."
   },
   {
    "s": "B",
@@ -148,27 +164,35 @@
   },
   {
    "s": "B",
-   "t": "Artículo cuarenta y cuatro. Las leyes de Les Corts. Los decretos legislativos del Consell, por delegación de Les Corts. Y los decretos leyes del Consell en casos de extraordinaria y urgente necesidad, que Les Corts deben convalidar o derogar en treinta días."
+   "t": "Artículo cuarenta y cuatro. Las leyes de Les Corts. Los decretos legislativos del Consell, por delegación de Les Corts."
+  },
+  {
+   "s": "B",
+   "t": "Y los decretos leyes del Consell, en casos de extraordinaria y urgente necesidad. Les Corts tienen que convalidarlos o derogarlos en treinta días."
   },
   {
    "s": "A",
-   "t": "Tercer bloque, el President."
+   "t": "Tercer bloque: el President."
   },
   {
    "s": "B",
-   "t": "Ostenta la más alta representación de la Comunitat y la ordinaria del Estado en ella, y preside el Consell. Lo eligen Les Corts de entre sus miembros y lo nombra el Rey."
+   "t": "Ostenta la más alta representación de la Comunitat. Y la ordinaria del Estado en ella. Y preside el Consell. Lo eligen Les Corts de entre sus miembros. Y lo nombra el Rey."
   },
   {
    "s": "B",
-   "t": "En la primera votación necesita mayoría absoluta. En las siguientes, basta la mayoría simple. Y si pasan dos meses desde la primera votación sin que nadie salga elegido, Les Corts quedan disueltas y se convocan nuevas elecciones."
+   "t": "En la primera votación necesita mayoría absoluta. En las siguientes, basta la simple. ¿Y si pasan dos meses desde la primera votación sin que salga nadie? Les Corts quedan disueltas. Y se convocan nuevas elecciones."
   },
   {
    "s": "A",
-   "t": "¿Ante quién responde?"
+   "t": "¿Y ante quién responde?"
   },
   {
    "s": "B",
-   "t": "Ante Les Corts, mediante la cuestión de confianza y la moción de censura, que es constructiva, es decir, con candidato. Además, desde dos mil seis el President puede disolver Les Corts anticipadamente. Y nombra y cesa a los vicepresidentes y consellers."
+   "t": "Ante Les Corts. Mediante la cuestión de confianza y la moción de censura. Que es constructiva, o sea, con candidato."
+  },
+  {
+   "s": "B",
+   "t": "Además, desde dos mil seis, el President puede disolver Les Corts anticipadamente. Y nombra y cesa a los vicepresidentes y consellers."
   },
   {
    "s": "A",
@@ -176,7 +200,11 @@
   },
   {
    "s": "B",
-   "t": "Es el órgano colegiado de gobierno de la Generalitat y tiene la potestad ejecutiva y reglamentaria. Lo forman el President, los vicepresidentes si los hay, y los consellers. Responde políticamente ante Les Corts de forma solidaria, sin perjuicio de la responsabilidad directa de cada miembro."
+   "t": "Es el órgano colegiado de gobierno de la Generalitat. Tiene la potestad ejecutiva y reglamentaria. Lo forman el President, los vicepresidentes si los hay, y los consellers."
+  },
+  {
+   "s": "B",
+   "t": "Responde políticamente ante Les Corts de forma solidaria. Sin perjuicio de la responsabilidad directa de cada miembro."
   },
   {
    "s": "A",
@@ -184,11 +212,11 @@
   },
   {
    "s": "B",
-   "t": "El artículo cuarenta y nueve recoge las exclusivas: organización de sus instituciones, régimen local, urbanismo y vivienda, turismo, deporte, asistencia social, patrimonio cultural, casinos y juegos, y espectáculos públicos, entre otras."
+   "t": "El artículo cuarenta y nueve recoge las exclusivas. Entre otras: organización de sus instituciones, régimen local, urbanismo y vivienda, turismo, deporte, asistencia social, patrimonio cultural, casinos y juegos… y espectáculos públicos."
   },
   {
    "s": "B",
-   "t": "Lo de espectáculos públicos te tocará de cerca: el control de horarios y aforos de un bar o de una discoteca en fiestas se basa en normativa autonómica."
+   "t": "Lo de espectáculos públicos te va a tocar de cerca. Mira: el control de horarios y aforos de un bar o de una discoteca en fiestas se basa en normativa autonómica."
   },
   {
    "s": "A",
@@ -196,11 +224,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo cincuenta y cinco. La Generalitat puede crear una policía autonómica en el marco de la Constitución y de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. Hoy existe una Unidad del Cuerpo Nacional de Policía adscrita a la Comunitat. Y se crea la Junta de Seguridad, para coordinar a la policía autonómica y a las estatales."
+   "t": "Artículo cincuenta y cinco. La Generalitat puede crear una policía autonómica. En el marco de la Constitución y de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad."
   },
   {
    "s": "B",
-   "t": "Y en cuanto a las policías locales, la Generalitat ejerce la coordinación, desarrollada por la Ley diecisiete de dos mil diecisiete. Es la ley que regula tu propio cuerpo."
+   "t": "Hoy existe una Unidad del Cuerpo Nacional de Policía adscrita a la Comunitat. Y se crea la Junta de Seguridad, para coordinar a la policía autonómica y a las estatales."
+  },
+  {
+   "s": "B",
+   "t": "Y las policías locales. La Generalitat ejerce la coordinación, desarrollada por la Ley diecisiete de dos mil diecisiete. Es la ley que regula tu propio cuerpo."
   },
   {
    "s": "A",
@@ -208,23 +240,23 @@
   },
   {
    "s": "B",
-   "t": "El Tribunal Superior de Justicia de la Comunitat Valenciana, con sede en Valencia, es el órgano en el que culmina la organización judicial en la Comunitat, sin perjuicio de la jurisdicción del Tribunal Supremo."
+   "t": "El Tribunal Superior de Justicia de la Comunitat Valenciana, con sede en Valencia. Es donde culmina la organización judicial en la Comunitat. Sin perjuicio de la jurisdicción del Tribunal Supremo."
   },
   {
    "s": "B",
-   "t": "Su Presidente lo nombra el Rey a propuesta del Consejo General del Poder Judicial. Y la Generalitat se ocupa de los medios personales y materiales de la Administración de Justicia."
+   "t": "Su Presidente lo nombra el Rey, a propuesta del Consejo General del Poder Judicial. Y la Generalitat se ocupa de los medios personales y materiales de la Administración de Justicia."
   },
   {
    "s": "A",
-   "t": "Último bloque: las demás instituciones. Empecemos por el Síndic de Greuges."
+   "t": "Último bloque: las demás instituciones. Empezamos por el Síndic de Greuges."
   },
   {
    "s": "B",
-   "t": "Es el alto comisionado de Les Corts para defender los derechos y libertades del Título primero de la Constitución y del Título segundo del Estatuto. Supervisa a las administraciones públicas valencianas."
+   "t": "Es el alto comisionado de Les Corts para defender los derechos y libertades del Título primero de la Constitución y del Título segundo del Estatuto. Y supervisa a las administraciones públicas valencianas."
   },
   {
    "s": "B",
-   "t": "Lo eligen Les Corts por mayoría de tres quintos. Su sede está en Alicante. Presenta un informe anual a Les Corts y colabora con el Defensor del Pueblo."
+   "t": "Lo eligen Les Corts, por tres quintos. Su sede está en Alicante. Ojo con esto. Presenta un informe anual a Les Corts. Y colabora con el Defensor del Pueblo."
   },
   {
    "s": "A",
@@ -232,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "Es el órgano de control externo económico y presupuestario de la Generalitat, de los entes locales y del resto del sector público valenciano. Depende orgánicamente de Les Corts."
+   "t": "Es el órgano de control externo económico y presupuestario de la Generalitat, de los entes locales y del resto del sector público valenciano. Y depende orgánicamente de Les Corts."
   },
   {
    "s": "B",
@@ -244,7 +276,11 @@
   },
   {
    "s": "B",
-   "t": "Es el órgano consultivo supremo del Consell y de la administración autonómica, y también de las entidades locales de la Comunitat. Actúa con autonomía orgánica y funcional y emite dictámenes, por ejemplo sobre reglamentos ejecutivos o responsabilidad patrimonial. Lo regula la Ley diez de mil novecientos noventa y cuatro."
+   "t": "Es el órgano consultivo supremo del Consell y de la administración autonómica. Y también de las entidades locales de la Comunitat. Actúa con autonomía orgánica y funcional."
+  },
+  {
+   "s": "B",
+   "t": "Emite dictámenes. Por ejemplo, sobre reglamentos ejecutivos o sobre responsabilidad patrimonial. Y lo regula la Ley diez de mil novecientos noventa y cuatro."
   },
   {
    "s": "A",
@@ -252,7 +288,11 @@
   },
   {
    "s": "B",
-   "t": "Tiene función normativa y consultiva en materia lingüística. Determina la normativa del idioma valenciano, y sus decisiones las deben observar todas las instituciones públicas. La creó la Ley siete de mil novecientos noventa y ocho. Tiene veintiún académicos, con mandato de quince años renovable."
+   "t": "Tiene función normativa y consultiva en materia lingüística. Fija la normativa del idioma valenciano. Y todas las instituciones públicas tienen que respetar sus decisiones."
+  },
+  {
+   "s": "B",
+   "t": "La creó la Ley siete de mil novecientos noventa y ocho. Tiene veintiún académicos. Con mandato de quince años, renovable."
   },
   {
    "s": "A",
@@ -260,7 +300,7 @@
   },
   {
    "s": "B",
-   "t": "El Consell Valencià de Cultura, que asesora en materia de cultura valenciana. Y el Comité Econòmic i Social, órgano consultivo del Consell y de Les Corts en materia económica, sociolaboral y de empleo."
+   "t": "El Consell Valencià de Cultura, que asesora en materia de cultura valenciana. Y el Comité Econòmic i Social. Es el órgano consultivo del Consell y de Les Corts en materia económica, sociolaboral y de empleo."
   },
   {
    "s": "A",
@@ -268,23 +308,23 @@
   },
   {
    "s": "B",
-   "t": "Primero, el Estatuto es un ochenta y uno con diez títulos. Piensa en una plantilla de policía de ochenta y una personas repartidas en diez turnos."
+   "t": "Primero: el Estatuto es un ochenta y uno con diez títulos. Piensa en una plantilla de policía de ochenta y una personas repartidas en diez turnos."
   },
   {
    "s": "B",
-   "t": "Segundo, noventa y nueve diputados como mínimo. Casi cien, pero uno menos: noventa y nueve."
+   "t": "Segundo: noventa y nueve diputados como mínimo. Casi cien… pero uno menos. Noventa y nueve."
   },
   {
    "s": "B",
-   "t": "Tercero, las sedes. Casi todo está en Valencia. La excepción es el Síndic de Greuges, que está en Alicante. Piensa que el que escucha las quejas vive lejos del poder."
+   "t": "Tercero: las sedes. Casi todo está en Valencia. La excepción es el Síndic de Greuges, que está en Alicante. Piensa que el que escucha las quejas vive lejos del poder."
   },
   {
    "s": "B",
-   "t": "Cuarto, la Sindicatura de Comptes es un tres y un seis: tres síndics, seis años. Y la Acadèmia, veintiún académicos y quince años."
+   "t": "Cuarto: la Sindicatura de Comptes es un tres y un seis. Tres síndics, seis años. Y la Acadèmia, veintiún académicos y quince años."
   },
   {
    "s": "B",
-   "t": "Quinto, el President: primero absoluta, luego simple, y dos meses de plazo. Si en dos meses no hay President, a votar otra vez."
+   "t": "Quinto: el President. Primero absoluta, luego simple, y dos meses de plazo. Si en dos meses no hay President… a votar otra vez."
   },
   {
    "s": "A",
@@ -312,7 +352,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La segunda. Lo dice el artículo tres: lo que cuenta es la vecindad administrativa."
+   "t": "Piénsalo… La segunda. Lo dice el artículo tres. Lo que cuenta es la vecindad administrativa."
   },
   {
    "s": "A",
@@ -320,15 +360,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… Alicante, la tercera. Es la excepción a la regla de que casi todo está en Valencia."
+   "t": "Piénsalo… En Alicante. La tercera. Es la excepción a la regla de que casi todo está en Valencia."
   },
   {
    "s": "A",
-   "t": "Pregunta tres. ¿En qué plazo deben convalidar Les Corts un decreto ley del Consell? Primera opción, quince días. Segunda, treinta días. Tercera, dos meses."
+   "t": "Pregunta tres. ¿En qué plazo tienen que convalidar Les Corts un decreto ley del Consell? Primera opción, quince días. Segunda, treinta días. Tercera, dos meses."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Treinta días, la segunda. Como los decretos leyes del Gobierno de España ante el Congreso."
+   "t": "Piénsalo… Treinta días. La segunda. Igual que los decretos leyes del Gobierno de España ante el Congreso."
   },
   {
    "s": "A",
@@ -336,11 +376,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… Tres, la primera, elegidos por seis años. Uno de ellos es el Síndic Major."
+   "t": "Piénsalo… Tres. La primera. Elegidos por seis años. Y uno de ellos es el Síndic Major."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema ocho. Ochenta y uno, noventa y nueve y nueve de octubre. Nos oímos en el siguiente."
+   "t": "Hasta aquí el tema ocho. Ochenta y uno, noventa y nueve… y nueve de octubre. ¡Nos oímos en el siguiente!"
   }
  ]
 }

@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema quince: delitos contra la seguridad vial. Soy Laura."
+   "t": "¡Hola! Bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema quince: delitos contra la seguridad vial. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Para un policía local este tema es oro. Controles de alcoholemia, accidentes, conductores sin carné. Muchas veces seremos los primeros en llegar, y de lo que hagamos y escribamos depende que haya o no condena."
+   "t": "Y yo, Marcos. Para un policía local este tema es oro. Controles de alcoholemia. Accidentes. Conductores sin carné. Muchas veces seremos los primeros en llegar. Y de lo que hagamos y escribamos depende que haya condena… o no."
   },
   {
    "s": "A",
@@ -16,15 +16,23 @@
   },
   {
    "s": "B",
-   "t": "Están en el Código Penal, artículos trescientos setenta y nueve a trescientos ochenta y cinco ter. Protegen la seguridad vial, que es una seguridad colectiva. Casi todos son delitos de peligro: no hace falta que haya un accidente, basta con poner en riesgo a los demás."
+   "t": "Están en el Código Penal, artículos trescientos setenta y nueve a trescientos ochenta y cinco ter. Protegen la seguridad vial, que es una seguridad colectiva."
   },
   {
    "s": "A",
-   "t": "¿Y qué vehículos?"
+   "t": "¿Y hace falta un accidente?"
   },
   {
    "s": "B",
-   "t": "Vehículos a motor y ciclomotores. Las bicicletas no. Y casi siempre se añade la pena de privación del derecho a conducir. Si esa privación supera los dos años, el permiso pierde su vigencia y hay que volver a sacarlo."
+   "t": "No. Casi todos son delitos de peligro. No hace falta que haya un accidente. Basta con poner en riesgo a los demás."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué vehículos entran?"
+  },
+  {
+   "s": "B",
+   "t": "Vehículos a motor y ciclomotores. Las bicicletas, no. Y casi siempre se añade la pena de privación del derecho a conducir. Ojo: si esa privación supera los dos años, el permiso pierde su vigencia y hay que volver a sacarlo."
   },
   {
    "s": "A",
@@ -32,15 +40,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos setenta y nueve punto uno. Conducir a una velocidad superior en sesenta kilómetros por hora en vía urbana, o en ochenta kilómetros por hora en vía interurbana, a la permitida."
+   "t": "Artículo trescientos setenta y nueve punto uno. Conducir a una velocidad superior a la permitida en sesenta kilómetros por hora en vía urbana. O en ochenta kilómetros por hora en vía interurbana."
   },
   {
    "s": "A",
-   "t": "Pon un ejemplo con números."
+   "t": "A ver, ponme un ejemplo con números."
   },
   {
    "s": "B",
-   "t": "En una calle de Valencia limitada a cincuenta, el delito empieza por encima de ciento diez. En una carretera limitada a noventa, por encima de ciento setenta."
+   "t": "En una calle de Valencia limitada a cincuenta, el delito empieza por encima de ciento diez. Y en una carretera limitada a noventa, por encima de ciento setenta."
   },
   {
    "s": "A",
@@ -48,7 +56,7 @@
   },
   {
    "s": "B",
-   "t": "Prisión de tres a seis meses, o multa de seis a doce meses, o trabajos en beneficio de la comunidad de treinta y uno a noventa días. Y en todo caso, privación del derecho a conducir de más de uno hasta cuatro años."
+   "t": "Prisión de tres a seis meses. O multa de seis a doce meses. O trabajos en beneficio de la comunidad de treinta y uno a noventa días. Y en todo caso, privación del derecho a conducir de más de uno hasta cuatro años."
   },
   {
    "s": "A",
@@ -64,7 +72,7 @@
   },
   {
    "s": "B",
-   "t": "Aquí está la clave. En todo caso es delito si la tasa en aire espirado supera los cero coma sesenta miligramos por litro, o en sangre supera uno coma dos gramos por litro. Es automático."
+   "t": "Aquí está la clave. En todo caso es delito si la tasa en aire espirado supera los cero coma sesenta miligramos por litro. O si en sangre supera uno coma dos gramos por litro. Es automático."
   },
   {
    "s": "A",
@@ -72,7 +80,15 @@
   },
   {
    "s": "B",
-   "t": "Entonces también puede haber delito, pero hay que demostrar la influencia real en la conducción: síntomas, forma de conducir, olor a alcohol, habla pastosa. Por eso es tan importante que en el atestado anotes todos los síntomas que observas. Y para las drogas no hay tasa: hace falta presencia de la sustancia más influencia en la conducción."
+   "t": "Entonces también puede haber delito. Pero hay que demostrar la influencia real en la conducción. Síntomas, forma de conducir, olor a alcohol, habla pastosa."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que el atestado es clave."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Por eso es tan importante que anotes todos los síntomas que observas. Y para las drogas no hay tasa. Hace falta presencia de la sustancia más influencia en la conducción."
   },
   {
    "s": "A",
@@ -80,7 +96,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta. Conducir con temeridad manifiesta y poner en concreto peligro la vida o la integridad de las personas. Prisión de seis meses a dos años y privación del derecho a conducir de más de uno hasta seis años."
+   "t": "Artículo trescientos ochenta. Conducir con temeridad manifiesta y poner en concreto peligro la vida o la integridad de las personas. Prisión de seis meses a dos años. Y privación del derecho a conducir de más de uno hasta seis años."
   },
   {
    "s": "A",
@@ -88,7 +104,7 @@
   },
   {
    "s": "B",
-   "t": "Sí. Se considera manifiestamente temeraria la conducción en la que concurren a la vez el exceso de velocidad y la tasa de alcohol del artículo trescientos setenta y nueve. Las dos cosas juntas."
+   "t": "Sí. Se considera manifiestamente temeraria cuando concurren a la vez el exceso de velocidad y la tasa de alcohol del artículo trescientos setenta y nueve. Las dos cosas juntas."
   },
   {
    "s": "A",
@@ -96,7 +112,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta y uno, la llamada conducción suicida u homicida. Es la temeraria más el manifiesto desprecio por la vida de los demás. Si pone en concreto peligro a alguien, prisión de dos a cinco años, multa de doce a veinticuatro meses y privación de seis a diez años. Si no llega a poner en peligro concreto a nadie, prisión de uno a dos años."
+   "t": "Artículo trescientos ochenta y uno. Es la llamada conducción suicida u homicida. La temeraria… más el manifiesto desprecio por la vida de los demás."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se castiga?"
+  },
+  {
+   "s": "B",
+   "t": "Si pone en concreto peligro a alguien, prisión de dos a cinco años, multa de doce a veinticuatro meses y privación de seis a diez años. Si no llega a poner en peligro concreto a nadie, prisión de uno a dos años."
   },
   {
    "s": "A",
@@ -104,7 +128,7 @@
   },
   {
    "s": "B",
-   "t": "Exacto: el que circula en sentido contrario por la autovía de Valencia a Alicante a propósito. Es el delito más grave del capítulo."
+   "t": "Exacto. El que circula a propósito en sentido contrario por la autovía de Valencia a Alicante. Es el delito más grave del capítulo."
   },
   {
    "s": "A",
@@ -112,7 +136,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta y dos. Si estos delitos de peligro causan además un resultado lesivo que sea delito, se aplica solo la infracción más gravemente penada, en su mitad superior, y siempre con la responsabilidad civil."
+   "t": "Artículo trescientos ochenta y dos. Si estos delitos de peligro causan además un resultado lesivo que sea delito, se aplica solo la infracción más gravemente penada. En su mitad superior. Y siempre con la responsabilidad civil."
   },
   {
    "s": "A",
@@ -120,7 +144,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta y dos bis, introducido por la Ley Orgánica dos de dos mil diecinueve. El conductor que, fuera de los casos de omisión de socorro, voluntariamente y sin riesgo para él o para otros, abandona el lugar tras causar un accidente en el que fallecen una o varias personas, o en el que se causan las lesiones previstas en el artículo ciento cincuenta y dos punto dos."
+   "t": "Artículo trescientos ochenta y dos bis, que lo introdujo la Ley Orgánica dos de dos mil diecinueve. Lo comete el conductor que abandona el lugar tras causar un accidente con uno o varios fallecidos, o con las lesiones del artículo ciento cincuenta y dos punto dos. Voluntariamente, sin riesgo para él ni para otros, y fuera de los casos de omisión de socorro."
   },
   {
    "s": "A",
@@ -136,7 +160,7 @@
   },
   {
    "s": "B",
-   "t": "En que aquí se castiga marcharse, aunque la víctima no esté desamparada. Aunque ya haya llegado la ambulancia, el conductor que se va comete este delito. Lo que se protege es la solidaridad y la colaboración con la justicia."
+   "t": "En que aquí se castiga marcharse, aunque la víctima no esté desamparada. Aunque ya haya llegado la ambulancia. El conductor que se va comete este delito. Lo que se protege es la solidaridad y la colaboración con la justicia."
   },
   {
    "s": "A",
@@ -144,7 +168,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta y tres. El conductor que, requerido por un agente de la autoridad, se niega a someterse a las pruebas legalmente establecidas para comprobar la tasa de alcohol o la presencia de drogas. Prisión de seis meses a un año y privación de más de uno hasta cuatro años."
+   "t": "Artículo trescientos ochenta y tres. El conductor que, requerido por un agente de la autoridad, se niega a las pruebas legalmente establecidas para comprobar la tasa de alcohol o la presencia de drogas. Prisión de seis meses a un año. Y privación de más de uno hasta cuatro años."
   },
   {
    "s": "A",
@@ -152,15 +176,23 @@
   },
   {
    "s": "B",
-   "t": "Sí, es un delito autónomo. Se comete aunque no estuviera bajo la influencia de nada. Y puede ir junto con el delito de alcoholemia. Imagina un control en Elche: si el conductor se niega a soplar después de informarle, ya hay delito, y eso hay que reflejarlo bien."
+   "t": "Sí. Es un delito autónomo. Se comete aunque no estuviera bajo la influencia de nada. Y puede ir junto con el delito de alcoholemia."
   },
   {
    "s": "A",
-   "t": "La conducción sin permiso."
+   "t": "¿Cómo lo vemos en la calle?"
   },
   {
    "s": "B",
-   "t": "Artículo trescientos ochenta y cuatro. Tres supuestos: primero, cuando el permiso ha perdido su vigencia por pérdida total de los puntos; segundo, cuando el juez ha privado del permiso, de forma cautelar o definitiva; y tercero, cuando nunca se ha obtenido permiso o licencia."
+   "t": "Imagina un control en Elche. Si el conductor se niega a soplar después de informarle, ya hay delito. Y eso hay que reflejarlo bien."
+  },
+  {
+   "s": "A",
+   "t": "Vale. La conducción sin permiso."
+  },
+  {
+   "s": "B",
+   "t": "Artículo trescientos ochenta y cuatro. Tres supuestos. Primero, cuando el permiso ha perdido su vigencia por pérdida total de los puntos. Segundo, cuando el juez ha privado del permiso, de forma cautelar o definitiva. Y tercero, cuando nunca se ha obtenido permiso o licencia."
   },
   {
    "s": "A",
@@ -168,7 +200,7 @@
   },
   {
    "s": "B",
-   "t": "Prisión de tres a seis meses, o multa de doce a veinticuatro meses, o trabajos en beneficio de la comunidad de treinta y uno a noventa días."
+   "t": "Prisión de tres a seis meses. O multa de doce a veinticuatro meses. O trabajos en beneficio de la comunidad de treinta y uno a noventa días."
   },
   {
    "s": "A",
@@ -176,7 +208,7 @@
   },
   {
    "s": "B",
-   "t": "No es este delito. Conducir con el permiso caducado o sin la clase adecuada es infracción administrativa, salvo que encaje en esos tres casos."
+   "t": "No es este delito. Conducir con el permiso caducado, o sin la clase adecuada, es infracción administrativa. Salvo que encaje en esos tres casos."
   },
   {
    "s": "A",
@@ -192,7 +224,15 @@
   },
   {
    "s": "B",
-   "t": "Cualquiera, no hace falta ser conductor. Por ejemplo, unos jóvenes que arrancan una señal de stop en un cruce de Castelló. La pena es prisión de seis meses a dos años, o multa de doce a veinticuatro meses y trabajos en beneficio de la comunidad de diez a cuarenta días."
+   "t": "Cualquiera. No hace falta ser conductor. Por ejemplo, unos jóvenes que arrancan una señal de stop en un cruce de Castelló."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué les cae?"
+  },
+  {
+   "s": "B",
+   "t": "Prisión de seis meses a dos años. O multa de doce a veinticuatro meses y trabajos en beneficio de la comunidad de diez a cuarenta días."
   },
   {
    "s": "A",
@@ -200,7 +240,15 @@
   },
   {
    "s": "B",
-   "t": "El trescientos ochenta y cinco bis dice que el vehículo se considera instrumento del delito, a efectos de decomiso. Y el trescientos ochenta y cinco ter permite al juez rebajar en un grado la pena de prisión por la menor entidad del riesgo, en los artículos trescientos setenta y nueve, trescientos ochenta y tres, trescientos ochenta y cuatro y trescientos ochenta y cinco."
+   "t": "El trescientos ochenta y cinco bis dice que el vehículo se considera instrumento del delito, a efectos de decomiso. Y el trescientos ochenta y cinco ter permite al juez rebajar en un grado la pena de prisión por la menor entidad del riesgo."
+  },
+  {
+   "s": "A",
+   "t": "¿En qué delitos?"
+  },
+  {
+   "s": "B",
+   "t": "En los de los artículos trescientos setenta y nueve, trescientos ochenta y tres, trescientos ochenta y cuatro y trescientos ochenta y cinco."
   },
   {
    "s": "A",
@@ -208,7 +256,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y cinco. Quien no socorre a una persona desamparada y en peligro manifiesto y grave, pudiendo hacerlo sin riesgo propio ni de terceros, multa de tres a doce meses. Y lo mismo para quien, sin poder socorrer, no pide auxilio con urgencia."
+   "t": "Artículo ciento noventa y cinco. Quien no socorre a una persona desamparada y en peligro manifiesto y grave, pudiendo hacerlo sin riesgo propio ni de terceros. Multa de tres a doce meses. Y lo mismo para quien, sin poder socorrer, no pide auxilio con urgencia."
   },
   {
    "s": "A",
@@ -224,7 +272,15 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica dos de dos mil diecinueve dejó dos reglas. La imprudencia es en todo caso grave cuando concurre uno de los delitos del artículo trescientos setenta y nueve, es decir, velocidad o alcohol, y es la causa del resultado. Y es menos grave la causada por una infracción grave de las normas de tráfico; esta solo se persigue por denuncia."
+   "t": "La Ley Orgánica dos de dos mil diecinueve dejó dos reglas. Una: la imprudencia es en todo caso grave cuando concurre un delito del artículo trescientos setenta y nueve, es decir, velocidad o alcohol, y es la causa del resultado."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la otra?"
+  },
+  {
+   "s": "B",
+   "t": "Es menos grave la causada por una infracción grave de las normas de tráfico. Y esta solo se persigue por denuncia."
   },
   {
    "s": "A",
@@ -232,7 +288,7 @@
   },
   {
    "s": "B",
-   "t": "Para la velocidad: «sesenta en la ciudad, ochenta en la carretera». Ciudad, sesenta; carretera, ochenta."
+   "t": "Para la velocidad: «sesenta en la ciudad, ochenta en la carretera». Ciudad, sesenta. Carretera, ochenta."
   },
   {
    "s": "A",
@@ -240,7 +296,7 @@
   },
   {
    "s": "B",
-   "t": "Recuerda que la de sangre es el doble de la de aire: cero coma sesenta en aire, uno coma dos en sangre. Si te acuerdas de una, multiplicas o divides por dos."
+   "t": "La de sangre es el doble de la de aire. Cero coma sesenta en aire. Uno coma dos en sangre. Si te acuerdas de una, multiplicas o divides por dos."
   },
   {
    "s": "A",
@@ -248,7 +304,7 @@
   },
   {
    "s": "B",
-   "t": "Míralos como una carretera con kilómetros. Kilómetro trescientos setenta y nueve, velocidad y alcohol. Trescientos ochenta, temeraria. Trescientos ochenta y uno, desprecio por la vida. Trescientos ochenta y dos, resultado y abandono. Trescientos ochenta y tres, negativa a soplar. Trescientos ochenta y cuatro, sin permiso. Y trescientos ochenta y cinco, obstáculos en la vía."
+   "t": "Míralos como una carretera con kilómetros. Kilómetro trescientos setenta y nueve: velocidad y alcohol. Trescientos ochenta: temeraria. Trescientos ochenta y uno: desprecio por la vida. Trescientos ochenta y dos: resultado y abandono. Trescientos ochenta y tres: negativa a soplar. Trescientos ochenta y cuatro: sin permiso. Y trescientos ochenta y cinco: obstáculos en la vía."
   },
   {
    "s": "A",
@@ -264,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "Velocidad delictiva: más de sesenta kilómetros por hora sobre el límite en vía urbana y más de ochenta en interurbana. Tasa objetiva: más de cero coma sesenta miligramos por litro en aire y más de uno coma dos gramos por litro en sangre. Privación del derecho a conducir en el trescientos setenta y nueve: de más de uno hasta cuatro años."
+   "t": "Velocidad delictiva: más de sesenta kilómetros por hora sobre el límite en vía urbana, y más de ochenta en interurbana. Tasa objetiva: más de cero coma sesenta miligramos por litro en aire, y más de uno coma dos gramos por litro en sangre. Privación del derecho a conducir en el trescientos setenta y nueve: de más de uno hasta cuatro años."
   },
   {
    "s": "A",
@@ -272,7 +328,7 @@
   },
   {
    "s": "B",
-   "t": "Es manifiestamente temeraria la que reúne a la vez el exceso de velocidad y la tasa. Artículo trescientos ochenta y uno punto uno: prisión de dos a cinco años, multa de doce a veinticuatro meses y privación de seis a diez años. Negativa a las pruebas: prisión de seis meses a un año y privación de más de uno hasta cuatro años."
+   "t": "Es manifiestamente temeraria la que reúne a la vez el exceso de velocidad y la tasa. Artículo trescientos ochenta y uno punto uno: prisión de dos a cinco años, multa de doce a veinticuatro meses y privación de seis a diez años. Negativa a las pruebas: prisión de seis meses a un año, y privación de más de uno hasta cuatro años."
   },
   {
    "s": "A",
@@ -280,7 +336,7 @@
   },
   {
    "s": "B",
-   "t": "Sin permiso: puntos, juez o nunca obtenido, con prisión de tres a seis meses, o multa de doce a veinticuatro meses, o trabajos de treinta y uno a noventa días. El abandono del lugar del accidente lo introdujo la Ley Orgánica dos de dos mil diecinueve, y si fue imprudente, prisión de seis meses a cuatro años."
+   "t": "Sin permiso: puntos, juez o nunca obtenido. Con prisión de tres a seis meses, o multa de doce a veinticuatro meses, o trabajos de treinta y uno a noventa días. El abandono del lugar del accidente lo introdujo la Ley Orgánica dos de dos mil diecinueve. Y si fue imprudente, prisión de seis meses a cuatro años."
   },
   {
    "s": "A",
@@ -288,11 +344,11 @@
   },
   {
    "s": "B",
-   "t": "Omisión de socorro básica, multa de tres a doce meses; por quien causó el accidente por imprudencia, prisión de seis meses a cuatro años. Y la rebaja de un grado, en el trescientos ochenta y cinco ter."
+   "t": "Omisión de socorro básica, multa de tres a doce meses. Si la comete quien causó el accidente por imprudencia, prisión de seis meses a cuatro años. Y la rebaja de un grado, en el trescientos ochenta y cinco ter."
   },
   {
    "s": "A",
-   "t": "Mini test. Pregunta uno: en una vía interurbana, el exceso de velocidad es delito si supera el límite en más de: A, sesenta kilómetros por hora. B, ochenta kilómetros por hora. C, cien kilómetros por hora."
+   "t": "Mini test. Pregunta uno. En una vía interurbana, el exceso de velocidad es delito si supera el límite en más de… A, sesenta kilómetros por hora. B, ochenta kilómetros por hora. C, cien kilómetros por hora."
   },
   {
    "s": "B",
@@ -300,15 +356,15 @@
   },
   {
    "s": "A",
-   "t": "Pregunta dos: la tasa de alcohol en sangre que es delito en todo caso es superior a: A, cero coma cinco gramos por litro. B, cero coma sesenta gramos por litro. C, uno coma dos gramos por litro."
+   "t": "Pregunta dos. La tasa de alcohol en sangre que es delito en todo caso es superior a… A, cero coma cinco gramos por litro. B, cero coma sesenta gramos por litro. C, uno coma dos gramos por litro."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, uno coma dos gramos por litro en sangre. Cero coma sesenta es la de aire, y en miligramos."
+   "t": "Piénsalo… La C, uno coma dos gramos por litro en sangre. Cero coma sesenta es la de aire. Y en miligramos."
   },
   {
    "s": "A",
-   "t": "Pregunta tres: un conductor que nunca ha tenido permiso es sorprendido conduciendo. Comete: A, una infracción administrativa. B, el delito del artículo trescientos ochenta y cuatro. C, el delito del artículo trescientos ochenta y tres."
+   "t": "Pregunta tres. Un conductor que nunca ha tenido permiso es sorprendido conduciendo. ¿Qué comete? A, una infracción administrativa. B, el delito del artículo trescientos ochenta y cuatro. C, el delito del artículo trescientos ochenta y tres."
   },
   {
    "s": "B",
@@ -316,7 +372,7 @@
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro: el delito de abandono del lugar del accidente del trescientos ochenta y dos bis se comete: A, solo si la víctima queda desamparada. B, aunque la víctima no esté desamparada. C, solo si el accidente fue doloso."
+   "t": "Pregunta cuatro. El abandono del lugar del accidente del trescientos ochenta y dos bis se comete… A, solo si la víctima queda desamparada. B, aunque la víctima no esté desamparada. C, solo si el accidente fue doloso."
   },
   {
    "s": "B",
@@ -324,7 +380,7 @@
   },
   {
    "s": "A",
-   "t": "Genial. Esto ha sido el tema quince; repásalo pensando en tu próximo control de alcoholemia."
+   "t": "¡Genial! Esto ha sido el tema quince. Repásalo pensando en tu próximo control de alcoholemia."
   },
   {
    "s": "B",

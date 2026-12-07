@@ -8,7 +8,7 @@
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Este tema te explica para quién trabajas. Tu jefe superior es el Alcalde, y conviene saber de dónde sale su poder y cómo se organiza el Ayuntamiento."
+   "t": "Y yo Marcos. Este tema te explica para quién trabajas. Tu jefe superior es el Alcalde. Y conviene saber de dónde sale su poder y cómo se organiza el Ayuntamiento."
   },
   {
    "s": "A",
@@ -16,7 +16,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo ciento treinta y siete dice que el Estado se organiza territorialmente en municipios, provincias y comunidades autónomas, y que todas gozan de autonomía para gestionar sus intereses."
+   "t": "El artículo ciento treinta y siete dice que el Estado se organiza territorialmente en municipios, provincias y comunidades autónomas. Y que todas gozan de autonomía para gestionar sus intereses."
   },
   {
    "s": "A",
@@ -24,7 +24,11 @@
   },
   {
    "s": "B",
-   "t": "El ciento cuarenta. Garantiza la autonomía de los municipios, que tienen personalidad jurídica plena. Su gobierno corresponde a los Ayuntamientos, formados por Alcaldes y Concejales. Los concejales se eligen por sufragio universal, igual, libre, directo y secreto, y los alcaldes, por los concejales o por los vecinos. Y la ley regula el concejo abierto."
+   "t": "El ciento cuarenta. Garantiza la autonomía de los municipios, que tienen personalidad jurídica plena. Su gobierno corresponde a los Ayuntamientos, formados por Alcaldes y Concejales."
+  },
+  {
+   "s": "B",
+   "t": "Los concejales se eligen por sufragio universal, igual, libre, directo y secreto. Los alcaldes, por los concejales o por los vecinos. Y la ley regula el concejo abierto."
   },
   {
    "s": "A",
@@ -36,11 +40,15 @@
   },
   {
    "s": "A",
-   "t": "¿Qué dice la Ley de Bases de Régimen Local?"
+   "t": "Vale. ¿Y qué dice la Ley de Bases de Régimen Local?"
   },
   {
    "s": "B",
-   "t": "Es la Ley siete de mil novecientos ochenta y cinco. Su artículo primero dice que los municipios son entidades básicas de la organización territorial del Estado y cauces inmediatos de participación ciudadana. El artículo tercero dice que las entidades locales territoriales son el municipio, la provincia y la isla. También son entidades locales las comarcas, las áreas metropolitanas y las mancomunidades."
+   "t": "Es la Ley siete de mil novecientos ochenta y cinco. Su artículo primero dice que los municipios son entidades básicas de la organización territorial del Estado. Y cauces inmediatos de participación ciudadana."
+  },
+  {
+   "s": "B",
+   "t": "El artículo tercero dice que las entidades locales territoriales son el municipio, la provincia y la isla. También son entidades locales las comarcas, las áreas metropolitanas y las mancomunidades."
   },
   {
    "s": "A",
@@ -48,7 +56,7 @@
   },
   {
    "s": "B",
-   "t": "Las más preguntadas: reglamentaria y de autoorganización, tributaria y financiera, expropiatoria, presunción de legitimidad y ejecutividad de sus actos, ejecución forzosa y sancionadora, y revisión de oficio."
+   "t": "Las más preguntadas. Reglamentaria y de autoorganización. Tributaria y financiera. Expropiatoria. Presunción de legitimidad y ejecutividad de sus actos. Ejecución forzosa y sancionadora. Y revisión de oficio."
   },
   {
    "s": "A",
@@ -56,7 +64,11 @@
   },
   {
    "s": "B",
-   "t": "El Estatuto de Autonomía de la Comunitat Valenciana dice que la Comunitat se articula en municipios y provincias, y prevé la comarcalización. Y el régimen local valenciano está en la Ley ocho de dos mil diez, de veintitrés de junio, de Régimen Local de la Comunitat Valenciana."
+   "t": "El Estatuto de Autonomía dice que la Comunitat se articula en municipios y provincias. Y prevé la comarcalización."
+  },
+  {
+   "s": "B",
+   "t": "Y el régimen local valenciano está en la Ley ocho de dos mil diez, de veintitrés de junio, de Régimen Local de la Comunitat Valenciana."
   },
   {
    "s": "A",
@@ -64,7 +76,7 @@
   },
   {
    "s": "B",
-   "t": "El artículo once punto dos: territorio, población y organización. Tres palabras que tienes que soltar sin pensar."
+   "t": "Artículo once punto dos. Territorio, población y organización. Tres palabras que tienes que soltar sin pensar."
   },
   {
    "s": "A",
@@ -72,7 +84,11 @@
   },
   {
    "s": "B",
-   "t": "El término municipal es el territorio donde el Ayuntamiento ejerce sus competencias, y cada municipio pertenece a una sola provincia. La creación, supresión o alteración de municipios la regula la legislación autonómica, con audiencia de los municipios interesados y dictamen del Consejo de Estado o del órgano consultivo autonómico."
+   "t": "El término municipal es el territorio donde el Ayuntamiento ejerce sus competencias. Y cada municipio pertenece a una sola provincia."
+  },
+  {
+   "s": "B",
+   "t": "La creación, supresión o alteración de municipios la regula la legislación autonómica. Con audiencia de los municipios interesados. Y con dictamen del Consejo de Estado o del órgano consultivo autonómico."
   },
   {
    "s": "A",
@@ -80,7 +96,11 @@
   },
   {
    "s": "B",
-   "t": "Sí, pero solo sobre núcleos territorialmente diferenciados de al menos cinco mil habitantes y que sean financieramente sostenibles. Así lo dice el artículo trece punto dos desde la reforma de dos mil trece. Y se fomenta la fusión mediante convenios."
+   "t": "Sí, pero solo sobre núcleos territorialmente diferenciados de al menos cinco mil habitantes. Y que sean financieramente sostenibles."
+  },
+  {
+   "s": "B",
+   "t": "Así lo dice el artículo trece punto dos desde la reforma de dos mil trece. Y además se fomenta la fusión mediante convenios."
   },
   {
    "s": "A",
@@ -88,7 +108,7 @@
   },
   {
    "s": "B",
-   "t": "Toda persona que vive en España está obligada a inscribirse en el padrón del municipio donde reside habitualmente. Si vive en varios, en el que habite más tiempo al año. Los inscritos son vecinos."
+   "t": "Toda persona que vive en España está obligada a inscribirse en el padrón del municipio donde reside habitualmente. ¿Y si vive en varios? Pues en el que habite más tiempo al año. Los inscritos son vecinos."
   },
   {
    "s": "A",
@@ -96,7 +116,7 @@
   },
   {
    "s": "B",
-   "t": "Sus datos prueban la residencia y el domicilio habitual, y sus certificaciones son documento público y fehaciente. Lo lleva el Ayuntamiento, con coordinación del Instituto Nacional de Estadística."
+   "t": "Sus datos prueban la residencia y el domicilio habitual. Y sus certificaciones son documento público y fehaciente. Lo lleva el Ayuntamiento, con coordinación del Instituto Nacional de Estadística."
   },
   {
    "s": "A",
@@ -104,7 +124,7 @@
   },
   {
    "s": "B",
-   "t": "Los extranjeros no comunitarios sin autorización de residencia permanente deben renovar su inscripción cada dos años. Si no lo hacen, caduca."
+   "t": "Sí. Los extranjeros no comunitarios sin autorización de residencia permanente deben renovar su inscripción cada dos años. Si no lo hacen… caduca."
   },
   {
    "s": "A",
@@ -112,7 +132,11 @@
   },
   {
    "s": "B",
-   "t": "En una intervención en Paterna, alguien te dice que vive en un piso desde hace años. El certificado de empadronamiento es documento público y prueba el domicilio. Eso te sirve, por ejemplo, para localizar a una persona o para un informe de convivencia."
+   "t": "En una intervención en Paterna, alguien te dice que vive en un piso desde hace años. El certificado de empadronamiento es documento público y prueba el domicilio."
+  },
+  {
+   "s": "B",
+   "t": "Eso te sirve, por ejemplo, para localizar a una persona. O para un informe de convivencia."
   },
   {
    "s": "A",
@@ -120,7 +144,7 @@
   },
   {
    "s": "B",
-   "t": "El gobierno corresponde al Ayuntamiento, salvo en concejo abierto. Según el artículo veinte, en todos los municipios hay tres órganos obligatorios: el Alcalde, los Tenientes de Alcalde y el Pleno."
+   "t": "El gobierno corresponde al Ayuntamiento, salvo en concejo abierto. Y según el artículo veinte, en todos los municipios hay tres órganos obligatorios. El Alcalde, los Tenientes de Alcalde y el Pleno."
   },
   {
    "s": "A",
@@ -128,7 +152,7 @@
   },
   {
    "s": "B",
-   "t": "Es obligatoria en los municipios de más de cinco mil habitantes, y en los más pequeños si lo dice su reglamento orgánico o lo acuerda el Pleno. Lo mismo pasa con las comisiones informativas."
+   "t": "Es obligatoria en los municipios de más de cinco mil habitantes. Y en los más pequeños, si lo dice su reglamento orgánico o lo acuerda el Pleno. Lo mismo pasa con las comisiones informativas."
   },
   {
    "s": "A",
@@ -144,15 +168,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintinueve. Funciona en municipios que lo tengan por tradición y voluntariamente, o donde sea aconsejable por su localización o mejor gestión. Hace falta petición de la mayoría de los vecinos, acuerdo de dos tercios de los miembros del Ayuntamiento y aprobación de la comunidad autónoma. Sus órganos son el Alcalde y la Asamblea vecinal."
-  },
-  {
-   "s": "A",
-   "t": "¿Cuántos concejales tiene cada pueblo?"
+   "t": "Artículo veintinueve. Funciona en municipios que lo tengan por tradición y voluntariamente. O donde sea aconsejable por su localización o por una mejor gestión."
   },
   {
    "s": "B",
-   "t": "Lo fija el artículo ciento setenta y nueve de la Ley Orgánica del Régimen Electoral General. Hasta cien residentes, tres. De ciento uno a doscientos cincuenta, cinco. Hasta mil, siete. Hasta dos mil, nueve. Hasta cinco mil, once. Hasta diez mil, trece. Hasta veinte mil, diecisiete. Hasta cincuenta mil, veintiuno. Y hasta cien mil, veinticinco."
+   "t": "Hace falta petición de la mayoría de los vecinos. Acuerdo de dos tercios de los miembros del Ayuntamiento. Y aprobación de la comunidad autónoma. Sus órganos son el Alcalde y la Asamblea vecinal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuántos concejales tiene cada pueblo?"
+  },
+  {
+   "s": "B",
+   "t": "Lo fija el artículo ciento setenta y nueve de la Ley Orgánica del Régimen Electoral General. Hasta cien residentes, tres. De ciento uno a doscientos cincuenta, cinco. Hasta mil, siete. Hasta dos mil, nueve. Hasta cinco mil, once."
+  },
+  {
+   "s": "B",
+   "t": "Hasta diez mil, trece. Hasta veinte mil, diecisiete. Hasta cincuenta mil, veintiuno. Y hasta cien mil, veinticinco."
   },
   {
    "s": "A",
@@ -160,15 +192,19 @@
   },
   {
    "s": "B",
-   "t": "Uno más por cada cien mil residentes o fracción, y si sale par, se añade uno. El mandato es de cuatro años."
+   "t": "Uno más por cada cien mil residentes o fracción. Y si sale par, se añade uno. El mandato es de cuatro años."
   },
   {
    "s": "A",
-   "t": "Truco para la serie."
+   "t": "Uf, muchos números. ¿Algún truco para la serie?"
   },
   {
    "s": "B",
-   "t": "Hasta trece, impares seguidos: tres, cinco, siete, nueve, once, trece. Ahí el salto es de cuatro: diecisiete, veintiuno, veinticinco. Lo que más cae: de diez mil uno a veinte mil, diecisiete concejales."
+   "t": "Hasta trece, impares seguidos. Tres, cinco, siete, nueve, once, trece. Ahí el salto pasa a ser de cuatro. Diecisiete, veintiuno, veinticinco."
+  },
+  {
+   "s": "B",
+   "t": "Y lo que más cae: de diez mil uno a veinte mil… diecisiete concejales."
   },
   {
    "s": "A",
@@ -176,7 +212,11 @@
   },
   {
    "s": "B",
-   "t": "Están en el título décimo de la Ley de Bases, artículos ciento veintiuno a ciento treinta y ocho. Según el artículo ciento veintiuno son cuatro casos. Primero, municipios de más de doscientos cincuenta mil habitantes. Segundo, capitales de provincia de más de ciento setenta y cinco mil."
+   "t": "Están en el título décimo de la Ley de Bases, artículos ciento veintiuno a ciento treinta y ocho. Según el artículo ciento veintiuno, son cuatro casos."
+  },
+  {
+   "s": "B",
+   "t": "Primero, municipios de más de doscientos cincuenta mil habitantes. Segundo, capitales de provincia de más de ciento setenta y cinco mil."
   },
   {
    "s": "A",
@@ -184,15 +224,23 @@
   },
   {
    "s": "B",
-   "t": "Tercero, capitales de provincia, capitales autonómicas o sedes de instituciones autonómicas. Y cuarto, municipios de más de setenta y cinco mil habitantes con circunstancias económicas, sociales, históricas o culturales especiales. En estos dos últimos casos tiene que decidirlo el parlamento autonómico, que aquí son Les Corts, a iniciativa del Ayuntamiento."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué tienen de especial?"
+   "t": "Tercero, capitales de provincia, capitales autonómicas o sedes de instituciones autonómicas. Y cuarto, municipios de más de setenta y cinco mil habitantes con circunstancias económicas, sociales, históricas o culturales especiales."
   },
   {
    "s": "B",
-   "t": "El Pleno lo preside el Alcalde, que puede delegar la presidencia en un concejal, y tiene un Secretario General del Pleno. El Alcalde ostenta la jefatura de la Policía Municipal y dicta bandos. La Junta de Gobierno Local tiene funciones ejecutivas y puede incluir miembros que no sean concejales, siempre que no superen un tercio de sus miembros, sin contar al Alcalde."
+   "t": "En estos dos últimos casos tiene que decidirlo el parlamento autonómico, que aquí son Les Corts. Y a iniciativa del Ayuntamiento."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué tienen de especial?"
+  },
+  {
+   "s": "B",
+   "t": "El Pleno lo preside el Alcalde, que puede delegar la presidencia en un concejal. Y tiene un Secretario General del Pleno. El Alcalde ostenta la jefatura de la Policía Municipal y dicta bandos."
+  },
+  {
+   "s": "B",
+   "t": "La Junta de Gobierno Local tiene funciones ejecutivas. Y puede incluir miembros que no sean concejales, siempre que no superen un tercio de sus miembros. Sin contar al Alcalde."
   },
   {
    "s": "A",
@@ -200,7 +248,7 @@
   },
   {
    "s": "B",
-   "t": "Los distritos son obligatorios, y además existen el Consejo Social de la Ciudad y la Comisión Especial de Sugerencias y Reclamaciones. Los Tenientes de Alcalde se nombran entre los concejales que son miembros de la Junta de Gobierno."
+   "t": "Los distritos son obligatorios. Y además existen el Consejo Social de la Ciudad y la Comisión Especial de Sugerencias y Reclamaciones. Los Tenientes de Alcalde se nombran entre los concejales que son miembros de la Junta de Gobierno."
   },
   {
    "s": "A",
@@ -208,11 +256,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y seis de la Ley Orgánica del Régimen Electoral General, en la sesión constitutiva. Pueden ser candidatos los concejales que encabezan sus listas. Si uno obtiene la mayoría absoluta de los votos de los concejales, es Alcalde. Si nadie la obtiene, es Alcalde el que encabeza la lista más votada por los vecinos. Y si hay empate, se decide por sorteo."
+   "t": "Artículo ciento noventa y seis de la Ley Orgánica del Régimen Electoral General, en la sesión constitutiva. Pueden ser candidatos los concejales que encabezan sus listas."
+  },
+  {
+   "s": "B",
+   "t": "Si uno obtiene la mayoría absoluta de los votos de los concejales, es Alcalde. Si nadie la obtiene, es Alcalde el que encabeza la lista más votada por los vecinos. ¿Y si hay empate? Se decide por sorteo."
   },
   {
    "s": "A",
-   "t": "¿Y cómo se le puede quitar?"
+   "t": "¡Por sorteo! ¿Y cómo se le puede quitar?"
   },
   {
    "s": "B",
@@ -224,7 +276,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y siete. La tiene que proponer al menos la mayoría absoluta del número legal de concejales, con un candidato alternativo. Si entre los firmantes hay concejales del grupo del Alcalde, o que lo hayan sido, la mayoría exigida aumenta en ese número."
+   "t": "Artículo ciento noventa y siete. La tiene que proponer al menos la mayoría absoluta del número legal de concejales. Y con un candidato alternativo."
+  },
+  {
+   "s": "B",
+   "t": "Ojo con esto. Si entre los firmantes hay concejales del grupo del Alcalde, o que lo hayan sido, la mayoría exigida aumenta en ese número."
   },
   {
    "s": "A",
@@ -232,7 +288,7 @@
   },
   {
    "s": "B",
-   "t": "El Pleno queda convocado automáticamente a las doce del mediodía del décimo día hábil siguiente al registro, presidido por una Mesa de edad. Y cada concejal solo puede firmar una moción de censura por mandato."
+   "t": "El Pleno queda convocado automáticamente a las doce del mediodía del décimo día hábil siguiente al registro. Lo preside una Mesa de edad. Y cada concejal solo puede firmar una moción de censura por mandato."
   },
   {
    "s": "A",
@@ -240,7 +296,7 @@
   },
   {
    "s": "B",
-   "t": "La plantea el Alcalde vinculada a la aprobación de los presupuestos anuales, el reglamento orgánico, las ordenanzas fiscales o la aprobación final del planeamiento general."
+   "t": "La plantea el Alcalde. Y va vinculada a la aprobación de los presupuestos anuales, el reglamento orgánico, las ordenanzas fiscales o la aprobación final del planeamiento general."
   },
   {
    "s": "A",
@@ -256,23 +312,31 @@
   },
   {
    "s": "B",
-   "t": "Letra h, la jefatura superior de todo el personal. Letra i, la jefatura de la Policía Municipal. Letra m, adoptar medidas en caso de catástrofe o grave riesgo, dando cuenta inmediata al Pleno. Letra n, sancionar las infracciones de ordenanzas. Letra q, otorgar licencias. Y letra s, las competencias residuales."
-  },
-  {
-   "s": "A",
-   "t": "Ejemplo."
+   "t": "Letra h, la jefatura superior de todo el personal. Letra i, la jefatura de la Policía Municipal. Letra m, adoptar medidas en caso de catástrofe o grave riesgo, dando cuenta inmediata al Pleno."
   },
   {
    "s": "B",
-   "t": "Una gota fría inunda varios barrios de Alzira. El Alcalde, por la letra m, ordena cortar calles y desalojar bajos, y la Policía Local lo ejecuta. Luego da cuenta inmediata al Pleno."
+   "t": "Letra n, sancionar las infracciones de ordenanzas. Letra q, otorgar licencias. Y letra s, las competencias residuales."
   },
   {
    "s": "A",
-   "t": "¿Qué puede delegar el Alcalde?"
+   "t": "Ponme un ejemplo."
   },
   {
    "s": "B",
-   "t": "Artículo veintiuno punto tres. No puede delegar convocar y presidir el Pleno y la Junta, decidir empates, concertar operaciones de crédito, la jefatura superior de todo el personal, la separación del servicio de funcionarios y el despido de laborales, ni las letras a, e, j, k, l y m."
+   "t": "Una gota fría inunda varios barrios de Alzira. El Alcalde, por la letra m, ordena cortar calles y desalojar bajos. La Policía Local lo ejecuta. Y luego él da cuenta inmediata al Pleno."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué puede delegar el Alcalde?"
+  },
+  {
+   "s": "B",
+   "t": "Mejor al revés: lo que no puede delegar. Artículo veintiuno punto tres. Convocar y presidir el Pleno y la Junta. Decidir empates. Concertar operaciones de crédito. La jefatura superior de todo el personal."
+  },
+  {
+   "s": "B",
+   "t": "Tampoco la separación del servicio de funcionarios y el despido de laborales. Ni las letras a, e, j, k, l y m."
   },
   {
    "s": "A",
@@ -288,15 +352,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintitrés punto tres. Los nombra y cesa libremente el Alcalde entre los miembros de la Junta de Gobierno y, donde no la hay, entre los concejales. Se hace por decreto, se da cuenta al Pleno en la primera sesión, se notifica y se publica en el Boletín Oficial de la Provincia."
-  },
-  {
-   "s": "A",
-   "t": "¿Qué hacen?"
+   "t": "Artículo veintitrés punto tres. Los nombra y cesa libremente el Alcalde. Entre los miembros de la Junta de Gobierno. Y donde no la hay, entre los concejales."
   },
   {
    "s": "B",
-   "t": "Sustituyen al Alcalde, por el orden de su nombramiento, en caso de vacante, ausencia o enfermedad. Y ejercen las delegaciones que reciban. Pierden la condición por renuncia, por cese o por dejar de ser miembros de la Junta de Gobierno."
+   "t": "Se hace por decreto. Se da cuenta al Pleno en la primera sesión. Se notifica. Y se publica en el Boletín Oficial de la Provincia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hacen?"
+  },
+  {
+   "s": "B",
+   "t": "Sustituyen al Alcalde, por el orden de su nombramiento, en caso de vacante, ausencia o enfermedad. Y ejercen las delegaciones que reciban."
+  },
+  {
+   "s": "B",
+   "t": "Pierden la condición por renuncia, por cese, o por dejar de ser miembros de la Junta de Gobierno."
   },
   {
    "s": "A",
@@ -304,7 +376,11 @@
   },
   {
    "s": "B",
-   "t": "Los concejales se eligen para cuatro años. El Alcalde puede delegar en ellos de dos formas, según el Reglamento de Organización y Funcionamiento. Las delegaciones genéricas, a favor de miembros de la Junta de Gobierno, sobre áreas o materias completas, que pueden incluir resolver con actos que afecten a terceros."
+   "t": "Los concejales se eligen para cuatro años. Y el Alcalde puede delegar en ellos de dos formas, según el Reglamento de Organización y Funcionamiento."
+  },
+  {
+   "s": "B",
+   "t": "Primera, las delegaciones genéricas. A favor de miembros de la Junta de Gobierno, sobre áreas o materias completas. Pueden incluir resolver con actos que afecten a terceros."
   },
   {
    "s": "A",
@@ -312,7 +388,7 @@
   },
   {
    "s": "B",
-   "t": "A favor de cualquier concejal, aunque no esté en la Junta, para un cometido concreto: un proyecto, un servicio o un distrito o barrio. Por ejemplo, una concejala delegada para las fiestas del barrio del Carmen."
+   "t": "A favor de cualquier concejal, aunque no esté en la Junta. Para un cometido concreto: un proyecto, un servicio, o un distrito o barrio. Por ejemplo, una concejala delegada para las fiestas del barrio del Carmen."
   },
   {
    "s": "A",
@@ -320,11 +396,15 @@
   },
   {
    "s": "B",
-   "t": "Por decreto del Alcalde, con efectos desde el día siguiente, publicación en el Boletín Oficial de la Provincia y cuenta al Pleno. Según el artículo nueve de la Ley cuarenta de dos mil quince, lo que se resuelve por delegación se considera dictado por el órgano delegante, la delegación es revocable en cualquier momento y no se puede subdelegar salvo ley."
+   "t": "Por decreto del Alcalde, con efectos desde el día siguiente. Publicación en el Boletín Oficial de la Provincia. Y cuenta al Pleno."
+  },
+  {
+   "s": "B",
+   "t": "Y según el artículo nueve de la Ley cuarenta de dos mil quince, lo que se resuelve por delegación se considera dictado por el órgano delegante. La delegación es revocable en cualquier momento. Y no se puede subdelegar, salvo ley."
   },
   {
    "s": "A",
-   "t": "Trucos para memorizar."
+   "t": "Bueno, pues trucos para memorizar."
   },
   {
    "s": "B",
@@ -336,7 +416,7 @@
   },
   {
    "s": "B",
-   "t": "Los órganos de todos los municipios: A, T, P. Alcalde, Tenientes y Pleno. Y la Junta, a partir de cinco mil, la misma cifra que para crear un municipio nuevo."
+   "t": "Los órganos de todos los municipios: A, T, P. Alcalde, Tenientes y Pleno. Y la Junta, a partir de cinco mil. La misma cifra que para crear un municipio nuevo."
   },
   {
    "s": "A",
@@ -352,7 +432,7 @@
   },
   {
    "s": "B",
-   "t": "Moción de censura: a las doce del día diez. Doce y diez, como una hora de reloj."
+   "t": "Moción de censura: a las doce del día diez. Doce y diez… como una hora de reloj."
   },
   {
    "s": "A",
@@ -360,7 +440,11 @@
   },
   {
    "s": "B",
-   "t": "Autonomía municipal, artículo ciento cuarenta de la Constitución Española. Elementos: territorio, población y organización. Mínimo para crear un municipio: cinco mil habitantes. Certificación del padrón: documento público y fehaciente. Extranjeros no comunitarios sin residencia permanente: renuevan cada dos años."
+   "t": "Autonomía municipal: artículo ciento cuarenta de la Constitución Española. Elementos: territorio, población y organización. Mínimo para crear un municipio: cinco mil habitantes."
+  },
+  {
+   "s": "B",
+   "t": "Certificación del padrón: documento público y fehaciente. Extranjeros no comunitarios sin residencia permanente: renuevan cada dos años."
   },
   {
    "s": "A",
@@ -368,7 +452,11 @@
   },
   {
    "s": "B",
-   "t": "Órganos en todos los municipios: Alcalde, Tenientes de Alcalde y Pleno. Junta de Gobierno obligatoria, más de cinco mil habitantes. Gran población, más de doscientos cincuenta mil. De diez mil uno a veinte mil residentes, diecisiete concejales. Moción de censura: mayoría absoluta del número legal, y Pleno a las doce del décimo día hábil."
+   "t": "Órganos en todos los municipios: Alcalde, Tenientes de Alcalde y Pleno. Junta de Gobierno obligatoria con más de cinco mil habitantes. Gran población, más de doscientos cincuenta mil. De diez mil uno a veinte mil residentes, diecisiete concejales."
+  },
+  {
+   "s": "B",
+   "t": "Moción de censura: mayoría absoluta del número legal. Y Pleno a las doce del décimo día hábil."
   },
   {
    "s": "A",
@@ -376,7 +464,7 @@
   },
   {
    "s": "B",
-   "t": "Jefatura de la Policía Municipal, artículo veintiuno punto uno, letra i. Dictar bandos no es delegable. Los Tenientes los nombra el Alcalde entre miembros de la Junta de Gobierno. Y la delegación para un proyecto, servicio o barrio es especial."
+   "t": "Jefatura de la Policía Municipal: artículo veintiuno punto uno, letra i. Dictar bandos no es delegable. Los Tenientes los nombra el Alcalde entre miembros de la Junta de Gobierno. Y la delegación para un proyecto, servicio o barrio es especial."
   },
   {
    "s": "A",
@@ -392,7 +480,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, diecisiete, porque está en el tramo de diez mil uno a veinte mil."
+   "t": "Piénsalo… La B, diecisiete. Porque está en el tramo de diez mil uno a veinte mil."
   },
   {
    "s": "A",
@@ -400,7 +488,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. La jefatura de la Policía Municipal sí se delega; los bandos y las medidas de catástrofe, no."
+   "t": "Piénsalo… La B. La jefatura de la Policía Municipal sí se delega. Los bandos y las medidas de catástrofe, no."
   },
   {
    "s": "A",
@@ -408,11 +496,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, especial, porque es un cometido específico. La genérica es para áreas completas."
+   "t": "Piénsalo… La B, especial. Porque es un cometido específico. La genérica es para áreas completas."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema veintitrés. Ya sabes quién manda en tu Ayuntamiento y por qué. Nos oímos en el próximo."
+   "t": "Hasta aquí el tema veintitrés. Ya sabes quién manda en tu Ayuntamiento… y por qué."
+  },
+  {
+   "s": "B",
+   "t": "¡Nos oímos en el próximo!"
   }
  ]
 }

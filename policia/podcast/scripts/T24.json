@@ -8,7 +8,11 @@
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. En el tema anterior vimos al Alcalde. Hoy toca el Pleno, la Junta de Gobierno Local y los órganos complementarios. Es un tema de números: periodicidades, quórum y mayorías, que caen mucho en el test."
+   "t": "Y yo Marcos. En el tema anterior vimos al Alcalde. Hoy toca el Pleno, la Junta de Gobierno Local y los órganos complementarios."
+  },
+  {
+   "s": "B",
+   "t": "Es un tema de números. Periodicidades, quórum y mayorías. Y eso cae mucho en el test."
   },
   {
    "s": "A",
@@ -16,7 +20,7 @@
   },
   {
    "s": "B",
-   "t": "Porque el Pleno aprueba las ordenanzas que tú haces cumplir y la plantilla de la que formas parte. Y porque en muchos municipios la Policía Local está presente en las sesiones plenarias, sobre todo si son tensas."
+   "t": "Porque el Pleno aprueba las ordenanzas que tú haces cumplir. Y la plantilla de la que formas parte. Y porque en muchos municipios la Policía Local está presente en las sesiones plenarias. Sobre todo si son tensas."
   },
   {
    "s": "A",
@@ -24,15 +28,19 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintidós punto uno de la Ley de Bases de Régimen Local: todos los concejales, y lo preside el Alcalde."
+   "t": "Artículo veintidós punto uno de la Ley de Bases de Régimen Local. Todos los concejales. Y lo preside el Alcalde."
   },
   {
    "s": "A",
-   "t": "¿Cuándo se constituye tras las elecciones?"
+   "t": "¿Y cuándo se constituye tras las elecciones?"
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y cinco de la Ley Orgánica del Régimen Electoral General: el vigésimo día posterior a las elecciones, o el cuadragésimo si hay recurso contencioso electoral. Se forma una Mesa de Edad con el electo de mayor edad y el de menor edad, y actúa como secretario el de la Corporación."
+   "t": "Artículo ciento noventa y cinco de la Ley Orgánica del Régimen Electoral General. El vigésimo día posterior a las elecciones. O el cuadragésimo, si hay recurso contencioso electoral."
+  },
+  {
+   "s": "B",
+   "t": "Se forma una Mesa de Edad con el electo de mayor edad y el de menor edad. Y actúa como secretario el de la Corporación."
   },
   {
    "s": "A",
@@ -40,15 +48,19 @@
   },
   {
    "s": "B",
-   "t": "Se necesita la mayoría absoluta de los concejales electos. Si no se alcanza, se constituye dos días después con cualquier número de asistentes."
+   "t": "Se necesita la mayoría absoluta de los concejales electos. Si no se alcanza, se constituye dos días después. Con cualquier número de asistentes."
   },
   {
    "s": "A",
-   "t": "Vamos con las competencias del Pleno, artículo veintidós punto dos."
+   "t": "Vale. Vamos con las competencias del Pleno, artículo veintidós punto dos."
   },
   {
    "s": "B",
-   "t": "Te digo las más preguntadas. El control y fiscalización de los órganos de gobierno. La alteración del término municipal, la capitalidad, el cambio de nombre y la bandera, enseña o escudo. La aprobación inicial del planeamiento general. La aprobación del reglamento orgánico y de las ordenanzas."
+   "t": "Te digo las más preguntadas. El control y fiscalización de los órganos de gobierno. La alteración del término municipal, la capitalidad, el cambio de nombre y la bandera, enseña o escudo."
+  },
+  {
+   "s": "B",
+   "t": "La aprobación inicial del planeamiento general. Y la aprobación del reglamento orgánico y de las ordenanzas."
   },
   {
    "s": "A",
@@ -56,7 +68,11 @@
   },
   {
    "s": "B",
-   "t": "Los presupuestos y las cuentas. La plantilla de personal y la relación de puestos de trabajo. Las acciones judiciales en materias de su competencia. La declaración de lesividad de los actos del Ayuntamiento. Las operaciones de crédito que superen el diez por ciento de los recursos ordinarios. Y las que exijan mayoría especial. Además, el Pleno vota la moción de censura y la cuestión de confianza."
+   "t": "Los presupuestos y las cuentas. La plantilla de personal y la relación de puestos de trabajo. Las acciones judiciales en materias de su competencia. La declaración de lesividad de los actos del Ayuntamiento."
+  },
+  {
+   "s": "B",
+   "t": "Las operaciones de crédito que superen el diez por ciento de los recursos ordinarios. Y las que exijan mayoría especial. Además, el Pleno vota la moción de censura y la cuestión de confianza."
   },
   {
    "s": "A",
@@ -64,7 +80,7 @@
   },
   {
    "s": "B",
-   "t": "En el Alcalde y en la Junta de Gobierno, pero no las más importantes. Por el artículo veintidós punto cuatro, no se delegan las letras a, b, c, d, e, f, g, h, i, l y p, ni la moción de censura ni la cuestión de confianza."
+   "t": "En el Alcalde y en la Junta de Gobierno. Pero no las más importantes. Por el artículo veintidós punto cuatro, no se delegan las letras a, b, c, d, e, f, g, h, i, l y p. Ni la moción de censura ni la cuestión de confianza."
   },
   {
    "s": "A",
@@ -72,7 +88,7 @@
   },
   {
    "s": "B",
-   "t": "Eso es. Control, ordenanzas, presupuestos, plantilla: no se delegan."
+   "t": "Eso es. Control, ordenanzas, presupuestos, plantilla… no se delegan."
   },
   {
    "s": "A",
@@ -84,11 +100,11 @@
   },
   {
    "s": "A",
-   "t": "¿Quién fija la periodicidad concreta?"
+   "t": "¿Y quién fija la periodicidad concreta?"
   },
   {
    "s": "B",
-   "t": "El propio Pleno, en una sesión extraordinaria dentro de los treinta días siguientes a la sesión constitutiva."
+   "t": "El propio Pleno. En una sesión extraordinaria, dentro de los treinta días siguientes a la sesión constitutiva."
   },
   {
    "s": "A",
@@ -96,7 +112,11 @@
   },
   {
    "s": "B",
-   "t": "Las convoca el Presidente cuando lo decide, o cuando lo pide al menos la cuarta parte del número legal de miembros. Ningún concejal puede pedir más de tres al año. Y debe celebrarse en quince días hábiles desde la solicitud."
+   "t": "Las convoca el Presidente cuando lo decide. O cuando lo pide al menos la cuarta parte del número legal de miembros."
+  },
+  {
+   "s": "B",
+   "t": "Ojo con esto: ningún concejal puede pedir más de tres al año. Y el pleno debe celebrarse en quince días hábiles desde la solicitud."
   },
   {
    "s": "A",
@@ -104,15 +124,19 @@
   },
   {
    "s": "B",
-   "t": "Queda convocada automáticamente para el décimo día hábil siguiente a que acabe ese plazo, a las doce del mediodía."
+   "t": "Queda convocada automáticamente. Para el décimo día hábil siguiente a que acabe ese plazo, a las doce del mediodía."
   },
   {
    "s": "A",
-   "t": "Ejemplo."
+   "t": "Ponme un ejemplo."
   },
   {
    "s": "B",
-   "t": "En un municipio de la Ribera de unos quince mil habitantes, con diecisiete concejales, la oposición tiene ocho y pide un pleno extraordinario sobre la seguridad en las fiestas. Ocho es más de la cuarta parte, así que el Alcalde debe celebrarlo en quince días hábiles. Si no lo convoca, se celebra solo, a las doce del décimo día hábil."
+   "t": "Mira. Un municipio de la Ribera de unos quince mil habitantes, con diecisiete concejales. La oposición tiene ocho, y pide un pleno extraordinario sobre la seguridad en las fiestas."
+  },
+  {
+   "s": "B",
+   "t": "Ocho es más de la cuarta parte. Así que el Alcalde debe celebrarlo en quince días hábiles. Si no lo convoca, se celebra solo. A las doce del décimo día hábil."
   },
   {
    "s": "A",
@@ -124,11 +148,11 @@
   },
   {
    "s": "A",
-   "t": "¿Cuál es la antelación normal?"
+   "t": "¿Y cuál es la antelación normal?"
   },
   {
    "s": "B",
-   "t": "Dos días hábiles, con orden del día y la documentación a disposición de los concejales."
+   "t": "Dos días hábiles. Con orden del día y con la documentación a disposición de los concejales."
   },
   {
    "s": "A",
@@ -136,7 +160,7 @@
   },
   {
    "s": "B",
-   "t": "Un tercio del número legal de miembros, nunca menos de tres, y se tiene que mantener durante toda la sesión. Además deben estar el Presidente y el Secretario, o quienes les sustituyan."
+   "t": "Un tercio del número legal de miembros. Nunca menos de tres. Y se tiene que mantener durante toda la sesión. Además deben estar el Presidente y el Secretario, o quienes les sustituyan."
   },
   {
    "s": "A",
@@ -144,15 +168,15 @@
   },
   {
    "s": "B",
-   "t": "Sí, artículo setenta punto uno. Pero pueden ser secretos el debate y la votación de asuntos que afecten al derecho al honor, la intimidad y la propia imagen, si lo acuerda la mayoría absoluta."
+   "t": "Sí, artículo setenta punto uno. Pero pueden ser secretos el debate y la votación de asuntos que afecten al derecho al honor, la intimidad y la propia imagen. Si lo acuerda la mayoría absoluta."
   },
   {
    "s": "A",
-   "t": "Las mayorías, artículo cuarenta y siete."
+   "t": "Las mayorías. Artículo cuarenta y siete."
   },
   {
    "s": "B",
-   "t": "La regla general es la mayoría simple de los presentes: más votos a favor que en contra. Para los asuntos más importantes se exige la mayoría absoluta del número legal de miembros."
+   "t": "La regla general es la mayoría simple de los presentes. Más votos a favor que en contra. Y para los asuntos más importantes, se exige la mayoría absoluta del número legal de miembros."
   },
   {
    "s": "A",
@@ -160,7 +184,11 @@
   },
   {
    "s": "B",
-   "t": "Entre otros, crear o suprimir municipios, la delimitación del término, cambiar el nombre o la capitalidad, la bandera, enseña o escudo, el reglamento orgánico, las operaciones de crédito de más del diez por ciento de los recursos ordinarios, los acuerdos del planeamiento general, y la enajenación de bienes o las concesiones de más de cinco años que superen el veinte por ciento de los recursos ordinarios."
+   "t": "Entre otros, crear o suprimir municipios. La delimitación del término. Cambiar el nombre o la capitalidad. La bandera, enseña o escudo. El reglamento orgánico."
+  },
+  {
+   "s": "B",
+   "t": "También las operaciones de crédito de más del diez por ciento de los recursos ordinarios. Los acuerdos del planeamiento general. Y la enajenación de bienes o las concesiones de más de cinco años que superen el veinte por ciento de los recursos ordinarios."
   },
   {
    "s": "A",
@@ -168,15 +196,19 @@
   },
   {
    "s": "B",
-   "t": "Para el régimen de concejo abierto, como vimos en el tema anterior."
+   "t": "Para el régimen de concejo abierto. Como vimos en el tema anterior."
   },
   {
    "s": "A",
-   "t": "¿Cómo se vota?"
+   "t": "¿Y cómo se vota?"
   },
   {
    "s": "B",
-   "t": "Hay tres formas. Ordinaria, con signos convencionales, que es la normal. Nominal, llamando a cada concejal por orden alfabético, que responde sí, no o me abstengo. Y secreta, con papeleta, que solo se usa para la elección o destitución de personas."
+   "t": "Hay tres formas. Ordinaria, con signos convencionales, que es la normal. Nominal, llamando a cada concejal por orden alfabético, y responde sí, no o me abstengo."
+  },
+  {
+   "s": "B",
+   "t": "Y secreta, con papeleta. Esa solo se usa para la elección o destitución de personas."
   },
   {
    "s": "A",
@@ -184,7 +216,15 @@
   },
   {
    "s": "B",
-   "t": "Si se ausenta una vez iniciada la deliberación, equivale a abstención. El voto es personal e indelegable. Y si hay empate, se repite la votación, y si persiste, decide el voto de calidad del Alcalde."
+   "t": "Si se ausenta una vez iniciada la deliberación, equivale a abstención. El voto es personal e indelegable."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay empate?"
+  },
+  {
+   "s": "B",
+   "t": "Se repite la votación. Y si persiste… decide el voto de calidad del Alcalde."
   },
   {
    "s": "A",
@@ -192,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "El Secretario, que da fe pública: lugar, fecha, asistentes, asuntos, votaciones y acuerdos."
+   "t": "El Secretario, que da fe pública. Lugar, fecha, asistentes, asuntos, votaciones y acuerdos."
   },
   {
    "s": "A",
@@ -200,7 +240,7 @@
   },
   {
    "s": "B",
-   "t": "Existe en los municipios de más de cinco mil habitantes, y en los más pequeños si lo dice el reglamento orgánico o lo acuerda el Pleno."
+   "t": "Existe en los municipios de más de cinco mil habitantes. Y en los más pequeños, si lo dice el reglamento orgánico o lo acuerda el Pleno."
   },
   {
    "s": "A",
@@ -208,7 +248,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintitrés punto uno: el Alcalde y un número de concejales no superior al tercio del número legal de concejales. Los nombra y separa libremente el Alcalde, dando cuenta al Pleno."
+   "t": "Artículo veintitrés punto uno. El Alcalde y un número de concejales no superior al tercio del número legal de concejales. Los nombra y separa libremente el Alcalde, dando cuenta al Pleno."
   },
   {
    "s": "A",
@@ -216,7 +256,7 @@
   },
   {
    "s": "B",
-   "t": "Si el Ayuntamiento tiene veintiún concejales, un tercio son siete. Así que la Junta tendrá como máximo siete concejales, más el Alcalde."
+   "t": "Si el Ayuntamiento tiene veintiún concejales, un tercio son siete. Así que la Junta tendrá como máximo siete concejales. Más el Alcalde."
   },
   {
    "s": "A",
@@ -232,7 +272,11 @@
   },
   {
    "s": "B",
-   "t": "Ahí es un órgano ejecutivo con muchas competencias propias: aprueba los proyectos de ordenanzas y de presupuesto, contratación, personal o sanciones. Y puede tener miembros que no sean concejales, hasta un tercio."
+   "t": "Ahí cambia la cosa. Es un órgano ejecutivo con muchas competencias propias. Aprueba los proyectos de ordenanzas y de presupuesto, contratación, personal o sanciones."
+  },
+  {
+   "s": "B",
+   "t": "Y puede tener miembros que no sean concejales. Hasta un tercio."
   },
   {
    "s": "A",
@@ -240,7 +284,11 @@
   },
   {
    "s": "B",
-   "t": "No tienen atribuciones resolutorias. Estudian, informan y consultan los asuntos que van al Pleno, y hacen el seguimiento de la gestión del Alcalde, la Junta y los concejales delegados. Pueden ser permanentes, por áreas, o especiales, para un asunto concreto, y se extinguen al terminarlo."
+   "t": "No tienen atribuciones resolutorias. Estudian, informan y consultan los asuntos que van al Pleno. Y hacen el seguimiento de la gestión del Alcalde, la Junta y los concejales delegados."
+  },
+  {
+   "s": "B",
+   "t": "Pueden ser permanentes, por áreas. O especiales, para un asunto concreto, y se extinguen al terminarlo."
   },
   {
    "s": "A",
@@ -248,7 +296,7 @@
   },
   {
    "s": "B",
-   "t": "De forma proporcional a la representación de cada grupo político. Y sus dictámenes son preceptivos, salvo urgencia, pero no vinculantes."
+   "t": "De forma proporcional a la representación de cada grupo político. Y sus dictámenes son preceptivos, salvo urgencia. Pero no vinculantes."
   },
   {
    "s": "A",
@@ -256,7 +304,7 @@
   },
   {
    "s": "B",
-   "t": "Exacto. Preceptivo, sí; vinculante, no."
+   "t": "Exacto. Preceptivo, sí. Vinculante, no."
   },
   {
    "s": "A",
@@ -264,7 +312,11 @@
   },
   {
    "s": "B",
-   "t": "Es obligatoria en todos los municipios, por el artículo ciento dieciséis. Las cuentas anuales se le presentan antes del uno de junio. Después hay exposición pública de quince días y ocho más para reclamaciones. Y el Pleno las aprueba antes del uno de octubre."
+   "t": "Es obligatoria en todos los municipios, por el artículo ciento dieciséis. Las cuentas anuales se le presentan antes del uno de junio."
+  },
+  {
+   "s": "B",
+   "t": "Después hay exposición pública de quince días, y ocho más para reclamaciones. Y el Pleno las aprueba antes del uno de octubre."
   },
   {
    "s": "A",
@@ -272,7 +324,11 @@
   },
   {
    "s": "B",
-   "t": "La Comisión Especial de Sugerencias y Reclamaciones, que defiende los derechos de los vecinos ante la Administración municipal y presenta un informe anual al Pleno. Y el Consejo Social de la Ciudad, con representantes de organizaciones económicas, sociales, profesionales y vecinales, que estudia el desarrollo económico local y los grandes proyectos urbanos. Además, los distritos son obligatorios."
+   "t": "La Comisión Especial de Sugerencias y Reclamaciones. Defiende los derechos de los vecinos ante la Administración municipal y presenta un informe anual al Pleno."
+  },
+  {
+   "s": "B",
+   "t": "Y el Consejo Social de la Ciudad. Tiene representantes de organizaciones económicas, sociales, profesionales y vecinales. Y estudia el desarrollo económico local y los grandes proyectos urbanos. Además, los distritos son obligatorios."
   },
   {
    "s": "A",
@@ -280,7 +336,7 @@
   },
   {
    "s": "B",
-   "t": "Canalizan la participación de ciudadanos y asociaciones, con funciones de informe y propuesta. Las Juntas Municipales de Distrito sirven para la gestión desconcentrada por zonas."
+   "t": "Canalizan la participación de ciudadanos y asociaciones, con funciones de informe y propuesta. Y las Juntas Municipales de Distrito sirven para la gestión desconcentrada por zonas."
   },
   {
    "s": "A",
@@ -288,7 +344,11 @@
   },
   {
    "s": "B",
-   "t": "Es el órgano de coordinación entre las Fuerzas y Cuerpos de Seguridad del Estado y la Policía Local, previsto en el artículo cincuenta y cuatro de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. La preside el Alcalde, y cuando asiste el Delegado o Subdelegado del Gobierno, la copreside con él."
+   "t": "Es el órgano de coordinación entre las Fuerzas y Cuerpos de Seguridad del Estado y la Policía Local. Está previsto en el artículo cincuenta y cuatro de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad."
+  },
+  {
+   "s": "B",
+   "t": "La preside el Alcalde. Y cuando asiste el Delegado o Subdelegado del Gobierno, la copreside con él."
   },
   {
    "s": "A",
@@ -296,15 +356,15 @@
   },
   {
    "s": "B",
-   "t": "Antes de las fiestas patronales de Ontinyent, la Junta Local de Seguridad reúne a Policía Local y Guardia Civil para repartir los dispositivos de control de accesos, tráfico y prevención."
+   "t": "Antes de las fiestas patronales de Ontinyent, la Junta Local de Seguridad reúne a Policía Local y Guardia Civil. Y reparten los dispositivos de control de accesos, tráfico y prevención."
   },
   {
    "s": "A",
-   "t": "Último bloque: la participación ciudadana, artículos sesenta y nueve a setenta y dos."
+   "t": "Último bloque: la participación ciudadana. Artículos sesenta y nueve a setenta y dos."
   },
   {
    "s": "B",
-   "t": "Las corporaciones deben facilitar la información y la participación de los vecinos. Lo que más cae es la iniciativa popular del artículo setenta bis."
+   "t": "Las corporaciones deben facilitar la información y la participación de los vecinos. Y lo que más cae es la iniciativa popular del artículo setenta bis."
   },
   {
    "s": "A",
@@ -320,7 +380,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo setenta y uno. Las convoca el Alcalde, con acuerdo previo del Pleno por mayoría absoluta y autorización del Gobierno de la Nación. Sobre asuntos de competencia propia municipal y de especial relevancia local, excepto la Hacienda local."
+   "t": "Artículo setenta y uno. Las convoca el Alcalde. Con acuerdo previo del Pleno por mayoría absoluta y autorización del Gobierno de la Nación."
+  },
+  {
+   "s": "B",
+   "t": "Tienen que ser sobre asuntos de competencia propia municipal y de especial relevancia local. Excepto la Hacienda local, ojo."
   },
   {
    "s": "A",
@@ -332,7 +396,7 @@
   },
   {
    "s": "A",
-   "t": "Vamos con los trucos."
+   "t": "Bueno, pues vamos con los trucos."
   },
   {
    "s": "B",
@@ -344,7 +408,7 @@
   },
   {
    "s": "B",
-   "t": "La iniciativa popular es la cuenta atrás de cinco en cinco: veinte, quince, diez. Cuanto más grande el pueblo, menos porcentaje."
+   "t": "La iniciativa popular es una cuenta atrás de cinco en cinco: veinte, quince, diez. Cuanto más grande el pueblo, menos porcentaje."
   },
   {
    "s": "A",
@@ -352,7 +416,11 @@
   },
   {
    "s": "B",
-   "t": "Las fracciones: un cuarto para pedir un pleno extraordinario, un tercio para el quórum y un tercio como límite de concejales en la Junta de Gobierno. Y tres como mínimo de asistentes y como máximo de extraordinarios al año por concejal."
+   "t": "Las fracciones. Un cuarto para pedir un pleno extraordinario. Un tercio para el quórum. Y un tercio como límite de concejales en la Junta de Gobierno."
+  },
+  {
+   "s": "B",
+   "t": "Y el número tres, dos veces. Tres como mínimo de asistentes. Y tres como máximo de extraordinarios al año por concejal."
   },
   {
    "s": "A",
@@ -368,7 +436,7 @@
   },
   {
    "s": "B",
-   "t": "El Pleno lo preside el Alcalde. Sesión constitutiva, el vigésimo día tras las elecciones. Plenos ordinarios: mensuales en más de veinte mil, cada dos meses de cinco mil uno a veinte mil, y cada tres meses hasta cinco mil."
+   "t": "El Pleno lo preside el Alcalde. Sesión constitutiva, el vigésimo día tras las elecciones. Plenos ordinarios: mensuales con más de veinte mil. Cada dos meses de cinco mil uno a veinte mil. Y cada tres meses hasta cinco mil."
   },
   {
    "s": "A",
@@ -376,7 +444,7 @@
   },
   {
    "s": "B",
-   "t": "Pleno extraordinario: lo pide la cuarta parte del número legal y se celebra en quince días hábiles. Antelación de la convocatoria, dos días hábiles. Quórum, un tercio del número legal, nunca menos de tres. Reglamento orgánico, mayoría absoluta del número legal."
+   "t": "Pleno extraordinario: lo pide la cuarta parte del número legal, y se celebra en quince días hábiles. Antelación de la convocatoria, dos días hábiles. Quórum, un tercio del número legal, nunca menos de tres. Reglamento orgánico, mayoría absoluta del número legal."
   },
   {
    "s": "A",
@@ -384,7 +452,11 @@
   },
   {
    "s": "B",
-   "t": "Votación secreta, solo para elegir o destituir personas. Junta de Gobierno, como máximo un tercio del número legal de concejales. Dictámenes de las comisiones informativas, no vinculantes. Cuenta General, aprobada por el Pleno antes del uno de octubre. E iniciativa popular en municipios de más de veinte mil, el diez por ciento."
+   "t": "Votación secreta, solo para elegir o destituir personas. Junta de Gobierno, como máximo un tercio del número legal de concejales. Dictámenes de las comisiones informativas, no vinculantes."
+  },
+  {
+   "s": "B",
+   "t": "Cuenta General, aprobada por el Pleno antes del uno de octubre. E iniciativa popular en municipios de más de veinte mil, el diez por ciento."
   },
   {
    "s": "A",
@@ -392,7 +464,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, cada dos meses, porque está en el tramo de cinco mil uno a veinte mil."
+   "t": "Piénsalo… La B, cada dos meses. Porque está en el tramo de cinco mil uno a veinte mil."
   },
   {
    "s": "A",
@@ -400,7 +472,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Un tercio, mínimo tres, y siempre con el Presidente y el Secretario. La cuarta parte es para pedir un pleno extraordinario."
+   "t": "Piénsalo… La B. Un tercio, mínimo tres. Y siempre con el Presidente y el Secretario. La cuarta parte es para pedir un pleno extraordinario."
   },
   {
    "s": "A",
@@ -408,7 +480,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C. La votación normal es la ordinaria, y la nominal es por llamamiento."
+   "t": "Piénsalo… La C. La votación normal es la ordinaria. Y la nominal es por llamamiento."
   },
   {
    "s": "A",
@@ -416,11 +488,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Hay que pedirlos, salvo urgencia, pero el Pleno puede decidir otra cosa."
+   "t": "Piénsalo… La B. Hay que pedirlos, salvo urgencia. Pero el Pleno puede decidir otra cosa."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema veinticuatro. Uno, dos, tres; veinte, quince, diez. Repítelo y nos oímos en el siguiente."
+   "t": "Hasta aquí el tema veinticuatro. Uno, dos, tres. Veinte, quince, diez. Repítelo en voz alta."
+  },
+  {
+   "s": "B",
+   "t": "¡Y nos oímos en el siguiente!"
   }
  ]
 }

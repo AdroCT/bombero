@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema trece: delitos contra la libertad sexual. Soy Laura."
+   "t": "¡Hola! Bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Tema trece: delitos contra la libertad sexual. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo, Marcos. Es un tema delicado y muy preguntado, porque la ley ha cambiado mucho en poco tiempo. Y como policía local puedes ser el primero en atender a una víctima en plena noche de fiestas, así que conviene tenerlo muy claro."
+   "t": "Y yo, Marcos. Es un tema delicado. Y muy preguntado, porque la ley ha cambiado mucho en poco tiempo. Además, como policía local puedes ser el primero en atender a una víctima en plena noche de fiestas. Así que conviene tenerlo muy claro."
   },
   {
    "s": "A",
@@ -16,7 +16,15 @@
   },
   {
    "s": "B",
-   "t": "Hasta hace poco el Código Penal distinguía dos cosas: la agresión sexual, con violencia o intimidación, y el abuso sexual, sin consentimiento pero sin violencia. La Ley Orgánica diez de dos mil veintidós, de seis de septiembre, de garantía integral de la libertad sexual, suprimió el abuso. Desde entonces, todo acto sexual sin consentimiento es agresión sexual."
+   "t": "Mira, hasta hace poco el Código Penal distinguía dos cosas. La agresión sexual, con violencia o intimidación. Y el abuso sexual, sin consentimiento pero sin violencia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y ahora?"
+  },
+  {
+   "s": "B",
+   "t": "La Ley Orgánica diez de dos mil veintidós, de seis de septiembre, de garantía integral de la libertad sexual, suprimió el abuso. Desde entonces, todo acto sexual sin consentimiento es agresión sexual. Todo."
   },
   {
    "s": "A",
@@ -24,7 +32,7 @@
   },
   {
    "s": "B",
-   "t": "Esa. Entró en vigor el siete de octubre de dos mil veintidós. La violencia o la intimidación ya no crean un delito distinto, sino que influyen en la pena."
+   "t": "Esa. Entró en vigor el siete de octubre de dos mil veintidós. La violencia o la intimidación ya no crean un delito distinto. Lo que hacen es influir en la pena."
   },
   {
    "s": "A",
@@ -32,7 +40,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y ocho punto uno. Solo hay consentimiento cuando se ha manifestado libremente mediante actos que, según las circunstancias, expresen de manera clara la voluntad de la persona. El silencio o la pasividad no son un sí."
+   "t": "Artículo ciento setenta y ocho punto uno. Solo hay consentimiento cuando se ha manifestado libremente, con actos que, según las circunstancias, expresen de forma clara la voluntad de la persona. Ojo con esto: el silencio o la pasividad no son un sí."
   },
   {
    "s": "A",
@@ -40,15 +48,23 @@
   },
   {
    "s": "B",
-   "t": "Sí. Al bajar algunas penas mínimas, se revisaron condenas, porque la ley penal más favorable es retroactiva. Por eso la Ley Orgánica cuatro de dos mil veintitrés, de veintisiete de abril, elevó las penas de los casos con violencia, intimidación o voluntad anulada. Esa subida no se aplica hacia atrás."
+   "t": "Sí. Al bajar algunas penas mínimas, se revisaron condenas, porque la ley penal más favorable es retroactiva. Por eso llegó la Ley Orgánica cuatro de dos mil veintitrés, de veintisiete de abril. Elevó las penas de los casos con violencia, intimidación o voluntad anulada."
   },
   {
    "s": "A",
-   "t": "Segundo apartado: las agresiones sexuales. El tipo básico."
+   "t": "¿Y esa subida se aplica a casos anteriores?"
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y ocho punto uno. Quien realice cualquier acto que atente contra la libertad sexual de otra persona sin su consentimiento, prisión de uno a cuatro años."
+   "t": "No. Esa subida no se aplica hacia atrás."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Segundo apartado: las agresiones sexuales. El tipo básico."
+  },
+  {
+   "s": "B",
+   "t": "Artículo ciento setenta y ocho punto uno. Quien realice cualquier acto que atente contra la libertad sexual de otra persona sin su consentimiento: prisión de uno a cuatro años."
   },
   {
    "s": "A",
@@ -56,7 +72,7 @@
   },
   {
    "s": "B",
-   "t": "Tres grupos. Primero, los actos con violencia, intimidación o abuso de una situación de superioridad o vulnerabilidad. Segundo, los que se hacen sobre personas privadas de sentido o abusando de su situación mental. Y tercero, sobre quien tiene anulada su voluntad por cualquier causa."
+   "t": "Tres grupos. Primero, los actos con violencia, intimidación o abuso de una situación de superioridad o vulnerabilidad. Segundo, los que se hacen sobre personas privadas de sentido, o abusando de su situación mental. Y tercero, sobre quien tiene anulada su voluntad por cualquier causa."
   },
   {
    "s": "A",
@@ -64,7 +80,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento setenta y nueve: cuando la agresión consiste en acceso carnal por vía vaginal, anal o bucal, o en introducir miembros corporales u objetos por alguna de las dos primeras vías. Prisión de cuatro a doce años. Y si hay violencia o intimidación, la pena es mayor."
+   "t": "Artículo ciento setenta y nueve. Cuando la agresión consiste en acceso carnal por vía vaginal, anal o bucal. O en introducir miembros corporales u objetos por alguna de las dos primeras vías. Prisión de cuatro a doce años. Y si hay violencia o intimidación, la pena es mayor."
   },
   {
    "s": "A",
@@ -72,7 +88,7 @@
   },
   {
    "s": "B",
-   "t": "Son siete. Primera, actuación conjunta de dos o más personas. Segunda, violencia de extrema gravedad o actos especialmente degradantes o vejatorios. Tercera, víctima especialmente vulnerable por edad, enfermedad o discapacidad. Cuarta, víctima que es o ha sido esposa o pareja del autor, aun sin convivencia."
+   "t": "Son siete. Primera, actuación conjunta de dos o más personas. Segunda, violencia de extrema gravedad, o actos especialmente degradantes o vejatorios. Tercera, víctima especialmente vulnerable por edad, enfermedad o discapacidad. Cuarta, víctima que es o ha sido esposa o pareja del autor, aunque no convivan."
   },
   {
    "s": "A",
@@ -80,7 +96,7 @@
   },
   {
    "s": "B",
-   "t": "Quinta, prevalerse de una relación de superioridad o parentesco. Sexta, usar armas u otros medios igual de peligrosos. Y séptima, anular la voluntad de la víctima dándole fármacos, drogas u otras sustancias, lo que se conoce como sumisión química."
+   "t": "Quinta, prevalerse de una relación de superioridad o parentesco. Sexta, usar armas u otros medios igual de peligrosos. Y séptima, anular la voluntad de la víctima dándole fármacos, drogas u otras sustancias. Es lo que se conoce como sumisión química."
   },
   {
    "s": "A",
@@ -88,7 +104,15 @@
   },
   {
    "s": "B",
-   "t": "Muchísimo. Imagina que en una discoteca de Benidorm una chica aparece desorientada y no recuerda nada. Hay que pensar en sumisión química, protegerla, llevarla a un centro sanitario cuanto antes para la toma de muestras y avisar a la policía judicial. Las sustancias desaparecen del cuerpo en pocas horas."
+   "t": "Muchísimo. Imagina una discoteca de Benidorm. Una chica aparece desorientada y no recuerda nada. Hay que pensar en sumisión química."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué hacemos?"
+  },
+  {
+   "s": "B",
+   "t": "Protegerla. Llevarla a un centro sanitario cuanto antes para la toma de muestras. Y avisar a la policía judicial. ¿Por qué tanta prisa? Porque las sustancias desaparecen del cuerpo en pocas horas."
   },
   {
    "s": "A",
@@ -104,7 +128,15 @@
   },
   {
    "s": "B",
-   "t": "La edad de consentimiento sexual es dieciséis años. Con un menor de dieciséis, cualquier acto sexual es delito aunque el menor diga que sí. Artículo ciento ochenta y uno: actos de carácter sexual, de dos a seis años; con acceso carnal, de seis a doce años."
+   "t": "La edad de consentimiento sexual es dieciséis años. Con un menor de dieciséis, cualquier acto sexual es delito. Aunque el menor diga que sí."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las penas?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo ciento ochenta y uno. Actos de carácter sexual, de dos a seis años. Con acceso carnal, de seis a doce años."
   },
   {
    "s": "A",
@@ -112,7 +144,7 @@
   },
   {
    "s": "B",
-   "t": "Sí, el ciento ochenta y uno punto cuatro recoge agravantes parecidas a las del ciento ochenta, y considera en todo caso especialmente vulnerable al menor de cuatro años. Entonces la pena va a la mitad superior."
+   "t": "Sí. El ciento ochenta y uno punto cuatro recoge agravantes parecidas a las del ciento ochenta. Y considera en todo caso especialmente vulnerable al menor de cuatro años. Entonces la pena va a la mitad superior."
   },
   {
    "s": "A",
@@ -120,7 +152,7 @@
   },
   {
    "s": "B",
-   "t": "Castiga hacer presenciar a un menor de dieciséis actos de carácter sexual con fines sexuales, aunque el autor no participe. Prisión de seis meses a dos años."
+   "t": "Castiga hacer presenciar a un menor de dieciséis actos de carácter sexual con fines sexuales. Aunque el autor no participe. Prisión de seis meses a dos años."
   },
   {
    "s": "A",
@@ -128,15 +160,15 @@
   },
   {
    "s": "B",
-   "t": "En inglés se dice «cháild grúming». Es el artículo ciento ochenta y tres. Contactar con un menor de dieciséis por internet, teléfono u otra tecnología, proponerle un encuentro para cometer un delito sexual, y que esa propuesta vaya acompañada de actos materiales de acercamiento. Prisión de uno a tres años o multa."
+   "t": "En inglés se dice «cháild grúming». Es el artículo ciento ochenta y tres. Contactar con un menor de dieciséis por internet, teléfono u otra tecnología. Proponerle un encuentro para cometer un delito sexual. Y que esa propuesta vaya con actos materiales de acercamiento. Prisión de uno a tres años o multa."
   },
   {
    "s": "A",
-   "t": "O sea, no basta con chatear."
+   "t": "O sea, que no basta con chatear."
   },
   {
    "s": "B",
-   "t": "Exacto, hace falta un acto material de acercamiento, como quedar en un parque de Castelló y presentarse allí. Y el ciento ochenta y tres punto dos castiga además embaucar al menor para que envíe material pornográfico o muestre imágenes."
+   "t": "Exacto. Hace falta un acto material de acercamiento. Por ejemplo, quedar en un parque de Castelló y presentarse allí. Y el ciento ochenta y tres punto dos castiga además embaucar al menor para que envíe material pornográfico o muestre imágenes."
   },
   {
    "s": "A",
@@ -144,7 +176,7 @@
   },
   {
    "s": "B",
-   "t": "Para eso está el ciento ochenta y tres bis, la cláusula de proximidad. El consentimiento libre del menor de dieciséis excluye la responsabilidad cuando el autor es una persona próxima al menor por edad y por grado de desarrollo o madurez."
+   "t": "Para eso está el ciento ochenta y tres bis, la cláusula de proximidad. El consentimiento libre del menor de dieciséis excluye la responsabilidad. Siempre que el autor sea una persona próxima al menor por edad y por grado de desarrollo o madurez."
   },
   {
    "s": "A",
@@ -152,7 +184,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y cuatro. Solicitar favores sexuales, para uno mismo o para otro, en una relación laboral, docente o de prestación de servicios, continuada o habitual, provocando a la víctima una situación objetiva y gravemente intimidatoria, hostil o humillante. Prisión de seis a doce meses o multa de diez a quince meses, e inhabilitación especial."
+   "t": "Artículo ciento ochenta y cuatro. Pedir favores sexuales, para uno mismo o para otro, en una relación laboral, docente o de prestación de servicios, continuada o habitual. Y provocar a la víctima una situación objetiva y gravemente intimidatoria, hostil o humillante."
+  },
+  {
+   "s": "A",
+   "t": "¿Pena?"
+  },
+  {
+   "s": "B",
+   "t": "Prisión de seis a doce meses o multa de diez a quince meses. E inhabilitación especial."
   },
   {
    "s": "A",
@@ -160,7 +200,15 @@
   },
   {
    "s": "B",
-   "t": "Si se prevale de superioridad laboral, docente o jerárquica, o anuncia un mal relacionado con las expectativas de la víctima, por ejemplo no renovarle el contrato, prisión de uno a dos años. También se agrava si ocurre en centros de menores, de internamiento de extranjeros u otros de custodia. Si la víctima es especialmente vulnerable, mitad superior. Y pueden responder las personas jurídicas."
+   "t": "Si se prevale de superioridad laboral, docente o jerárquica… o anuncia un mal relacionado con las expectativas de la víctima, por ejemplo no renovarle el contrato… prisión de uno a dos años."
+  },
+  {
+   "s": "A",
+   "t": "¿Más agravantes?"
+  },
+  {
+   "s": "B",
+   "t": "También se agrava si ocurre en centros de menores, de internamiento de extranjeros u otros de custodia. Si la víctima es especialmente vulnerable, mitad superior. Y pueden responder las personas jurídicas."
   },
   {
    "s": "A",
@@ -168,7 +216,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y cinco, exhibicionismo: ejecutar o hacer ejecutar actos de exhibición obscena ante menores de edad o personas con discapacidad necesitadas de especial protección. Prisión de seis meses a un año o multa de doce a veinticuatro meses."
+   "t": "Artículo ciento ochenta y cinco, exhibicionismo. Ejecutar o hacer ejecutar actos de exhibición obscena ante menores de edad o personas con discapacidad necesitadas de especial protección. Prisión de seis meses a un año o multa de doce a veinticuatro meses."
   },
   {
    "s": "A",
@@ -176,7 +224,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y seis: vender, difundir o exhibir material pornográfico, por cualquier medio directo, entre menores o personas con discapacidad necesitadas de especial protección. Mismas penas."
+   "t": "Artículo ciento ochenta y seis. Vender, difundir o exhibir material pornográfico, por cualquier medio directo, entre menores o personas con discapacidad necesitadas de especial protección. Mismas penas."
   },
   {
    "s": "A",
@@ -184,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "No es delito. Como mucho, una infracción administrativa. Si alguien se desnuda en una playa de Valencia sin menores delante, no hay delito de exhibicionismo. Si lo hace a la puerta de un colegio, sí."
+   "t": "No es delito. Como mucho, una infracción administrativa. Fíjate: si alguien se desnuda en una playa de Valencia sin menores delante, no hay delito de exhibicionismo. Si lo hace a la puerta de un colegio… sí."
   },
   {
    "s": "A",
@@ -192,7 +240,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y siete. Primero, la prostitución coactiva: obligar a un mayor de edad, con violencia, intimidación, engaño o abuso de superioridad, necesidad o vulnerabilidad, a ejercer o mantenerse en la prostitución. Prisión de dos a cinco años y multa."
+   "t": "Artículo ciento ochenta y siete. Primero, la prostitución coactiva. Obligar a un mayor de edad a ejercer o mantenerse en la prostitución. Con violencia, intimidación, engaño, o abuso de superioridad, necesidad o vulnerabilidad. Prisión de dos a cinco años y multa."
   },
   {
    "s": "A",
@@ -200,7 +248,15 @@
   },
   {
    "s": "B",
-   "t": "Lucrarse explotando la prostitución ajena, aunque la persona consienta. Prisión de dos a cuatro años y multa. Y hay explotación en todo caso si la víctima está en situación de vulnerabilidad personal o económica, o se le imponen condiciones gravosas, desproporcionadas o abusivas."
+   "t": "Lucrarse explotando la prostitución ajena, aunque la persona consienta. Prisión de dos a cuatro años y multa."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo hay explotación?"
+  },
+  {
+   "s": "B",
+   "t": "En todo caso, si la víctima está en situación de vulnerabilidad personal o económica. O si se le imponen condiciones gravosas, desproporcionadas o abusivas."
   },
   {
    "s": "A",
@@ -208,7 +264,7 @@
   },
   {
    "s": "B",
-   "t": "Mitad superior si el autor es autoridad, agente o funcionario y se prevale de ello, si pertenece a una organización o grupo criminal, o si pone en peligro la vida o la salud de la víctima."
+   "t": "Mitad superior si el autor es autoridad, agente o funcionario y se prevale de ello. Si pertenece a una organización o grupo criminal. O si pone en peligro la vida o la salud de la víctima."
   },
   {
    "s": "A",
@@ -216,7 +272,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y ocho. Favorecer o lucrarse con la prostitución de un menor o persona con discapacidad, de dos a cinco años, y si es menor de dieciséis, de cuatro a ocho. Y aquí también se castiga al cliente: de uno a cuatro años, y si el menor tiene menos de dieciséis, de dos a seis años."
+   "t": "Artículo ciento ochenta y ocho. Favorecer o lucrarse con la prostitución de un menor o de una persona con discapacidad: de dos a cinco años. Y si es menor de dieciséis, de cuatro a ocho."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el cliente?"
+  },
+  {
+   "s": "B",
+   "t": "Aquí también se le castiga. De uno a cuatro años. Y si el menor tiene menos de dieciséis, de dos a seis años."
   },
   {
    "s": "A",
@@ -224,7 +288,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento ochenta y nueve. Utilizar menores o personas con discapacidad para elaborar material pornográfico, o producirlo, venderlo o distribuirlo, prisión de uno a cinco años. Y la simple posesión para uso propio, o acceder a sabiendas por internet, de tres meses a un año o multa."
+   "t": "Artículo ciento ochenta y nueve. Utilizar menores o personas con discapacidad para elaborar material pornográfico, o producirlo, venderlo o distribuirlo: prisión de uno a cinco años. Y la simple posesión para uso propio, o acceder a sabiendas por internet, de tres meses a un año o multa."
   },
   {
    "s": "A",
@@ -232,7 +296,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y uno. Para perseguir las agresiones sexuales y el acoso sexual hace falta denuncia de la víctima, de su representante o querella del Ministerio Fiscal. Si la víctima es menor, con discapacidad o desvalida, basta la denuncia del Fiscal. Y lo más importante: el perdón del ofendido no extingue la acción penal."
+   "t": "Artículo ciento noventa y uno. Para perseguir las agresiones sexuales y el acoso sexual hace falta denuncia de la víctima, de su representante, o querella del Ministerio Fiscal. Si la víctima es menor, con discapacidad o desvalida, basta la denuncia del Fiscal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el perdón?"
+  },
+  {
+   "s": "B",
+   "t": "Esto es lo más importante: el perdón del ofendido no extingue la acción penal. No la extingue."
   },
   {
    "s": "A",
@@ -240,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo ciento noventa y cuatro bis: si además del ataque a la libertad sexual hay lesión o daño, se castigan por separado. Y el ciento noventa y dos permite imponer libertad vigilada y privar de la patria potestad."
+   "t": "Artículo ciento noventa y cuatro bis. Si además del ataque a la libertad sexual hay lesión o daño, se castigan por separado. Y el ciento noventa y dos permite imponer libertad vigilada y privar de la patria potestad."
   },
   {
    "s": "A",
@@ -248,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "Para las leyes: «diez de dos mil veintidós, todo es agresión; cuatro de dos mil veintitrés, sube la pena». Primero se unificó, después se endureció."
+   "t": "Para las leyes: «diez de dos mil veintidós, todo es agresión. Cuatro de dos mil veintitrés, sube la pena». Primero se unificó. Después se endureció."
   },
   {
    "s": "A",
@@ -256,7 +328,7 @@
   },
   {
    "s": "B",
-   "t": "Uno a cuatro la agresión, cuatro a doce la violación. El cuatro hace de puente entre las dos. Y con menores de dieciséis, dos a seis y seis a doce: el seis hace de puente."
+   "t": "Uno a cuatro, la agresión. Cuatro a doce, la violación. El cuatro hace de puente entre las dos. Y con menores de dieciséis, dos a seis y seis a doce. Ahí el puente es el seis."
   },
   {
    "s": "A",
@@ -264,7 +336,7 @@
   },
   {
    "s": "B",
-   "t": "Dieciséis para consentir, cuatro para la vulnerabilidad en todo caso. Y el grúming lleva el número ciento ochenta y tres, y su excepción de proximidad, ciento ochenta y tres bis. Primero la trampa, luego la excepción."
+   "t": "Dieciséis para consentir. Cuatro para la vulnerabilidad en todo caso. Y el grúming lleva el número ciento ochenta y tres, y su excepción de proximidad, ciento ochenta y tres bis. Primero la trampa, luego la excepción."
   },
   {
    "s": "A",
@@ -272,7 +344,15 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica diez de dos mil veintidós, de seis de septiembre, unificó abusos y agresiones, y entró en vigor el siete de octubre de dos mil veintidós. La Ley Orgánica cuatro de dos mil veintitrés, de veintisiete de abril, elevó las penas con violencia o intimidación. Agresión sexual básica, de uno a cuatro años. Violación sin violencia ni intimidación, de cuatro a doce años."
+   "t": "La Ley Orgánica diez de dos mil veintidós, de seis de septiembre, unificó abusos y agresiones. Entró en vigor el siete de octubre de dos mil veintidós. La Ley Orgánica cuatro de dos mil veintitrés, de veintisiete de abril, elevó las penas con violencia o intimidación."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las penas?"
+  },
+  {
+   "s": "B",
+   "t": "Agresión sexual básica, de uno a cuatro años. Violación sin violencia ni intimidación, de cuatro a doce años."
   },
   {
    "s": "A",
@@ -280,7 +360,7 @@
   },
   {
    "s": "B",
-   "t": "Edad de consentimiento, dieciséis años. Sumisión química, agravante séptima del ciento ochenta punto uno. Menor de cuatro años, siempre especialmente vulnerable. Grooming, artículo ciento ochenta y tres; proximidad de edad y madurez, ciento ochenta y tres bis."
+   "t": "Edad de consentimiento, dieciséis años. Sumisión química, agravante séptima del ciento ochenta punto uno. Menor de cuatro años, siempre especialmente vulnerable. Grúming, artículo ciento ochenta y tres. Y proximidad de edad y madurez, ciento ochenta y tres bis."
   },
   {
    "s": "A",
@@ -292,23 +372,23 @@
   },
   {
    "s": "A",
-   "t": "Mini test. Pregunta uno: ¿qué ley suprimió el delito de abuso sexual? A, la Ley Orgánica uno de dos mil quince. B, la Ley Orgánica diez de dos mil veintidós. C, la Ley Orgánica cuatro de dos mil veintitrés."
+   "t": "Mini test. Pregunta uno. ¿Qué ley suprimió el delito de abuso sexual? A, la Ley Orgánica uno de dos mil quince. B, la Ley Orgánica diez de dos mil veintidós. C, la Ley Orgánica cuatro de dos mil veintitrés."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, la diez de dos mil veintidós. La cuatro de dos mil veintitrés subió penas, y la de dos mil quince fijó la edad de consentimiento en dieciséis años."
+   "t": "Piénsalo… La B, la diez de dos mil veintidós. La cuatro de dos mil veintitrés subió penas. Y la de dos mil quince fijó la edad de consentimiento en dieciséis años."
   },
   {
    "s": "A",
-   "t": "Pregunta dos: el grúming exige: A, solo el contacto por internet. B, contacto, propuesta de encuentro y actos materiales de acercamiento. C, que llegue a haber contacto físico."
+   "t": "Pregunta dos. El grúming exige… A, solo el contacto por internet. B, contacto, propuesta de encuentro y actos materiales de acercamiento. C, que llegue a haber contacto físico."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. No basta chatear, pero tampoco hace falta que haya contacto físico."
+   "t": "Piénsalo… La B. No basta con chatear. Pero tampoco hace falta que haya contacto físico."
   },
   {
    "s": "A",
-   "t": "Pregunta tres: el exhibicionismo del artículo ciento ochenta y cinco es delito cuando se hace ante: A, cualquier persona. B, mayores de edad que no consienten. C, menores o personas con discapacidad necesitadas de especial protección."
+   "t": "Pregunta tres. El exhibicionismo del artículo ciento ochenta y cinco es delito cuando se hace ante… A, cualquier persona. B, mayores de edad que no consienten. C, menores o personas con discapacidad necesitadas de especial protección."
   },
   {
    "s": "B",
@@ -316,7 +396,7 @@
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro: en los delitos sexuales, el perdón del ofendido: A, extingue la acción penal. B, no extingue la acción penal. C, solo la extingue si la víctima es mayor de edad."
+   "t": "Pregunta cuatro. En los delitos sexuales, el perdón del ofendido… A, extingue la acción penal. B, no extingue la acción penal. C, solo la extingue si la víctima es mayor de edad."
   },
   {
    "s": "B",
@@ -324,7 +404,7 @@
   },
   {
    "s": "A",
-   "t": "Genial. Esto ha sido el tema trece; repasa las leyes y las edades, que son puntos seguros."
+   "t": "¡Genial! Esto ha sido el tema trece. Repasa las leyes y las edades, que son puntos seguros."
   },
   {
    "s": "B",

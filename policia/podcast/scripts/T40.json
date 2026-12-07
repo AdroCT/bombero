@@ -4,19 +4,19 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema cuarenta: menores infractores y delincuencia juvenil. Soy Laura."
+   "t": "¡Hola! Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema cuarenta: menores infractores y delincuencia juvenil. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Hoy vemos la ley de responsabilidad penal de los menores, sus medidas, cómo se detiene a un menor, la delincuencia juvenil, las bandas y el acoso escolar."
+   "t": "Y yo, Marcos. Hoy vemos la ley de responsabilidad penal de los menores. Sus medidas. Cómo se detiene a un menor. La delincuencia juvenil, las bandas… y el acoso escolar."
   },
   {
    "s": "A",
-   "t": "Y es un tema muy de Policía Local: el agente tutor, el absentismo, las peleas a la salida del instituto."
+   "t": "Y es un tema muy de Policía Local. El agente tutor, el absentismo, las peleas a la salida del instituto."
   },
   {
    "s": "B",
-   "t": "Totalmente. Un menor que roba un móvil en un parque de Sagunto, una pelea grabada con el teléfono en Orihuela o un caso de acoso en un instituto de Valencia. Hay que saber qué hacer según la edad."
+   "t": "Totalmente. Un menor que roba un móvil en un parque de Sagunto. Una pelea grabada con el teléfono en Orihuela. Un caso de acoso en un instituto de Valencia. Hay que saber qué hacer según la edad."
   },
   {
    "s": "A",
@@ -24,7 +24,11 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica cinco de dos mil, de doce de enero, reguladora de la responsabilidad penal de los menores. Su artículo primero dice que se aplica a los mayores de catorce años y menores de dieciocho que cometan hechos tipificados como delitos en el Código Penal o en leyes penales especiales."
+   "t": "La Ley Orgánica cinco de dos mil, de doce de enero, reguladora de la responsabilidad penal de los menores."
+  },
+  {
+   "s": "B",
+   "t": "Su artículo primero dice que se aplica a los mayores de catorce años y menores de dieciocho. Que cometan hechos tipificados como delitos en el Código Penal o en leyes penales especiales."
   },
   {
    "s": "A",
@@ -32,7 +36,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo tercero: no se le exige responsabilidad con arreglo a esta ley. El Fiscal remite testimonio a la entidad pública de protección de menores para que adopte las medidas de protección adecuadas."
+   "t": "Artículo tercero. No se le exige responsabilidad con arreglo a esta ley. El Fiscal remite testimonio a la entidad pública de protección de menores. Para que adopte las medidas de protección adecuadas."
   },
   {
    "s": "A",
@@ -40,15 +44,15 @@
   },
   {
    "s": "B",
-   "t": "En el momento de cometer los hechos. Si el chico tenía diecisiete cuando robó y cumple dieciocho durante el procedimiento, se le sigue aplicando la ley del menor."
+   "t": "En el momento de cometer los hechos. Si el chico tenía diecisiete cuando robó y cumple dieciocho durante el procedimiento… se le sigue aplicando la ley del menor."
   },
   {
    "s": "A",
-   "t": "¿Qué principios inspiran la ley?"
+   "t": "Vale. ¿Qué principios inspiran la ley?"
   },
   {
    "s": "B",
-   "t": "El superior interés del menor, la naturaleza sancionadora pero educativa, la flexibilidad para adoptar y ejecutar las medidas, y la intervención del equipo técnico, formado por psicólogo, educador y trabajador social."
+   "t": "El superior interés del menor. La naturaleza sancionadora, pero educativa. La flexibilidad para adoptar y ejecutar las medidas. Y la intervención del equipo técnico, formado por psicólogo, educador y trabajador social."
   },
   {
    "s": "A",
@@ -56,15 +60,19 @@
   },
   {
    "s": "B",
-   "t": "El Ministerio Fiscal instruye el expediente, según el artículo dieciséis, y además defiende los derechos del menor. El Juez de Menores enjuicia y ejecuta las sentencias. Las entidades públicas de las comunidades autónomas ejecutan las medidas. Y para los delitos de terrorismo es competente el Juzgado Central de Menores de la Audiencia Nacional."
-  },
-  {
-   "s": "A",
-   "t": "Ojo, que esto es al revés que con los adultos: aquí instruye el Fiscal."
+   "t": "El Ministerio Fiscal instruye el expediente, según el artículo dieciséis. Y además defiende los derechos del menor. El Juez de Menores enjuicia y ejecuta las sentencias."
   },
   {
    "s": "B",
-   "t": "Exacto, y eso cae mucho."
+   "t": "Las entidades públicas de las comunidades autónomas ejecutan las medidas. Y para los delitos de terrorismo es competente el Juzgado Central de Menores de la Audiencia Nacional."
+  },
+  {
+   "s": "A",
+   "t": "Ojo, que esto es al revés que con los adultos. Aquí instruye el Fiscal."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Y eso cae mucho."
   },
   {
    "s": "A",
@@ -72,11 +80,15 @@
   },
   {
    "s": "B",
-   "t": "Empezamos por las privativas de libertad, el internamiento. Hay cuatro tipos. En régimen cerrado, el menor reside en el centro y hace allí todas sus actividades. En régimen semiabierto, reside en el centro pero puede hacer actividades fuera."
+   "t": "Empezamos por las privativas de libertad: el internamiento. Hay cuatro tipos. En régimen cerrado, el menor reside en el centro y hace allí todas sus actividades. En régimen semiabierto, reside en el centro, pero puede hacer actividades fuera."
   },
   {
    "s": "B",
-   "t": "En régimen abierto, hace sus actividades en los servicios normales de su entorno y el centro es su domicilio habitual. Y el internamiento terapéutico, que puede ser cerrado, semiabierto o abierto, es para anomalías psíquicas, dependencia de drogas o alteraciones de la percepción."
+   "t": "En régimen abierto, hace sus actividades en los servicios normales de su entorno. Y el centro es su domicilio habitual."
+  },
+  {
+   "s": "B",
+   "t": "Y el internamiento terapéutico, que puede ser cerrado, semiabierto o abierto. Es para anomalías psíquicas, dependencia de drogas o alteraciones de la percepción."
   },
   {
    "s": "A",
@@ -84,15 +96,19 @@
   },
   {
    "s": "B",
-   "t": "Tratamiento ambulatorio. Asistencia a un centro de día. Permanencia de fin de semana, hasta treinta y seis horas entre la tarde del viernes y la noche del domingo. Libertad vigilada. Prohibición de aproximarse o comunicarse con la víctima. Y convivencia con otra persona, familia o grupo educativo."
+   "t": "Tratamiento ambulatorio. Asistencia a un centro de día. Permanencia de fin de semana: hasta treinta y seis horas, entre la tarde del viernes y la noche del domingo. Libertad vigilada. Prohibición de aproximarse o comunicarse con la víctima. Y convivencia con otra persona, familia o grupo educativo."
   },
   {
    "s": "B",
-   "t": "También prestaciones en beneficio de la comunidad, que requieren el consentimiento del menor. Tareas socioeducativas. Amonestación. Privación del permiso de conducir ciclomotores o vehículos a motor, o de licencias de caza o armas. E inhabilitación absoluta, para delitos de terrorismo."
+   "t": "También prestaciones en beneficio de la comunidad, que requieren el consentimiento del menor. Tareas socioeducativas. Amonestación."
+  },
+  {
+   "s": "B",
+   "t": "Privación del permiso de conducir ciclomotores o vehículos a motor, o de licencias de caza o armas. E inhabilitación absoluta, para delitos de terrorismo."
   },
   {
    "s": "A",
-   "t": "¿Por qué las prestaciones necesitan consentimiento?"
+   "t": "¿Y por qué las prestaciones necesitan consentimiento?"
   },
   {
    "s": "B",
@@ -100,7 +116,7 @@
   },
   {
    "s": "A",
-   "t": "Hablemos de la duración, artículos nueve y diez."
+   "t": "Hablemos de la duración. Artículos nueve y diez."
   },
   {
    "s": "B",
@@ -112,7 +128,11 @@
   },
   {
    "s": "B",
-   "t": "En tres casos, según el artículo nueve. Primero, hechos tipificados como delito grave. Segundo, delito menos grave con violencia o intimidación, o con grave riesgo para la vida o la integridad. Y tercero, cometidos en grupo o perteneciendo a una banda, organización o asociación."
+   "t": "En tres casos, según el artículo nueve. Primero, hechos tipificados como delito grave. Segundo, delito menos grave con violencia o intimidación, o con grave riesgo para la vida o la integridad."
+  },
+  {
+   "s": "B",
+   "t": "Y tercero, hechos cometidos en grupo, o perteneciendo a una banda, organización o asociación."
   },
   {
    "s": "A",
@@ -120,11 +140,15 @@
   },
   {
    "s": "B",
-   "t": "Si el menor tiene catorce o quince años, las medidas pueden llegar hasta tres años, con prestaciones de hasta ciento cincuenta horas y hasta doce fines de semana. Si tiene dieciséis o diecisiete, hasta seis años, con prestaciones de hasta doscientas horas y hasta dieciséis fines de semana."
+   "t": "Si el menor tiene catorce o quince años, las medidas pueden llegar hasta tres años. Con prestaciones de hasta ciento cincuenta horas, y hasta doce fines de semana."
   },
   {
    "s": "B",
-   "t": "Y en casos de extrema gravedad con dieciséis o diecisiete años, internamiento cerrado de uno a seis años, seguido de libertad vigilada de hasta cinco años."
+   "t": "Si tiene dieciséis o diecisiete, hasta seis años. Con prestaciones de hasta doscientas horas, y hasta dieciséis fines de semana."
+  },
+  {
+   "s": "B",
+   "t": "Y en casos de extrema gravedad, con dieciséis o diecisiete años: internamiento cerrado de uno a seis años. Seguido de libertad vigilada de hasta cinco años."
   },
   {
    "s": "A",
@@ -132,7 +156,11 @@
   },
   {
    "s": "B",
-   "t": "Homicidio, asesinato, violación, agresión sexual agravada, terrorismo, o delitos con pena de quince años o más. Con catorce o quince años, internamiento cerrado de uno a cinco años más libertad vigilada de hasta tres. Con dieciséis o diecisiete, de uno a ocho años más libertad vigilada de hasta cinco."
+   "t": "Homicidio, asesinato, violación, agresión sexual agravada, terrorismo… o delitos con pena de quince años o más."
+  },
+  {
+   "s": "B",
+   "t": "Con catorce o quince años: internamiento cerrado de uno a cinco años, más libertad vigilada de hasta tres. Con dieciséis o diecisiete: de uno a ocho años, más libertad vigilada de hasta cinco."
   },
   {
    "s": "A",
@@ -140,7 +168,11 @@
   },
   {
    "s": "B",
-   "t": "Sí. Puede desistir de incoar el expediente en delitos menos graves sin violencia ni intimidación, o en delitos leves, según el artículo dieciocho. Y el diecinueve permite la conciliación o reparación con la víctima, con sobreseimiento."
+   "t": "Sí. Puede desistir de incoar el expediente en delitos menos graves sin violencia ni intimidación, o en delitos leves. Según el artículo dieciocho."
+  },
+  {
+   "s": "B",
+   "t": "Y el diecinueve permite la conciliación o reparación con la víctima, con sobreseimiento."
   },
   {
    "s": "A",
@@ -148,11 +180,11 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintiocho: internamiento, libertad vigilada, alejamiento o convivencia con otra persona o familia. El internamiento cautelar dura hasta seis meses, prorrogable tres más."
+   "t": "Artículo veintiocho. Internamiento, libertad vigilada, alejamiento, o convivencia con otra persona o familia. El internamiento cautelar dura hasta seis meses. Prorrogable tres más."
   },
   {
    "s": "A",
-   "t": "Tercer apartado, el más policial: la detención de menores, artículo diecisiete."
+   "t": "Tercer apartado, el más policial: la detención de menores. Artículo diecisiete."
   },
   {
    "s": "B",
@@ -160,7 +192,7 @@
   },
   {
    "s": "B",
-   "t": "Segundo, se le informa inmediatamente, en lenguaje claro y comprensible para su edad, de los hechos, las razones de la detención y sus derechos del artículo quinientos veinte de la Ley de Enjuiciamiento Criminal."
+   "t": "Segundo, se le informa inmediatamente de los hechos, de las razones de la detención y de sus derechos del artículo quinientos veinte de la Ley de Enjuiciamiento Criminal. Y en lenguaje claro y comprensible para su edad."
   },
   {
    "s": "A",
@@ -168,7 +200,11 @@
   },
   {
    "s": "B",
-   "t": "De inmediato, a sus representantes legales, padres o tutores, y al Ministerio Fiscal, indicando el lugar de custodia. Si es extranjero, a las autoridades consulares, cuando tenga residencia habitual fuera de España o lo pida."
+   "t": "De inmediato, a sus representantes legales, padres o tutores. Y al Ministerio Fiscal, indicando el lugar de custodia."
+  },
+  {
+   "s": "B",
+   "t": "Si es extranjero, a las autoridades consulares. Cuando tenga residencia habitual fuera de España, o lo pida."
   },
   {
    "s": "A",
@@ -176,7 +212,11 @@
   },
   {
    "s": "B",
-   "t": "Siempre en presencia de letrado y de sus padres, tutor o guardador. Si no están, en presencia del Ministerio Fiscal, representado por una persona distinta del instructor del expediente. Y tiene derecho a entrevistarse reservadamente con su abogado antes y después de declarar."
+   "t": "Siempre en presencia de letrado y de sus padres, tutor o guardador. Si no están, en presencia del Ministerio Fiscal, representado por una persona distinta del instructor del expediente."
+  },
+  {
+   "s": "B",
+   "t": "Y tiene derecho a entrevistarse reservadamente con su abogado. Antes y después de declarar."
   },
   {
    "s": "A",
@@ -184,7 +224,7 @@
   },
   {
    "s": "B",
-   "t": "En dependencias adecuadas y separadas de las de los mayores de edad, atendiendo a su edad, sexo y características."
+   "t": "En dependencias adecuadas y separadas de las de los mayores de edad. Atendiendo a su edad, sexo y características."
   },
   {
    "s": "A",
@@ -192,7 +232,11 @@
   },
   {
    "s": "B",
-   "t": "La detención dura lo estrictamente necesario y, como máximo, veinticuatro horas. Después, el menor queda en libertad o a disposición del Ministerio Fiscal. Y el Fiscal, en cuarenta y ocho horas desde la detención, resuelve si lo pone en libertad, desiste o incoa el expediente."
+   "t": "La detención dura lo estrictamente necesario. Y, como máximo, veinticuatro horas. Después, el menor queda en libertad o a disposición del Ministerio Fiscal."
+  },
+  {
+   "s": "B",
+   "t": "Y el Fiscal, en cuarenta y ocho horas desde la detención, resuelve si lo pone en libertad, desiste o incoa el expediente."
   },
   {
    "s": "A",
@@ -208,7 +252,7 @@
   },
   {
    "s": "B",
-   "t": "Los menores de catorce no se detienen. Se les identifica, se les protege y se les entrega a sus padres o a la entidad pública, dando cuenta al Fiscal."
+   "t": "Los menores de catorce no se detienen. Se les identifica, se les protege y se les entrega a sus padres o a la entidad pública. Dando cuenta al Fiscal."
   },
   {
    "s": "A",
@@ -216,11 +260,15 @@
   },
   {
    "s": "B",
-   "t": "Actúa como policía judicial a las órdenes del Fiscal. Hay grupos especializados en la Policía Nacional y en la Guardia Civil, y en las Policías Locales unidades de menores y la figura del agente tutor."
+   "t": "Actúa como policía judicial, a las órdenes del Fiscal. Hay grupos especializados en la Policía Nacional y en la Guardia Civil. Y en las Policías Locales, unidades de menores y la figura del agente tutor."
   },
   {
    "s": "B",
-   "t": "La Policía Local trabaja en prevención, con el absentismo escolar, los entornos escolares, el ocio nocturno y el alcohol en menores. En protección, cuando ve situaciones de riesgo o desamparo, comunicándolo a servicios sociales y Fiscalía. Y en intervención con menores infractores."
+   "t": "La Policía Local trabaja en tres frentes. En prevención: absentismo escolar, entornos escolares, ocio nocturno y alcohol en menores."
+  },
+  {
+   "s": "B",
+   "t": "En protección: cuando ve situaciones de riesgo o desamparo, lo comunica a servicios sociales y Fiscalía. Y en intervención con menores infractores."
   },
   {
    "s": "A",
@@ -228,11 +276,15 @@
   },
   {
    "s": "B",
-   "t": "La Ley Orgánica ocho de dos mil veintiuno, de protección integral a la infancia y la adolescencia frente a la violencia. Establece el deber de comunicar las situaciones de violencia sobre menores para toda la ciudadanía, y un deber cualificado para los profesionales."
+   "t": "La Ley Orgánica ocho de dos mil veintiuno, de protección integral a la infancia y la adolescencia frente a la violencia. Establece el deber de comunicar las situaciones de violencia sobre menores. Para toda la ciudadanía. Y un deber cualificado para los profesionales."
   },
   {
    "s": "B",
-   "t": "Además prevé unidades policiales especializadas, un coordinador o coordinadora de bienestar y protección en todos los centros educativos, protocolos frente al acoso escolar y el ciberacoso, y el certificado negativo del Registro de Delincuentes Sexuales para trabajar con menores."
+   "t": "Además prevé unidades policiales especializadas. Un coordinador o coordinadora de bienestar y protección en todos los centros educativos. Y protocolos frente al acoso escolar y el ciberacoso."
+  },
+  {
+   "s": "B",
+   "t": "Y el certificado negativo del Registro de Delincuentes Sexuales para trabajar con menores."
   },
   {
    "s": "A",
@@ -240,7 +292,7 @@
   },
   {
    "s": "B",
-   "t": "La Ley veintiséis de dos mil dieciocho, de veintiuno de diciembre, de derechos y garantías de la infancia y la adolescencia."
+   "t": "Sí. La Ley veintiséis de dos mil dieciocho, de veintiuno de diciembre, de derechos y garantías de la infancia y la adolescencia."
   },
   {
    "s": "A",
@@ -248,11 +300,15 @@
   },
   {
    "s": "B",
-   "t": "Son las conductas delictivas de menores de entre catorce y diecisiete años. Es mayoritariamente masculina, con delitos contra la propiedad, lesiones, daños, delitos en grupo y contra la seguridad vial, con ciclomotores y patinetes."
+   "t": "Son las conductas delictivas de menores de entre catorce y diecisiete años. Es mayoritariamente masculina. Delitos contra la propiedad, lesiones, daños, delitos en grupo… y contra la seguridad vial, con ciclomotores y patinetes."
   },
   {
    "s": "B",
-   "t": "Están aumentando la violencia filio-parental, es decir, de hijos contra padres, y los delitos tecnológicos, como el ciberacoso o la difusión de imágenes íntimas. Y suele ser transitoria: la mayoría deja de delinquir al madurar."
+   "t": "Están aumentando dos cosas. La violencia filio-parental, es decir, de hijos contra padres. Y los delitos tecnológicos, como el ciberacoso o la difusión de imágenes íntimas."
+  },
+  {
+   "s": "B",
+   "t": "Y suele ser transitoria. La mayoría deja de delinquir al madurar."
   },
   {
    "s": "A",
@@ -260,7 +316,11 @@
   },
   {
    "s": "B",
-   "t": "De riesgo: individuales, como la impulsividad o el consumo de drogas. Familiares, como la violencia o la falta de supervisión. Escolares, como el fracaso y el absentismo. Y sociales, como un grupo de amigos delincuente. De protección: vínculos familiares, integración en la escuela, ocio saludable y referentes positivos."
+   "t": "De riesgo, hay cuatro tipos. Individuales, como la impulsividad o el consumo de drogas. Familiares, como la violencia o la falta de supervisión. Escolares, como el fracaso y el absentismo. Y sociales, como un grupo de amigos delincuente."
+  },
+  {
+   "s": "B",
+   "t": "Y de protección: vínculos familiares, integración en la escuela, ocio saludable y referentes positivos."
   },
   {
    "s": "A",
@@ -268,11 +328,11 @@
   },
   {
    "s": "B",
-   "t": "Son grupos de jóvenes con identidad colectiva, estructura jerárquica, simbología propia como colores, tatuajes, saludos o grafitis, normas internas y territorio, que cometen actos delictivos o violentos de forma habitual."
+   "t": "Son grupos de jóvenes con identidad colectiva. Estructura jerárquica. Simbología propia: colores, tatuajes, saludos o grafitis. Normas internas y territorio. Y cometen actos delictivos o violentos de forma habitual."
   },
   {
    "s": "B",
-   "t": "Penalmente pueden ser organización criminal, artículo quinientos setenta bis del Código Penal, o grupo criminal, quinientos setenta ter. Y pertenecer a una banda justifica el internamiento en régimen cerrado."
+   "t": "Penalmente, pueden ser organización criminal, artículo quinientos setenta bis del Código Penal. O grupo criminal, quinientos setenta ter. Y pertenecer a una banda justifica el internamiento en régimen cerrado."
   },
   {
    "s": "A",
@@ -280,15 +340,19 @@
   },
   {
    "s": "B",
-   "t": "Es el maltrato físico, psicológico, verbal o social, intencionado, reiterado en el tiempo y con desequilibrio de poder entre agresor y víctima, en el contexto escolar. Si se hace por redes sociales o mensajería, hablamos de ciberacoso."
-  },
-  {
-   "s": "A",
-   "t": "¿Roles?"
+   "t": "Es el maltrato físico, psicológico, verbal o social, en el contexto escolar. Intencionado. Reiterado en el tiempo. Y con desequilibrio de poder entre agresor y víctima."
   },
   {
    "s": "B",
-   "t": "Agresor, víctima y espectadores. Y los espectadores pueden ser pasivos, reforzadores del agresor o defensores de la víctima."
+   "t": "Si se hace por redes sociales o mensajería, hablamos de ciberacoso."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los roles?"
+  },
+  {
+   "s": "B",
+   "t": "Agresor, víctima y espectadores. Y los espectadores pueden ser pasivos, reforzadores del agresor, o defensores de la víctima."
   },
   {
    "s": "A",
@@ -296,7 +360,7 @@
   },
   {
    "s": "B",
-   "t": "Lesiones, amenazas, coacciones, trato degradante, acoso, injurias, delitos contra la intimidad como difundir imágenes, contacto con menores por internet con fines sexuales y delitos de odio."
+   "t": "Lesiones, amenazas, coacciones, trato degradante, acoso, injurias. Delitos contra la intimidad, como difundir imágenes. Contacto con menores por internet con fines sexuales. Y delitos de odio."
   },
   {
    "s": "A",
@@ -304,11 +368,15 @@
   },
   {
    "s": "B",
-   "t": "Primero, cualquier miembro de la comunidad educativa lo detecta y lo comunica a la dirección. Segundo, medidas urgentes de protección de la víctima y aviso a las familias. Tercero, se recoge información y se comunica a la Inspección educativa."
+   "t": "Primero, cualquier miembro de la comunidad educativa lo detecta y lo comunica a la dirección. Segundo, medidas urgentes de protección de la víctima, y aviso a las familias. Tercero, se recoge información y se comunica a la Inspección educativa."
   },
   {
    "s": "B",
-   "t": "Cuarto, medidas educativas y disciplinarias con el agresor, apoyo a la víctima y trabajo con los espectadores. Y quinto, si puede ser delito, se comunica a la Fiscalía de Menores o a las Fuerzas y Cuerpos de Seguridad, y a servicios sociales si hay desprotección."
+   "t": "Cuarto, medidas educativas y disciplinarias con el agresor, apoyo a la víctima y trabajo con los espectadores."
+  },
+  {
+   "s": "B",
+   "t": "Y quinto, si puede ser delito, se comunica a la Fiscalía de Menores o a las Fuerzas y Cuerpos de Seguridad. Y a servicios sociales, si hay desprotección."
   },
   {
    "s": "A",
@@ -316,7 +384,7 @@
   },
   {
    "s": "B",
-   "t": "Participa en el Plan Director para la Convivencia y Mejora de la Seguridad en los Centros Educativos, con charlas sobre acoso, ciberacoso, drogas o violencia de género. Y el agente tutor de la Policía Local hace de enlace con los centros."
+   "t": "Participa en el Plan Director para la Convivencia y Mejora de la Seguridad en los Centros Educativos. Con charlas sobre acoso, ciberacoso, drogas o violencia de género. Y el agente tutor de la Policía Local hace de enlace con los centros."
   },
   {
    "s": "A",
@@ -324,7 +392,7 @@
   },
   {
    "s": "B",
-   "t": "Para las edades, «catorce entra, dieciocho sale». Para los plazos de detención, «veinticuatro la policía, cuarenta y ocho el Fiscal»: el doble."
+   "t": "Para las edades: «catorce entra, dieciocho sale». Para los plazos de detención: «veinticuatro la policía, cuarenta y ocho el Fiscal». El doble."
   },
   {
    "s": "A",
@@ -332,7 +400,7 @@
   },
   {
    "s": "B",
-   "t": "Piensa en la escalera «dos, tres, seis». Dos años la regla general, tres para catorce y quince años, seis para dieciséis y diecisiete. Y en los gravísimos, «cinco y ocho»."
+   "t": "Piensa en la escalera «dos, tres, seis». Dos años, la regla general. Tres, para catorce y quince años. Seis, para dieciséis y diecisiete. Y en los gravísimos, «cinco y ocho»."
   },
   {
    "s": "A",
@@ -340,7 +408,7 @@
   },
   {
    "s": "B",
-   "t": "«IRD»: Intencionalidad, Reiteración y Desequilibrio de poder. Si falta una, no es acoso escolar en sentido técnico."
+   "t": "«I, erre, de». Intencionalidad, Reiteración y Desequilibrio de poder. Si falta una, no es acoso escolar en sentido técnico."
   },
   {
    "s": "A",
@@ -348,19 +416,19 @@
   },
   {
    "s": "B",
-   "t": "La ley se aplica a mayores de catorce y menores de dieciocho, y la edad se mira al cometer los hechos. A los menores de catorce, medidas de protección de la entidad pública. Instruye el Ministerio Fiscal."
+   "t": "La ley se aplica a mayores de catorce y menores de dieciocho. Y la edad se mira al cometer los hechos. A los menores de catorce, medidas de protección de la entidad pública. Instruye el Ministerio Fiscal."
   },
   {
    "s": "B",
-   "t": "Detención policial, máximo veinticuatro horas. Fiscal, cuarenta y ocho horas desde la detención. Declaración con letrado y padres o tutores. Habeas corpus, ante el Juez de Menores."
+   "t": "Detención policial: máximo veinticuatro horas. Fiscal: cuarenta y ocho horas desde la detención. Declaración con letrado y padres o tutores. Habeas corpus, ante el Juez de Menores."
   },
   {
    "s": "B",
-   "t": "Duración general de las medidas, dos años. Dieciséis y diecisiete años en los delitos más graves, hasta ocho años más libertad vigilada de hasta cinco. La medida que requiere consentimiento, las prestaciones en beneficio de la comunidad."
+   "t": "Duración general de las medidas: dos años. Dieciséis y diecisiete años en los delitos más graves: hasta ocho años, más libertad vigilada de hasta cinco. La medida que requiere consentimiento: las prestaciones en beneficio de la comunidad."
   },
   {
    "s": "B",
-   "t": "Acoso escolar, intencionalidad, reiteración y desequilibrio de poder. Enlace con los centros, el agente tutor. Ley valenciana de infancia, Ley veintiséis de dos mil dieciocho, de veintiuno de diciembre."
+   "t": "Acoso escolar: intencionalidad, reiteración y desequilibrio de poder. Enlace con los centros: el agente tutor. Ley valenciana de infancia: Ley veintiséis de dos mil dieciocho, de veintiuno de diciembre."
   },
   {
    "s": "A",
@@ -368,7 +436,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, el Ministerio Fiscal. El Juez de Menores enjuicia y el equipo técnico asesora."
+   "t": "Piénsalo… La B, el Ministerio Fiscal. El Juez de Menores enjuicia. Y el equipo técnico asesora."
   },
   {
    "s": "A",
@@ -392,11 +460,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Con menos de catorce no se le exige responsabilidad penal; se le protege y el Fiscal remite a la entidad pública."
+   "t": "Piénsalo… La B. Con menos de catorce no se le exige responsabilidad penal. Se le protege, y el Fiscal remite a la entidad pública."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema cuarenta. Catorce entra, dieciocho sale. Nos oímos en el próximo episodio."
+   "t": "Hasta aquí el tema cuarenta. Catorce entra… dieciocho sale. ¡Nos oímos en el próximo episodio!"
   }
  ]
 }

@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       only: { description: 'Temas a grabar separados por espacios (vacío = los que han cambiado)', required: false }
+      app: { description: 'App: policia o urjc', required: false, default: policia }
 permissions: { contents: write }
 concurrency: { group: podcast-gcloud }
 jobs:
@@ -12,10 +13,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - env: { GOOGLE_API_KEY: '${{ secrets.GOOGLE_API_KEY }}', GH_TOKEN: '${{ github.token }}' }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release view podcast-urjc >/dev/null 2>&1 || gh release create podcast-urjc --title "Podcast URJC" --notes "Episodios en MP3 del podcast de la app URJC."
+      - env: { GOOGLE_API_KEY: '${{ secrets.GOOGLE_API_KEY }}', GH_TOKEN: '${{ github.token }}', APP: '${{ inputs.app || ''policia'' }}' }
         run: python3 policia/podcast/tts_google.py ${{ inputs.only }}
       - if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add policia/podcast/index.json
+          git add policia/podcast/index.json urjc/podcast/index.json 2>/dev/null || git add policia/podcast/index.json
           git diff --cached --quiet || (git commit -m "podcast: episodios con voces de Google" && git pull --rebase && git push)

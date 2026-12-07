@@ -4,19 +4,19 @@
  "lines": [
   {
    "s": "A",
-   "t": "Hola, bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Esto es el tema once: el delito y la responsabilidad penal. Soy Laura."
+   "t": "¡Hola! Bienvenido a Opopodcast, Policía Local de la Comunitat Valenciana. Esto es el tema once: el delito y la responsabilidad penal. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo soy Marcos. Hoy vemos la parte general del Código Penal: qué es un delito, quién responde, qué circunstancias cambian la pena, qué penas existen y qué son las medidas de seguridad."
+   "t": "Y yo soy Marcos. Hoy toca la parte general del Código Penal. Qué es un delito, quién responde, qué circunstancias cambian la pena… y también qué penas hay y qué son las medidas de seguridad."
   },
   {
    "s": "A",
-   "t": "¿Y por qué le importa esto a un policía local?"
+   "t": "A ver, ¿y esto por qué le importa a un policía local?"
   },
   {
    "s": "B",
-   "t": "Porque al detener o hacer un atestado tienes que saber si aquello es delito, si es grave o leve, y quién es autor o cómplice. Y además, tu propio uso de la fuerza se justifica con una eximente de este tema. Así que vamos allá."
+   "t": "Mira, cuando detienes o haces un atestado tienes que saber si aquello es delito. Si es grave o leve. Y quién es autor y quién cómplice. Y además, ojo: tu propio uso de la fuerza se justifica con una eximente de este tema. Así que vamos allá."
   },
   {
    "s": "A",
@@ -24,7 +24,7 @@
   },
   {
    "s": "B",
-   "t": "El principio de legalidad, en el artículo uno. No se castiga ninguna acción ni omisión que no esté prevista como delito por una ley anterior a cuando se cometió. Sin ley previa, no hay delito."
+   "t": "El principio de legalidad, artículo uno. No se castiga ninguna acción ni omisión que no esté prevista como delito por una ley anterior a cuando se cometió. Dicho fácil: sin ley previa, no hay delito."
   },
   {
    "s": "A",
@@ -32,7 +32,7 @@
   },
   {
    "s": "B",
-   "t": "Eso es, artículo dos. No se aplica una pena que no estuviera prevista antes. Pero ojo a la excepción, que cae mucho: la ley penal más favorable al reo sí tiene efecto retroactivo, aunque ya haya sentencia firme y la persona esté cumpliendo condena."
+   "t": "Eso es, artículo dos. No se aplica una pena que no estuviera prevista antes. Pero ojo a la excepción, que cae mucho. La ley penal más favorable al reo sí tiene efecto retroactivo. Aunque ya haya sentencia firme. Y aunque la persona esté cumpliendo condena."
   },
   {
    "s": "A",
@@ -40,23 +40,23 @@
   },
   {
    "s": "B",
-   "t": "Es la garantía jurisdiccional y de ejecución. Solo se ejecuta una pena o medida de seguridad en virtud de sentencia firme de un juez o tribunal competente. Y el artículo cinco recoge la culpabilidad: no hay pena sin dolo o imprudencia."
+   "t": "Es la garantía jurisdiccional y de ejecución. Solo se ejecuta una pena o medida de seguridad por sentencia firme de un juez o tribunal competente. Y el artículo cinco recoge la culpabilidad: no hay pena sin dolo o imprudencia."
   },
   {
    "s": "A",
-   "t": "Segundo apartado: el concepto de delito."
+   "t": "Vale. Segundo apartado: el concepto de delito."
   },
   {
    "s": "B",
-   "t": "Artículo diez, apréndetelo de memoria: son delitos las acciones y omisiones dolosas o imprudentes penadas por la ley."
+   "t": "Artículo diez. Apréndetelo de memoria, ¿eh? Son delitos las acciones y omisiones dolosas o imprudentes penadas por la ley."
   },
   {
    "s": "A",
-   "t": "¿Qué es la comisión por omisión?"
+   "t": "¿Y qué es eso de la comisión por omisión?"
   },
   {
    "s": "B",
-   "t": "Está en el artículo once. Un delito de resultado se comete por omisión cuando no evitar ese resultado equivale a causarlo. Pasa en dos casos: primero, cuando hay una obligación legal o contractual específica de actuar; y segundo, cuando el que omite ha creado antes una ocasión de riesgo."
+   "t": "Está en el artículo once. Un delito de resultado se comete por omisión cuando no evitar ese resultado equivale a causarlo. Y pasa en dos casos. Uno, cuando hay una obligación legal o contractual específica de actuar. Y dos, cuando el que omite ha creado antes una ocasión de riesgo."
   },
   {
    "s": "A",
@@ -64,7 +64,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo doce: las acciones imprudentes solo se castigan cuando la ley lo dice expresamente. Es un sistema cerrado, lo que en latín se llama número cerrado. Por ejemplo, existe el homicidio imprudente o las lesiones imprudentes porque el Código los prevé."
+   "t": "Artículo doce. Las acciones imprudentes solo se castigan cuando la ley lo dice expresamente. Es un sistema cerrado, lo que en latín se llama número cerrado. Por ejemplo, existe el homicidio imprudente, o las lesiones imprudentes, porque el Código los prevé."
   },
   {
    "s": "A",
@@ -72,23 +72,31 @@
   },
   {
    "s": "B",
-   "t": "Artículo trece. Los delitos son graves, menos graves o leves, según la pena que tengan. Y hay dos reglas de empate. Si la pena puede ser a la vez grave y menos grave, el delito es grave. Si puede ser leve y menos grave, el delito es leve."
+   "t": "Artículo trece. Los delitos son graves, menos graves o leves, según la pena que tengan. Y hay dos reglas de empate. Si la pena puede ser a la vez grave y menos grave… el delito es grave. Si puede ser leve y menos grave… el delito es leve."
   },
   {
    "s": "A",
-   "t": "¿Y las faltas?"
+   "t": "¿Y las faltas? ¿Dónde quedan?"
   },
   {
    "s": "B",
-   "t": "Desaparecieron con la Ley Orgánica uno de dos mil quince. Parte pasaron a ser delitos leves y parte infracciones administrativas. Hoy en el Código Penal solo hay delitos."
+   "t": "Desaparecieron con la Ley Orgánica uno de dos mil quince. Una parte pasó a ser delitos leves. Otra parte, infracciones administrativas. Hoy en el Código Penal solo hay delitos."
   },
   {
    "s": "A",
-   "t": "Háblame del error."
+   "t": "Vale. Háblame del error."
   },
   {
    "s": "B",
-   "t": "Artículo catorce. El error de tipo, que es equivocarse sobre un hecho del delito, si es invencible excluye la responsabilidad, y si es vencible se castiga como imprudente. El error de prohibición, que es creer que lo que haces es legal, si es invencible excluye la responsabilidad, y si es vencible baja la pena uno o dos grados."
+   "t": "Artículo catorce. Hay dos tipos. El error de tipo es equivocarse sobre un hecho del delito. Si es invencible, excluye la responsabilidad. Si es vencible, se castiga como imprudente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el otro?"
+  },
+  {
+   "s": "B",
+   "t": "El error de prohibición. Es creer que lo que haces es legal. Si es invencible, excluye la responsabilidad. Y si es vencible, baja la pena uno o dos grados."
   },
   {
    "s": "A",
@@ -96,7 +104,7 @@
   },
   {
    "s": "B",
-   "t": "Se castigan el delito consumado y la tentativa. Hay tentativa cuando el sujeto empieza a ejecutar el delito con hechos exteriores, pero el resultado no se produce por causas ajenas a su voluntad. La pena es inferior en uno o dos grados, según el artículo sesenta y dos."
+   "t": "Se castigan el delito consumado y la tentativa. Hay tentativa cuando el sujeto empieza a ejecutar el delito con hechos exteriores, pero el resultado no se produce por causas ajenas a su voluntad. La pena baja uno o dos grados, según el artículo sesenta y dos."
   },
   {
    "s": "A",
@@ -104,15 +112,15 @@
   },
   {
    "s": "B",
-   "t": "Es el desistimiento voluntario, artículo dieciséis punto dos. Queda exento por el delito intentado, aunque responde de lo que ya haya hecho si es otro delito."
+   "t": "Eso es el desistimiento voluntario, artículo dieciséis punto dos. Queda exento por el delito intentado. Eso sí, responde de lo que ya haya hecho si es otro delito."
   },
   {
    "s": "A",
-   "t": "¿Los actos preparatorios se castigan?"
+   "t": "¿Y los actos preparatorios se castigan?"
   },
   {
    "s": "B",
-   "t": "Solo en los casos que prevé la ley. Son tres: la conspiración, cuando dos o más se conciertan y deciden cometer un delito; la proposición, cuando quien ha decidido cometerlo invita a otros; y la provocación, que es incitar directamente en público. La apología solo es delictiva como forma de provocación."
+   "t": "Solo en los casos que prevé la ley. Y son tres. La conspiración: dos o más se conciertan y deciden cometer un delito. La proposición: quien ya ha decidido cometerlo invita a otros. Y la provocación, que es incitar directamente en público. La apología solo es delito como forma de provocación."
   },
   {
    "s": "A",
@@ -120,15 +128,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo diecinueve. Los menores de dieciocho años no responden con arreglo al Código Penal, sino según la Ley Orgánica cinco de dos mil, de responsabilidad penal de los menores, que se aplica de catorce a diecisiete años."
+   "t": "Artículo diecinueve. Los menores de dieciocho años no responden con arreglo al Código Penal. Responden según la Ley Orgánica cinco de dos mil, de responsabilidad penal de los menores. Esa se aplica de catorce a diecisiete años."
   },
   {
    "s": "A",
-   "t": "Tercer apartado: las personas criminalmente responsables."
+   "t": "Bueno, pues tercer apartado: las personas criminalmente responsables."
   },
   {
    "s": "B",
-   "t": "Artículo veintisiete: son responsables los autores y los cómplices. Solo esas dos figuras."
+   "t": "Artículo veintisiete. Son responsables los autores y los cómplices. Solo esas dos figuras. Dos, no hay más."
   },
   {
    "s": "A",
@@ -136,7 +144,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintiocho. Quien hace el hecho por sí solo, que es el autor inmediato; quienes lo hacen conjuntamente, los coautores; y quien se sirve de otro como instrumento, el autor mediato. Y además se consideran autores los inductores y los cooperadores necesarios, que son los que aportan un acto sin el cual el delito no se habría cometido."
+   "t": "Artículo veintiocho. El que hace el hecho por sí solo: el autor inmediato. Los que lo hacen juntos: los coautores. Y el que se sirve de otro como instrumento: el autor mediato."
+  },
+  {
+   "s": "A",
+   "t": "¿Y ya está?"
+  },
+  {
+   "s": "B",
+   "t": "No, ojo. También se consideran autores los inductores. Y los cooperadores necesarios, que son los que aportan un acto sin el cual el delito no se habría cometido."
   },
   {
    "s": "A",
@@ -144,15 +160,23 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintinueve. Cooperan con actos anteriores o simultáneos que no son necesarios. Su pena es la inferior en grado. Ejemplo: en un robo en una tienda de Elche, el que vigila la esquina suele ser cómplice; pero el empleado que da la llave del almacén, sin la cual no se habría entrado, es cooperador necesario."
+   "t": "Artículo veintinueve. Cooperan con actos anteriores o simultáneos que no son necesarios. Su pena es la inferior en grado. Un ejemplo: un robo en una tienda de Elche. El que vigila la esquina suele ser cómplice. Pero el empleado que da la llave del almacén, sin la cual no se habría entrado… ese es cooperador necesario."
   },
   {
    "s": "A",
-   "t": "¿Y las empresas?"
+   "t": "¡Anda, qué buen ejemplo! ¿Y las empresas?"
   },
   {
    "s": "B",
-   "t": "El artículo treinta y uno castiga al administrador que actúa en nombre de otro. Y el treinta y uno bis, que viene de la Ley Orgánica cinco de dos mil diez, hace responsables a las personas jurídicas de los delitos cometidos en su nombre y en su beneficio. Pueden quedar exentas si tenían programas de cumplimiento eficaces. Y todas sus penas son graves."
+   "t": "El artículo treinta y uno castiga al administrador que actúa en nombre de otro. Y el treinta y uno bis, que viene de la Ley Orgánica cinco de dos mil diez, hace responsables a las personas jurídicas de los delitos cometidos en su nombre y en su beneficio."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden librar?"
+  },
+  {
+   "s": "B",
+   "t": "Pueden quedar exentas si tenían programas de cumplimiento eficaces. Y un detalle: todas sus penas son graves."
   },
   {
    "s": "A",
@@ -160,7 +184,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo veinte, son siete. Primera, anomalía o alteración psíquica. Segunda, intoxicación plena por alcohol o drogas, o síndrome de abstinencia, si no se buscó para delinquir. Tercera, alteraciones en la percepción desde el nacimiento o la infancia."
+   "t": "Artículo veinte. Son siete. Primera, anomalía o alteración psíquica. Segunda, intoxicación plena por alcohol o drogas, o síndrome de abstinencia, si no se buscó para delinquir. Tercera, alteraciones en la percepción desde el nacimiento o la infancia."
   },
   {
    "s": "A",
@@ -176,7 +200,7 @@
   },
   {
    "s": "B",
-   "t": "Tres. Primero, agresión ilegítima; en defensa de la morada, lo es la entrada indebida en ella. Segundo, necesidad racional del medio empleado. Y tercero, falta de provocación suficiente por parte del defensor."
+   "t": "Tres. Primero, agresión ilegítima. Y en defensa de la morada, lo es la entrada indebida en ella. Segundo, necesidad racional del medio empleado. Y tercero, falta de provocación suficiente por parte del defensor."
   },
   {
    "s": "A",
@@ -184,7 +208,15 @@
   },
   {
    "s": "B",
-   "t": "También tres. Que el mal causado no sea mayor que el que se evita; que la situación no la haya provocado el sujeto intencionadamente; y que el necesitado no tenga obligación de sacrificarse por su oficio o cargo. Un policía o un bombero no pueden alegarlo para huir de un riesgo propio de su trabajo."
+   "t": "También tres. Que el mal causado no sea mayor que el que se evita. Que la situación no la haya provocado el sujeto a propósito. Y que el necesitado no tenga obligación de sacrificarse por su oficio o cargo."
+  },
+  {
+   "s": "A",
+   "t": "O sea, que eso va por nosotros."
+  },
+  {
+   "s": "B",
+   "t": "Exacto. Un policía o un bombero no pueden alegarlo para huir de un riesgo propio de su trabajo."
   },
   {
    "s": "A",
@@ -192,7 +224,7 @@
   },
   {
    "s": "B",
-   "t": "La séptima, cumplimiento de un deber. Si en una intervención en Torrent reduces a un agresor con la fuerza justa, congruente, oportuna y proporcionada, estás amparado. Si te pasas, como mucho será una eximente incompleta."
+   "t": "La séptima, cumplimiento de un deber. Imagina una intervención en Torrent. Reduces a un agresor con la fuerza justa: congruente, oportuna y proporcionada. Estás amparado. Ahora, si te pasas… como mucho será una eximente incompleta."
   },
   {
    "s": "A",
@@ -200,7 +232,7 @@
   },
   {
    "s": "B",
-   "t": "En las eximentes uno, dos y tres pueden imponerse medidas de seguridad. Y ojo: en esos casos no desaparece la responsabilidad civil por los daños causados."
+   "t": "En las eximentes uno, dos y tres pueden imponerse medidas de seguridad. Y ojo con esto: en esos casos no desaparece la responsabilidad civil por los daños causados."
   },
   {
    "s": "A",
@@ -208,7 +240,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintiuno, siete. Primera, las eximentes incompletas. Segunda, grave adicción a drogas o alcohol que lleve a delinquir. Tercera, arrebato, obcecación u otro estado pasional parecido. Cuarta, confesión a las autoridades antes de saber que el procedimiento judicial se dirige contra él."
+   "t": "Artículo veintiuno. Son siete. Primera, las eximentes incompletas. Segunda, grave adicción a drogas o alcohol que lleve a delinquir. Tercera, arrebato, obcecación u otro estado pasional parecido. Cuarta, confesar a las autoridades antes de saber que el procedimiento judicial va contra él."
   },
   {
    "s": "A",
@@ -216,7 +248,7 @@
   },
   {
    "s": "B",
-   "t": "Quinta, reparar el daño o disminuir sus efectos en cualquier momento antes del juicio oral. Sexta, dilación extraordinaria e indebida del procedimiento que no sea culpa del acusado. Y séptima, la analógica, cualquier otra de significado parecido."
+   "t": "Quinta, reparar el daño o disminuir sus efectos, en cualquier momento antes del juicio oral. Sexta, una dilación extraordinaria e indebida del procedimiento que no sea culpa del acusado. Y séptima, la analógica: cualquier otra de significado parecido."
   },
   {
    "s": "A",
@@ -224,7 +256,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo veintidós, son ocho. Primera, alevosía, que es asegurar la ejecución sin riesgo de la defensa de la víctima, y solo en delitos contra las personas. Segunda, disfraz, abuso de superioridad o aprovechar lugar, tiempo o ayuda de otros. Tercera, precio, recompensa o promesa. Cuarta, motivos discriminatorios, como racismo, ideología, religión, sexo, orientación sexual, razones de género o discapacidad."
+   "t": "Artículo veintidós. Son ocho. Primera, alevosía. Es asegurar la ejecución sin riesgo por la defensa de la víctima, y solo en delitos contra las personas. Segunda, disfraz, abuso de superioridad, o aprovechar lugar, tiempo o ayuda de otros. Tercera, precio, recompensa o promesa."
+  },
+  {
+   "s": "A",
+   "t": "Sigue, sigue."
+  },
+  {
+   "s": "B",
+   "t": "Cuarta, motivos discriminatorios. Racismo, ideología, religión, sexo, orientación sexual, razones de género o discapacidad, por ejemplo."
   },
   {
    "s": "A",
@@ -232,7 +272,7 @@
   },
   {
    "s": "B",
-   "t": "Exacto. Basta con el motivo del autor. Quinta, ensañamiento, que es aumentar deliberada e inhumanamente el sufrimiento de la víctima. Sexta, abuso de confianza. Séptima, prevalerse del carácter público. Y octava, la reincidencia."
+   "t": "Exacto. Basta con el motivo del autor. Quinta, ensañamiento: aumentar deliberada e inhumanamente el sufrimiento de la víctima. Sexta, abuso de confianza. Séptima, prevalerse del carácter público. Y octava, la reincidencia."
   },
   {
    "s": "A",
@@ -240,7 +280,7 @@
   },
   {
    "s": "B",
-   "t": "Haber sido condenado antes por un delito del mismo título del Código y de la misma naturaleza. No cuentan los antecedentes cancelados o que deberían estarlo, ni las condenas por delitos leves."
+   "t": "Es haber sido condenado antes por un delito del mismo título del Código y de la misma naturaleza. Ojo: no cuentan los antecedentes cancelados, o que deberían estarlo. Ni las condenas por delitos leves."
   },
   {
    "s": "A",
@@ -248,11 +288,19 @@
   },
   {
    "s": "B",
-   "t": "La de parentesco, artículo veintitrés. Puede atenuar o agravar. Se aplica cuando la víctima es o ha sido cónyuge o pareja análoga, o es ascendiente, descendiente o hermano del autor o de su cónyuge o conviviente. Normalmente agrava en delitos contra las personas y atenúa en delitos contra el patrimonio."
+   "t": "La de parentesco, artículo veintitrés. Puede atenuar o agravar. Se aplica cuando la víctima es o ha sido cónyuge o pareja análoga. O es ascendiente, descendiente o hermano del autor, o de su cónyuge o conviviente."
   },
   {
    "s": "A",
-   "t": "Quinto apartado: las penas."
+   "t": "¿Y cuándo agrava y cuándo atenúa?"
+  },
+  {
+   "s": "B",
+   "t": "Normalmente agrava en delitos contra las personas. Y atenúa en delitos contra el patrimonio."
+  },
+  {
+   "s": "A",
+   "t": "Vale. Quinto apartado: las penas."
   },
   {
    "s": "B",
@@ -264,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "La prisión es grave si es permanente revisable o de más de cinco años, y menos grave si va de tres meses a cinco años. La duración general de la prisión, artículo treinta y seis, es de tres meses a veinte años."
+   "t": "La prisión es grave si es permanente revisable o de más de cinco años. Y es menos grave si va de tres meses a cinco años. La duración general, artículo treinta y seis, es de tres meses a veinte años."
   },
   {
    "s": "A",
@@ -272,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "La introdujo la Ley Orgánica uno de dos mil quince, la misma que suprimió las faltas. Su revisión para la suspensión llega como regla a partir de veinticinco años de cumplimiento. Se prevé, por ejemplo, en el asesinato agravado o en terrorismo con resultado de muerte."
+   "t": "La introdujo la Ley Orgánica uno de dos mil quince. Sí, la misma que suprimió las faltas. La revisión para la suspensión llega, como regla, a partir de veinticinco años de cumplimiento. Se prevé, por ejemplo, en el asesinato agravado o en terrorismo con resultado de muerte."
   },
   {
    "s": "A",
@@ -280,7 +328,7 @@
   },
   {
    "s": "B",
-   "t": "Cuatro: la prisión permanente revisable, la prisión, la localización permanente, que dura hasta seis meses en el domicilio o lugar que fije el juez, y la responsabilidad personal subsidiaria por impago de multa."
+   "t": "Cuatro. La prisión permanente revisable. La prisión. La localización permanente, que dura hasta seis meses en el domicilio o lugar que fije el juez. Y la responsabilidad personal subsidiaria por impago de multa."
   },
   {
    "s": "A",
@@ -288,7 +336,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo treinta y nueve. Inhabilitación absoluta, que dura de seis a veinte años; inhabilitaciones especiales; suspensión de empleo o cargo; privación del derecho a conducir y a tener armas; prohibición de residir en lugares, de aproximarse o comunicarse con la víctima; trabajos en beneficio de la comunidad, que exigen el consentimiento del penado; y privación de la patria potestad."
+   "t": "Artículo treinta y nueve. Inhabilitación absoluta, que dura de seis a veinte años. Inhabilitaciones especiales. Suspensión de empleo o cargo. Privación del derecho a conducir y a tener armas. Prohibición de residir en ciertos lugares, de aproximarse o de comunicarse con la víctima."
+  },
+  {
+   "s": "A",
+   "t": "¿Alguna más?"
+  },
+  {
+   "s": "B",
+   "t": "Dos más. Los trabajos en beneficio de la comunidad, que exigen el consentimiento del penado. Y la privación de la patria potestad."
   },
   {
    "s": "A",
@@ -296,7 +352,7 @@
   },
   {
    "s": "B",
-   "t": "Sistema de días multa. Extensión de diez días a dos años. Cuota diaria de dos a cuatrocientos euros para personas físicas, y de treinta a cinco mil euros para personas jurídicas. Los meses se cuentan de treinta días y los años de trescientos sesenta."
+   "t": "Va por días multa. Extensión: de diez días a dos años. Cuota diaria: de dos a cuatrocientos euros para personas físicas. Y de treinta a cinco mil euros para personas jurídicas. Los meses se cuentan de treinta días y los años de trescientos sesenta."
   },
   {
    "s": "A",
@@ -304,7 +360,7 @@
   },
   {
    "s": "B",
-   "t": "Responsabilidad personal subsidiaria, artículo cincuenta y tres: un día de privación de libertad por cada dos cuotas diarias no pagadas. Con su conformidad puede cumplirse con trabajos en beneficio de la comunidad."
+   "t": "Responsabilidad personal subsidiaria, artículo cincuenta y tres. Un día de privación de libertad por cada dos cuotas diarias sin pagar. Y si él está conforme, puede cumplirse con trabajos en beneficio de la comunidad."
   },
   {
    "s": "A",
@@ -312,7 +368,7 @@
   },
   {
    "s": "B",
-   "t": "Su fundamento, artículo seis, es la peligrosidad criminal del sujeto, mostrada al cometer un hecho previsto como delito. No pueden ser más gravosas ni durar más que la pena que correspondería."
+   "t": "Su fundamento, artículo seis, es la peligrosidad criminal del sujeto, que se ve al cometer un hecho previsto como delito. Y no pueden ser más gravosas ni durar más que la pena que correspondería."
   },
   {
    "s": "A",
@@ -320,7 +376,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo noventa y cinco, con dos requisitos. Que haya cometido un hecho previsto como delito, y que haya un pronóstico de comportamiento futuro que indique probabilidad de cometer nuevos delitos."
+   "t": "Artículo noventa y cinco. Dos requisitos. Que haya cometido un hecho previsto como delito. Y que haya un pronóstico de comportamiento futuro que indique probabilidad de cometer nuevos delitos."
   },
   {
    "s": "A",
@@ -332,11 +388,11 @@
   },
   {
    "s": "A",
-   "t": "¿Y el sistema vicarial?"
+   "t": "¿Y eso del sistema vicarial?"
   },
   {
    "s": "B",
-   "t": "Artículo noventa y nueve. Si coinciden pena y medida privativas de libertad, se cumple primero la medida, y ese tiempo se abona a la pena."
+   "t": "Artículo noventa y nueve. Si coinciden pena y medida privativas de libertad, se cumple primero la medida. Y ese tiempo se descuenta de la pena."
   },
   {
    "s": "A",
@@ -344,7 +400,7 @@
   },
   {
    "s": "B",
-   "t": "Primero, la regla del siete, siete, ocho: siete eximentes, siete atenuantes y ocho agravantes, en los artículos veinte, veintiuno y veintidós. Uno más en cada número de artículo, y las agravantes tienen una más."
+   "t": "Primero, la regla del siete, siete, ocho. Siete eximentes, siete atenuantes y ocho agravantes. En los artículos veinte, veintiuno y veintidós. Uno más en cada número de artículo… y las agravantes tienen una más."
   },
   {
    "s": "A",
@@ -352,7 +408,7 @@
   },
   {
    "s": "B",
-   "t": "Piensa en «A, ene, efe»: Agresión, Necesidad racional, Falta de provocación. Agresión, necesidad, falta."
+   "t": "Piensa en «A, ene, efe». Agresión, Necesidad racional, Falta de provocación. Agresión, necesidad, falta."
   },
   {
    "s": "A",
@@ -360,7 +416,7 @@
   },
   {
    "s": "B",
-   "t": "Dos a cuatrocientos euros, y uno por dos en el impago: un día de cárcel por cada dos cuotas. Y para el sistema vicarial: primero el médico, luego el juez; es decir, primero la medida y luego la pena."
+   "t": "Dos a cuatrocientos euros. Y uno por dos en el impago: un día de cárcel por cada dos cuotas. Y para el sistema vicarial: primero el médico, luego el juez. Es decir, primero la medida y luego la pena."
   },
   {
    "s": "A",
@@ -368,7 +424,7 @@
   },
   {
    "s": "B",
-   "t": "El delito se define en el artículo diez del Código Penal. La imprudencia solo se castiga cuando la ley lo dice expresamente. Las faltas las suprimió la Ley Orgánica uno de dos mil quince. Si la pena puede ser grave y menos grave, el delito es grave."
+   "t": "El delito se define en el artículo diez del Código Penal. La imprudencia solo se castiga cuando la ley lo dice expresamente. Las faltas las suprimió la Ley Orgánica uno de dos mil quince. Y si la pena puede ser grave y menos grave, el delito es grave."
   },
   {
    "s": "A",
@@ -376,7 +432,7 @@
   },
   {
    "s": "B",
-   "t": "Prisión, de tres meses a veinte años; menos grave, de tres meses a cinco años. Cuota de multa, de dos a cuatrocientos euros. Impago, un día por cada dos cuotas. La confesión atenúa si es antes de saber que el procedimiento va contra él."
+   "t": "Prisión, de tres meses a veinte años. Menos grave, de tres meses a cinco años. Cuota de multa, de dos a cuatrocientos euros. Impago, un día por cada dos cuotas. Y la confesión atenúa si es antes de saber que el procedimiento va contra él."
   },
   {
    "s": "A",
@@ -384,19 +440,19 @@
   },
   {
    "s": "B",
-   "t": "Aumentar deliberada e inhumanamente el sufrimiento es ensañamiento. En la reincidencia no computan los delitos leves. La mixta de parentesco alcanza a cónyuge o pareja, actual o pasada, ascendientes, descendientes y hermanos. Las medidas de seguridad se basan en la peligrosidad criminal, y en el sistema vicarial se cumple primero la medida."
+   "t": "Aumentar deliberada e inhumanamente el sufrimiento es ensañamiento. En la reincidencia no cuentan los delitos leves. La mixta de parentesco alcanza a cónyuge o pareja, actual o pasada, ascendientes, descendientes y hermanos. Las medidas de seguridad se basan en la peligrosidad criminal. Y en el sistema vicarial se cumple primero la medida."
   },
   {
    "s": "A",
-   "t": "Vamos con el mini test. Pregunta uno: el error de prohibición vencible, ¿qué efecto tiene? A, excluye la responsabilidad. B, se castiga como imprudente. C, rebaja la pena en uno o dos grados."
+   "t": "Vamos con el mini test. Pregunta uno. El error de prohibición vencible, ¿qué efecto tiene? A, excluye la responsabilidad. B, se castiga como imprudente. C, rebaja la pena en uno o dos grados."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la C. El de prohibición vencible baja la pena uno o dos grados. El de tipo vencible es el que se castiga como imprudente."
+   "t": "Piénsalo… La respuesta es la C. El de prohibición vencible baja la pena uno o dos grados. El de tipo vencible es el que se castiga como imprudente. No los mezcles."
   },
   {
    "s": "A",
-   "t": "Pregunta dos: el que coopera con un acto sin el cual el delito no se habría cometido es: A, cómplice. B, cooperador necesario, considerado autor. C, encubridor."
+   "t": "Pregunta dos. El que coopera con un acto sin el cual el delito no se habría cometido es… A, cómplice. B, cooperador necesario, considerado autor. C, encubridor."
   },
   {
    "s": "B",
@@ -404,23 +460,23 @@
   },
   {
    "s": "A",
-   "t": "Pregunta tres: ¿cuántas agravantes recoge el artículo veintidós? A, siete. B, ocho. C, nueve."
+   "t": "Pregunta tres. ¿Cuántas agravantes recoge el artículo veintidós? A, siete. B, ocho. C, nueve."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, ocho. Recuerda: siete, siete, ocho."
+   "t": "Piénsalo… La B, ocho. Acuérdate: siete, siete, ocho."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro: la reparación del daño atenúa si se hace: A, antes de la detención. B, antes de la declaración ante el juez. C, antes del juicio oral."
+   "t": "Pregunta cuatro. La reparación del daño atenúa si se hace… A, antes de la detención. B, antes de la declaración ante el juez. C, antes del juicio oral."
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, en cualquier momento antes de la celebración del juicio oral."
+   "t": "Piénsalo… La C. En cualquier momento antes de que se celebre el juicio oral."
   },
   {
    "s": "A",
-   "t": "Muy bien. Esto ha sido el tema once; repásalo una vez más y nos oímos en el siguiente episodio."
+   "t": "¡Muy bien! Esto ha sido el tema once. Repásalo una vez más y nos oímos en el siguiente episodio."
   },
   {
    "s": "B",

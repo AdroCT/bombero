@@ -8,39 +8,55 @@
   },
   {
    "s": "B",
-   "t": "Hola. Hoy vemos el Título tercero de la Constitución, artículos sesenta y seis a noventa y seis. Es un tema de números: diputados, senadores, plazos y mayorías. Y le importa a un policía local porque aquí se hacen las leyes que aplicamos, y porque hay reglas concretas sobre cuándo se puede detener a un diputado."
-  },
-  {
-   "s": "A",
-   "t": "Seguimos el esquema. Primero, el Congreso. Segundo, el Senado. Tercero, el estatuto de los parlamentarios. Cuarto, el funcionamiento. Y quinto, la función legislativa: tipos de normas, procedimiento, referéndum y tratados."
+   "t": "¡Hola! Hoy toca el Título tercero de la Constitución, artículos sesenta y seis a noventa y seis. Es un tema de números: diputados, senadores, plazos y mayorías."
   },
   {
    "s": "B",
-   "t": "Antes, la idea general del artículo sesenta y seis. Las Cortes Generales representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado. Ejercen la potestad legislativa, aprueban los Presupuestos y controlan la acción del Gobierno. Y son inviolables."
+   "t": "¿Y por qué le importa a un policía local? Porque aquí se hacen las leyes que aplicamos. Y porque hay reglas muy concretas sobre cuándo se puede detener a un diputado."
   },
   {
    "s": "A",
-   "t": "Dos Cámaras, pero no iguales."
+   "t": "Vamos por orden. Primero, el Congreso. Segundo, el Senado. Tercero, el estatuto de los parlamentarios. Cuarto, cómo funcionan. Y quinto, la función legislativa: tipos de normas, procedimiento, referéndum y tratados."
   },
   {
    "s": "B",
-   "t": "Exacto. Es un bicameralismo imperfecto: manda más el Congreso. Y el artículo sesenta y siete añade tres reglas. Nadie puede ser miembro de las dos Cámaras a la vez, ni acumular el acta de diputado autonómico con la de diputado al Congreso. Los parlamentarios no están ligados por mandato imperativo. Y las reuniones sin convocatoria reglamentaria no vinculan a las Cámaras."
+   "t": "Antes, la idea general. Artículo sesenta y seis. Las Cortes Generales representan al pueblo español. Y las forman el Congreso de los Diputados y el Senado."
+  },
+  {
+   "s": "B",
+   "t": "Ejercen la potestad legislativa, aprueban los Presupuestos y controlan la acción del Gobierno. Y son inviolables."
   },
   {
    "s": "A",
-   "t": "Vamos con el Congreso, artículo sesenta y ocho."
+   "t": "Dos Cámaras… pero no iguales."
   },
   {
    "s": "B",
-   "t": "Mínimo trescientos y máximo cuatrocientos diputados. Esa horquilla la pone la Constitución. La Ley Orgánica del Régimen Electoral General fija el número exacto: trescientos cincuenta."
+   "t": "Exacto. Es un bicameralismo imperfecto: manda más el Congreso. Y el artículo sesenta y siete añade tres reglas."
+  },
+  {
+   "s": "B",
+   "t": "Una: nadie puede estar en las dos Cámaras a la vez. Ni juntar el acta de diputado autonómico con la de diputado al Congreso. Dos: los parlamentarios no están ligados por mandato imperativo. Y tres: las reuniones sin convocatoria reglamentaria no vinculan a las Cámaras."
   },
   {
    "s": "A",
-   "t": "¿Cómo se eligen?"
+   "t": "Vamos con el Congreso. Artículo sesenta y ocho."
   },
   {
    "s": "B",
-   "t": "Por sufragio universal, libre, igual, directo y secreto. La circunscripción es la provincia. Ceuta y Melilla eligen un diputado cada una. Cada provincia tiene un mínimo inicial de dos y el resto se reparte por población. El sistema es proporcional, con la fórmula de Hondt y una barrera del tres por ciento de los votos válidos de la circunscripción."
+   "t": "Mínimo trescientos diputados. Máximo cuatrocientos. Esa horquilla la pone la Constitución. Y el número exacto lo fija la Ley Orgánica del Régimen Electoral General: trescientos cincuenta."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se eligen?"
+  },
+  {
+   "s": "B",
+   "t": "Por sufragio universal, libre, igual, directo y secreto. La circunscripción es la provincia. Ceuta y Melilla eligen un diputado cada una."
+  },
+  {
+   "s": "B",
+   "t": "Cada provincia tiene un mínimo inicial de dos. El resto se reparte por población. El sistema es proporcional, con la fórmula de Hondt. Y hay una barrera del tres por ciento de los votos válidos de la circunscripción."
   },
   {
    "s": "A",
@@ -48,31 +64,39 @@
   },
   {
    "s": "B",
-   "t": "Cuatro años, o hasta la disolución. Las elecciones se celebran entre los treinta y los sesenta días desde que termina el mandato. Y el Congreso electo debe ser convocado dentro de los veinticinco días siguientes a las elecciones. Son electores y elegibles los españoles en pleno uso de sus derechos políticos."
-  },
-  {
-   "s": "A",
-   "t": "Ahora el Senado, artículo sesenta y nueve."
+   "t": "Cuatro años. O hasta la disolución. Las elecciones se celebran entre los treinta y los sesenta días desde que termina el mandato."
   },
   {
    "s": "B",
-   "t": "Es la Cámara de representación territorial. Tiene senadores elegidos directamente y senadores designados por las Comunidades Autónomas."
+   "t": "Y el Congreso electo tiene que ser convocado dentro de los veinticinco días siguientes a las elecciones. ¿Quién vota y quién puede ser elegido? Los españoles en pleno uso de sus derechos políticos."
   },
   {
    "s": "A",
-   "t": "Los elegidos primero."
+   "t": "Ahora el Senado. Artículo sesenta y nueve."
   },
   {
    "s": "B",
-   "t": "Cuatro por cada provincia peninsular. En las provincias insulares, tres para cada isla mayor: Gran Canaria, Mallorca y Tenerife. Y uno para cada una de las demás islas: Menorca, Fuerteventura, La Gomera, El Hierro, Lanzarote, La Palma, y desde la reforma de dos mil veintiséis, Ibiza y Formentera por separado. Ceuta y Melilla, dos cada una."
+   "t": "Es la Cámara de representación territorial. Tiene senadores elegidos directamente. Y senadores designados por las Comunidades Autónomas."
   },
   {
    "s": "A",
-   "t": "¿Qué cambió exactamente con esa reforma?"
+   "t": "Primero, los elegidos."
   },
   {
    "s": "B",
-   "t": "Antes Ibiza y Formentera formaban una sola circunscripción con un senador. La reforma del artículo sesenta y nueve punto tres, de mayo de dos mil veintiséis, les da un senador a cada una. Y se aplica a partir de las primeras elecciones al Senado que se celebren después de su entrada en vigor."
+   "t": "Cuatro por cada provincia peninsular. En las provincias insulares, tres para cada isla mayor: Gran Canaria, Mallorca y Tenerife."
+  },
+  {
+   "s": "B",
+   "t": "Y uno para cada una de las demás islas: Menorca, Fuerteventura, La Gomera, El Hierro, Lanzarote, La Palma… y, desde la reforma de dos mil veintiséis, Ibiza y Formentera por separado. Ceuta y Melilla, dos cada una."
+  },
+  {
+   "s": "A",
+   "t": "A ver, ¿qué cambió exactamente con esa reforma?"
+  },
+  {
+   "s": "B",
+   "t": "Antes, Ibiza y Formentera eran una sola circunscripción, con un senador. La reforma del artículo sesenta y nueve punto tres, de mayo de dos mil veintiséis, les da un senador a cada una. Y se aplica desde las primeras elecciones al Senado que se celebren después de su entrada en vigor."
   },
   {
    "s": "A",
@@ -80,7 +104,7 @@
   },
   {
    "s": "B",
-   "t": "Cada Comunidad Autónoma designa uno, más otro por cada millón de habitantes. Los designa su Asamblea legislativa, asegurando la representación proporcional. En nuestra Comunitat, los designan Les Corts Valencianes. Mandato del Senado, también cuatro años."
+   "t": "Cada Comunidad Autónoma designa uno. Más otro por cada millón de habitantes. Los designa su Asamblea legislativa, asegurando la representación proporcional. Aquí, en la Comunitat, los designan Les Corts Valencianes. Y el mandato del Senado, también cuatro años."
   },
   {
    "s": "A",
@@ -88,19 +112,23 @@
   },
   {
    "s": "B",
-   "t": "En el Congreso, uno. En el Senado, dos. Al revés de lo que dirías por intuición, la Cámara pequeña les da más."
+   "t": "En el Congreso, uno. En el Senado, dos. Justo al revés de lo que dirías por intuición: la Cámara pequeña les da más."
   },
   {
    "s": "A",
-   "t": "Tercer bloque, el estatuto de los parlamentarios."
+   "t": "Tercer bloque: el estatuto de los parlamentarios."
   },
   {
    "s": "B",
-   "t": "El artículo setenta enumera quién no puede ser diputado ni senador: los magistrados del Tribunal Constitucional, los altos cargos que diga la ley salvo los miembros del Gobierno, el Defensor del Pueblo, los magistrados, jueces y fiscales en activo, los miembros de las Juntas Electorales, y los militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policías en activo."
+   "t": "El artículo setenta dice quién no puede ser diputado ni senador. Los magistrados del Tribunal Constitucional. Los altos cargos que diga la ley, salvo los miembros del Gobierno. El Defensor del Pueblo. Y los magistrados, jueces y fiscales en activo."
+  },
+  {
+   "s": "B",
+   "t": "También los miembros de las Juntas Electorales. Y los militares profesionales y los miembros de las Fuerzas y Cuerpos de Seguridad y Policías en activo."
   },
   {
    "s": "A",
-   "t": "O sea, un policía local en activo no puede ser diputado."
+   "t": "O sea, que un policía local en activo no puede ser diputado."
   },
   {
    "s": "B",
@@ -108,27 +136,47 @@
   },
   {
    "s": "A",
-   "t": "Las prerrogativas, artículo setenta y uno."
+   "t": "Vale. Las prerrogativas. Artículo setenta y uno."
   },
   {
    "s": "B",
-   "t": "Tres. Inviolabilidad: no responden por las opiniones manifestadas en el ejercicio de sus funciones. Inmunidad: durante su mandato solo pueden ser detenidos en caso de flagrante delito, y no pueden ser inculpados ni procesados sin autorización previa de su Cámara, lo que se llama suplicatorio. Y aforamiento: les juzga la Sala de lo Penal del Tribunal Supremo. Además, cobran una asignación que fijan las propias Cámaras."
+   "t": "Son tres. Uno, inviolabilidad: no responden por las opiniones que manifiestan en el ejercicio de sus funciones."
+  },
+  {
+   "s": "B",
+   "t": "Dos, inmunidad. Durante su mandato solo pueden ser detenidos en caso de flagrante delito. Y no pueden ser inculpados ni procesados sin autorización previa de su Cámara. Es lo que se llama suplicatorio."
+  },
+  {
+   "s": "B",
+   "t": "Y tres, aforamiento: los juzga la Sala de lo Penal del Tribunal Supremo. Además, cobran una asignación que fijan las propias Cámaras."
   },
   {
    "s": "A",
-   "t": "Ejemplo de servicio, que esto es muy nuestro."
+   "t": "Dame un ejemplo de servicio, que esto es muy nuestro."
   },
   {
    "s": "B",
-   "t": "Una patrulla en Benidorm para a un conductor que resulta ser diputado nacional. Si no hay flagrante delito, no se le puede detener: se le identifica, se hace el atestado y se da cuenta al juez. Si lo pillas cometiendo un delito en ese momento, sí se le detiene y se pone a disposición judicial. Y una multa de tráfico se tramita con normalidad, porque la inmunidad es penal."
+   "t": "Una patrulla en Benidorm para a un conductor. Y resulta que es diputado nacional. Si no hay flagrante delito, no se le puede detener. Se le identifica, se hace el atestado y se da cuenta al juez."
   },
   {
    "s": "A",
-   "t": "Cuarto bloque, el funcionamiento."
+   "t": "¿Y si lo pillas en plena faena?"
   },
   {
    "s": "B",
-   "t": "Cada Cámara tiene autonomía. Aprueba su Reglamento, y para reformarlo hace falta mayoría absoluta. Aprueba su presupuesto, elige a su Presidente y a su Mesa, y el Presidente ejerce los poderes de policía dentro de la sede. Las sesiones conjuntas las preside el Presidente del Congreso."
+   "t": "Entonces sí. Si lo pillas cometiendo un delito en ese momento, se le detiene y se pone a disposición judicial. Y una multa de tráfico se tramita con normalidad. La inmunidad es penal."
+  },
+  {
+   "s": "A",
+   "t": "Cuarto bloque: el funcionamiento."
+  },
+  {
+   "s": "B",
+   "t": "Cada Cámara tiene autonomía. Aprueba su Reglamento. Y para reformarlo hace falta mayoría absoluta. Aprueba su presupuesto. Elige a su Presidente y a su Mesa."
+  },
+  {
+   "s": "B",
+   "t": "El Presidente ejerce los poderes de policía dentro de la sede. Y las sesiones conjuntas las preside el Presidente del Congreso."
   },
   {
    "s": "A",
@@ -136,19 +184,19 @@
   },
   {
    "s": "B",
-   "t": "Dos ordinarios: de septiembre a diciembre y de febrero a junio. Las sesiones extraordinarias las puede pedir el Gobierno, la Diputación Permanente o la mayoría absoluta de los miembros de cualquiera de las Cámaras, siempre con un orden del día concreto."
+   "t": "Dos ordinarios. De septiembre a diciembre, y de febrero a junio. ¿Y las sesiones extraordinarias? Las puede pedir el Gobierno, la Diputación Permanente o la mayoría absoluta de los miembros de cualquiera de las Cámaras. Siempre con un orden del día concreto."
   },
   {
    "s": "A",
-   "t": "Comisiones."
+   "t": "¿Y las Comisiones?"
   },
   {
    "s": "B",
-   "t": "Las Cámaras funcionan en Pleno y en Comisiones. Pueden delegar en las Comisiones Legislativas Permanentes la aprobación de leyes, salvo cinco materias: reforma constitucional, cuestiones internacionales, leyes orgánicas, leyes de bases y Presupuestos Generales del Estado."
+   "t": "Las Cámaras funcionan en Pleno y en Comisiones. Pueden delegar en las Comisiones Legislativas Permanentes la aprobación de leyes. Salvo cinco materias: reforma constitucional, cuestiones internacionales, leyes orgánicas, leyes de bases y Presupuestos Generales del Estado."
   },
   {
    "s": "B",
-   "t": "Las comisiones de investigación pueden estudiar cualquier asunto de interés público. Sus conclusiones no vinculan a los tribunales, aunque pueden enviarse al Ministerio Fiscal. Y comparecer ante ellas es obligatorio."
+   "t": "Luego están las comisiones de investigación. Pueden estudiar cualquier asunto de interés público. Sus conclusiones no vinculan a los tribunales. Aunque pueden enviarse al Ministerio Fiscal. Y ojo: comparecer ante ellas es obligatorio."
   },
   {
    "s": "A",
@@ -156,7 +204,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo setenta y siete: individuales o colectivas, siempre por escrito. Y está prohibida la presentación directa por manifestaciones ciudadanas. Si se organiza una marcha hasta el Congreso para entregar firmas en mano, esa entrega directa no vale."
+   "t": "Artículo setenta y siete. Pueden ser individuales o colectivas. Siempre por escrito. Y está prohibida la presentación directa por manifestaciones ciudadanas. Si se organiza una marcha hasta el Congreso para entregar firmas en mano… esa entrega directa no vale."
   },
   {
    "s": "A",
@@ -164,7 +212,7 @@
   },
   {
    "s": "B",
-   "t": "Una en cada Cámara, con un mínimo de veintiún miembros, en proporción a los grupos, y presidida por el Presidente de la Cámara. Actúa cuando la Cámara está disuelta o ha expirado su mandato, sobre todo para los decretos leyes y los estados de alarma, excepción y sitio."
+   "t": "Hay una en cada Cámara. Mínimo, veintiún miembros, en proporción a los grupos. La preside el Presidente de la Cámara. Actúa cuando la Cámara está disuelta o ha expirado su mandato. Sobre todo para los decretos leyes y los estados de alarma, excepción y sitio."
   },
   {
    "s": "A",
@@ -172,7 +220,7 @@
   },
   {
    "s": "B",
-   "t": "Para que un acuerdo valga, tiene que estar presente la mayoría de los miembros, y se aprueba por mayoría de los presentes, salvo las mayorías especiales. El voto es personal e indelegable. Y los plenos son públicos, salvo acuerdo por mayoría absoluta."
+   "t": "Para que un acuerdo valga, tiene que estar presente la mayoría de los miembros. Y se aprueba por mayoría de los presentes, salvo las mayorías especiales. El voto es personal e indelegable. Y los plenos son públicos, salvo acuerdo por mayoría absoluta."
   },
   {
    "s": "A",
@@ -180,39 +228,55 @@
   },
   {
    "s": "B",
-   "t": "La investidura del Presidente, la cuestión de confianza, la moción de censura, la convalidación de los decretos leyes, la prórroga del estado de alarma y la autorización del de excepción, la declaración del de sitio y la autorización del referéndum consultivo. ¿Y del Senado? Aprobar por mayoría absoluta las medidas del artículo ciento cincuenta y cinco contra una Comunidad Autónoma que incumpla."
+   "t": "La investidura del Presidente. La cuestión de confianza. La moción de censura. La convalidación de los decretos leyes. La prórroga del estado de alarma y la autorización del de excepción. La declaración del de sitio. Y la autorización del referéndum consultivo."
   },
   {
    "s": "A",
-   "t": "Quinto bloque, la función legislativa. Las leyes orgánicas."
+   "t": "¿Y del Senado?"
   },
   {
    "s": "B",
-   "t": "Artículo ochenta y uno. Son leyes orgánicas las de desarrollo de los derechos fundamentales y libertades públicas, las que aprueban los Estatutos de Autonomía, la del régimen electoral general y las demás que diga la Constitución. Para aprobarlas, modificarlas o derogarlas hace falta mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto. Las ordinarias, mayoría simple."
+   "t": "Aprobar por mayoría absoluta las medidas del artículo ciento cincuenta y cinco contra una Comunidad Autónoma que incumpla."
   },
   {
    "s": "A",
-   "t": "La legislación delegada."
+   "t": "Quinto bloque: la función legislativa. Las leyes orgánicas."
   },
   {
    "s": "B",
-   "t": "Las Cortes delegan en el Gobierno para que dicte normas con rango de ley, que se llaman Decretos Legislativos. Nunca en materias de ley orgánica. Hay dos formas. Con una ley de bases, para hacer un texto articulado. Con una ley ordinaria, para hacer un texto refundido."
+   "t": "Artículo ochenta y uno. Son leyes orgánicas las de desarrollo de los derechos fundamentales y libertades públicas. Las que aprueban los Estatutos de Autonomía. La del régimen electoral general. Y las demás que diga la Constitución."
   },
   {
    "s": "B",
-   "t": "La delegación tiene que ser expresa, para materia concreta y con plazo. Se agota cuando el Gobierno la usa. No cabe subdelegar en otra autoridad. Y la ley de bases no puede autorizar a cambiarse a sí misma ni a dictar normas retroactivas."
+   "t": "Para aprobarlas, modificarlas o derogarlas hace falta mayoría absoluta del Congreso. En una votación final sobre el conjunto del proyecto. Las ordinarias, en cambio, mayoría simple."
   },
   {
    "s": "A",
-   "t": "Los decretos leyes, artículo ochenta y seis."
+   "t": "Vale. La legislación delegada."
   },
   {
    "s": "B",
-   "t": "Los dicta el Gobierno en caso de extraordinaria y urgente necesidad. Son disposiciones provisionales. No pueden afectar a cuatro cosas: las instituciones básicas del Estado, los derechos, deberes y libertades del Título primero, el régimen de las Comunidades Autónomas y el Derecho electoral general."
+   "t": "Las Cortes delegan en el Gobierno para que dicte normas con rango de ley. Se llaman Decretos Legislativos. Nunca en materias de ley orgánica. Y hay dos formas. Con una ley de bases, para hacer un texto articulado. Con una ley ordinaria, para hacer un texto refundido."
   },
   {
    "s": "B",
-   "t": "Y el Congreso, solo el Congreso, tiene que convalidarlos o derogarlos en los treinta días siguientes a su promulgación. En ese plazo, las Cortes pueden tramitarlos como proyecto de ley por urgencia."
+   "t": "La delegación tiene que ser expresa, para materia concreta y con plazo. Se agota cuando el Gobierno la usa. No se puede subdelegar en otra autoridad. Y la ley de bases no puede autorizar a cambiarse a sí misma… ni a dictar normas retroactivas."
+  },
+  {
+   "s": "A",
+   "t": "Los decretos leyes. Artículo ochenta y seis."
+  },
+  {
+   "s": "B",
+   "t": "Los dicta el Gobierno en caso de extraordinaria y urgente necesidad. Son disposiciones provisionales."
+  },
+  {
+   "s": "B",
+   "t": "Y no pueden tocar cuatro cosas. Las instituciones básicas del Estado. Los derechos, deberes y libertades del Título primero. El régimen de las Comunidades Autónomas. Y el Derecho electoral general."
+  },
+  {
+   "s": "B",
+   "t": "Y el Congreso, solo el Congreso, tiene que convalidarlos o derogarlos en los treinta días siguientes a su promulgación. Treinta días. Un mes, vamos. En ese plazo, las Cortes pueden tramitarlos como proyecto de ley por urgencia."
   },
   {
    "s": "A",
@@ -220,7 +284,11 @@
   },
   {
    "s": "B",
-   "t": "El Gobierno presenta proyectos de ley, aprobados en Consejo de Ministros, y tienen prioridad. El Congreso y el Senado presentan proposiciones de ley. Las Asambleas autonómicas pueden pedir al Gobierno un proyecto o enviar una proposición a la Mesa del Congreso, con un máximo de tres miembros para defenderla."
+   "t": "El Gobierno presenta proyectos de ley, aprobados en Consejo de Ministros. Y tienen prioridad. El Congreso y el Senado presentan proposiciones de ley."
+  },
+  {
+   "s": "B",
+   "t": "Y las Asambleas autonómicas pueden pedir al Gobierno un proyecto. O enviar una proposición a la Mesa del Congreso, con un máximo de tres miembros para defenderla."
   },
   {
    "s": "A",
@@ -228,15 +296,15 @@
   },
   {
    "s": "B",
-   "t": "Hacen falta al menos quinientas mil firmas acreditadas. Y no cabe en materias de ley orgánica, tributarias, de carácter internacional ni en la prerrogativa de gracia."
+   "t": "Hacen falta al menos quinientas mil firmas acreditadas. Medio millón. Y no cabe en materias de ley orgánica, tributarias, de carácter internacional… ni en la prerrogativa de gracia."
   },
   {
    "s": "A",
-   "t": "El paso por el Senado, artículo noventa."
+   "t": "El paso por el Senado. Artículo noventa."
   },
   {
    "s": "B",
-   "t": "El Senado tiene dos meses para vetar o enmendar. El veto exige mayoría absoluta del Senado. Las enmiendas, mayoría simple. Si el proyecto es urgente, el plazo baja a veinte días naturales."
+   "t": "El Senado tiene dos meses para vetar o enmendar. El veto exige mayoría absoluta del Senado. Las enmiendas, mayoría simple. Y si el proyecto es urgente, el plazo baja a veinte días naturales."
   },
   {
    "s": "A",
@@ -244,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "El Congreso lo levanta por mayoría absoluta inmediatamente, o por mayoría simple cuando pasan dos meses desde el veto. Las enmiendas las acepta o rechaza por mayoría simple."
+   "t": "El Congreso lo levanta por mayoría absoluta, de inmediato. O por mayoría simple, cuando pasan dos meses desde el veto. Y las enmiendas las acepta o las rechaza por mayoría simple."
   },
   {
    "s": "A",
@@ -252,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "Artículo noventa y uno: el Rey sanciona las leyes en el plazo de quince días, las promulga y ordena su inmediata publicación."
+   "t": "Artículo noventa y uno. El Rey sanciona las leyes en el plazo de quince días. Las promulga. Y ordena su inmediata publicación."
   },
   {
    "s": "A",
@@ -260,11 +328,19 @@
   },
   {
    "s": "B",
-   "t": "El referéndum consultivo es para decisiones políticas de especial trascendencia. Lo convoca el Rey, a propuesta del Presidente del Gobierno, previamente autorizada por el Congreso."
+   "t": "El referéndum consultivo es para decisiones políticas de especial trascendencia. Lo convoca el Rey. A propuesta del Presidente del Gobierno. Y con autorización previa del Congreso."
   },
   {
    "s": "B",
-   "t": "Sobre tratados: por ley orgánica se puede ceder el ejercicio de competencias a una organización internacional, como la Unión Europea, artículo noventa y tres. Los tratados políticos, militares, territoriales, de derechos fundamentales, con obligaciones financieras o que obliguen a cambiar leyes necesitan autorización previa de las Cortes. Si un tratado choca con la Constitución, primero hay que reformar la Constitución. Y los tratados publicados forman parte del ordenamiento interno."
+   "t": "Los tratados. Por ley orgánica se puede ceder el ejercicio de competencias a una organización internacional, como la Unión Europea. Es el artículo noventa y tres."
+  },
+  {
+   "s": "B",
+   "t": "Los tratados políticos, militares, territoriales, de derechos fundamentales, con obligaciones financieras o que obliguen a cambiar leyes necesitan autorización previa de las Cortes."
+  },
+  {
+   "s": "B",
+   "t": "¿Y si un tratado choca con la Constitución? Primero hay que reformar la Constitución. Y los tratados publicados forman parte del ordenamiento interno."
   },
   {
    "s": "A",
@@ -272,7 +348,7 @@
   },
   {
    "s": "B",
-   "t": "Para el Congreso, tres, tres y cinco: entre trescientos y cuatrocientos, la ley fija trescientos cincuenta. Para los plazos electorales, piensa en una escalera: treinta a sesenta días para votar, y veinticinco días después para reunirse."
+   "t": "Para el Congreso: tres, tres y cinco. Entre trescientos y cuatrocientos, y la ley fija trescientos cincuenta. Para los plazos electorales, piensa en una escalera. De treinta a sesenta días para votar. Y veinticinco días después, a reunirse."
   },
   {
    "s": "A",
@@ -280,7 +356,7 @@
   },
   {
    "s": "B",
-   "t": "Treinta días, como un mes de prueba. Y sus cuatro prohibiciones con la frase: no toques el Estado, ni mis derechos, ni mi autonomía, ni mis elecciones."
+   "t": "Treinta días, como un mes de prueba. Y las cuatro prohibiciones, con esta frase: no toques el Estado, ni mis derechos, ni mi autonomía, ni mis elecciones."
   },
   {
    "s": "A",
@@ -288,7 +364,7 @@
   },
   {
    "s": "B",
-   "t": "Dos meses para vetar, veinte días si hay prisa. Y la iniciativa popular, medio millón de firmas."
+   "t": "Dos meses para vetar. Veinte días si hay prisa. Y la iniciativa popular, medio millón de firmas."
   },
   {
    "s": "A",
@@ -296,7 +372,7 @@
   },
   {
    "s": "B",
-   "t": "Según la Constitución, entre trescientos y cuatrocientos. Según la ley electoral, trescientos cincuenta. Ceuta y Melilla, un diputado cada una."
+   "t": "Según la Constitución, entre trescientos y cuatrocientos. Según la ley electoral, trescientos cincuenta. Y Ceuta y Melilla, un diputado cada una."
   },
   {
    "s": "A",
@@ -304,7 +380,7 @@
   },
   {
    "s": "B",
-   "t": "Cuatro por provincia. Ceuta y Melilla, dos cada una. Autonómicos, uno más otro por cada millón de habitantes."
+   "t": "Cuatro por provincia. Ceuta y Melilla, dos cada una. Y los autonómicos, uno más otro por cada millón de habitantes."
   },
   {
    "s": "A",
@@ -312,11 +388,11 @@
   },
   {
    "s": "B",
-   "t": "Elecciones entre treinta y sesenta días tras el fin del mandato. Reunión del Congreso, dentro de veinticinco días. Convalidación del decreto ley, treinta días por el Congreso. Senado, dos meses, o veinte días naturales si es urgente. Sanción real, quince días."
+   "t": "Elecciones, entre treinta y sesenta días tras el fin del mandato. Reunión del Congreso, dentro de veinticinco días. Convalidación del decreto ley, treinta días, por el Congreso. Senado, dos meses, o veinte días naturales si es urgente. Y sanción real, quince días."
   },
   {
    "s": "A",
-   "t": "Y el resto."
+   "t": "¿Y el resto?"
   },
   {
    "s": "B",
@@ -328,15 +404,15 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La respuesta es la B, dos cada una. En el Congreso tienen un diputado cada una; en el Senado, dos."
+   "t": "Piénsalo… La respuesta es… la B. Dos cada una. En el Congreso, un diputado cada una. En el Senado, dos."
   },
   {
    "s": "A",
-   "t": "Pregunta dos. ¿En qué plazo debe el Congreso convalidar o derogar un decreto ley? A, quince días. B, treinta días. C, dos meses."
+   "t": "Pregunta dos. ¿En qué plazo tiene que convalidar o derogar el Congreso un decreto ley? A, quince días. B, treinta días. C, dos meses."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la B, treinta días siguientes a su promulgación, y lo hace solo el Congreso."
+   "t": "Piénsalo… Es la B. Treinta días siguientes a su promulgación. Y lo hace solo el Congreso."
   },
   {
    "s": "A",
@@ -344,19 +420,19 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La correcta es la C. Quedan excluidas las materias de ley orgánica, tributarias, internacionales y la prerrogativa de gracia. Una ley ordinaria sobre protección animal no está en esa lista."
+   "t": "Piénsalo… La correcta es la C. Quedan fuera las materias de ley orgánica, tributarias, internacionales y la prerrogativa de gracia. Y una ley ordinaria sobre protección animal no está en esa lista."
   },
   {
    "s": "A",
-   "t": "Pregunta cuatro. Un diputado nacional puede ser detenido por la Policía Local: A, nunca, por su inmunidad. B, solo en caso de flagrante delito. C, siempre que haya autorización del Presidente del Congreso."
+   "t": "Pregunta cuatro. A un diputado nacional, la Policía Local lo puede detener… A, nunca, por su inmunidad. B, solo en caso de flagrante delito. C, siempre que lo autorice el Presidente del Congreso."
   },
   {
    "s": "B",
-   "t": "Piénsalo… Es la B. Durante su mandato solo puede ser detenido en flagrante delito. Para inculparlo o procesarlo hace falta el suplicatorio de su Cámara, y lo juzga la Sala de lo Penal del Tribunal Supremo."
+   "t": "Piénsalo… Es la B. Durante su mandato, solo en flagrante delito. Para inculparlo o procesarlo hace falta el suplicatorio de su Cámara. Y lo juzga la Sala de lo Penal del Tribunal Supremo."
   },
   {
    "s": "A",
-   "t": "Y con esto cerramos el tema tres. Repasa los números en voz alta y nos oímos en el tema cuatro."
+   "t": "Y con esto cerramos el tema tres. Repasa los números en voz alta. ¡Nos oímos en el tema cuatro!"
   }
  ]
 }

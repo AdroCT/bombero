@@ -4,11 +4,11 @@
  "lines": [
   {
    "s": "A",
-   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema treinta y siete: accidentes de tráfico y actuación policial. Soy Laura."
+   "t": "¡Hola! Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema treinta y siete: accidentes de tráfico y actuación policial. Soy Laura."
   },
   {
    "s": "B",
-   "t": "Y yo Marcos. Hoy vemos qué es un accidente, sus causas, clases y fases, qué deben hacer los implicados y, sobre todo, cómo actúa la patrulla y qué documentos redacta."
+   "t": "Y yo, Marcos. Hoy vemos qué es un accidente. Sus causas, sus clases y sus fases. Qué deben hacer los implicados. Y, sobre todo, cómo actúa la patrulla y qué documentos redacta."
   },
   {
    "s": "A",
@@ -16,7 +16,7 @@
   },
   {
    "s": "B",
-   "t": "Así es. Lo dice el artículo cincuenta y tres de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad: a la Policía Local le corresponde instruir atestados por accidentes de circulación dentro del casco urbano."
+   "t": "Así es. Lo dice el artículo cincuenta y tres de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad. A la Policía Local le corresponde instruir atestados por accidentes de circulación dentro del casco urbano."
   },
   {
    "s": "A",
@@ -24,15 +24,15 @@
   },
   {
    "s": "B",
-   "t": "Es un suceso imprevisto e involuntario, que ocurre en una vía abierta a la circulación pública, en el que está implicado al menos un vehículo en movimiento, y del que resultan víctimas, muertos o heridos, o daños materiales."
+   "t": "Es un suceso imprevisto e involuntario. Ocurre en una vía abierta a la circulación pública. Está implicado al menos un vehículo en movimiento. Y de él resultan víctimas, muertos o heridos, o daños materiales."
   },
   {
    "s": "A",
-   "t": "Cuatro ideas: imprevisto, vía pública, vehículo en movimiento y víctimas o daños."
+   "t": "Cuatro ideas, entonces. Imprevisto, vía pública, vehículo en movimiento… y víctimas o daños."
   },
   {
    "s": "B",
-   "t": "Eso es. Si alguien choca a propósito, no es un accidente, es otra cosa. Y si pasa dentro de un garaje privado, tampoco es vía pública."
+   "t": "Eso es. Si alguien choca a propósito, no es un accidente. Es otra cosa. Y si pasa dentro de un garaje privado, tampoco es vía pública."
   },
   {
    "s": "A",
@@ -48,11 +48,11 @@
   },
   {
    "s": "A",
-   "t": "Treinta días y veinticuatro horas, dos cifras de examen."
+   "t": "Treinta días y veinticuatro horas. Dos cifras de examen."
   },
   {
    "s": "B",
-   "t": "Y dos conceptos más: accidente con víctimas es el que produce al menos un herido o un fallecido. Accidente mortal, el que causa al menos un fallecido en esos treinta días."
+   "t": "Y dos conceptos más. Accidente con víctimas: el que produce al menos un herido o un fallecido. Accidente mortal: el que causa al menos un fallecido en esos treinta días."
   },
   {
    "s": "A",
@@ -60,7 +60,11 @@
   },
   {
    "s": "B",
-   "t": "Se agrupan en tres factores. Primero, el factor humano, que es el más frecuente con muchísima diferencia, aproximadamente entre el setenta y el noventa por ciento de los casos: distracciones, velocidad inadecuada, alcohol y drogas, fatiga y sueño, inexperiencia y no respetar las normas."
+   "t": "Se agrupan en tres factores. Primero, el factor humano. Es el más frecuente, con muchísima diferencia: aproximadamente entre el setenta y el noventa por ciento de los casos."
+  },
+  {
+   "s": "B",
+   "t": "Hablamos de distracciones, velocidad inadecuada, alcohol y drogas, fatiga y sueño, inexperiencia… y no respetar las normas."
   },
   {
    "s": "B",
@@ -72,7 +76,7 @@
   },
   {
    "s": "B",
-   "t": "Por el lugar, urbano o interurbano, incluidas las travesías. Por el resultado, mortal, con heridos o solo con daños materiales. Por el número de implicados, simple si hay un solo vehículo, complejo si hay varios, y múltiple o en cadena."
+   "t": "Por el lugar: urbano o interurbano, incluidas las travesías. Por el resultado: mortal, con heridos o solo con daños materiales. Por el número de implicados: simple, si hay un solo vehículo. Complejo, si hay varios. Y múltiple o en cadena."
   },
   {
    "s": "A",
@@ -80,7 +84,11 @@
   },
   {
    "s": "B",
-   "t": "Colisión es entre vehículos, y puede ser frontal, frontolateral, lateral, por alcance o múltiple. Choque es contra un obstáculo u objeto fijo, por ejemplo una farola. Atropello, a peatones o animales. Y también vuelco, salida de la vía, caída de moto o bicicleta, e incendio."
+   "t": "Colisión es entre vehículos. Puede ser frontal, frontolateral, lateral, por alcance o múltiple. Choque es contra un obstáculo u objeto fijo, por ejemplo una farola."
+  },
+  {
+   "s": "B",
+   "t": "Atropello, a peatones o animales. Y también vuelco, salida de la vía, caída de moto o bicicleta, e incendio."
   },
   {
    "s": "A",
@@ -88,7 +96,7 @@
   },
   {
    "s": "B",
-   "t": "Sí: colisión, vehículo contra vehículo. Choque, vehículo contra algo fijo. Un coche que da por detrás a otro en un semáforo de Castellón es una colisión por alcance. Si se estrella contra un bolardo, es un choque."
+   "t": "Sí. Colisión: vehículo contra vehículo. Choque: vehículo contra algo fijo. Un coche que da por detrás a otro en un semáforo de Castellón es una colisión por alcance. Si se estrella contra un bolardo, es un choque."
   },
   {
    "s": "A",
@@ -96,15 +104,19 @@
   },
   {
    "s": "B",
-   "t": "Son tres. Primera, la percepción: el usuario percibe, o pudo percibir, el peligro. Se distingue el punto de percepción posible, donde podía haberlo visto, y el punto de percepción real, donde de verdad lo vio."
+   "t": "Son tres. Primera, la percepción: el usuario percibe, o pudo percibir, el peligro. Aquí se distinguen dos puntos. El de percepción posible, donde podía haberlo visto. Y el de percepción real, donde de verdad lo vio."
   },
   {
    "s": "B",
-   "t": "Segunda, la decisión: el conductor reacciona, frena o hace una maniobra. Aquí entra el tiempo de reacción, que ronda entre tres cuartos de segundo y un segundo. Y está el punto de no escape, a partir del cual el accidente ya es inevitable."
+   "t": "Segunda, la decisión: el conductor reacciona, frena o hace una maniobra. Aquí entra el tiempo de reacción, que ronda entre tres cuartos de segundo y un segundo."
   },
   {
    "s": "B",
-   "t": "Tercera, el conflicto: el contacto o choque, que es el punto clave o de conflicto, y todo lo que pasa después hasta la posición final de vehículos y víctimas."
+   "t": "Y está el punto de no escape. A partir de ahí, el accidente ya es inevitable."
+  },
+  {
+   "s": "B",
+   "t": "Tercera, el conflicto. El contacto o choque, que es el punto clave o de conflicto. Y todo lo que pasa después, hasta la posición final de vehículos y víctimas."
   },
   {
    "s": "A",
@@ -112,19 +124,19 @@
   },
   {
    "s": "B",
-   "t": "Exacto, eso cae."
+   "t": "Exacto. Eso cae."
   },
   {
    "s": "A",
-   "t": "Siguiente apartado: obligaciones de los usuarios implicados. Artículo ciento veintinueve del Reglamento General de Circulación y artículo cincuenta y uno de la Ley de Tráfico."
+   "t": "Siguiente apartado: obligaciones de los usuarios implicados. Artículo ciento veintinueve del Reglamento General de Circulación, y artículo cincuenta y uno de la Ley de Tráfico."
   },
   {
    "s": "B",
-   "t": "Todo usuario implicado en un accidente debe, primero, detenerse sin crear un nuevo peligro. Segundo, señalizar el lugar. Tercero, prestar auxilio a las víctimas. Cuarto, avisar a la autoridad o a sus agentes si hay heridos o muertos."
+   "t": "Todo usuario implicado en un accidente debe hacer seis cosas. Primero, detenerse sin crear un nuevo peligro. Segundo, señalizar el lugar. Tercero, prestar auxilio a las víctimas. Cuarto, avisar a la autoridad o a sus agentes si hay heridos o muertos."
   },
   {
    "s": "B",
-   "t": "Quinto, no modificar el estado de las cosas ni borrar huellas que sirvan para determinar la responsabilidad, salvo para auxiliar o evitar nuevos peligros. Y sexto, identificarse ante los demás implicados que lo pidan."
+   "t": "Quinto, no modificar el estado de las cosas ni borrar huellas que sirvan para determinar la responsabilidad. Salvo para auxiliar o evitar nuevos peligros. Y sexto, identificarse ante los demás implicados que lo pidan."
   },
   {
    "s": "A",
@@ -132,7 +144,11 @@
   },
   {
    "s": "B",
-   "t": "Los usuarios que vean el accidente, aunque no estén implicados, deben auxiliar o avisar. Y recuerda que irse dejando víctimas puede ser delito: el abandono del lugar del accidente del artículo trescientos ochenta y dos bis del Código Penal, o la omisión del deber de socorro del ciento noventa y cinco."
+   "t": "Los usuarios que vean el accidente, aunque no estén implicados, deben auxiliar o avisar."
+  },
+  {
+   "s": "B",
+   "t": "Y recuerda: irse dejando víctimas puede ser delito. El abandono del lugar del accidente, del artículo trescientos ochenta y dos bis del Código Penal. O la omisión del deber de socorro, del ciento noventa y cinco."
   },
   {
    "s": "A",
@@ -140,19 +156,23 @@
   },
   {
    "s": "B",
-   "t": "La secuencia básica es la regla PAS: Proteger, Avisar y Socorrer. Y la desarrollamos en seis pasos."
+   "t": "La secuencia básica es la regla PAS. Proteger, Avisar y Socorrer. Y la desarrollamos en seis pasos."
   },
   {
    "s": "A",
-   "t": "Paso uno, aproximación y protección."
+   "t": "Paso uno: aproximación y protección."
   },
   {
    "s": "B",
-   "t": "Se estaciona el vehículo policial antes del accidente, protegiendo la zona, con las luces prioritarias y de emergencia encendidas. Se valoran los riesgos: incendio, mercancías peligrosas, cables caídos, vehículos inestables. Y los agentes llevan chaleco reflectante."
+   "t": "Se estaciona el vehículo policial antes del accidente, protegiendo la zona. Con las luces prioritarias y de emergencia encendidas."
+  },
+  {
+   "s": "B",
+   "t": "Se valoran los riesgos: incendio, mercancías peligrosas, cables caídos, vehículos inestables. Y los agentes llevan chaleco reflectante."
   },
   {
    "s": "A",
-   "t": "Antes del accidente, no después."
+   "t": "Antes del accidente, ¿eh? No después."
   },
   {
    "s": "B",
@@ -160,31 +180,31 @@
   },
   {
    "s": "A",
-   "t": "Paso dos, señalización."
+   "t": "Paso dos: señalización."
   },
   {
    "s": "B",
-   "t": "Conos, balizas luminosas y desvíos. Se regula el tráfico alternativo y, si hace falta, se corta la vía, que es competencia municipal en vías urbanas según el artículo siete de la Ley de Tráfico."
+   "t": "Conos, balizas luminosas y desvíos. Se regula el tráfico alternativo. Y, si hace falta, se corta la vía. Eso es competencia municipal en vías urbanas, según el artículo siete de la Ley de Tráfico."
   },
   {
    "s": "A",
-   "t": "Paso tres, aviso."
+   "t": "Paso tres: aviso."
   },
   {
    "s": "B",
-   "t": "Al uno uno dos, a los servicios sanitarios, a bomberos, a las grúas, y se comunica a la central."
+   "t": "Al uno uno dos. A los servicios sanitarios, a bomberos, a las grúas. Y se comunica a la central."
   },
   {
    "s": "A",
-   "t": "Paso cuatro, auxilio."
+   "t": "Paso cuatro: auxilio."
   },
   {
    "s": "B",
-   "t": "Primeros auxilios. No se mueve a los heridos salvo peligro inminente, y no se le quita el casco a un motorista salvo necesidad vital. Se recogen los datos de los heridos y del hospital al que los trasladan."
+   "t": "Primeros auxilios. No se mueve a los heridos, salvo peligro inminente. Y no se le quita el casco a un motorista, salvo necesidad vital. Se recogen los datos de los heridos y del hospital al que los trasladan."
   },
   {
    "s": "A",
-   "t": "Paso cinco, investigación."
+   "t": "Paso cinco: investigación."
   },
   {
    "s": "B",
@@ -196,7 +216,7 @@
   },
   {
    "s": "B",
-   "t": "Restablecer la circulación: retirada de vehículos y restos, y limpieza de la calzada. Por ejemplo, si hay aceite en una rotonda de Alzira, hay que limpiarlo antes de abrir."
+   "t": "Restablecer la circulación. Retirada de vehículos y restos, y limpieza de la calzada. Por ejemplo, si hay aceite en una rotonda de Alzira, hay que limpiarlo antes de abrir."
   },
   {
    "s": "A",
@@ -204,7 +224,11 @@
   },
   {
    "s": "B",
-   "t": "Lo regulan los artículos doscientos noventa y dos a doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. Es el documento en el que la Policía Judicial hace constar las diligencias practicadas para averiguar y comprobar los hechos: lo averiguado, las declaraciones, los informes y las circunstancias observadas."
+   "t": "Lo regulan los artículos doscientos noventa y dos a doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. Es el documento en el que la Policía Judicial hace constar las diligencias practicadas para averiguar y comprobar los hechos."
+  },
+  {
+   "s": "B",
+   "t": "O sea: lo averiguado, las declaraciones, los informes y las circunstancias observadas."
   },
   {
    "s": "A",
@@ -212,7 +236,7 @@
   },
   {
    "s": "B",
-   "t": "Valor de denuncia, según el artículo doscientos noventa y siete. Se remite a la autoridad judicial, y la policía no puede dejar pasar más de veinticuatro horas sin darle conocimiento de las diligencias, salvo fuerza mayor."
+   "t": "Valor de denuncia. Según el artículo doscientos noventa y siete. Se remite a la autoridad judicial. Y la policía no puede dejar pasar más de veinticuatro horas sin darle conocimiento de las diligencias. Salvo fuerza mayor."
   },
   {
    "s": "A",
@@ -220,23 +244,23 @@
   },
   {
    "s": "B",
-   "t": "Diligencia de inicio o conocimiento, inspección ocular, identificación de implicados, vehículos y testigos, manifestaciones, pruebas de alcohol y drogas, informe técnico, croquis y reportaje fotográfico, y diligencias de remisión y entrega."
+   "t": "Diligencia de inicio o conocimiento. Inspección ocular. Identificación de implicados, vehículos y testigos. Manifestaciones. Pruebas de alcohol y drogas. Informe técnico. Croquis y reportaje fotográfico. Y diligencias de remisión y entrega."
   },
   {
    "s": "A",
-   "t": "El informe técnico."
+   "t": "Cuéntame lo del informe técnico."
   },
   {
    "s": "B",
-   "t": "Es la reconstrucción del accidente: velocidades, trayectorias, puntos de percepción y de conflicto, y causas. Y hay una fórmula que cae: la velocidad a partir de la huella de frenada."
+   "t": "Es la reconstrucción del accidente. Velocidades, trayectorias, puntos de percepción y de conflicto, y causas. Y hay una fórmula que cae: la velocidad a partir de la huella de frenada."
   },
   {
    "s": "A",
-   "t": "Dila despacio."
+   "t": "A ver, dila despacio."
   },
   {
    "s": "B",
-   "t": "La velocidad, en kilómetros por hora, es igual a la raíz cuadrada de doscientos cincuenta y cuatro, multiplicado por el coeficiente de adherencia, que se representa con la letra griega mu, multiplicado por la longitud de la huella en metros."
+   "t": "La velocidad, en kilómetros por hora, es igual a la raíz cuadrada de… doscientos cincuenta y cuatro, multiplicado por el coeficiente de adherencia, que se representa con la letra griega mu, multiplicado por la longitud de la huella en metros."
   },
   {
    "s": "A",
@@ -244,11 +268,11 @@
   },
   {
    "s": "B",
-   "t": "Es la representación gráfica del lugar, a escala o sin escala. Debe llevar la orientación, es decir, el norte; puntos de referencia fijos; medidas tomadas por triangulación o por coordenadas; posiciones finales, huellas, restos, señales y sentidos de circulación."
+   "t": "Es la representación gráfica del lugar, a escala o sin escala. Debe llevar la orientación, es decir, el norte. Puntos de referencia fijos. Medidas tomadas por triangulación o por coordenadas. Y posiciones finales, huellas, restos, señales y sentidos de circulación."
   },
   {
    "s": "B",
-   "t": "Se distingue el croquis de campo, hecho en el lugar, y el croquis definitivo o a escala, que se hace después en dependencias."
+   "t": "Se distinguen dos. El croquis de campo, hecho en el lugar. Y el croquis definitivo, o a escala, que se hace después en dependencias."
   },
   {
    "s": "A",
@@ -256,11 +280,15 @@
   },
   {
    "s": "B",
-   "t": "Artículo setecientos setenta de la Ley de Enjuiciamiento Criminal. Es examinar el lugar, los vehículos y las víctimas: estado de la vía, señales, visibilidad, meteorología."
+   "t": "Artículo setecientos setenta de la Ley de Enjuiciamiento Criminal. Es examinar el lugar, los vehículos y las víctimas. Estado de la vía, señales, visibilidad, meteorología."
   },
   {
    "s": "B",
-   "t": "Y las huellas: de frenada, derrape, arrastre, rodadura e impacto. Los restos: cristales, pintura, líquidos. Los daños y las posiciones finales. Todo con reportaje fotográfico en planos generales, medios y de detalle, preservando la escena y la cadena de custodia."
+   "t": "Y las huellas: de frenada, derrape, arrastre, rodadura e impacto. Los restos: cristales, pintura, líquidos. Los daños y las posiciones finales."
+  },
+  {
+   "s": "B",
+   "t": "Todo con reportaje fotográfico en planos generales, medios y de detalle. Preservando la escena y la cadena de custodia."
   },
   {
    "s": "A",
@@ -268,7 +296,7 @@
   },
   {
    "s": "B",
-   "t": "Si solo hay daños materiales y no hay infracción penal, basta un parte o informe administrativo de accidente, que es muy útil para las aseguradoras. No hace falta atestado penal."
+   "t": "Si solo hay daños materiales y no hay infracción penal, basta un parte o informe administrativo de accidente. Es muy útil para las aseguradoras. No hace falta atestado penal."
   },
   {
    "s": "A",
@@ -276,7 +304,7 @@
   },
   {
    "s": "B",
-   "t": "Para las víctimas: «un mes para morir, un día para ser grave». Treinta días para contar como fallecido y más de veinticuatro horas de hospital para ser herido grave."
+   "t": "Para las víctimas: «un mes para morir, un día para ser grave». Treinta días para contar como fallecido. Y más de veinticuatro horas de hospital para ser herido grave."
   },
   {
    "s": "A",
@@ -284,7 +312,7 @@
   },
   {
    "s": "B",
-   "t": "Piensa en «Pe, De, Ce», como el abecedario desordenado: Percepción, Decisión y Conflicto. Primero ves, luego decides, luego chocas."
+   "t": "Piensa en «Pe, De, Ce», como el abecedario desordenado. Percepción, Decisión y Conflicto. Primero ves, luego decides… y luego chocas."
   },
   {
    "s": "A",
@@ -292,7 +320,7 @@
   },
   {
    "s": "B",
-   "t": "«Doscientos cincuenta y cuatro, por mu, por la huella, y raíz». Imagina el número doscientos cincuenta y cuatro pintado en el asfalto junto a la marca de frenada."
+   "t": "«Doscientos cincuenta y cuatro, por mu, por la huella, y raíz». Imagina el número doscientos cincuenta y cuatro pintado en el asfalto, junto a la marca de frenada."
   },
   {
    "s": "A",
@@ -308,19 +336,19 @@
   },
   {
    "s": "B",
-   "t": "Fallecido, hasta treinta días. Herido grave, más de veinticuatro horas de hospitalización. Factor causal más frecuente, el humano."
+   "t": "Fallecido: hasta treinta días. Herido grave: más de veinticuatro horas de hospitalización. Factor causal más frecuente: el humano."
   },
   {
    "s": "B",
-   "t": "Actuación básica, PAS: Proteger, Avisar, Socorrer. Vehículo policial, antes del accidente, protegiendo la zona. Obligaciones de los implicados, artículo ciento veintinueve del Reglamento General de Circulación."
+   "t": "Actuación básica, PAS: Proteger, Avisar, Socorrer. Vehículo policial: antes del accidente, protegiendo la zona. Obligaciones de los implicados: artículo ciento veintinueve del Reglamento General de Circulación."
   },
   {
    "s": "B",
-   "t": "Atestado, valor de denuncia, artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. La Policía Local instruye atestados de accidentes en casco urbano."
+   "t": "Atestado: valor de denuncia, artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. Y la Policía Local instruye atestados de accidentes en casco urbano."
   },
   {
    "s": "B",
-   "t": "El choque ocurre en la fase de conflicto. El punto a partir del cual el accidente es inevitable es el punto de no escape. En el croquis se mide por triangulación o coordenadas desde puntos de referencia. Y abandonar el lugar con víctimas, artículo trescientos ochenta y dos bis del Código Penal."
+   "t": "El choque ocurre en la fase de conflicto. El punto a partir del cual el accidente es inevitable es el punto de no escape. En el croquis se mide por triangulación o coordenadas desde puntos de referencia. Y abandonar el lugar con víctimas: artículo trescientos ochenta y dos bis del Código Penal."
   },
   {
    "s": "A",
@@ -336,7 +364,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B, valor de denuncia, artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal."
+   "t": "Piénsalo… La B, valor de denuncia. Artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal."
   },
   {
    "s": "A",
@@ -344,7 +372,7 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La C, la fase de conflicto, que llega hasta la posición final."
+   "t": "Piénsalo… La C, la fase de conflicto. Que llega hasta la posición final."
   },
   {
    "s": "A",
@@ -352,11 +380,11 @@
   },
   {
    "s": "B",
-   "t": "Piénsalo… La B. Antes del accidente, con las luces de emergencia, para proteger a víctimas y agentes."
+   "t": "Piénsalo… La B. Antes del accidente, con las luces de emergencia. Para proteger a víctimas y agentes."
   },
   {
    "s": "A",
-   "t": "Hasta aquí el tema treinta y siete. Recuerda: proteger, avisar y socorrer. Nos oímos en el siguiente."
+   "t": "Hasta aquí el tema treinta y siete. Recuerda: proteger, avisar y socorrer. ¡Nos oímos en el siguiente!"
   }
  ]
 }
