@@ -29,6 +29,7 @@ jobs:
       - name: Release
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh release view podcast-pl >/dev/null 2>&1 || gh release create podcast-pl --title "Podcast Policía Local" --notes "Episodios en MP3 del podcast de la app de Policía Local."
+      - run: git config user.name "github-actions[bot]" && git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
       - name: Generar episodios
         env: { GH_TOKEN: '${{ github.token }}' }
         run: python policia/podcast/tts.py ${{ inputs.only }}

@@ -1,0 +1,362 @@
+{
+ "id": "T19",
+ "title": "Policía Judicial, atestado y registro",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Hola, bienvenidos a Opopodcast, Policía Local de la Comunitat Valenciana. Tema diecinueve: la Ley de Enjuiciamiento Criminal, primera parte. Policía Judicial, comprobación del delito, atestado, entrada y registro e inspección ocular. Soy Laura."
+  },
+  {
+   "s": "B",
+   "t": "Y yo, Marcos. Este es el tema más práctico del bloque. Cada vez que hacéis un atestado, protegéis el lugar de un robo o entráis en una casa, estáis aplicando lo que vamos a contar."
+  },
+  {
+   "s": "A",
+   "t": "Seguimos el esquema: Policía Judicial, Policía Local como Policía Judicial, comprobación del delito, atestado, entrada y registro, e inspección ocular."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos por la base constitucional."
+  },
+  {
+   "s": "B",
+   "t": "El artículo ciento veintiséis de la Constitución Española: la Policía Judicial depende de los Jueces, de los Tribunales y del Ministerio Fiscal en sus funciones de averiguación del delito y descubrimiento y aseguramiento del delincuente."
+  },
+  {
+   "s": "A",
+   "t": "¿Y quién hace de Policía Judicial?"
+  },
+  {
+   "s": "B",
+   "t": "La Ley Orgánica del Poder Judicial, en su artículo quinientos cuarenta y siete, dice que esa función corresponde, cuando sean requeridos, a todos los miembros de las Fuerzas y Cuerpos de Seguridad, dependan del Estado, de las comunidades autónomas o de las Entidades Locales. Y el quinientos cuarenta y ocho crea unidades de Policía Judicial."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la Ley de Fuerzas y Cuerpos de Seguridad?"
+  },
+  {
+   "s": "B",
+   "t": "La Ley Orgánica dos de mil novecientos ochenta y seis, en su artículo veintinueve, distingue. En el punto uno, la Policía Judicial en sentido estricto la ejercen las Fuerzas y Cuerpos de Seguridad del Estado mediante unidades. Y en el punto dos, las policías autonómicas y locales son colaboradoras de las del Estado en funciones de Policía Judicial."
+  },
+  {
+   "s": "A",
+   "t": "Y hay un reglamento."
+  },
+  {
+   "s": "B",
+   "t": "El Real Decreto setecientos sesenta y nueve de mil novecientos ochenta y siete, sobre regulación de la Policía Judicial. Su artículo primero dice que las funciones generales de policía judicial corresponden a todos los miembros de las Fuerzas y Cuerpos de Seguridad, cualquiera que sea su naturaleza y dependencia."
+  },
+  {
+   "s": "B",
+   "t": "Y el artículo cuarto, clave: todos practicarán por propia iniciativa las primeras diligencias de prevención y aseguramiento en cuanto tengan noticia del delito, dando cuenta al juez o al fiscal."
+  },
+  {
+   "s": "A",
+   "t": "Y las unidades orgánicas."
+  },
+  {
+   "s": "B",
+   "t": "Se constituyen en el Cuerpo Nacional de Policía y en la Guardia Civil."
+  },
+  {
+   "s": "A",
+   "t": "Segundo apartado: la Policía Local como Policía Judicial. ¿Qué dice nuestra ley?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo cincuenta y tres punto uno de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad nos da tres letras clave. La letra c, instruir atestados por accidentes de circulación dentro del casco urbano. La letra e, participar en las funciones de Policía Judicial en la forma del artículo veintinueve punto dos. Y la letra g, efectuar diligencias de prevención para evitar delitos, en el marco de las Juntas Locales de Seguridad."
+  },
+  {
+   "s": "A",
+   "t": "Y en la Comunitat Valenciana."
+  },
+  {
+   "s": "B",
+   "t": "La Ley diecisiete de dos mil diecisiete, de coordinación de policías locales de la Comunitat Valenciana, recoge esas mismas funciones. Además, mediante convenios con el Ministerio del Interior, muchas policías locales instruyen atestados por otros delitos, según lo que diga el convenio de cada municipio."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuáles son las primeras diligencias?"
+  },
+  {
+   "s": "B",
+   "t": "Las del artículo trece de la Ley de Enjuiciamiento Criminal. Primero, proteger a los ofendidos o perjudicados y a sus familiares. Segundo, consignar las pruebas que puedan desaparecer. Tercero, recoger y custodiar lo que sirva para comprobar el delito e identificar al autor. Y cuarto, detener, en su caso, a los presuntos responsables."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el agente encubierto?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo doscientos ochenta y dos bis: solo funcionarios de Policía Judicial autorizados por el juez de instrucción o el Ministerio Fiscal, en delincuencia organizada. No es función ordinaria de la Policía Local."
+  },
+  {
+   "s": "A",
+   "t": "Tercer apartado: comprobación del delito y averiguación del delincuente."
+  },
+  {
+   "s": "B",
+   "t": "El artículo doscientos ochenta y dos fija la obligación general: averiguar los delitos públicos de su territorio, practicar las diligencias necesarias para comprobarlos y descubrir a los autores, y recoger los efectos, instrumentos o pruebas cuya desaparición sea peligrosa, poniéndolos a disposición judicial."
+  },
+  {
+   "s": "B",
+   "t": "En los delitos privados o semipúblicos, solo si se les requiere. Y también deben informar a la víctima de sus derechos y valorar sus circunstancias para proponer medidas de protección."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cuándo hay que avisar al juez?"
+  },
+  {
+   "s": "B",
+   "t": "El doscientos ochenta y cuatro dice que, en cuanto conozcan un delito público, lo comunicarán al juez o al fiscal, si pueden hacerlo sin dejar de practicar las diligencias de prevención."
+  },
+  {
+   "s": "A",
+   "t": "Y hay una excepción muy preguntada."
+  },
+  {
+   "s": "B",
+   "t": "El doscientos ochenta y cuatro punto dos. Si no hay autor conocido, la Policía conserva el atestado a disposición del fiscal y del juez, sin enviarlo. Salvo en tres casos. Primero, delitos contra la vida, la integridad física, la libertad e indemnidad sexuales o de corrupción."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, que se practique alguna diligencia después de setenta y dos horas desde la apertura del atestado y tenga resultado. Y tercero, que el fiscal o el juez pidan la remisión."
+  },
+  {
+   "s": "A",
+   "t": "Ejemplo."
+  },
+  {
+   "s": "B",
+   "t": "Os denuncian el robo de una bici en Sagunto sin ningún sospechoso. El atestado se queda en jefatura. Pero si a los cuatro días aparece la bici en una tienda de segunda mano, esa diligencia con resultado obliga a remitirlo."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si llega el juez al lugar?"
+  },
+  {
+   "s": "B",
+   "t": "El doscientos ochenta y seis dice que la Policía cesa en sus diligencias y le entrega lo actuado. Y el doscientos ochenta y siete, que debe cumplir las órdenes del juez y del fiscal."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué más regula la ley aquí?"
+  },
+  {
+   "s": "B",
+   "t": "El cuerpo del delito, artículos trescientos treinta y cuatro y siguientes: recogida de armas, instrumentos y efectos, la cadena de custodia, levantamiento del cadáver, autopsia y análisis de ADN. Y la identidad del delincuente, con el reconocimiento en rueda."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la flagrancia?"
+  },
+  {
+   "s": "B",
+   "t": "La define el artículo setecientos noventa y cinco punto uno, regla primera. Es flagrante el delito que se está cometiendo o se acaba de cometer cuando el autor es sorprendido en el acto. También el perseguido inmediatamente después, si no se le pierde de vista, y el sorprendido poco después con efectos o vestigios que permitan presumir su participación."
+  },
+  {
+   "s": "A",
+   "t": "Y en el procedimiento abreviado."
+  },
+  {
+   "s": "B",
+   "t": "El setecientos setenta: la Policía acude de inmediato, pide asistencia sanitaria, acompaña al levantamiento del cadáver, recoge efectos, toma datos de testigos e interviene vehículos. Y en el juicio rápido, artículo setecientos noventa y seis, cita en el juzgado de guardia al investigado no detenido, a testigos y ofendidos."
+  },
+  {
+   "s": "A",
+   "t": "Cuarto apartado: el atestado. ¿Qué es?"
+  },
+  {
+   "s": "B",
+   "t": "El documento oficial en el que la Policía Judicial refleja las diligencias practicadas para averiguar y comprobar un delito. Lo regulan los artículos doscientos noventa y dos a doscientos noventa y ocho."
+  },
+  {
+   "s": "A",
+   "t": "Vamos artículo por artículo."
+  },
+  {
+   "s": "B",
+   "t": "Doscientos noventa y dos: se especifican con la mayor exactitud los hechos, insertando declaraciones e informes. Doscientos noventa y tres: lo firma quien lo extiende, y también las personas presentes, peritos y testigos; si no quieren o no pueden, se hace constar. Doscientos noventa y cuatro: si no se puede redactar, se sustituye por una relación verbal circunstanciada."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo doscientos noventa y cinco: no pueden pasar más de veinticuatro horas sin dar conocimiento al juez o al fiscal de las diligencias practicadas, salvo fuerza mayor."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué valor tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo doscientos noventa y siete: el atestado tiene valor de denuncia. Y las declaraciones de los agentes sobre hechos de conocimiento propio tienen valor de declaraciones testificales. Por eso en el juicio os citarán como testigos."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si hay detenido?"
+  },
+  {
+   "s": "B",
+   "t": "El atestado debe reflejar el lugar y la hora de la detención y de la puesta a disposición judicial o en libertad. Ejemplo: un accidente con heridos en el centro de Alicante. Lo instruye la Policía Local, porque es casco urbano, con su inspección ocular, declaraciones, pruebas de alcohol y croquis."
+  },
+  {
+   "s": "A",
+   "t": "Quinto apartado: entrada y registro. Partimos de la Constitución."
+  },
+  {
+   "s": "B",
+   "t": "Artículo dieciocho punto dos: el domicilio es inviolable. Solo se puede entrar con consentimiento del titular, con resolución judicial o en caso de flagrante delito. Son las tres llaves de la puerta."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué es domicilio para la ley?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo quinientos cincuenta y cuatro de la Ley de Enjuiciamiento Criminal: los palacios reales, el edificio o lugar cerrado destinado principalmente a vivienda y sus dependencias, los buques mercantes nacionales y, para las personas jurídicas investigadas, su centro de dirección."
+  },
+  {
+   "s": "B",
+   "t": "Y el quinientos cincuenta y siete aclara que los bares, hostales y similares no son domicilio de los clientes de paso, pero sí de quien los regenta y vive allí con su familia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los lugares públicos?"
+  },
+  {
+   "s": "B",
+   "t": "Edificios oficiales, locales de reunión o recreo y otros lugares cerrados que no sean domicilio. Ahí no rige la protección del domicilio: basta avisar al responsable."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo es la resolución judicial?"
+  },
+  {
+   "s": "B",
+   "t": "Un auto motivado, que se puede practicar de día o de noche, y que se notifica al interesado. Y el consentimiento debe ser libre, del titular, expreso o tácito pero inequívoco."
+  },
+  {
+   "s": "A",
+   "t": "¿Cuándo puede entrar la Policía sin mandamiento?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo quinientos cincuenta y tres prevé cuatro casos. Primero, cuando hay mandamiento de prisión. Segundo, flagrante delito. Tercero, cuando el delincuente perseguido inmediatamente se oculta en una casa. Y cuarto, en casos de excepcional urgencia, terrorismo o bandas armadas. Siempre dando cuenta inmediata al juez."
+  },
+  {
+   "s": "A",
+   "t": "¿Y por razones de emergencia?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo quince de la Ley Orgánica cuatro de dos mil quince, de Protección de la Seguridad Ciudadana: se puede entrar sin autorización para evitar daños inminentes y graves a personas o cosas, en catástrofe, calamidad, ruina inminente u otros casos de extrema y urgente necesidad. Ejemplo: sale humo de un piso en Xàtiva y se oyen gritos. Entráis."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se practica el registro?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo quinientos sesenta y nueve: en presencia del interesado o su representante; si no, de un familiar mayor de edad; y si no, de dos testigos vecinos. También asiste el Letrado de la Administración de Justicia o quien lo sustituya. Si llega la noche y es domicilio, se pregunta si se permite continuar; si no, se suspende y se vigila el lugar. Se evitan daños innecesarios y se levanta acta firmada por todos."
+  },
+  {
+   "s": "A",
+   "t": "Último apartado: la inspección ocular."
+  },
+  {
+   "s": "B",
+   "t": "Artículos trescientos veintiséis a trescientos treinta y tres. Su finalidad es comprobar el lugar del delito y recoger vestigios. Si el delito deja vestigios o pruebas materiales, se recogen y conservan para el juicio, y si hay huellas o restos biológicos, con garantía de la cadena de custodia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no se pueden recoger?"
+  },
+  {
+   "s": "B",
+   "t": "El trescientos veintisiete manda describir el lugar, los objetos, los rastros y las huellas con la mayor exactitud. El trescientos treinta, si no hay huellas, averiguar si se han borrado y por qué. Y el trescientos treinta y tres permite levantar planos, hacer fotografías y grabaciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y en la práctica?"
+  },
+  {
+   "s": "B",
+   "t": "Proteger y acordonar el lugar, impedir el acceso, no tocar nada, avisar a Policía Científica, anotar quién estaba presente y levantar acta de inspección ocular, que va al atestado. En un robo en una joyería de Elda, lo primero es la cinta y que nadie pise el cristal."
+  },
+  {
+   "s": "A",
+   "t": "Trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, el ciento veintiséis de la Constitución: imagina un juez con un uno, un dos y un seis en la toga. Depende de Jueces, Tribunales y Fiscal."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, en el artículo cincuenta y tres de nuestra ley, la letra c es de circulación, la e de enjuiciar, es decir, Policía Judicial, y la g de guardar, prevenir."
+  },
+  {
+   "s": "B",
+   "t": "Tercero, el atestado: veinticuatro horas para avisar, valor de denuncia, y si no hay autor, setenta y dos horas. Un día para avisar, tres días para la diligencia."
+  },
+  {
+   "s": "B",
+   "t": "Y cuarto, los testigos del registro: interesado, familiar mayor de edad o dos vecinos. Como los dos vecinos de rellano que todo lo ven."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Policía Judicial: artículo ciento veintiséis de la Constitución Española. La Policía Local es colaboradora de las Fuerzas y Cuerpos de Seguridad del Estado, artículo veintinueve punto dos. Instruye atestados de tráfico en el casco urbano, artículo cincuenta y tres punto uno, letra c. El reglamento es el Real Decreto setecientos sesenta y nueve de mil novecientos ochenta y siete."
+  },
+  {
+   "s": "B",
+   "t": "Atestado: comunicación en veinticuatro horas salvo fuerza mayor, artículo doscientos noventa y cinco. Valor de denuncia, y los agentes declaran como testigos, artículo doscientos noventa y siete. Sin autor conocido, se remite si hay diligencia con resultado pasadas setenta y dos horas. Si no puede redactarse, relación verbal circunstanciada."
+  },
+  {
+   "s": "B",
+   "t": "Domicilio: artículo quinientos cincuenta y cuatro. Entrada sin mandamiento por flagrancia o persecución: quinientos cincuenta y tres. Dos vecinos como testigos: quinientos sesenta y nueve. Ruina inminente o catástrofe: artículo quince de la Ley de Seguridad Ciudadana. Inspección ocular: trescientos veintiséis a trescientos treinta y tres. Y la flagrancia, en el setecientos noventa y cinco."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Qué carácter tiene la Policía Local en funciones de Policía Judicial? A, Policía Judicial en sentido estricto. B, colaboradora de las Fuerzas y Cuerpos de Seguridad del Estado. C, ninguno."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, artículo veintinueve punto dos de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. Plazo máximo para dar conocimiento al juez de las diligencias. A, doce horas. B, veinticuatro horas. C, setenta y dos horas."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, veinticuatro horas salvo fuerza mayor, artículo doscientos noventa y cinco."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿Qué valor tiene el atestado? A, prueba plena. B, valor de denuncia. C, sentencia."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, artículo doscientos noventa y siete."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. En un registro sin interesado ni familiar, ¿quién debe estar? A, dos testigos vecinos. B, un notario. C, el alcalde."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A, dos testigos vecinos, artículo quinientos sesenta y nueve."
+  },
+  {
+   "s": "A",
+   "t": "Hasta aquí el tema diecinueve. Gracias por escuchar y nos vemos en la segunda parte."
+  }
+ ]
+}

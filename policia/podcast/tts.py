@@ -62,3 +62,7 @@ for f in sorted(glob.glob(os.path.join(D, 'scripts', 'T*.json'))):
         idx[tid] = {'title': ep['title'], 'dur': round(dur), 'hash': h, 'url': f'https://github.com/{REPO}/releases/download/{REL}/{tid}.mp3'}
         json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1, sort_keys=True)
         print('   ', tid, round(dur), 's', flush=True)
+        if os.environ.get('GITHUB_ACTIONS'):  # publica cada episodio en cuanto está listo
+            subprocess.run(['git', 'add', IDX]); subprocess.run(['git', 'commit', '-qm', f'podcast: {tid}'])
+            for _ in range(3):
+                if subprocess.run(['git', 'pull', '-q', '--rebase']).returncode == 0 and subprocess.run(['git', 'push', '-q']).returncode == 0: break

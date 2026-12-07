@@ -1,0 +1,442 @@
+{
+ "id": "T21",
+ "title": "El procedimiento administrativo y sus recursos",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema veintiuno: el procedimiento administrativo y sus recursos. Yo soy Laura."
+  },
+  {
+   "s": "B",
+   "t": "Y yo soy Marcos. Hoy toca un tema muy de plazos, así que vamos a ir despacio y con ejemplos."
+  },
+  {
+   "s": "A",
+   "t": "¿Por qué le importa esto a un policía local?"
+  },
+  {
+   "s": "B",
+   "t": "Porque cada denuncia que pones por una ordenanza acaba dentro de un procedimiento administrativo. Si sabes cómo funciona, sabes por qué tu acta vale tanto y qué puede recurrir el vecino."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos por el marco jurídico. ¿Qué dice la Constitución Española?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo ciento cinco, letra c, dice que la ley regulará el procedimiento para dictar actos administrativos, garantizando, cuando proceda, la audiencia del interesado. Y el artículo ciento cuarenta y nueve punto uno, regla decimoctava, da al Estado la competencia exclusiva sobre el procedimiento administrativo común y sobre el sistema de responsabilidad de todas las Administraciones."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las leyes?"
+  },
+  {
+   "s": "B",
+   "t": "Dos leyes de dos mil quince. La Ley treinta y nueve de dos mil quince, del Procedimiento Administrativo Común, que mira hacia fuera, a la relación con el ciudadano. Y la Ley cuarenta de dos mil quince, de Régimen Jurídico del Sector Público, que mira hacia dentro, a la organización. Ambas entraron en vigor el dos de octubre de dos mil dieciséis."
+  },
+  {
+   "s": "A",
+   "t": "¿Y para llevar a la Administración a juicio?"
+  },
+  {
+   "s": "B",
+   "t": "La Ley veintinueve de mil novecientos noventa y ocho, reguladora de la Jurisdicción Contencioso-administrativa."
+  },
+  {
+   "s": "A",
+   "t": "¿Quién es interesado en un procedimiento?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo cuatro de la Ley treinta y nueve dice tres cosas. Primero, quien lo promueve como titular de derechos o intereses legítimos. Segundo, quien, sin haberlo iniciado, tiene derechos que pueden resultar afectados. Y tercero, quien tiene intereses legítimos afectados y se persona antes de la resolución definitiva."
+  },
+  {
+   "s": "A",
+   "t": "Ahora, la obligación de resolver."
+  },
+  {
+   "s": "B",
+   "t": "Artículo veintiuno. La Administración está obligada a dictar resolución expresa y a notificarla. El plazo máximo es el que fije la norma del procedimiento, pero no puede pasar de seis meses salvo que lo diga una ley o el Derecho de la Unión Europea. Y si la norma no fija plazo, son tres meses."
+  },
+  {
+   "s": "A",
+   "t": "O sea, seis como techo y tres por defecto."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Y si no resuelve a tiempo, entra en juego el silencio administrativo, artículos veinticuatro y veinticinco."
+  },
+  {
+   "s": "A",
+   "t": "Cuéntalo fácil."
+  },
+  {
+   "s": "B",
+   "t": "Si el procedimiento lo inició el vecino con una solicitud, la regla general es silencio estimatorio: se entiende que le dicen que sí. Pero hay excepciones con silencio negativo: el derecho de petición, la transferencia de facultades sobre dominio o servicio público, actividades que puedan dañar el medio ambiente, la responsabilidad patrimonial, los recursos y la revisión de oficio pedida por el interesado."
+  },
+  {
+   "s": "A",
+   "t": "Y hay una excepción a la excepción, ¿verdad?"
+  },
+  {
+   "s": "B",
+   "t": "Sí. Si alguien pone un recurso de alzada contra una desestimación por silencio, y ese recurso tampoco se resuelve, se entiende estimado. Dos silencios seguidos se convierten en un sí."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el procedimiento lo inició la Administración de oficio?"
+  },
+  {
+   "s": "B",
+   "t": "Si podía acabar reconociendo derechos, el silencio es desestimatorio. Y si era sancionador o de efectos desfavorables, se produce la caducidad."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con el cómputo de plazos, artículos veintinueve a treinta y tres."
+  },
+  {
+   "s": "B",
+   "t": "Si el plazo es en horas, son hábiles todas las horas de un día hábil. Si es en días, se entienden hábiles, y se excluyen sábados, domingos y festivos. Los días naturales solo cuando la norma lo diga expresamente. Y si es en meses o años, se cuenta de fecha a fecha."
+  },
+  {
+   "s": "A",
+   "t": "¿Se pueden ampliar?"
+  },
+  {
+   "s": "B",
+   "t": "Sí, artículo treinta y dos: hasta la mitad del plazo. Y la tramitación de urgencia, artículo treinta y tres, reduce los plazos a la mitad, salvo los de presentar solicitudes y recursos."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a las fases del procedimiento. La primera es la iniciación."
+  },
+  {
+   "s": "B",
+   "t": "De oficio, según el artículo cincuenta y ocho, se inicia por cuatro vías: propia iniciativa, orden superior, petición razonada de otros órganos o denuncia. Y a solicitud del interesado, artículo sesenta y seis. Si la solicitud está incompleta, el artículo sesenta y ocho le da diez días para subsanar, ampliables cinco más salvo en procesos selectivos o de concurrencia competitiva. Si no subsana, se le tiene por desistido."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las medidas provisionales?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo cincuenta y seis. En casos de urgencia pueden adoptarse incluso antes de iniciar el procedimiento, pero el acuerdo de iniciación debe confirmarlas, modificarlas o levantarlas, y debe dictarse en quince días."
+  },
+  {
+   "s": "A",
+   "t": "La instrucción."
+  },
+  {
+   "s": "B",
+   "t": "Alegaciones en cualquier momento anterior a la audiencia. Periodo de prueba, artículo setenta y siete, no inferior a diez días ni superior a treinta. Y aquí está la joya para nosotros: el artículo setenta y siete punto cinco."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué dice?"
+  },
+  {
+   "s": "B",
+   "t": "Que los hechos constatados por funcionarios con condición de autoridad, y formalizados en documento público, hacen prueba salvo que se acredite lo contrario. Tu acta tiene presunción de veracidad."
+  },
+  {
+   "s": "A",
+   "t": "¿Informes e información pública?"
+  },
+  {
+   "s": "B",
+   "t": "Los informes son facultativos y no vinculantes salvo que la norma diga otra cosa, y se emiten en diez días. La información pública, artículo ochenta y tres, dura no menos de veinte días."
+  },
+  {
+   "s": "A",
+   "t": "Y la audiencia del interesado, artículo ochenta y dos."
+  },
+  {
+   "s": "B",
+   "t": "Se hace una vez instruido el procedimiento e inmediatamente antes de redactar la propuesta de resolución. El plazo para alegar es de diez a quince días. Si el interesado dice que no va a alegar, el trámite se da por realizado. Y se puede prescindir de él cuando no hay otros hechos ni alegaciones que los del propio interesado."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué pasa si se omite?"
+  },
+  {
+   "s": "B",
+   "t": "Puede causar indefensión, y eso lleva a la anulabilidad. Si supone saltarse total y absolutamente el procedimiento, incluso a la nulidad."
+  },
+  {
+   "s": "A",
+   "t": "La finalización."
+  },
+  {
+   "s": "B",
+   "t": "Artículos ochenta y cuatro a noventa y cinco. Termina por resolución, desistimiento, renuncia, caducidad o imposibilidad material sobrevenida. Y la caducidad a instancia de parte: si el procedimiento se para por culpa del interesado, se le advierte y a los tres meses caduca."
+  },
+  {
+   "s": "A",
+   "t": "Y la ejecución."
+  },
+  {
+   "s": "B",
+   "t": "Los actos son ejecutivos. Los medios de ejecución forzosa del artículo cien son cuatro: apremio sobre el patrimonio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las notificaciones, artículos cuarenta a cuarenta y seis."
+  },
+  {
+   "s": "B",
+   "t": "La notificación se cursa en diez días desde que se dicta el acto. Debe llevar el texto íntegro, si pone fin a la vía administrativa, los recursos, el órgano y el plazo."
+  },
+  {
+   "s": "A",
+   "t": "¿Electrónica o en papel?"
+  },
+  {
+   "s": "B",
+   "t": "Preferentemente electrónica, y obligatoria para personas jurídicas y los demás sujetos del artículo catorce punto dos. En papel, si el interesado no está, puede recogerla cualquier persona mayor de catorce años que esté en el domicilio y se identifique."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si no hay nadie?"
+  },
+  {
+   "s": "B",
+   "t": "Segundo intento en los tres días siguientes, en hora distinta, con al menos tres horas de diferencia: si el primero fue antes de las tres de la tarde, el segundo después, y al revés."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la electrónica cuándo se entiende rechazada?"
+  },
+  {
+   "s": "B",
+   "t": "Si pasan diez días naturales desde que se pone a disposición sin que se acceda. Y si no se logra notificar, se publica un anuncio en el Boletín Oficial del Estado, en el Tablón Edictal Único."
+  },
+  {
+   "s": "A",
+   "t": "Siguiente bloque: invalidez y revisión de oficio. ¿Cuándo es nulo un acto?"
+  },
+  {
+   "s": "B",
+   "t": "El artículo cuarenta y siete punto uno enumera los casos de nulidad de pleno derecho. Primero, los que lesionan derechos y libertades susceptibles de amparo. Segundo, los dictados por órgano manifiestamente incompetente por razón de materia o territorio. Tercero, los de contenido imposible. Cuarto, los constitutivos de infracción penal o dictados como consecuencia de ella."
+  },
+  {
+   "s": "A",
+   "t": "Sigue."
+  },
+  {
+   "s": "B",
+   "t": "Quinto, los dictados prescindiendo total y absolutamente del procedimiento. Sexto, los actos por los que se adquieren facultades o derechos careciendo de requisitos esenciales. Y séptimo, los que diga una ley."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la anulabilidad?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo cuarenta y ocho: cualquier otra infracción del ordenamiento, incluida la desviación de poder."
+  },
+  {
+   "s": "A",
+   "t": "¿Cómo se revisan?"
+  },
+  {
+   "s": "B",
+   "t": "Los actos nulos, artículo ciento seis, en cualquier momento, de oficio o a petición del interesado, con dictamen favorable del Consejo de Estado o del órgano consultivo autonómico, que en la Comunitat Valenciana es el Consell Jurídic Consultiu. Si se inicia de oficio, caduca a los seis meses."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los anulables?"
+  },
+  {
+   "s": "B",
+   "t": "Si son favorables al interesado, la Administración los declara lesivos en el plazo de cuatro años desde que se dictaron, y después los impugna en el contencioso. En los Ayuntamientos, la lesividad la declara el Pleno."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los recursos administrativos. ¿Contra qué se recurre?"
+  },
+  {
+   "s": "B",
+   "t": "Contra resoluciones y actos de trámite cualificados, es decir, los que deciden el fondo, impiden continuar, o causan indefensión o perjuicio irreparable. Contra disposiciones generales, como una ordenanza, no cabe recurso administrativo."
+  },
+  {
+   "s": "A",
+   "t": "¿Recurrir suspende la multa?"
+  },
+  {
+   "s": "B",
+   "t": "No. Artículo ciento diecisiete: la interposición no suspende la ejecución, salvo que el órgano lo acuerde. Pero si se pide la suspensión y pasa un mes sin respuesta, se entiende suspendido."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los tres recursos. El de alzada."
+  },
+  {
+   "s": "B",
+   "t": "Artículos ciento veintiuno y ciento veintidós. Contra actos que no ponen fin a la vía administrativa, ante el superior jerárquico, aunque se puede presentar ante quien dictó el acto. Plazo para ponerlo: un mes si el acto es expreso, y en cualquier momento si no lo es. Plazo para resolver: tres meses."
+  },
+  {
+   "s": "A",
+   "t": "El de reposición."
+  },
+  {
+   "s": "B",
+   "t": "Artículos ciento veintitrés y ciento veinticuatro. Es potestativo, contra actos que sí ponen fin a la vía administrativa, y ante el mismo órgano que dictó el acto. Un mes para interponer y un mes para resolver. Si lo pones, no puedes ir al contencioso hasta que se resuelva o se desestime por silencio."
+  },
+  {
+   "s": "A",
+   "t": "Y el extraordinario de revisión."
+  },
+  {
+   "s": "B",
+   "t": "Contra actos firmes, ante el mismo órgano. Cuatro causas: error de hecho que resulte del propio expediente; aparición de documentos de valor esencial; documentos o testimonios declarados falsos por sentencia firme; y resolución dictada por prevaricación, cohecho, violencia, maquinación fraudulenta u otra conducta punible declarada por sentencia firme."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazos?"
+  },
+  {
+   "s": "B",
+   "t": "Por error de hecho, cuatro años desde la notificación. En las demás, tres meses desde que se conocen los documentos o desde la firmeza de la sentencia."
+  },
+  {
+   "s": "A",
+   "t": "Ahora el recurso contencioso-administrativo."
+  },
+  {
+   "s": "B",
+   "t": "Se recurren disposiciones generales, actos expresos y presuntos que pongan fin a la vía administrativa, la inactividad y la vía de hecho. Los recursos contra actos de las entidades locales van al juez de lo contencioso, salvo los de planeamiento urbanístico. Y las ordenanzas y reglamentos municipales van a la Sala de lo Contencioso del Tribunal Superior de Justicia."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazo?"
+  },
+  {
+   "s": "B",
+   "t": "Dos meses desde el día siguiente a la publicación de la disposición o a la notificación del acto expreso."
+  },
+  {
+   "s": "A",
+   "t": "¿Algún procedimiento especial?"
+  },
+  {
+   "s": "B",
+   "t": "El de protección de derechos fundamentales, artículos ciento catorce a ciento veintidós, preferente y sumario, con un plazo de diez días."
+  },
+  {
+   "s": "A",
+   "t": "Último bloque: la responsabilidad patrimonial."
+  },
+  {
+   "s": "B",
+   "t": "Se basa en el artículo ciento seis punto dos de la Constitución Española y en los artículos treinta y dos a treinta y siete de la Ley cuarenta de dos mil quince. La Administración responde de las lesiones causadas por el funcionamiento normal o anormal de los servicios públicos, salvo fuerza mayor."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué daño se indemniza?"
+  },
+  {
+   "s": "B",
+   "t": "Uno efectivo, evaluable económicamente e individualizado. Y que el particular no tenga el deber jurídico de soportar. Por ejemplo, un vecino de Elche se cae en una zanja sin señalizar en una obra municipal."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si el daño lo causa un agente?"
+  },
+  {
+   "s": "B",
+   "t": "El particular reclama directamente a la Administración, no al agente. Luego la Administración ejerce de oficio la acción de regreso contra el agente si hubo dolo, culpa o negligencia graves."
+  },
+  {
+   "s": "A",
+   "t": "¿Plazos?"
+  },
+  {
+   "s": "B",
+   "t": "Un año para reclamar desde el hecho o desde que se manifiesta el daño. En daños físicos o psíquicos, desde la curación o desde que se determinan las secuelas. La Administración tiene seis meses para resolver, y si no lo hace, el silencio es desestimatorio. Y la resolución pone fin a la vía administrativa."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con los trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Primero, los recursos: alzada, uno y tres, porque sube al jefe y tarda más. Reposición, uno y uno, porque se queda en el mismo despacho. Revisión, cuatro años o tres meses."
+  },
+  {
+   "s": "A",
+   "t": "Segundo truco."
+  },
+  {
+   "s": "B",
+   "t": "La audiencia, de diez a quince, como una quincena corta. La prueba, de diez a treinta, un mes como mucho. La información pública, veinte días como mínimo."
+  },
+  {
+   "s": "A",
+   "t": "Tercero."
+  },
+  {
+   "s": "B",
+   "t": "Catorce años para recoger la notificación y diez días naturales para la electrónica. Piensa: el chaval de catorce recoge la carta, y el correo electrónico caduca en diez días de calendario."
+  },
+  {
+   "s": "A",
+   "t": "Y cuarto."
+  },
+  {
+   "s": "B",
+   "t": "Responsabilidad patrimonial: un año para quejarte y medio año para que te contesten. Y si no te contestan, es que no."
+  },
+  {
+   "s": "A",
+   "t": "Repaso de lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Plazo para resolver si la norma no lo fija, tres meses; máximo fijado por norma, seis meses. Audiencia, entre diez y quince días. Notificación cursada en diez días. Edad mínima para recoger en papel, catorce años. Electrónica rechazada a los diez días naturales."
+  },
+  {
+   "s": "A",
+   "t": "Sigue."
+  },
+  {
+   "s": "B",
+   "t": "Prueba entre diez y treinta días. Información pública, no menos de veinte. Lesividad, cuatro años, la declara el Pleno. Alzada se resuelve en tres meses. Reposición, un mes y un mes. Revisión por error de hecho, cuatro años. Contencioso contra acto expreso, dos meses. Y reclamar responsabilidad patrimonial, un año."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Primera pregunta. Si la norma de un procedimiento no fija plazo para resolver, ¿cuál es? A, un mes. B, tres meses. C, seis meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La respuesta es la B, tres meses, artículo veintiuno de la Ley treinta y nueve de dos mil quince. Seis meses es el techo que puede fijar la norma."
+  },
+  {
+   "s": "A",
+   "t": "Segunda. ¿Quién declara la lesividad de un acto en un Ayuntamiento? A, el Alcalde. B, la Junta de Gobierno Local. C, el Pleno."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, el Pleno, por la Ley de Bases de Régimen Local. Y el plazo es de cuatro años desde que se dictó el acto."
+  },
+  {
+   "s": "A",
+   "t": "Tercera. ¿Cuál es el plazo del trámite de audiencia? A, entre cinco y diez días. B, entre diez y quince días. C, entre quince y treinta días."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, entre diez y quince días, artículo ochenta y dos. Se hace justo antes de la propuesta de resolución."
+  },
+  {
+   "s": "A",
+   "t": "Cuarta. ¿Plazo para interponer el recurso contencioso contra un acto expreso? A, un mes. B, dos meses. C, tres meses."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, dos meses desde el día siguiente a la notificación o publicación."
+  },
+  {
+   "s": "A",
+   "t": "Pues hasta aquí el tema veintiuno. Repasa los plazos en voz alta y nos oímos en el siguiente episodio."
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "T37",
+ "title": "Accidentes de tráfico y actuación policial",
+ "lines": [
+  {
+   "s": "A",
+   "t": "Esto es Opopodcast, Policía Local de la Comunitat Valenciana. Tema treinta y siete: accidentes de tráfico y actuación policial. Soy Laura."
+  },
+  {
+   "s": "B",
+   "t": "Y yo Marcos. Hoy vemos qué es un accidente, sus causas, clases y fases, qué deben hacer los implicados y, sobre todo, cómo actúa la patrulla y qué documentos redacta."
+  },
+  {
+   "s": "A",
+   "t": "Porque en casco urbano, los accidentes los atiende y los instruye la Policía Local."
+  },
+  {
+   "s": "B",
+   "t": "Así es. Lo dice el artículo cincuenta y tres de la Ley Orgánica de Fuerzas y Cuerpos de Seguridad: a la Policía Local le corresponde instruir atestados por accidentes de circulación dentro del casco urbano."
+  },
+  {
+   "s": "A",
+   "t": "Empezamos por el concepto. ¿Qué es un accidente de tráfico?"
+  },
+  {
+   "s": "B",
+   "t": "Es un suceso imprevisto e involuntario, que ocurre en una vía abierta a la circulación pública, en el que está implicado al menos un vehículo en movimiento, y del que resultan víctimas, muertos o heridos, o daños materiales."
+  },
+  {
+   "s": "A",
+   "t": "Cuatro ideas: imprevisto, vía pública, vehículo en movimiento y víctimas o daños."
+  },
+  {
+   "s": "B",
+   "t": "Eso es. Si alguien choca a propósito, no es un accidente, es otra cosa. Y si pasa dentro de un garaje privado, tampoco es vía pública."
+  },
+  {
+   "s": "A",
+   "t": "¿Y cómo se clasifican las víctimas?"
+  },
+  {
+   "s": "B",
+   "t": "Según la orden del Ministerio del Interior sobre el registro de víctimas de accidentes, hay tres categorías. Fallecido es quien muere en el acto o dentro de los treinta días siguientes."
+  },
+  {
+   "s": "B",
+   "t": "Herido hospitalizado, o grave, es quien necesita hospitalización de más de veinticuatro horas. Y herido no hospitalizado, o leve, es el resto."
+  },
+  {
+   "s": "A",
+   "t": "Treinta días y veinticuatro horas, dos cifras de examen."
+  },
+  {
+   "s": "B",
+   "t": "Y dos conceptos más: accidente con víctimas es el que produce al menos un herido o un fallecido. Accidente mortal, el que causa al menos un fallecido en esos treinta días."
+  },
+  {
+   "s": "A",
+   "t": "Vamos con las causas."
+  },
+  {
+   "s": "B",
+   "t": "Se agrupan en tres factores. Primero, el factor humano, que es el más frecuente con muchísima diferencia, aproximadamente entre el setenta y el noventa por ciento de los casos: distracciones, velocidad inadecuada, alcohol y drogas, fatiga y sueño, inexperiencia y no respetar las normas."
+  },
+  {
+   "s": "B",
+   "t": "Segundo, el vehículo: neumáticos, frenos, alumbrado, mal mantenimiento. Y tercero, la vía y el entorno: trazado, firme, señalización, lluvia, visibilidad o animales."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las clases de accidente?"
+  },
+  {
+   "s": "B",
+   "t": "Por el lugar, urbano o interurbano, incluidas las travesías. Por el resultado, mortal, con heridos o solo con daños materiales. Por el número de implicados, simple si hay un solo vehículo, complejo si hay varios, y múltiple o en cadena."
+  },
+  {
+   "s": "A",
+   "t": "Y por tipología, que es lo más visual."
+  },
+  {
+   "s": "B",
+   "t": "Colisión es entre vehículos, y puede ser frontal, frontolateral, lateral, por alcance o múltiple. Choque es contra un obstáculo u objeto fijo, por ejemplo una farola. Atropello, a peatones o animales. Y también vuelco, salida de la vía, caída de moto o bicicleta, e incendio."
+  },
+  {
+   "s": "A",
+   "t": "Ojo con la diferencia entre colisión y choque."
+  },
+  {
+   "s": "B",
+   "t": "Sí: colisión, vehículo contra vehículo. Choque, vehículo contra algo fijo. Un coche que da por detrás a otro en un semáforo de Castellón es una colisión por alcance. Si se estrella contra un bolardo, es un choque."
+  },
+  {
+   "s": "A",
+   "t": "Ahora las fases del accidente."
+  },
+  {
+   "s": "B",
+   "t": "Son tres. Primera, la percepción: el usuario percibe, o pudo percibir, el peligro. Se distingue el punto de percepción posible, donde podía haberlo visto, y el punto de percepción real, donde de verdad lo vio."
+  },
+  {
+   "s": "B",
+   "t": "Segunda, la decisión: el conductor reacciona, frena o hace una maniobra. Aquí entra el tiempo de reacción, que ronda entre tres cuartos de segundo y un segundo. Y está el punto de no escape, a partir del cual el accidente ya es inevitable."
+  },
+  {
+   "s": "B",
+   "t": "Tercera, el conflicto: el contacto o choque, que es el punto clave o de conflicto, y todo lo que pasa después hasta la posición final de vehículos y víctimas."
+  },
+  {
+   "s": "A",
+   "t": "Percepción, decisión y conflicto. Y el choque se produce en la fase de conflicto."
+  },
+  {
+   "s": "B",
+   "t": "Exacto, eso cae."
+  },
+  {
+   "s": "A",
+   "t": "Siguiente apartado: obligaciones de los usuarios implicados. Artículo ciento veintinueve del Reglamento General de Circulación y artículo cincuenta y uno de la Ley de Tráfico."
+  },
+  {
+   "s": "B",
+   "t": "Todo usuario implicado en un accidente debe, primero, detenerse sin crear un nuevo peligro. Segundo, señalizar el lugar. Tercero, prestar auxilio a las víctimas. Cuarto, avisar a la autoridad o a sus agentes si hay heridos o muertos."
+  },
+  {
+   "s": "B",
+   "t": "Quinto, no modificar el estado de las cosas ni borrar huellas que sirvan para determinar la responsabilidad, salvo para auxiliar o evitar nuevos peligros. Y sexto, identificarse ante los demás implicados que lo pidan."
+  },
+  {
+   "s": "A",
+   "t": "¿Y los testigos?"
+  },
+  {
+   "s": "B",
+   "t": "Los usuarios que vean el accidente, aunque no estén implicados, deben auxiliar o avisar. Y recuerda que irse dejando víctimas puede ser delito: el abandono del lugar del accidente del artículo trescientos ochenta y dos bis del Código Penal, o la omisión del deber de socorro del ciento noventa y cinco."
+  },
+  {
+   "s": "A",
+   "t": "Llegamos a lo nuestro: la actuación de la Policía Local."
+  },
+  {
+   "s": "B",
+   "t": "La secuencia básica es la regla PAS: Proteger, Avisar y Socorrer. Y la desarrollamos en seis pasos."
+  },
+  {
+   "s": "A",
+   "t": "Paso uno, aproximación y protección."
+  },
+  {
+   "s": "B",
+   "t": "Se estaciona el vehículo policial antes del accidente, protegiendo la zona, con las luces prioritarias y de emergencia encendidas. Se valoran los riesgos: incendio, mercancías peligrosas, cables caídos, vehículos inestables. Y los agentes llevan chaleco reflectante."
+  },
+  {
+   "s": "A",
+   "t": "Antes del accidente, no después."
+  },
+  {
+   "s": "B",
+   "t": "Claro. El coche patrulla hace de escudo frente a los vehículos que llegan. Si lo pones detrás, el siguiente coche se mete de lleno en la zona."
+  },
+  {
+   "s": "A",
+   "t": "Paso dos, señalización."
+  },
+  {
+   "s": "B",
+   "t": "Conos, balizas luminosas y desvíos. Se regula el tráfico alternativo y, si hace falta, se corta la vía, que es competencia municipal en vías urbanas según el artículo siete de la Ley de Tráfico."
+  },
+  {
+   "s": "A",
+   "t": "Paso tres, aviso."
+  },
+  {
+   "s": "B",
+   "t": "Al uno uno dos, a los servicios sanitarios, a bomberos, a las grúas, y se comunica a la central."
+  },
+  {
+   "s": "A",
+   "t": "Paso cuatro, auxilio."
+  },
+  {
+   "s": "B",
+   "t": "Primeros auxilios. No se mueve a los heridos salvo peligro inminente, y no se le quita el casco a un motorista salvo necesidad vital. Se recogen los datos de los heridos y del hospital al que los trasladan."
+  },
+  {
+   "s": "A",
+   "t": "Paso cinco, investigación."
+  },
+  {
+   "s": "B",
+   "t": "Se identifica a conductores, vehículos, seguros y testigos. Se hacen pruebas de alcohol y drogas a los conductores implicados, como prevé el artículo veintiuno del Reglamento. Y se toman declaraciones."
+  },
+  {
+   "s": "A",
+   "t": "Y paso seis."
+  },
+  {
+   "s": "B",
+   "t": "Restablecer la circulación: retirada de vehículos y restos, y limpieza de la calzada. Por ejemplo, si hay aceite en una rotonda de Alzira, hay que limpiarlo antes de abrir."
+  },
+  {
+   "s": "A",
+   "t": "Último apartado: la documentación. Empezamos por el atestado."
+  },
+  {
+   "s": "B",
+   "t": "Lo regulan los artículos doscientos noventa y dos a doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. Es el documento en el que la Policía Judicial hace constar las diligencias practicadas para averiguar y comprobar los hechos: lo averiguado, las declaraciones, los informes y las circunstancias observadas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y qué valor tiene?"
+  },
+  {
+   "s": "B",
+   "t": "Valor de denuncia, según el artículo doscientos noventa y siete. Se remite a la autoridad judicial, y la policía no puede dejar pasar más de veinticuatro horas sin darle conocimiento de las diligencias, salvo fuerza mayor."
+  },
+  {
+   "s": "A",
+   "t": "¿Qué partes tiene un atestado de tráfico?"
+  },
+  {
+   "s": "B",
+   "t": "Diligencia de inicio o conocimiento, inspección ocular, identificación de implicados, vehículos y testigos, manifestaciones, pruebas de alcohol y drogas, informe técnico, croquis y reportaje fotográfico, y diligencias de remisión y entrega."
+  },
+  {
+   "s": "A",
+   "t": "El informe técnico."
+  },
+  {
+   "s": "B",
+   "t": "Es la reconstrucción del accidente: velocidades, trayectorias, puntos de percepción y de conflicto, y causas. Y hay una fórmula que cae: la velocidad a partir de la huella de frenada."
+  },
+  {
+   "s": "A",
+   "t": "Dila despacio."
+  },
+  {
+   "s": "B",
+   "t": "La velocidad, en kilómetros por hora, es igual a la raíz cuadrada de doscientos cincuenta y cuatro, multiplicado por el coeficiente de adherencia, que se representa con la letra griega mu, multiplicado por la longitud de la huella en metros."
+  },
+  {
+   "s": "A",
+   "t": "¿Y el croquis?"
+  },
+  {
+   "s": "B",
+   "t": "Es la representación gráfica del lugar, a escala o sin escala. Debe llevar la orientación, es decir, el norte; puntos de referencia fijos; medidas tomadas por triangulación o por coordenadas; posiciones finales, huellas, restos, señales y sentidos de circulación."
+  },
+  {
+   "s": "B",
+   "t": "Se distingue el croquis de campo, hecho en el lugar, y el croquis definitivo o a escala, que se hace después en dependencias."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la inspección ocular?"
+  },
+  {
+   "s": "B",
+   "t": "Artículo setecientos setenta de la Ley de Enjuiciamiento Criminal. Es examinar el lugar, los vehículos y las víctimas: estado de la vía, señales, visibilidad, meteorología."
+  },
+  {
+   "s": "B",
+   "t": "Y las huellas: de frenada, derrape, arrastre, rodadura e impacto. Los restos: cristales, pintura, líquidos. Los daños y las posiciones finales. Todo con reportaje fotográfico en planos generales, medios y de detalle, preservando la escena y la cadena de custodia."
+  },
+  {
+   "s": "A",
+   "t": "¿Y si solo hay chapa?"
+  },
+  {
+   "s": "B",
+   "t": "Si solo hay daños materiales y no hay infracción penal, basta un parte o informe administrativo de accidente, que es muy útil para las aseguradoras. No hace falta atestado penal."
+  },
+  {
+   "s": "A",
+   "t": "Pasamos a los trucos para memorizar."
+  },
+  {
+   "s": "B",
+   "t": "Para las víctimas: «un mes para morir, un día para ser grave». Treinta días para contar como fallecido y más de veinticuatro horas de hospital para ser herido grave."
+  },
+  {
+   "s": "A",
+   "t": "¿Y las fases?"
+  },
+  {
+   "s": "B",
+   "t": "Piensa en «Pe, De, Ce», como el abecedario desordenado: Percepción, Decisión y Conflicto. Primero ves, luego decides, luego chocas."
+  },
+  {
+   "s": "A",
+   "t": "¿Y la fórmula?"
+  },
+  {
+   "s": "B",
+   "t": "«Doscientos cincuenta y cuatro, por mu, por la huella, y raíz». Imagina el número doscientos cincuenta y cuatro pintado en el asfalto junto a la marca de frenada."
+  },
+  {
+   "s": "A",
+   "t": "Y la colisión y el choque."
+  },
+  {
+   "s": "B",
+   "t": "Colisión empieza por «co», de compañero: dos vehículos. Choque, contra la cosa fija."
+  },
+  {
+   "s": "A",
+   "t": "Lo que cae en el examen."
+  },
+  {
+   "s": "B",
+   "t": "Fallecido, hasta treinta días. Herido grave, más de veinticuatro horas de hospitalización. Factor causal más frecuente, el humano."
+  },
+  {
+   "s": "B",
+   "t": "Actuación básica, PAS: Proteger, Avisar, Socorrer. Vehículo policial, antes del accidente, protegiendo la zona. Obligaciones de los implicados, artículo ciento veintinueve del Reglamento General de Circulación."
+  },
+  {
+   "s": "B",
+   "t": "Atestado, valor de denuncia, artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal. La Policía Local instruye atestados de accidentes en casco urbano."
+  },
+  {
+   "s": "B",
+   "t": "El choque ocurre en la fase de conflicto. El punto a partir del cual el accidente es inevitable es el punto de no escape. En el croquis se mide por triangulación o coordenadas desde puntos de referencia. Y abandonar el lugar con víctimas, artículo trescientos ochenta y dos bis del Código Penal."
+  },
+  {
+   "s": "A",
+   "t": "Mini test. Pregunta uno. ¿Cuándo se considera herido grave a una víctima? A, si necesita hospitalización de más de veinticuatro horas. B, si necesita cualquier asistencia médica. C, si está de baja más de treinta días."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La A. Hospitalización de más de veinticuatro horas. Los treinta días son para considerarlo fallecido."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta dos. ¿Qué valor tiene el atestado? A, valor de prueba plena. B, valor de denuncia. C, valor de sentencia."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B, valor de denuncia, artículo doscientos noventa y siete de la Ley de Enjuiciamiento Criminal."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta tres. ¿En qué fase del accidente se produce el contacto entre vehículos? A, percepción. B, decisión. C, conflicto."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La C, la fase de conflicto, que llega hasta la posición final."
+  },
+  {
+   "s": "A",
+   "t": "Pregunta cuatro. Llegas a un accidente en una avenida. ¿Dónde colocas el vehículo policial? A, después del accidente, para no tapar. B, antes del accidente, protegiendo la zona. C, junto a los vehículos accidentados."
+  },
+  {
+   "s": "B",
+   "t": "Piénsalo… La B. Antes del accidente, con las luces de emergencia, para proteger a víctimas y agentes."
+  },
+  {
+   "s": "A",
+   "t": "Hasta aquí el tema treinta y siete. Recuerda: proteger, avisar y socorrer. Nos oímos en el siguiente."
+  }
+ ]
+}
