@@ -24,7 +24,7 @@ for i, (a, z, t) in enumerate(cues):
     print(f'{i+1:2d} {a:6.1f}s hueco {slot:4.1f}s voz {d:4.1f}s tempo {k:.2f}', flush=True)
     ins += ['-i', w]; fl.append(f'[{i}:a]atempo={k:.3f},adelay={int(a*1000)}:all=1[a{i}]')
 n = len(cues)
-fc = ';'.join(fl) + ';' + ''.join(f'[a{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad,atrim=0={dur(D+"/video.mp4")},loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000[out]'
+fc = ';'.join(fl) + ';' + ''.join(f'[a{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad,atrim=end={dur(D+"/video.mp4")},loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000[out]'
 subprocess.run(['ffmpeg', '-y', '-v', 'error'] + ins + ['-filter_complex', fc, '-map', '[out]', '-ac', '1', '/tmp/v/voz.wav'], check=True)
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{D}/video.mp4', '-i', '/tmp/v/voz.wav', '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', f'{D}/resultado.mp4'], check=True)
 print('ok', dur(f'{D}/resultado.mp4'))
