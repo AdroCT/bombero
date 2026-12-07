@@ -1,40 +1,68 @@
 name: Podcast Policía Local
 on:
   push:
-    paths: ['policia/podcast/scripts/**', 'policia/podcast/tts.py', '.github/workflows/podcast.yml']
+    paths: ['policia/podcast/scripts/**']
   workflow_dispatch:
     inputs:
-      only: { description: 'Temas a regenerar (p. ej. T01 T02); vacío = los cambiados', required: false }
-permissions:
-  contents: write
-concurrency: { group: podcast, cancel-in-progress: false }
+      only: { description: 'Temas a regrabar separados por espacios (vacío = los que han cambiado)', required: false }
+permissions: { contents: write }
+concurrency: { group: podcast, cancel-in-progress: true }
 jobs:
-  tts:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs: { eps: '${{ steps.p.outputs.eps }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, glob, hashlib, os
+          only = "${{ inputs.only }}".split()
+          idx = json.load(open('policia/podcast/index.json')) if os.path.exists('policia/podcast/index.json') else {}
+          eps = []
+          for f in sorted(glob.glob('policia/podcast/scripts/T*.json')):
+              ep = json.load(open(f)); tid = ep['id']
+              h = hashlib.sha1(json.dumps(ep, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+              if (only and tid in only) or (not only and (idx.get(tid, {}).get('hash') != h or idx.get(tid, {}).get('v') != 'xtts')): eps.append(tid)
+          print('eps=' + json.dumps(eps))
+          PY
+          cat "$GITHUB_OUTPUT"
+  tts:
+    needs: plan
+    if: needs.plan.outputs.eps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { ep: '${{ fromJSON(needs.plan.outputs.eps) }}' } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: '3.11' }
+        with: { python-version: '3.11', cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q piper-tts
-      - name: Voces
-        run: |
-          mkdir -p voices && cd voices
-          for v in es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_ES/davefx/medium/es_ES-davefx-medium; do
-            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx"
-            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx.json"
-          done
-          ls -la
-      - name: Release
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh release view podcast-pl >/dev/null 2>&1 || gh release create podcast-pl --title "Podcast Policía Local" --notes "Episodios en MP3 del podcast de la app de Policía Local."
-      - run: git config user.name "github-actions[bot]" && git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-      - name: Generar episodios
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: python policia/podcast/tts.py ${{ inputs.only }}
-      - name: Guardar índice
-        run: |
+      - run: pip install -q coqui-tts soundfile "transformers<4.50" torchcodec
+      - uses: actions/cache@v4
+        with: { path: ~/.local/share/tts, key: xtts-v2 }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: python policia/podcast/tts_xtts.py ${{ matrix.ep }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'idx-${{ matrix.ep }}', path: idx/ }
+  index:
+    needs: tts
+    if: always() && needs.tts.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: arts, pattern: 'idx-*', merge-multiple: true }
+      - run: |
+          python - <<'PY'
+          import json, glob, os
+          p = 'policia/podcast/index.json'
+          idx = json.load(open(p)) if os.path.exists(p) else {}
+          idx.pop('T00', None)
+          for f in glob.glob('arts/*.json'): idx.update(json.load(open(f)))
+          json.dump(idx, open(p, 'w'), ensure_ascii=False, indent=1, sort_keys=True)
+          print(len(idx), 'episodios en el índice')
+          PY
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add policia/podcast/index.json
-          git diff --cached --quiet || (git commit -m "podcast: episodios actualizados" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "podcast: episodios con voces nuevas" && git pull --rebase && git push)
