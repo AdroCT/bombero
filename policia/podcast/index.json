@@ -1,9 +1,10 @@
 {
  "T01": {
-  "dur": 910,
-  "hash": "b9e38d222939",
+  "dur": 1193,
+  "hash": "130c2357f851",
   "title": "La Constitución Española de mil novecientos setenta y ocho",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T01.mp3"
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T01.mp3",
+  "v": "xtts"
  },
  "T02": {
   "dur": 848,
