@@ -10,28 +10,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - run: pip install -q coqui-tts soundfile "transformers<4.50" piper-tts torchcodec
-      - name: Voces de referencia en castellano (Piper es_ES)
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q coqui-tts soundfile "transformers<4.50" torchcodec
+      - run: python policia/podcast/muestras/gen2.py xtts opcion-natural.mp3
+      - continue-on-error: true
+        run: python policia/podcast/muestras/gen2.py xtts2 opcion-expresiva.mp3
+      - continue-on-error: true
         run: |
-          mkdir -p voices && cd voices
-          for v in es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_ES/davefx/medium/es_ES-davefx-medium; do
-            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx"; curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx.json"; done
-          cd ..
-          T="Buenos días. Hoy vamos a repasar con calma uno de los temas más importantes de la oposición. Prestad atención, porque estas preguntas caen casi siempre en el examen, y con un par de trucos se recuerdan sin esfuerzo."
-          echo "$T" | python -m piper -m voices/es_ES-sharvard-medium.onnx -s 1 -f refA.wav || echo "$T" | piper -m voices/es_ES-sharvard-medium.onnx --speaker 1 -f refA.wav
-          echo "$T" | python -m piper -m voices/es_ES-davefx-medium.onnx -f refB.wav || echo "$T" | piper -m voices/es_ES-davefx-medium.onnx -f refB.wav
-          ls -la ref*.wav
-      - continue-on-error: true
-        run: python policia/podcast/muestras/gen.py xtts muestra-hombres-1.mp3 "Gilberto Mathias" "Luis Moray"
-      - continue-on-error: true
-        run: python policia/podcast/muestras/gen.py xtts muestra-hombres-2.mp3 "Dionisio Schuyler" "Luis Moray"
-      - continue-on-error: true
-        run: python policia/podcast/muestras/gen.py xtts muestra-hombres-3.mp3 "Ferran Simen" "Luis Moray"
-      - continue-on-error: true
-        run: python policia/podcast/muestras/gen.py xtts muestra-hombres-4.mp3 "Marcos Rudaski" "Luis Moray"
-      - continue-on-error: true
-        run: python policia/podcast/muestras/gen.py xtts muestra-hombres-5.mp3 "Damien Black" "Luis Moray"
+          python -m venv f5 && . f5/bin/activate && pip install -q f5-tts soundfile huggingface_hub
+          python -c "from huggingface_hub import list_repo_files as l; print(l('jpgallegoar/F5-Spanish'))"
+          python policia/podcast/muestras/gen2.py f5 opcion-f5.mp3
       - if: always()
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: ls muestra-*.mp3 && gh release upload podcast-pl muestra-*.mp3 --clobber
+        run: ls opcion-*.mp3 && gh release upload podcast-pl opcion-*.mp3 --clobber
