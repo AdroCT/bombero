@@ -226,5 +226,11 @@
   "hash": "ae603db72068",
   "title": "Accidentes de tráfico y actuación policial",
   "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T37.mp3"
+ },
+ "T38": {
+  "dur": 823,
+  "hash": "cae305823a61",
+  "title": "Delitos de odio y migraciones",
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T38.mp3"
  }
 }
