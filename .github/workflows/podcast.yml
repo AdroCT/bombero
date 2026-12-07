@@ -1,0 +1,39 @@
+name: Podcast Policía Local
+on:
+  push:
+    paths: ['policia/podcast/scripts/**', 'policia/podcast/tts.py', '.github/workflows/podcast.yml']
+  workflow_dispatch:
+    inputs:
+      only: { description: 'Temas a regenerar (p. ej. T01 T02); vacío = los cambiados', required: false }
+permissions:
+  contents: write
+concurrency: { group: podcast, cancel-in-progress: false }
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q piper-tts
+      - name: Voces
+        run: |
+          mkdir -p voices && cd voices
+          for v in es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_ES/davefx/medium/es_ES-davefx-medium; do
+            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx"
+            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx.json"
+          done
+          ls -la
+      - name: Release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release view podcast-pl >/dev/null 2>&1 || gh release create podcast-pl --title "Podcast Policía Local" --notes "Episodios en MP3 del podcast de la app de Policía Local."
+      - name: Generar episodios
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: python policia/podcast/tts.py ${{ inputs.only }}
+      - name: Guardar índice
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add policia/podcast/index.json
+          git diff --cached --quiet || (git commit -m "podcast: episodios actualizados" && git pull --rebase && git push)
