@@ -6,20 +6,25 @@ permissions: { contents: write }
 jobs:
   muestra:
     runs-on: ubuntu-latest
-    strategy: { fail-fast: false, matrix: { eng: [kokoro, xtts] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - if: matrix.eng == 'kokoro'
-        run: pip install -q "kokoro>=0.9" soundfile
-      - if: matrix.eng == 'xtts'
-        run: pip install -q coqui-tts soundfile "transformers<4.50"
-      - run: python policia/podcast/muestras/gen.py ${{ matrix.eng }} muestra-${{ matrix.eng }}.mp3
-      - if: matrix.eng == 'xtts'
+      - run: pip install -q coqui-tts soundfile "transformers<4.50" piper-tts
+      - name: Voces de referencia en castellano (Piper es_ES)
         run: |
-          python policia/podcast/muestras/gen.py xtts muestra-xtts2.mp3 "Ana Florence" "Luis Moray"
-          python policia/podcast/muestras/gen.py xtts muestra-xtts3.mp3 "Sofia Hellen" "Andrew Chipper"
-      - env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh release upload podcast-pl muestra-*.mp3 --clobber
+          mkdir -p voices && cd voices
+          for v in es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_ES/davefx/medium/es_ES-davefx-medium; do
+            curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx"; curl -sSLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx.json"; done
+          cd ..
+          T="Buenos días. Hoy vamos a repasar con calma uno de los temas más importantes de la oposición. Prestad atención, porque estas preguntas caen casi siempre en el examen, y con un par de trucos se recuerdan sin esfuerzo."
+          echo "$T" | python -m piper -m voices/es_ES-sharvard-medium.onnx -s 1 -f refA.wav || echo "$T" | piper -m voices/es_ES-sharvard-medium.onnx --speaker 1 -f refA.wav
+          echo "$T" | python -m piper -m voices/es_ES-davefx-medium.onnx -f refB.wav || echo "$T" | piper -m voices/es_ES-davefx-medium.onnx -f refB.wav
+          ls -la ref*.wav
+      - run: python policia/podcast/muestras/gen.py xtts muestra-xtts-castellano.mp3 refA.wav refB.wav
+      - run: python policia/podcast/muestras/gen.py xtts muestra-xtts-1.mp3 "Claribel Dervla" "Damien Black"
+      - run: python policia/podcast/muestras/gen.py xtts muestra-xtts-2.mp3 "Ana Florence" "Luis Moray"
+      - if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: ls muestra-*.mp3 && gh release upload podcast-pl muestra-*.mp3 --clobber

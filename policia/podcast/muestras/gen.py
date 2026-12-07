@@ -18,7 +18,9 @@ elif eng.startswith('xtts'):
     A, B = (sys.argv[3], sys.argv[4]) if len(sys.argv) > 4 else ('Claribel Dervla', 'Damien Black')
     V = {'A': A, 'B': B}
     for l in L:
-        a = tts.tts(text=l['t'], speaker=V[l['s']], language='es')
+        v = V[l['s']]
+        if v.endswith('.wav'): a = tts.tts(text=l['t'], speaker_wav=v, language='es')
+        else: a = tts.tts(text=l['t'], speaker=v, language='es')
         chunks.append(np.asarray(a, dtype=np.float32)); chunks.append(np.zeros(int(SR * 0.4), np.float32))
 wav = np.concatenate(chunks); tmp = out.replace('.mp3', '.wav'); sf.write(tmp, wav, SR)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-af', 'loudnorm=I=-16:TP=-1.5', '-ac', '1', '-b:a', '64k', out], check=True)
