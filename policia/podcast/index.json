@@ -64,5 +64,11 @@
   "hash": "8b7272530caa",
   "title": "La Unión Europea",
   "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T10.mp3"
+ },
+ "T11": {
+  "dur": 860,
+  "hash": "78944d86c0dc",
+  "title": "El delito y la responsabilidad penal",
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T11.mp3"
  }
 }
