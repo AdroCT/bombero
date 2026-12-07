@@ -118,5 +118,11 @@
   "hash": "3f6d737ed9b5",
   "title": "Policía Judicial, atestado y registro",
   "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T19.mp3"
+ },
+ "T20": {
+  "dur": 765,
+  "hash": "19517e053cd8",
+  "title": "Detenido y habeas corpus",
+  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T20.mp3"
  }
 }
