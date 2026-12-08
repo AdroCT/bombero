@@ -21,7 +21,7 @@
    COLOUR white plate, ink #10131a, prussian #0b4f8a leads (compression, structure), carmine #c1121f marks tension and results
    TYPE Literata 600 for titles + IBM Plex Sans for text
    LAYOUT top band with title and three tabs; notes = section rail + page; on phone the rail becomes a scroller */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5a6170,#9aa3b2);--pr:light-dark(#0b4f8a,#6fb0ee);--cr:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d9dde4,#2a313c);--pan:light-dark(#f3f6fa,#161b23);--band:#0b4f8a}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5a6170,#9aa3b2);--pr:light-dark(#0b4f8a,#6fb0ee);--cr:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d9dde4,#2a313c);--pan:light-dark(#f3f6fa,#161b23);--band:light-dark(#0b4f8a,#0c2c4d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -31,6 +31,8 @@ header{background:var(--band);color:#fff;padding:18px max(4vw,16px) 0}
 header .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;max-width:1240px;margin:auto}
 header h1{font-size:clamp(26px,3.4vw,38px)}
 header p{margin:4px 0 0;opacity:.85;font-size:15px}
+.thm{font:500 14px/1 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}.thm:hover{background:rgba(255,255,255,.24)}
+.calc2.one{display:block}
 nav.tabs{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;flex-wrap:wrap}
 nav.tabs a{color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px 8px 0 0;font-weight:500;opacity:.85}
 nav.tabs a.on{background:var(--bg);color:var(--ink);opacity:1}
@@ -138,12 +140,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <header>
   <div class="row">
     <div><h1>Structural Analysis, interactive</h1><p>Introduction to Structural Analysis · Bachelor in Aerospace Engineering · 2025/26</p></div>
+    <button id="thm" class="thm" type="button" aria-label="Switch to night mode">🌙 Night</button>
   </div>
   <nav class="tabs" id="tabs"><a href="#s1" data-t="notes">Notes</a><a href="#quiz" data-t="quiz">Concept quiz</a><a href="#calc" data-t="calc">Calculators</a></nav>
 </header>
 <main id="app"><p>Loading…</p></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>(function(){const r=document.documentElement,b=document.getElementById("thm");let m;try{m=localStorage.getItem("isa-theme")}catch(e){}const dark=()=>r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;const lab=()=>{const d=dark();b.textContent=d?"☀️ Day":"🌙 Night";b.setAttribute("aria-label",d?"Switch to day mode":"Switch to night mode")};if(m)r.dataset.theme=m;lab();b.addEventListener("click",()=>{const n=dark()?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("isa-theme",n)}catch(e){}lab()});matchMedia("(prefers-color-scheme: dark)").addEventListener("change",lab)})()</script>
 <script src="content.js"></script>
 <script src="app.js"></script>
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
