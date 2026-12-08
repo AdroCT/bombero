@@ -128,6 +128,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .question{font-size:19px;line-height:1.4;font-weight:700;margin:0}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;gap:12px;align-items:flex-start;text-align:left;border:2px solid var(--line);background:var(--surface);border-radius:var(--r);padding:12px 14px;cursor:pointer;line-height:1.4;width:100%}
+.chip.ex{background:#f6d365;color:#3d2a00;border-color:#e0b43a}
 .opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px;text-transform:lowercase}
 .opt span:last-child{min-width:0;padding-top:2px}
 .opt.sel{border-color:var(--ink)}
@@ -320,14 +321,15 @@ function render(){
 
 /* ---------- inicio ---------- */
 const VIEWS = {};
+const XLAB = { "2025": "Cayó en OEP 2025", "2026": "Cayó en Comercial 2026", "ant": "Cayó en OEP anteriores", "prof": "La academia lo marca como importante" };
 VIEWS.home = () => {
   topbar("Renfe · CGIO", { home:true, right:[{id:"tb-theme",icon:isDark()?"sun":"moon",label:isDark()?"Modo claro":"Modo oscuro",on:toggleTheme},{id:"tb-search",icon:"search",label:"Buscar",on:()=>go({name:"search"})},{id:"tb-stats",icon:"stats",label:"Estadísticas",on:()=>go({name:"stats"})}] });
   const total = D.questions.length, seen = Object.keys(P.q).filter(id => Q[id]).length;
   let ok = 0; for(const id in P.q){ if(Q[id] && P.q[id][2]) ok++; }
   const fails = D.questions.filter(q => isFailed(q.id)).length;
-  const lastEx = P.exams.filter(e => e.kind !== "custom").slice(-1)[0];
+  const lastEx = P.exams.filter(e => e.kind !== "custom" && e.kind !== "ofi" && e.kind !== "cayo").slice(-1)[0];
   const resume = ls("renfe-session");
-  const casos = D.questions.filter(q => q.k).length;
+  const OFI = D.topics.filter(t => /Ofimática/.test(t.block)), casos = D.questions.filter(q => q.k).length, cayo = D.questions.filter(q => q.x).length;
   $("#app").innerHTML = `<div class="stack">
     <div class="hero">
       <div class="stat"><b>${pct(seen,total)}%</b><span>preguntas vistas</span></div>
@@ -341,6 +343,8 @@ VIEWS.home = () => {
       <button class="mode" id="m-hard"><span class="tag">Recta final</span><h3>Muy difícil</h3><p>Solo preguntas de nivel difícil y muy difícil, con tiempo.</p></button>
       <button class="mode" id="m-fails"><span class="tag">${fails} pendientes</span><h3>Repasar fallos</h3><p>Las preguntas que fallaste la última vez que salieron.</p></button>
       <button class="mode" id="m-mix"><span class="tag">Repaso</span><h3>No vistas</h3><p>20 preguntas que aún no te han salido, de todo el temario.</p></button>
+      ${OFI.length ? `<button class="mode" id="m-ofi"><span class="tag">Ofimática · 30 min</span><h3>Prueba de ofimática</h3><p>45 preguntas como en la OEP 2025: 15 de Word, 15 de Excel y 15 de PowerPoint. Restan 0,44; apto con 15 netas.</p></button>` : ""}
+      ${cayo ? `<button class="mode" id="m-cayo"><span class="tag">⭐ ${cayo} preguntas</span><h3>Lo que ha caído</h3><p>Datos marcados por la academia como preguntados en exámenes oficiales (OEP 2025, Comercial 2026 y anteriores).</p></button>` : ""}
     </div>
     <div class="eyebrow">Temario</div>
     ${[...new Set(D.topics.map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
@@ -352,6 +356,8 @@ VIEWS.home = () => {
   document.querySelectorAll("[data-bex]").forEach(b => b.onclick = () => go({ name:"examsetup", kind:"block", b:+b.dataset.bex }));
   $("#m-hard").onclick = () => go({ name:"examsetup", kind:"hard" });
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
+  if($("#m-ofi")) $("#m-ofi").onclick = () => { const ids = shuffle(OFI.flatMap(t => weightedPick(QBY[t.id] || [], 15, {1:1,2:3,3:3,4:2}).map(q => q.id))); startSession({ title:"Prueba de ofimática", ids, mode:"exam", kind:"ofi", minutes:30 }); };
+  if($("#m-cayo")) $("#m-cayo").onclick = () => startSession({ title:"Lo que ha caído", ids: shuffle(D.questions.filter(q=>q.x).map(q=>q.id)), mode:"study", kind:"cayo" });
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>!P.q[q.id]).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("Ya has visto todas las preguntas"); startSession({ title:"No vistas", ids, mode:"study", kind:"mix" }); };
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
   const rb = $("#resume"); if(rb) rb.onclick = () => { session = resume; go({ name:"test" }); };
@@ -496,7 +502,7 @@ function blockSetup(){
 }
 function weightedPick(pool, n, weights){
   // pool: preguntas; weights por nivel
-  const by = {1:[],2:[],3:[],4:[]}; shuffle(pool).forEach(q => by[q.l].push(q));
+  const by = {1:[],2:[],3:[],4:[]}; pool.map(q => [q, (q.x ? .45 : 1) * Math.random()]).sort((a, b) => a[1] - b[1]).forEach(([q]) => by[q.l].push(q)); // lo que ya cayó en examen sale antes
   const out = [];
   while(out.length < n){
     const avail = [1,2,3,4].filter(l => by[l].length && weights[l] > 0);
@@ -527,7 +533,7 @@ let session = null, tickTimer = null;
 function startSession(o){
   if(!o.ids.length) return toast("No hay preguntas para este test");
   session = { title:o.title, ids:o.ids, mode:o.mode, kind:o.kind, i:0, ans:{}, flags:{}, order:{}, done:false, start:Date.now(), minutes:o.minutes || 0 };
-  o.ids.forEach(id => session.order[id] = shuffle(Q[id].o.map((_, i) => i)));
+  o.ids.forEach(id => { const o = Q[id].o, last = o.map((x, i) => i).filter(i => /^todas son verdaderas$/i.test(o[i])); session.order[id] = shuffle(o.map((_, i) => i).filter(i => !last.includes(i))).concat(last); });
   ls("renfe-session", session);
   go({ name:"test" });
 }
@@ -555,7 +561,7 @@ VIEWS.test = () => {
   $("#app").innerHTML = `<div class="stack">
     <div class="qhead"><span class="count">${s.i+1} / ${s.ids.length}</span>${exam && s.minutes ? `<span class="timer" id="timer"></span>` : `<span class="small muted">${nAns} respondidas</span>`}</div>
     <div class="progress"><i style="width:${pct(s.i+1, s.ids.length)}%"></i></div>
-    <div class="qmeta"><span class="chip">${t.lab} · ${esc(t.title)}</span><span class="chip ${q.l===4?"l4":""}">${LVL[q.l]}</span></div>
+    <div class="qmeta"><span class="chip">${t.lab} · ${esc(t.title)}</span><span class="chip ${q.l===4?"l4":""}">${LVL[q.l]}</span>${q.x ? `<span class="chip ex" title="${esc(XLAB[q.x]||"")}">⭐ ${esc(XLAB[q.x]||"Cayó en examen")}</span>` : ""}</div>
     <p class="question">${esc(q.q)}</p>
     <div class="opts">${opts}</div>
     ${showRes ? feedbackHTML(q, chosen) : ""}
@@ -643,7 +649,7 @@ function finish(){
 VIEWS.result = () => {
   const s = session; const r = s.res;
   topbar("Resultado");
-  const pass = r.nota >= 5;
+  const ofi = s.kind === "ofi"; const pass = ofi ? r.net >= 15 : r.nota >= 5;
   const byTopic = {};
   s.ids.forEach(id => { const q = Q[id]; const b = byTopic[q.t] ||= { ok:0, n:0 }; b.n++; if(s.ans[id] === q.a) b.ok++; });
   const weak = Object.entries(byTopic).filter(([,b]) => b.n >= 2).sort((a,b) => a[1].ok/a[1].n - b[1].ok/b[1].n).slice(0,4);
@@ -654,7 +660,7 @@ VIEWS.result = () => {
       <div class="eyebrow">${esc(s.title)}</div>
       <div class="score"><b>${fmt1(r.pts ?? r.net)}<small style="font-size:.45em;opacity:.7"> / ${s.ids.length}</small></b><span class="verdict ${pass?"pass":"fail"}">${pass ? "Apto" : "No apto"}</span></div>
       <div class="kv"><div><b>${r.ok}</b><span>aciertos</span></div><div><b>${r.ko}</b><span>errores</span></div><div><b>${r.blank}</b><span>en blanco</span></div><div><b>${fmt1(r.net)}</b><span>netas</span></div></div>
-      <p class="small muted" style="margin:0">Puntos = aciertos − errores × 0,44. Apto desde ${fmt1(s.ids.length/2)} (equivale a un ${fmt1(r.nota)} sobre 10). Tiempo: ${fmtTime(r.secs)}.</p>
+      <p class="small muted" style="margin:0">Puntos = aciertos − errores × 0,44. ${ofi ? `Prueba de ofimática: apto con un mínimo de 15 aciertos netos.` : `Apto desde ${fmt1(s.ids.length/2)} (equivale a un ${fmt1(r.nota)} sobre 10).`} Tiempo: ${fmtTime(r.secs)}.</p>
     </div>
     ${weak.length ? `<div class="eyebrow">Temas a reforzar en este test</div><div class="list">${weak.map(([tid,b]) => `<button class="row" data-topic="${tid}"><div class="num">${TOP[tid].num}</div><div class="txt"><b>${esc(TOP[tid].title)}</b><small>${b.ok} de ${b.n} correctas</small></div>${chev}</button>`).join("")}</div>` : ""}
     <div class="eyebrow">Revisión</div>
