@@ -128,6 +128,10 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 .question{font-size:19px;line-height:1.4;font-weight:700;margin:0}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;gap:12px;align-items:flex-start;text-align:left;border:2px solid var(--line);background:var(--surface);border-radius:var(--r);padding:12px 14px;cursor:pointer;line-height:1.4;width:100%}
+.mm-wrap{overflow:auto;height:calc(100dvh - 190px);min-height:360px;border:1px solid var(--line);border-radius:var(--r);background:var(--sunken);touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;cursor:grab}
+.mm-wrap svg{display:block}
+.mm-c{cursor:pointer}
+.mm-tools .btn{flex:0 0 auto;padding-left:12px;padding-right:12px}
 .chip.ex{background:#f6d365;color:#3d2a00;border-color:#e0b43a}
 .opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px;text-transform:lowercase}
 .opt span:last-child{min-width:0;padding-top:2px}
@@ -391,9 +395,11 @@ VIEWS.topic = () => {
     ${(QBY[t.id]||[]).some(q=>q.k) ? `<button class="btn" id="t-casos">Supuestos prácticos del tema (${QBY[t.id].filter(q=>q.k).length})</button>` : ""}
     <button class="btn primary" id="t-exam">Examen del tema con tiempo</button>
     ${!t.extra && D.topics.filter(x=>x.bn===t.bn).length > 1 ? `<button class="btn" id="t-bex">Examen de todo el ${esc(t.block.split("·")[0].trim().toLowerCase())}</button>` : ""}
+    ${t.mapa ? `<button class="btn" id="t-map">🧠 Mapa mental del tema</button>` : ""}
     <div class="eyebrow">Apuntes del tema</div>
     <div class="list">${t.sections.map(s => `<button class="row" data-sec="${s.id}"><div class="txt"><b>${esc(s.title)}</b><small>${s.pages ? "Págs. " + esc(s.pages) + " · " : ""}${(QBY[t.id]||[]).filter(q=>q.s===s.id).length} preguntas</small></div>${chev}</button>`).join("")}</div>
   </div>`;
+  if($("#t-map")) $("#t-map").onclick = () => go({ name:"mapa", id:t.id });
   const getLen = () => ls("renfe-len") ?? 20;
   document.querySelectorAll("#len button").forEach(b => b.onclick = () => { ls("renfe-len", +b.dataset.n); document.querySelectorAll("#len button").forEach(x => x.setAttribute("aria-pressed", x === b)); });
   const pick = (qs) => { const n = getLen(); return shuffle(qs.map(q=>q.id)).slice(0, n || undefined); };
@@ -431,6 +437,87 @@ function md(src, hl){
   if(hl){ hl.forEach(w => { if(w.length < 4) return; const re = new RegExp("(>[^<]*?)(" + w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "gi"); out = out.replace(re, "$1<mark>$2</mark>"); }); }
   return out;
 }
+const MM_COLORS = ["#c0392b","#00798c","#b7791f","#3d8b5f","#7d4fa8","#2563b8","#c2571a","#2f8584","#a3446c","#5f7a1f"];
+let MM = null;
+VIEWS.mapa = () => {
+  const t = TOP[view.id];
+  topbar(`Mapa mental · ${t.lab}`);
+  if(!MM || MM.id !== t.id){
+    const open = new Set(["r"]);
+    MM = { id:t.id, open, zoom: 1 };
+  }
+  $("#app").innerHTML = `<div class="stack" style="gap:10px">
+    <div class="small muted">Toca una rama para desplegarla o plegarla. Arrastra para moverte.</div>
+    <div class="btns mm-tools"><button class="btn" id="mm-all">Desplegar todo</button><button class="btn" id="mm-none">Plegar</button><button class="btn" id="mm-out" aria-label="Alejar">−</button><button class="btn" id="mm-in" aria-label="Acercar">+</button></div>
+    <div class="mm-wrap" id="mmw"><svg id="mm"></svg></div>
+  </div>`;
+  const all = []; const walk = (n, id) => { if(n.h && n.h.length){ all.push(id); n.h.forEach((c,i) => walk(c, id + "." + i)); } }; walk(t.mapa, "r");
+  $("#mm-all").onclick = () => { all.forEach(x => MM.open.add(x)); drawMM(t); };
+  $("#mm-none").onclick = () => { MM.open = new Set(["r"]); MM.fit = undefined; drawMM(t, true); };
+  $("#mm-in").onclick = () => { MM.zoom = Math.min(2, MM.zoom * 1.2); drawMM(t); };
+  $("#mm-out").onclick = () => { MM.zoom = Math.max(0.4, MM.zoom / 1.2); drawMM(t); };
+  const w = $("#mmw"); let drag = null;
+  w.onpointerdown = e => { if(e.pointerType !== "mouse") return; drag = { x:e.clientX, y:e.clientY, l:w.scrollLeft, t:w.scrollTop, moved:false }; };
+  w.onpointermove = e => { if(!drag) return; const dx = e.clientX-drag.x, dy = e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy) > 4) drag.moved = true; w.scrollLeft = drag.l - dx; w.scrollTop = drag.t - dy; };
+  w.onpointerup = w.onpointerleave = () => { setTimeout(() => drag = null, 0); };
+  MM.isDrag = () => drag && drag.moved;
+  drawMM(t, true);
+};
+function drawMM(t, center){
+  const svg = $("#mm"); if(!svg) return;
+  const cv = drawMM.cv || (drawMM.cv = document.createElement("canvas").getContext("2d"));
+  const css = getComputedStyle(document.documentElement);
+  const ink = css.getPropertyValue("--ink").trim() || "#222", surf = css.getPropertyValue("--surface").trim() || "#fff";
+  const wrap = (txt, maxW, font) => { cv.font = font; const words = String(txt).split(/\s+/); const lines = []; let cur = "";
+    for(const w of words){ const tr = cur ? cur + " " + w : w; if(cv.measureText(tr).width > maxW && cur){ lines.push(cur); cur = w; } else cur = tr; } if(cur) lines.push(cur); return lines; };
+  const FS = [16, 14, 13, 12.5], GAPX = 46, GAPY = 10;
+  const build = (n, id, depth, color) => {
+    const fs = FS[Math.min(depth, 3)], font = `${depth < 2 ? 700 : 500} ${fs}px system-ui, -apple-system, sans-serif`;
+    const lines = wrap(n.t, depth === 0 ? 170 : depth === 1 ? 190 : 210, font);
+    cv.font = font; const tw = Math.max(...lines.map(l => cv.measureText(l).width));
+    const node = { n, id, depth, color, font, fs, lines, w: tw + 22, h: lines.length * (fs + 4) + 14, kids: [] };
+    const has = n.h && n.h.length; node.has = has; node.isOpen = has && MM.open.has(id);
+    if(node.isOpen) node.kids = n.h.map((c, i) => build(c, id + "." + i, depth + 1, depth === 0 ? MM_COLORS[i % MM_COLORS.length] : color));
+    return node;
+  };
+  const root = build(t.mapa, "r", 0, "#555");
+  const sizeOf = nd => { nd.sh = nd.kids.length ? Math.max(nd.h, nd.kids.reduce((s,k) => s + sizeOf(k), 0) + GAPY * (nd.kids.length - 1)) : nd.h; return nd.sh; };
+  const place = (nd, x, top, dir) => { nd.x = x; nd.y = top + nd.sh / 2; let y = top + (nd.sh - (nd.kids.reduce((s,k)=>s+k.sh,0) + GAPY*(nd.kids.length-1))) / 2;
+    nd.kids.forEach(k => { const kx = dir > 0 ? x + nd.w / 2 + GAPX + k.w / 2 : x - nd.w / 2 - GAPX - k.w / 2; place(k, kx, y, dir); y += k.sh + GAPY; }); };
+  // reparto izquierda / derecha
+  const narrow = $("#mmw").clientWidth < 640;
+  const R = [], L = []; root.kids.forEach((k, i) => (narrow || i < Math.ceil(root.kids.length / 2) ? R : L).push(k));
+  [...R, ...L].forEach(sizeOf);
+  const hR = R.reduce((s,k)=>s+k.sh,0) + GAPY*Math.max(0,R.length-1), hL = L.reduce((s,k)=>s+k.sh,0) + GAPY*Math.max(0,L.length-1);
+  const H = Math.max(hR, hL, root.h);
+  root.x = 0; root.y = H / 2;
+  let y = (H - hR) / 2; R.forEach(k => { place(k, root.w/2 + GAPX + k.w/2, y, 1); y += k.sh + GAPY; });
+  y = (H - hL) / 2; L.forEach(k => { place(k, -root.w/2 - GAPX - k.w/2, y, -1); y += k.sh + GAPY; });
+  const nodes = []; const coll = (nd, dir) => { nd.dir = dir; nodes.push(nd); nd.kids.forEach(k => coll(k, dir)); };
+  nodes.push(root); R.forEach(k => coll(k, 1)); L.forEach(k => coll(k, -1));
+  const minX = Math.min(...nodes.map(n => n.x - n.w/2)) - 20, maxX = Math.max(...nodes.map(n => n.x + n.w/2)) + 30;
+  const W = maxX - minX, HH = H + 40;
+  if(MM.fit === undefined){ const cw = $("#mmw").clientWidth - 8; MM.zoom = Math.max(0.55, Math.min(1, cw / W)); MM.fit = true; }
+  const z = MM.zoom;
+  svg.setAttribute("viewBox", `${minX} -20 ${W} ${HH}`); svg.setAttribute("width", W * z); svg.setAttribute("height", HH * z);
+  let edges = "", body = "";
+  nodes.forEach(nd => nd.kids.forEach(k => {
+    const x1 = nd.x + Math.sign(k.x - nd.x) * nd.w / 2, x2 = k.x - Math.sign(k.x - nd.x) * k.w / 2, mx = (x1 + x2) / 2;
+    edges += `<path d="M${x1},${nd.y} C${mx},${nd.y} ${mx},${k.y} ${x2},${k.y}" fill="none" stroke="${k.color}" stroke-width="${k.depth === 1 ? 3 : 1.8}" stroke-opacity=".8"/>`;
+  }));
+  nodes.forEach(nd => {
+    const x = nd.x - nd.w / 2, y = nd.y - nd.h / 2, c = nd.color, isRoot = nd.depth === 0;
+    const fill = isRoot ? "var(--accent)" : nd.depth === 1 ? c : surf, tc = isRoot || nd.depth === 1 ? "#fff" : ink;
+    body += `<g class="mm-n${nd.has ? " mm-c" : ""}" data-id="${nd.id}"><rect x="${x}" y="${y}" width="${nd.w}" height="${nd.h}" rx="${isRoot ? 14 : 10}" fill="${fill}" stroke="${isRoot ? "none" : c}" stroke-width="${nd.depth === 1 ? 0 : 1.6}"/>`;
+    nd.lines.forEach((l, i) => { body += `<text x="${nd.x}" y="${y + 7 + (i + 1) * (nd.fs + 4) - 4}" text-anchor="middle" font-size="${nd.fs}" font-weight="${nd.depth < 2 ? 700 : 500}" fill="${tc}" font-family="system-ui,-apple-system,sans-serif">${esc(l)}</text>`; });
+    if(nd.has && !nd.isOpen && !isRoot){ const bx = nd.dir > 0 ? x + nd.w + 2 : x - 2; body += `<circle cx="${bx}" cy="${nd.y}" r="10" fill="${c}"/><text x="${bx}" y="${nd.y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">+${nd.n.h.length}</text>`; }
+    body += `</g>`;
+  });
+  svg.innerHTML = edges + body;
+  svg.querySelectorAll(".mm-c").forEach(g => g.onclick = () => { if(MM.isDrag && MM.isDrag()) return; const id = g.dataset.id; if(id === "r") return; MM.open.has(id) ? MM.open.delete(id) : MM.open.add(id); drawMM(t); });
+  if(center){ const w = $("#mmw"); w.scrollLeft = narrow ? 0 : ((0 - minX) * z) - w.clientWidth / 2; w.scrollTop = (H / 2 + 20) * z - w.clientHeight / 2; }
+}
+
 VIEWS.notes = () => {
   const t = TOP[view.id];
   topbar(`Apuntes · ${t.lab}`);
