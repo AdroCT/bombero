@@ -6,27 +6,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Structures">
-<meta name="theme-color" content="#0b4f8a">
+<meta name="theme-color" content="#0E1980">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <title>Structural Analysis Interactive</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <style>
 /* VOICE everyday study tool: clear, exact, calm
    IDEA a technical plate from a mechanics textbook: figure with callouts, ruled formula column
    PICTURE each section's live diagram (Mohr circle, deforming element, beam diagrams, shaft)
-   COLOUR white plate, ink #10131a, prussian #0b4f8a leads (compression, structure), carmine #c1121f marks tension and results
-   TYPE Literata 600 for titles + IBM Plex Sans for text
+   COLOUR UC3M: navy #0E1980 leads, red #FF0000 and green #00B050 highlight data, blue #0070C0 for links
+   TYPE Times New Roman throughout (UC3M format), Tinos as web fallback
    LAYOUT top band with title and three tabs; notes = section rail + page; on phone the rail becomes a scroller */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5a6170,#9aa3b2);--pr:light-dark(#0b4f8a,#6fb0ee);--cr:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d9dde4,#2a313c);--pan:light-dark(#f3f6fa,#161b23);--band:light-dark(#0b4f8a,#0c2c4d)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5a6170,#9aa3b2);--pr:light-dark(#0E1980,#8f9cff);--cr:light-dark(#e00000,#ff6b6b);--ok:light-dark(#00a04a,#4ade80);--lnk:light-dark(#0070C0,#6cb6ff);--rule:light-dark(#d9dde4,#2a313c);--pan:light-dark(#f3f6fa,#161b23);--band:light-dark(#0E1980,#0b1350)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+select,button,input{font-family:inherit}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 "Times New Roman",Tinos,Times,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Times New Roman",Tinos,Times,serif;font-weight:700;letter-spacing:-.01em;line-height:1.1;margin:0}
 header{background:var(--band);color:#fff;padding:18px max(4vw,16px) 0}
 header .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;max-width:1240px;margin:auto}
 header h1{font-size:clamp(26px,3.4vw,38px)}
@@ -57,7 +58,7 @@ main{max-width:1240px;margin:auto;padding:24px max(4vw,16px) 48px}
 .wgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,1fr);gap:18px;align-items:start}
 .fig{position:relative;width:100%}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-svg text{font:13px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg text{font:14px "Times New Roman",Tinos,Times,serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ctl{display:grid;gap:10px}
 .ctl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--pr);height:26px;margin:0}
 .ctl select{grid-column:1/-1;font:16px inherit;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
@@ -97,11 +98,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .ctl label.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;font-size:14px;align-items:center}
 .nv{display:flex;align-items:center;gap:6px}
-.nv input{width:6.2em;font:16px "IBM Plex Sans",sans-serif;text-align:right;padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:38px;font-variant-numeric:tabular-nums}
+.nv input{width:6.2em;font:16px "Times New Roman",Tinos,Times,serif;text-align:right;padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:38px;font-variant-numeric:tabular-nums}
 .nv i{font-style:normal;color:var(--mut);font-size:13px;min-width:2.2em}
 .ctl label.sl select{grid-column:1/-1}
 .toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 18px;font-size:15px}
-.toc a{color:var(--pr);text-decoration:none;font-weight:500}
+.toc a{color:var(--lnk);text-decoration:none;font-weight:500}
 .theory{max-width:72ch;overflow-wrap:anywhere}
 .exbox li,.exbox p,.key li,.steps li{overflow-wrap:anywhere}
 .katex-display{overflow-x:auto;overflow-y:hidden}
