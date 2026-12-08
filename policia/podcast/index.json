@@ -7,237 +7,276 @@
   "v": "google"
  },
  "T02": {
-  "dur": 848,
-  "hash": "561b422ea03e",
+  "dur": 958,
+  "hash": "fdb3dfd47f96",
   "title": "El Estado constitucional y la Corona",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T02.mp3"
+  "url": "podcast/audio/T02.mp3",
+  "v": "google"
  },
  "T03": {
-  "dur": 827,
-  "hash": "796e4130e5dc",
+  "dur": 934,
+  "hash": "58129162e38e",
   "title": "Las Cortes Generales y la función legislativa",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T03.mp3"
+  "url": "podcast/audio/T03.mp3",
+  "v": "google"
  },
  "T04": {
-  "dur": 735,
-  "hash": "aade2e78eaed",
+  "dur": 848,
+  "hash": "dfa3dbb298e6",
   "title": "El Gobierno y su relación con el Parlamento",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T04.mp3"
+  "url": "podcast/audio/T04.mp3",
+  "v": "google"
  },
  "T05": {
-  "dur": 815,
-  "hash": "97b8d3b42905",
+  "dur": 928,
+  "hash": "0fdc08c3ac0d",
   "title": "El Poder Judicial y los Tribunales",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T05.mp3"
+  "url": "podcast/audio/T05.mp3",
+  "v": "google"
  },
  "T06": {
-  "dur": 897,
-  "hash": "2235adf90255",
+  "dur": 1003,
+  "hash": "9ee00e0ffcf1",
   "title": "Organización territorial del Estado",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T06.mp3"
+  "url": "podcast/audio/T06.mp3",
+  "v": "google"
  },
  "T07": {
-  "dur": 816,
-  "hash": "27284b4ba752",
+  "dur": 926,
+  "hash": "fcb911473313",
   "title": "Derechos fundamentales y sus garantías",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T07.mp3"
+  "url": "podcast/audio/T07.mp3",
+  "v": "google"
  },
  "T08": {
-  "dur": 749,
-  "hash": "845b817be97f",
+  "dur": 822,
+  "hash": "7a7b21a058dd",
   "title": "Instituciones de la Comunitat Valenciana",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T08.mp3"
+  "url": "podcast/audio/T08.mp3",
+  "v": "google"
  },
  "T09": {
-  "dur": 872,
-  "hash": "7891e3be63d8",
+  "dur": 975,
+  "hash": "782899de1478",
   "title": "Fuentes del Derecho",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T09.mp3"
+  "url": "podcast/audio/T09.mp3",
+  "v": "google"
  },
  "T10": {
-  "dur": 837,
-  "hash": "8b7272530caa",
+  "dur": 936,
+  "hash": "d1ef4e31a31e",
   "title": "La Unión Europea",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T10.mp3"
+  "url": "podcast/audio/T10.mp3",
+  "v": "google"
  },
  "T11": {
-  "dur": 860,
-  "hash": "78944d86c0dc",
+  "dur": 1017,
+  "hash": "2fc238b6c4f3",
   "title": "El delito y la responsabilidad penal",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T11.mp3"
+  "url": "podcast/audio/T11.mp3",
+  "v": "google"
  },
  "T12": {
-  "dur": 781,
-  "hash": "6fb37333cfcc",
+  "dur": 914,
+  "hash": "91c922c5a2d4",
   "title": "Vida, lesiones, libertad e integridad moral",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T12.mp3"
+  "url": "podcast/audio/T12.mp3",
+  "v": "google"
  },
  "T13": {
-  "dur": 717,
-  "hash": "73db531a72c7",
+  "dur": 839,
+  "hash": "8d99ca81a0eb",
   "title": "Delitos contra la libertad sexual",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T13.mp3"
+  "url": "podcast/audio/T13.mp3",
+  "v": "google"
  },
  "T14": {
-  "dur": 749,
-  "hash": "3f3b3daa1b31",
+  "dur": 856,
+  "hash": "09a99ee24366",
   "title": "Patrimonio: hurtos, robos y daños",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T14.mp3"
+  "url": "podcast/audio/T14.mp3",
+  "v": "google"
  },
  "T15": {
-  "dur": 662,
-  "hash": "2dd02801c621",
+  "dur": 750,
+  "hash": "19155c3601ad",
   "title": "Delitos contra la seguridad vial",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T15.mp3"
+  "url": "podcast/audio/T15.mp3",
+  "v": "google"
  },
  "T16": {
-  "dur": 678,
-  "hash": "c881a1f70b53",
+  "dur": 789,
+  "hash": "2b58e4577228",
   "title": "Violencia doméstica y de género",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T16.mp3"
+  "url": "podcast/audio/T16.mp3",
+  "v": "google"
  },
  "T17": {
-  "dur": 787,
-  "hash": "855b69886698",
+  "dur": 921,
+  "hash": "3c37ad536a8a",
   "title": "Delitos contra la Administración Pública",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T17.mp3"
+  "url": "podcast/audio/T17.mp3",
+  "v": "google"
  },
  "T18": {
-  "dur": 846,
-  "hash": "02571cac9c86",
+  "dur": 967,
+  "hash": "1675af6963ba",
   "title": "Derechos fundamentales y autoridad",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T18.mp3"
+  "url": "podcast/audio/T18.mp3",
+  "v": "google"
  },
  "T19": {
-  "dur": 831,
-  "hash": "3f6d737ed9b5",
+  "dur": 950,
+  "hash": "bef022266b55",
   "title": "Policía Judicial, atestado y registro",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T19.mp3"
+  "url": "podcast/audio/T19.mp3",
+  "v": "google"
  },
  "T20": {
-  "dur": 765,
-  "hash": "19517e053cd8",
+  "dur": 881,
+  "hash": "5ceb70ad8790",
   "title": "Detenido y habeas corpus",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T20.mp3"
+  "url": "podcast/audio/T20.mp3",
+  "v": "google"
  },
  "T21": {
-  "dur": 868,
-  "hash": "5d67f2f1820e",
+  "dur": 1024,
+  "hash": "f94d0fe2527a",
   "title": "El procedimiento administrativo y sus recursos",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T21.mp3"
+  "url": "podcast/audio/T21.mp3",
+  "v": "google"
  },
  "T22": {
-  "dur": 838,
-  "hash": "ed3053db7d89",
+  "dur": 976,
+  "hash": "76b38349deef",
   "title": "Policía administrativa y competencias municipales",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T22.mp3"
+  "url": "podcast/audio/T22.mp3",
+  "v": "google"
  },
  "T23": {
-  "dur": 830,
-  "hash": "860be8c7fd87",
+  "dur": 940,
+  "hash": "50cee20c5cfc",
   "title": "El municipio y su organización",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T23.mp3"
+  "url": "podcast/audio/T23.mp3",
+  "v": "google"
  },
  "T24": {
-  "dur": 754,
-  "hash": "0261249fdedb",
+  "dur": 864,
+  "hash": "7e57f9d97444",
   "title": "Órganos colegiados del gobierno municipal",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T24.mp3"
+  "url": "podcast/audio/T24.mp3",
+  "v": "google"
  },
  "T25": {
-  "dur": 855,
-  "hash": "f3e9c83b4970",
+  "dur": 984,
+  "hash": "9507a89466fc",
   "title": "Competencias municipales y potestad normativa local",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T25.mp3"
+  "url": "podcast/audio/T25.mp3",
+  "v": "google"
  },
  "T26": {
-  "dur": 920,
-  "hash": "f89cdcd0435f",
+  "dur": 1038,
+  "hash": "3b2730968bae",
   "title": "La función pública local",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T26.mp3"
+  "url": "podcast/audio/T26.mp3",
+  "v": "google"
  },
  "T27": {
-  "dur": 851,
-  "hash": "a738e583963c",
+  "dur": 963,
+  "hash": "56b5cf30a625",
   "title": "Seguridad ciudadana y protección de datos",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T27.mp3"
+  "url": "podcast/audio/T27.mp3",
+  "v": "google"
  },
  "T28": {
-  "dur": 826,
-  "hash": "c538719bca4b",
+  "dur": 918,
+  "hash": "1246c2ed98a3",
   "title": "Ley Orgánica de Fuerzas y Cuerpos de Seguridad",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T28.mp3"
+  "url": "podcast/audio/T28.mp3",
+  "v": "google"
  },
  "T29": {
-  "dur": 865,
-  "hash": "5effac2807ef",
+  "dur": 985,
+  "hash": "8c9de6ef69ea",
   "title": "La Policía Local de la Comunitat Valenciana, primera parte",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T29.mp3"
+  "url": "podcast/audio/T29.mp3",
+  "v": "google"
  },
  "T30": {
-  "dur": 806,
-  "hash": "9948abb1c936",
+  "dur": 879,
+  "hash": "544e9de244f6",
   "title": "La Policía Local de la Comunitat Valenciana, segunda parte",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T30.mp3"
+  "url": "podcast/audio/T30.mp3",
+  "v": "google"
  },
  "T31": {
-  "dur": 844,
-  "hash": "916e71b54a77",
+  "dur": 1016,
+  "hash": "02786a949960",
   "title": "Régimen disciplinario de la Policía Local",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T31.mp3"
+  "url": "podcast/audio/T31.mp3",
+  "v": "google"
  },
  "T32": {
-  "dur": 799,
-  "hash": "05475e819906",
+  "dur": 916,
+  "hash": "4cc006e406dd",
   "title": "Disposiciones generales en materia de tráfico",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T32.mp3"
+  "url": "podcast/audio/T32.mp3",
+  "v": "google"
  },
  "T33": {
-  "dur": 622,
-  "hash": "9e4940957034",
+  "dur": 740,
+  "hash": "f1e6c10ddd58",
   "title": "Reglamento General de Conductores y autorizaciones",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T33.mp3"
+  "url": "podcast/audio/T33.mp3",
+  "v": "google"
  },
  "T34": {
-  "dur": 635,
-  "hash": "7896921f6a64",
+  "dur": 724,
+  "hash": "202780305cb3",
   "title": "Reglamento General de Vehículos e inspección técnica",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T34.mp3"
+  "url": "podcast/audio/T34.mp3",
+  "v": "google"
  },
  "T35": {
-  "dur": 702,
-  "hash": "c2967a5307ee",
+  "dur": 802,
+  "hash": "6161e8523d9f",
   "title": "Transportes y sus modalidades",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T35.mp3"
+  "url": "podcast/audio/T35.mp3",
+  "v": "google"
  },
  "T36": {
-  "dur": 806,
-  "hash": "3a4cba0f72ad",
+  "dur": 914,
+  "hash": "84809b780c0a",
   "title": "Alcohol y drogas en la conducción",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T36.mp3"
+  "url": "podcast/audio/T36.mp3",
+  "v": "google"
  },
  "T37": {
-  "dur": 697,
-  "hash": "ae603db72068",
+  "dur": 802,
+  "hash": "fc14eec14395",
   "title": "Accidentes de tráfico y actuación policial",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T37.mp3"
+  "url": "podcast/audio/T37.mp3",
+  "v": "google"
  },
  "T38": {
-  "dur": 823,
-  "hash": "cae305823a61",
+  "dur": 946,
+  "hash": "9c02e76398e8",
   "title": "Delitos de odio y migraciones",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T38.mp3"
+  "url": "podcast/audio/T38.mp3",
+  "v": "google"
  },
  "T39": {
-  "dur": 792,
-  "hash": "746b6ed44123",
+  "dur": 904,
+  "hash": "e2d82bc8c534",
   "title": "Igualdad efectiva y violencia de género",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T39.mp3"
+  "url": "podcast/audio/T39.mp3",
+  "v": "google"
  },
  "T40": {
-  "dur": 820,
-  "hash": "221f49a89cfd",
+  "dur": 922,
+  "hash": "64699f7eaf34",
   "title": "Menores infractores y delincuencia juvenil",
-  "url": "https://github.com/AdroCT/bombero/releases/download/podcast-pl/T40.mp3"
+  "url": "podcast/audio/T40.mp3",
+  "v": "google"
  }
 }
