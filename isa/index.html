@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Structures">
+<meta name="theme-color" content="#0b4f8a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<title>Structural Analysis Interactive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* VOICE everyday study tool: clear, exact, calm
+   IDEA a technical plate from a mechanics textbook: figure with callouts, ruled formula column
+   PICTURE each section's live diagram (Mohr circle, deforming element, beam diagrams, shaft)
+   COLOUR white plate, ink #10131a, prussian #0b4f8a leads (compression, structure), carmine #c1121f marks tension and results
+   TYPE Literata 600 for titles + IBM Plex Sans for text
+   LAYOUT top band with title and three tabs; notes = section rail + page; on phone the rail becomes a scroller */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5a6170,#9aa3b2);--pr:light-dark(#0b4f8a,#6fb0ee);--cr:light-dark(#c1121f,#ff6b6b);--rule:light-dark(#d9dde4,#2a313c);--pan:light-dark(#f3f6fa,#161b23);--band:#0b4f8a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+header{background:var(--band);color:#fff;padding:18px max(4vw,16px) 0}
+header .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;max-width:1240px;margin:auto}
+header h1{font-size:clamp(26px,3.4vw,38px)}
+header p{margin:4px 0 0;opacity:.85;font-size:15px}
+nav.tabs{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;flex-wrap:wrap}
+nav.tabs a{color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px 8px 0 0;font-weight:500;opacity:.85}
+nav.tabs a.on{background:var(--bg);color:var(--ink);opacity:1}
+main{max-width:1240px;margin:auto;padding:24px max(4vw,16px) 48px}
+.notes{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px}
+.rail{position:sticky;top:12px;align-self:start;display:flex;flex-direction:column;gap:2px}
+.rail h4{margin:14px 0 4px;font-size:13px;color:var(--mut);font-weight:600}
+.rail a{display:flex;gap:8px;align-items:baseline;padding:7px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px}
+.rail a b{color:var(--pr);font-weight:600;min-width:1.6em}
+.rail a.on{background:var(--pan);box-shadow:inset 3px 0 0 var(--pr)}
+.rail a:hover{background:var(--pan)}
+.sec h2{font-size:clamp(30px,3.6vw,44px);margin:4px 0 6px}
+.chap{color:var(--cr);font-weight:600;font-size:15px}
+.lead{font-size:17px;max-width:70ch;color:var(--mut);margin:0 0 18px}
+.plate{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.key{columns:2 320px;column-gap:32px;margin:6px 0 0;padding:0;list-style:none}
+.key li{break-inside:avoid;padding:10px 0;border-top:1px solid var(--rule)}
+.key li b{display:block;font-weight:600;margin-bottom:2px}
+.wid{border:1px solid var(--rule);border-radius:12px;padding:16px;background:var(--bg)}
+.wid h3{font-size:20px;margin-bottom:4px}
+.cap{color:var(--mut);font-size:14px;margin:0 0 12px}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,1fr);gap:18px;align-items:start}
+.fig{position:relative;width:100%}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:13px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ctl{display:grid;gap:10px}
+.ctl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--pr);height:26px;margin:0}
+.ctl select{grid-column:1/-1;font:16px inherit;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px;margin-top:14px}
+.res div{background:var(--pan);border-radius:8px;padding:8px 10px}
+.res span{display:block;font-size:13px;color:var(--mut)}
+.res strong{font-size:19px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res .hot strong{color:var(--cr)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{text-decoration:none}.chip,.btn{font:inherit;font-size:15px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.chip.on{background:var(--pr);border-color:var(--pr);color:#fff}
+.btn{text-decoration:none;display:inline-flex;align-items:center;border-radius:8px;background:var(--pr);color:#fff;border-color:var(--pr);font-weight:600;padding:10px 18px;min-height:44px}
+.btn.ghost{background:var(--bg);color:var(--pr)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cr);outline-offset:2px}
+.qcard{max-width:760px;border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,32px);margin-top:16px}
+.qcard h3{font-size:clamp(21px,2.4vw,26px);margin:6px 0 16px;line-height:1.25}
+.opt{display:block;width:100%;text-align:left;font:inherit;padding:12px 14px;margin:8px 0;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:48px}
+.opt:hover{border-color:var(--pr)}
+.opt.ok{border-color:#1a7f37;background:color-mix(in srgb,#1a7f37 12%,var(--bg))}
+.opt.bad{border-color:var(--cr);background:color-mix(in srgb,var(--cr) 10%,var(--bg))}
+.expl{background:var(--pan);border-radius:10px;padding:12px 14px;margin-top:12px}
+.bars{display:grid;gap:6px;max-width:760px;margin-top:18px}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--rule);overflow:hidden}
+.bar i u{display:block;height:100%;background:var(--pr)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.eqmap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.eq{border:1px solid var(--rule);border-radius:10px;padding:10px 12px;transition:opacity .2s}
+.eq b{display:block}
+.eq.dim{opacity:.35}
+.eq.hi{border-color:var(--cr);box-shadow:0 0 0 2px color-mix(in srgb,var(--cr) 30%,transparent)}
+.note{font-size:13px;color:var(--mut);margin-top:28px;border-top:1px solid var(--rule);padding-top:10px}
+.calcs{display:grid;gap:22px}
+.katex{font-size:1.04em}
+@media(max-width:900px){.notes{grid-template-columns:minmax(0,1fr);gap:14px}.rail{position:static;flex-direction:row;overflow-x:auto;padding-bottom:6px}.rail h4{display:none}.rail a{flex:none;white-space:nowrap}.wgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.eqmap{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,9em) minmax(0,1fr) 4em}nav.tabs a{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.ctl label.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;font-size:14px;align-items:center}
+.nv{display:flex;align-items:center;gap:6px}
+.nv input{width:6.2em;font:16px "IBM Plex Sans",sans-serif;text-align:right;padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:38px;font-variant-numeric:tabular-nums}
+.nv i{font-style:normal;color:var(--mut);font-size:13px;min-width:2.2em}
+.ctl label.sl select{grid-column:1/-1}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 18px;font-size:15px}
+.toc a{color:var(--pr);text-decoration:none;font-weight:500}
+.theory{max-width:72ch;overflow-wrap:anywhere}
+.exbox li,.exbox p,.key li,.steps li{overflow-wrap:anywhere}
+.katex-display{overflow-x:auto;overflow-y:hidden}
+.theory h3,.exbox h3,#kf h3,.vid h3{font-size:22px;margin:0 0 8px}
+.theory p{margin:0 0 12px}
+.theory ol{margin:0 0 12px;padding-left:1.3em}
+.vid{margin:8px 0 22px}
+.vid video{width:100%;max-width:860px;border-radius:10px;border:1px solid var(--rule);background:#000;display:block}
+.exbox{border-left:4px solid var(--cr);background:var(--pan);border-radius:0 12px 12px 0;padding:16px 18px;margin:8px 0 22px;max-width:860px}
+.exbox p{margin:0 0 8px;font-weight:500}
+.exbox ol{margin:0;padding-left:1.3em}
+.exbox li{margin:4px 0}
+#kf{margin-top:22px}
+.plate,.sec>section{scroll-margin-top:16px}
+.vt{font-size:clamp(30px,3.6vw,44px)}
+.qimg{max-width:420px;margin:0 0 6px}
+.pic{width:100%;height:auto;display:block}
+.pic text{font-size:15px;stroke-width:3px}
+.imgops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.imgops .opt{margin:0;position:relative;padding:8px 10px 6px}
+.lt{position:absolute;top:6px;left:10px;font-weight:600;color:var(--mut);font-size:14px}
+.calc2{display:grid;gap:18px}
+.sol{border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:var(--pan)}
+.sol h3{font-size:20px;margin-bottom:6px}
+.fm{display:block;margin:3px 0 1px;padding:4px 10px;background:color-mix(in srgb,var(--pr) 7%,transparent);border-radius:6px;width:fit-content;max-width:100%;overflow-x:auto}
+.nm{display:block;color:var(--ink);padding-left:10px}.nm::before{content:"→ ";color:var(--cr);font-weight:600}
+.exbox li b,.steps li b{display:block}
+.ldtab{display:grid;gap:6px}.ldrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:6px 10px;border:1px solid var(--rule);border-radius:10px;font-size:14px}
+.ldrow b{color:var(--cr);min-width:2.2em}.ldrow input{width:5.5em;font:inherit;padding:3px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+.steps{margin:0;padding-left:1.4em}
+.steps li{margin:7px 0;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.imgops{grid-template-columns:minmax(0,1fr)}.nv input{width:5.4em}}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div><h1>Structural Analysis, interactive</h1><p>Introduction to Structural Analysis · Bachelor in Aerospace Engineering · 2025/26</p></div>
+  </div>
+  <nav class="tabs" id="tabs"><a href="#s1" data-t="notes">Notes</a><a href="#quiz" data-t="quiz">Concept quiz</a><a href="#calc" data-t="calc">Calculators</a></nav>
+</header>
+<main id="app"><p>Loading…</p></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+</body>
+</html>
