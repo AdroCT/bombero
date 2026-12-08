@@ -224,7 +224,7 @@ async function loadData(){
   const r = await fetch("data.json");
   if(!r.ok) throw new Error("HTTP " + r.status);
   D = await r.json();
-  D.topics.sort((a,b)=>a.order-b.order); D.topics.forEach(t => { const nums = String(t.temas).match(/\d+/g) || [""]; t.num = nums.length > 1 ? nums[0] + "–" + nums[nums.length-1] : nums[0]; t.lab = (nums.length > 1 ? "Temas " : "Tema ") + t.temas; t.bn = +(String(t.block).match(/\d+/)||[0])[0]; TOP[t.id] = t; QBY[t.id] = []; t.sections.forEach(s => SEC[s.id] = s); });
+  D.topics.sort((a,b)=>a.order-b.order); D.topics.forEach(t => { const nums = String(t.temas).match(/\d+/g) || [""]; t.num = nums.length > 1 ? nums[0] + "–" + nums[nums.length-1] : nums[0]; t.lab = (nums.length > 1 ? "Temas " : "Tema ") + t.temas; t.bn = +(String(t.block).match(/\d+/)||[0])[0]; if(t.extra){ t.num = t.icon || "★"; t.lab = t.short || t.title; } TOP[t.id] = t; QBY[t.id] = []; t.sections.forEach(s => SEC[s.id] = s); });
   D.questions.forEach(q => { Q[q.id] = q; (QBY[q.t] ||= []).push(q); });
 }
 
@@ -325,7 +325,7 @@ VIEWS.home = () => {
     </div>
     <div class="eyebrow">Temario</div>
     ${[...new Set(D.topics.map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
-      return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Examen de todo el bloque</b><small>Preguntas de los ${ts.length} temas · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
+      return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 && !ts[0].extra ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Examen de todo el bloque</b><small>Preguntas de los ${ts.length} temas · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas en ${D.topics.length} temas, sacadas del temario oficial de la OPE 2026 del Grupo Renfe (Operador/a de Entrada de Centros de Gestión de Incidencias y Operaciones).</p>
   </div>`;
@@ -365,7 +365,7 @@ VIEWS.topic = () => {
     <button class="btn" id="t-fail" ${fails ? "" : "disabled"}>Repasar fallos del tema (${fails})</button>
     ${(QBY[t.id]||[]).some(q=>q.k) ? `<button class="btn" id="t-casos">Supuestos prácticos del tema (${QBY[t.id].filter(q=>q.k).length})</button>` : ""}
     <button class="btn primary" id="t-exam">Examen del tema con tiempo</button>
-    ${D.topics.filter(x=>x.bn===t.bn).length > 1 ? `<button class="btn" id="t-bex">Examen de todo el ${esc(t.block.split("·")[0].trim().toLowerCase())}</button>` : ""}
+    ${!t.extra && D.topics.filter(x=>x.bn===t.bn).length > 1 ? `<button class="btn" id="t-bex">Examen de todo el ${esc(t.block.split("·")[0].trim().toLowerCase())}</button>` : ""}
     <div class="eyebrow">Apuntes del tema</div>
     <div class="list">${t.sections.map(s => `<button class="row" data-sec="${s.id}"><div class="txt"><b>${esc(s.title)}</b><small>${s.pages ? "Págs. " + esc(s.pages) + " · " : ""}${(QBY[t.id]||[]).filter(q=>q.s===s.id).length} preguntas</small></div>${chev}</button>`).join("")}</div>
   </div>`;
@@ -492,14 +492,14 @@ function buildExam(n, hard){
   const W = hard ? {1:0,2:0,3:4,4:6} : {1:1,2:3.5,3:3.5,4:2};
   const chosen = [], used = new Set();
   const BW = { 1:.25, 2:.15, 3:.13, 4:.15, 5:.32 };
-  const blocks = [...new Set(D.topics.map(t => t.bn))];
+  const blocks = [...new Set(D.topics.filter(t => !t.extra).map(t => t.bn))];
   let left = n;
   blocks.forEach((b, i) => {
     const k = i === blocks.length - 1 ? left : Math.round(n * (BW[b] || 1 / blocks.length)); left -= k;
     const pool = D.questions.filter(q => TOP[q.t].bn === b && !used.has(q.id));
     weightedPick(pool, k, W).forEach(q => { chosen.push(q); used.add(q.id); });
   });
-  if(chosen.length < n) weightedPick(D.questions.filter(q => !used.has(q.id)), n - chosen.length, W).forEach(q => chosen.push(q));
+  if(chosen.length < n) weightedPick(D.questions.filter(q => !TOP[q.t].extra && !used.has(q.id)), n - chosen.length, W).forEach(q => chosen.push(q));
   return shuffle(chosen).map(q => q.id);
 }
 
