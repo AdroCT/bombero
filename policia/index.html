@@ -178,6 +178,8 @@ body.has-pod #app{padding-bottom:150px}
 .mm-wrap{overflow:auto;height:calc(100dvh - 190px);min-height:360px;border:1px solid var(--line);border-radius:var(--r);background:var(--sunken);touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;cursor:grab}
 .mm-wrap svg{display:block}
 .mm-c{cursor:pointer}
+body.mm-wide .wrap{max-width:none}
+.mm-wrap:fullscreen{height:100vh;border:0;border-radius:0}
 .mm-tools .btn{flex:0 0 auto;padding-left:12px;padding-right:12px}
 .resumen h4{margin-top:14px}
 .grid-legend{display:flex;flex-wrap:wrap;gap:12px}.grid-legend span{display:flex;align-items:center;gap:5px}
@@ -340,6 +342,7 @@ function topbar(title, opts = {}){
   (opts.right || []).forEach(b => $("#" + b.id).onclick = b.on);
 }
 function render(){
+  document.body.classList.remove("mm-wide"); if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(()=>{});
   clearInterval(tickTimer);
   const fn = VIEWS[view.name] || VIEWS.home; fn();
 }
@@ -915,15 +918,19 @@ VIEWS.mapa = () => {
     MM = { id:t.id, open, zoom: 1 };
   }
   $("#app").innerHTML = `<div class="stack" style="gap:10px">
-    <div class="small muted">Toca una rama para desplegarla o plegarla. Arrastra para moverte.</div>
-    <div class="btns mm-tools"><button class="btn" id="mm-all">Desplegar todo</button><button class="btn" id="mm-none">Plegar</button><button class="btn" id="mm-out" aria-label="Alejar">−</button><button class="btn" id="mm-in" aria-label="Acercar">+</button></div>
+    <div class="small muted">Toca una rama para desplegarla o plegarla. Arrastra para moverte. En el ordenador: Ctrl + rueda (o pellizca en el trackpad) para hacer zoom.</div>
+    <div class="btns mm-tools"><button class="btn" id="mm-all">Desplegar todo</button><button class="btn" id="mm-none">Plegar</button><button class="btn" id="mm-out" aria-label="Alejar">−</button><button class="btn" id="mm-in" aria-label="Acercar">+</button><button class="btn" id="mm-full" aria-label="Pantalla completa">⛶ Pantalla completa</button></div>
     <div class="mm-wrap" id="mmw"><svg id="mm"></svg></div>
   </div>`;
   const all = []; const walk = (n, id) => { if(n.h && n.h.length){ all.push(id); n.h.forEach((c,i) => walk(c, id + "." + i)); } }; walk(t.mapa, "r");
-  $("#mm-all").onclick = () => { all.forEach(x => MM.open.add(x)); drawMM(t); };
+  $("#mm-all").onclick = () => { all.forEach(x => MM.open.add(x)); MM.fit = undefined; drawMM(t, true); };
   $("#mm-none").onclick = () => { MM.open = new Set(["r"]); MM.fit = undefined; drawMM(t, true); };
-  $("#mm-in").onclick = () => { MM.zoom = Math.min(2, MM.zoom * 1.2); drawMM(t); };
-  $("#mm-out").onclick = () => { MM.zoom = Math.max(0.4, MM.zoom / 1.2); drawMM(t); };
+  document.body.classList.add("mm-wide");
+  const zoomAt = (f, cx, cy) => { const w = $("#mmw"), z0 = MM.zoom, z1 = Math.max(0.3, Math.min(4, z0 * f)); if(z1 === z0) return; const r = w.getBoundingClientRect(); const px = cx == null ? w.clientWidth / 2 : cx - r.left, py = cy == null ? w.clientHeight / 2 : cy - r.top; const sx = (w.scrollLeft + px) / z0, sy = (w.scrollTop + py) / z0; MM.zoom = z1; drawMM(t); w.scrollLeft = sx * z1 - px; w.scrollTop = sy * z1 - py; };
+  $("#mm-in").onclick = () => zoomAt(1.25);
+  $("#mm-out").onclick = () => zoomAt(1 / 1.25);
+  $("#mmw").addEventListener("wheel", e => { if(!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoomAt(Math.exp(-e.deltaY * 0.0025), e.clientX, e.clientY); }, { passive:false });
+  $("#mm-full").onclick = () => { const w = $("#mmw"); if(document.fullscreenElement) document.exitFullscreen(); else if(w.requestFullscreen) w.requestFullscreen().then(() => drawMM(t)).catch(() => toast("Tu navegador no permite pantalla completa")); else toast("Tu navegador no permite pantalla completa"); };
   const w = $("#mmw"); let drag = null;
   w.onpointerdown = e => { if(e.pointerType !== "mouse") return; drag = { x:e.clientX, y:e.clientY, l:w.scrollLeft, t:w.scrollTop, moved:false }; };
   w.onpointermove = e => { if(!drag) return; const dx = e.clientX-drag.x, dy = e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy) > 4) drag.moved = true; w.scrollLeft = drag.l - dx; w.scrollTop = drag.t - dy; };
@@ -965,7 +972,7 @@ function drawMM(t, center){
   nodes.push(root); R.forEach(k => coll(k, 1)); L.forEach(k => coll(k, -1));
   const minX = Math.min(...nodes.map(n => n.x - n.w/2)) - 20, maxX = Math.max(...nodes.map(n => n.x + n.w/2)) + 30;
   const W = maxX - minX, HH = H + 40;
-  if(MM.fit === undefined){ const cw = $("#mmw").clientWidth - 8; MM.zoom = Math.max(0.55, Math.min(1, cw / W)); MM.fit = true; }
+  if(MM.fit === undefined){ const cw = $("#mmw").clientWidth - 8; MM.zoom = Math.max(cw > 900 ? 0.35 : 0.55, Math.min(cw > 900 ? 1.6 : 1, cw / W)); MM.fit = true; }
   const z = MM.zoom;
   svg.setAttribute("viewBox", `${minX} -20 ${W} ${HH}`); svg.setAttribute("width", W * z); svg.setAttribute("height", HH * z);
   let edges = "", body = "";
