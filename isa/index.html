@@ -135,7 +135,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .sol h3{font-size:20px;margin-bottom:6px}
 .fm{display:block;margin:3px 0 1px;padding:4px 10px;background:color-mix(in srgb,var(--pr) 7%,transparent);border-radius:6px;width:fit-content;max-width:100%;overflow-x:auto}
 .nm{display:block;color:var(--ink);padding-left:10px}.nm::before{content:"→ ";color:var(--cr);font-weight:600}
-.exbox li b,.steps li b{display:block}
+.exbox li b:has(+.fm),.steps li b:has(+.fm){display:block}
 .ldtab{display:grid;gap:6px}.ldrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:6px 10px;border:1px solid var(--rule);border-radius:10px;font-size:14px}
 .ldrow b{color:var(--cr);min-width:2.2em}.ldrow input{width:5.5em;font:inherit;padding:3px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
 .steps{margin:0;padding-left:1.4em}
