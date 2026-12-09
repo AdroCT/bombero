@@ -74,6 +74,7 @@ footer{margin-top:36px;font-size:12px;color:var(--fg2)}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
+(function(){
 const wrap=document.getElementById('wrap');
 const HH=()=>wrap.clientHeight;
 const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
@@ -95,7 +96,7 @@ const U=A.map(a=>new THREE.Vector3(Math.cos(a),0,Math.sin(a)));
 const T=A.map(a=>new THREE.Vector3(-Math.sin(a),0,Math.cos(a)));
 const base=cyl(1.4,1.4,0.25,0x5F5E5A,6);base.position.y=-0.125;scene.add(base);
 A.forEach(a=>{const d=cyl(0.13,0.13,0.1,0x444441);d.position.set(Math.cos(a+Math.PI/3),-0.3,Math.sin(a+Math.PI/3));scene.add(d);});
-const top=cyl(1.25,1.25,0.1,0x888780,3);top.position.y=2.45;scene.add(top);
+const topPlate=cyl(1.25,1.25,0.1,0x888780,3);topPlate.position.y=2.45;scene.add(topPlate);
 const carr=[];
 U.forEach((u,i)=>{
  const c=box(0.16,2.4,0.16,0x888780);c.position.set(u.x,1.2,u.z);c.rotation.y=-A[i];scene.add(c);
@@ -175,6 +176,7 @@ document.getElementById('bLbl').onclick=function(){showL=!showL;this.textContent
 document.getElementById('bCab').onclick=function(){cab.visible=!cab.visible;this.textContent=cab.visible?'Ocultar cabina':'Mostrar cabina';};
 document.getElementById('bView').onclick=()=>{th=0.6;ph=1.2;dist=8.2;placeCam();};
 new ResizeObserver(()=>{const w=wrap.clientWidth,h=HH();renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();}).observe(wrap);
+})();
 </script>
 </body>
 </html>
