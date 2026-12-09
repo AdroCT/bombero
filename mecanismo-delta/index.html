@@ -293,14 +293,14 @@ const v2=new THREE.Group();scene.add(v2);
 })();
 
 /* ---------- Modos y cámara ---------- */
-const views={v1:{t:[0,1.15,0],d:8.2},v2:{t:[0,0.34,0],d:3.0},both:{t:[0.25,1.05,0],d:10.5}};
+const views={v1:{t:[0,1.15,0],d:8.2,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},both:{t:[0.25,1.05,0],d:10.5,th:0.6,ph:1.2}};
 let mode='both';
 function setMode(m){mode=m;
  v1.visible=(m!=='v2');v2.visible=(m!=='v1');
  v1.position.x=(m==='both')?-1.05:0;v2.position.x=(m==='both')?1.65:0;
  document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
  resetView();}
-function resetView(){const v=views[mode];target.set(v.t[0],v.t[1],v.t[2]);dist=v.d;th=0.6;ph=1.2;placeCam();}
+function resetView(){const v=views[mode];target.set(v.t[0],v.t[1],v.t[2]);dist=v.d;th=v.th;ph=v.ph;placeCam();}
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
 let showL=true;
 const tv=new THREE.Vector3();
