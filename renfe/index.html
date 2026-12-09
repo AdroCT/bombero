@@ -134,6 +134,7 @@ h1,h2,h3{font-family:var(--display);letter-spacing:0;line-height:1.1;text-wrap:b
 body.mm-wide .wrap{max-width:none}
 .mm-wrap:fullscreen{height:100vh;border:0;border-radius:0}
 .mm-tools .btn{flex:0 0 auto;padding-left:12px;padding-right:12px}
+.psico{margin:8px 0 4px;overflow-x:auto}.psico table{border-collapse:collapse;font-size:12px;background:var(--surface)}.psico td,.psico th{border:1px solid var(--line);padding:2px 6px;text-align:center}.psico svg{max-width:100%;height:auto;background:#fff;border-radius:10px}.opt svg{height:56px;width:auto;vertical-align:middle;background:#fff;border-radius:8px}.a svg{height:40px;width:auto;vertical-align:middle;background:#fff;border-radius:6px}
 .chip.ex{background:#f6d365;color:#3d2a00;border-color:#e0b43a}
 .opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--body);font-weight:700;font-size:15px;text-transform:lowercase}
 .opt span:last-child{min-width:0;padding-top:2px}
@@ -649,14 +650,14 @@ VIEWS.test = () => {
     let cls = "";
     if(showRes){ if(oi === q.a) cls = "ok"; else if(oi === chosen) cls = "ko"; }
     else if(chosen === oi) cls = "sel";
-    return `<button class="opt ${cls}" data-o="${oi}" ${showRes ? "disabled" : ""}><span class="k">${LETTERS[k]}</span><span>${esc(q.o[oi])}</span></button>`;
+    return `<button class="opt ${cls}" data-o="${oi}" ${showRes ? "disabled" : ""}><span class="k">${LETTERS[k]}</span><span>${OPT(q.o[oi])}</span></button>`;
   }).join("") + `<button class="opt blank ${chosen === -1 ? "sel" : ""}" data-o="-1" ${showRes ? "disabled" : ""}><span class="k">–</span><span>Dejar en blanco <small class="muted">(no suma ni resta)</small></span></button>`;
   const nAns = Object.values(s.ans).filter(a => a !== -1).length;
   $("#app").innerHTML = `<div class="stack">
     <div class="qhead"><span class="count">${s.i+1} / ${s.ids.length}</span>${exam && s.minutes ? `<span class="timer" id="timer"></span>` : `<span class="small muted">${nAns} respondidas</span>`}</div>
     <div class="progress"><i style="width:${pct(s.i+1, s.ids.length)}%"></i></div>
     <div class="qmeta"><span class="chip">${t.lab} · ${esc(t.title)}</span><span class="chip ${q.l===4?"l4":""}">${LVL[q.l]}</span>${q.x ? `<span class="chip ex" title="${esc(XLAB[q.x]||"")}">⭐ ${esc(XLAB[q.x]||"Cayó en examen")}</span>` : ""}</div>
-    <p class="question">${esc(q.q)}</p>
+    <p class="question">${esc(q.q)}</p>${q.html || ""}
     <div class="opts">${opts}</div>
     ${showRes ? feedbackHTML(q, chosen) : ""}
     <div class="bottombar"><div class="btns">
@@ -771,15 +772,17 @@ VIEWS.result = () => {
   $("#home").onclick = () => { stack = []; view = { name:"home" }; render(); window.scrollTo(0,0); };
   if($("#redo")) $("#redo").onclick = () => startSession({ title:"Repaso del test", ids: s.ids.filter(id => s.ans[id] !== Q[id].a), mode:"study", kind:"fails" });
 };
+// opciones dibujadas (psicotécnicos): SVG generado por la propia app al compilar
+function OPT(o){ return String(o).startsWith("<svg") ? o : esc(o); }
 function reviewItem(id, s){
   const q = Q[id], a = s.ans[id], ord = s.order[id];
   const letter = oi => LETTERS[ord.indexOf(oi)];
   const st = a === undefined || a === -1 ? "En blanco" : a === q.a ? "Correcta" : "Incorrecta";
   return `<div class="review">
     <div class="small muted">${s.ids.indexOf(id)+1}. ${TOP[q.t].lab} · ${LVL[q.l]} · <b>${st}</b></div>
-    <div class="q">${esc(q.q)}</div>
-    ${a !== undefined && a !== -1 && a !== q.a ? `<div class="a ko">Tu respuesta: ${letter(a)}) ${esc(q.o[a])}</div>` : ""}
-    <div class="a ok">Correcta: ${letter(q.a)}) ${esc(q.o[q.a])}</div>
+    <div class="q">${esc(q.q)}</div>${q.html || ""}
+    ${a !== undefined && a !== -1 && a !== q.a ? `<div class="a ko">Tu respuesta: ${letter(a)}) ${OPT(q.o[a])}</div>` : ""}
+    <div class="a ok">Correcta: ${letter(q.a)}) ${OPT(q.o[q.a])}</div>
     <div class="small">${esc(q.e)}</div>
     <button class="linkbtn" data-src="${id}">Ver fragmento y apuntes${q.p ? " (pág. " + q.p + ")" : ""}</button>
   </div>`;
