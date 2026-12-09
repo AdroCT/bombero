@@ -70,6 +70,7 @@ footer{margin-top:36px;font-size:12px;color:var(--fg2)}
 <tr><td>Estructura</td><td>3 columnas unidas arriba y abajo</td><td>Tubo monolítico con 3 ventanas (sección cerrada)</td></tr>
 <tr><td>Etapa fina</td><td>Colgada de la plataforma</td><td>Bajo la muestra, sobre la bancada, dentro del marco de Invar</td></tr>
 <tr><td>Medida de la herramienta</td><td>Reglas lineales en los carros</td><td>Reglas lineales + rejilla 2D de Zerodur leída desde la herramienta</td></tr>
+<tr><td>Electrónica</td><td>Armario fuera de la cabina, con extracción a la sala y pasacables sellado</td><td>Armario fuera de la doble envolvente</td></tr>
 <tr><td>Motores</td><td>Encima de las columnas</td><td>Fuera de la envolvente interior, con banda de acero hasta el carro</td></tr>
 <tr><td>Control térmico</td><td>Una cabina</td><td>Doble envolvente, camisa de agua en tubo y bancada, electrónica fuera</td></tr>
 <tr><td>Error térmico del bucle a ±0,01 K (orientativo)</td><td>~140 nm (acero, 1,2 m)</td><td>~40 nm (acero, 0,35 m) · ~4 nm en el bucle de Invar</td></tr>
@@ -174,6 +175,18 @@ const v1=new THREE.Group();scene.add(v1);
  const wp=box(0.18,0.06,0.18,0xB4B2A9);wp.position.y=0.405;G.add(wp);
  const tcr=sph(0.035,0xE24B4A);tcr.position.set(0.5,0.33,0.03);G.add(tcr);
  const cab=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(3.1,3.5,3.1)),new THREE.LineBasicMaterial({color:0x888780,transparent:true,opacity:0.6}));cab.position.y=1.3;G.add(cab);cabs.push(cab);
+
+ const RX=-2.35;
+ const rack=box(0.6,1.4,0.7,0x2C2C2A);rack.position.set(RX,0.3,0);G.add(rack);
+ [[0.75,0x5F5E5A],[0.45,0x534AB7],[0.15,0x5F5E5A],[-0.15,0x444441]].forEach(([y,c])=>{const pn=box(0.02,0.22,0.6,c);pn.position.set(RX+0.31,y,0);G.add(pn);});
+ const fan=cyl(0.12,0.12,0.02,0x888780,20);fan.rotation.x=Math.PI/2;fan.position.set(RX,0.85,0.36);G.add(fan);
+ const ex=cyl(0.07,0.07,0.6,0x888780,16);ex.position.set(RX,1.3,0);G.add(ex);
+ const duct=(a,b)=>{const d=cyl(0.04,0.04,1,0x444441,10);G.add(d);setRod(d,a,b);};
+ const V3=(x,y,z)=>new THREE.Vector3(x,y,z);
+ duct(V3(RX+0.2,1.0,-0.2),V3(RX+0.2,3.15,-0.2));
+ duct(V3(RX+0.2,3.15,-0.2),V3(-0.2,3.15,-0.2));
+ duct(V3(-0.2,3.15,-0.2),V3(-0.2,2.75,-0.2));
+ const gland=box(0.04,0.14,0.14,0x378ADD);gland.position.set(-1.55,3.15,-0.2);G.add(gland);
  const P=new THREE.Vector3(0,0.78,0);
  G.userData.update=function(t){
   P.set(0.15*Math.cos(t),0.78+0.07*Math.sin(2*t),0.15*Math.sin(t));fine.position.x=0.012*Math.sin(9*t);
@@ -199,6 +212,9 @@ const v1=new THREE.Group();scene.add(v1);
  addLabel('Termopar',G,['v1'],V(U[2].x*1.09,1.0,U[2].z*1.09));
  addLabel('Bancada de granito',G,['v1'],V(0,0,-1.3));
  addLabel('Aislamiento',G,['v1'],V(Math.cos(A[0]+Math.PI/3),-0.3,Math.sin(A[0]+Math.PI/3)));
+ addLabel('Armario de electrónica',G,['v1'],V(-2.35,1.05,0.35));
+ addLabel('Extracción de aire a la sala',G,['v1'],V(-2.35,1.62,0));
+ addLabel('Pasacables sellado',G,['v1'],V(-1.55,3.25,-0.2));
  addLabel('Versión 1 · ~1,2 m',G,['both'],V(0,3.0,0),true);
 })();
 
@@ -293,7 +309,7 @@ const v2=new THREE.Group();scene.add(v2);
 })();
 
 /* ---------- Modos y cámara ---------- */
-const views={v1:{t:[0,1.15,0],d:8.2,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},both:{t:[0.25,1.05,0],d:10.5,th:0.6,ph:1.2}};
+const views={v1:{t:[-0.6,1.15,0],d:9.6,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},both:{t:[-0.35,1.05,0],d:12,th:0.6,ph:1.2}};
 let mode='both';
 function setMode(m){mode=m;
  v1.visible=(m!=='v2');v2.visible=(m!=='v1');
