@@ -35,12 +35,13 @@ footer{margin-top:36px;font-size:12px;color:var(--fg2)}
 <body>
 <main>
 <h1>Mecanismo delta grueso + fino</h1>
-<p class="sub">Concepto de mecanismo rígido y repetible cuyos errores sistemáticos se identifican y compensan con aprendizaje automático. Dos versiones: la primera propuesta y una iteración compacta. Esquema conceptual.</p>
+<p class="sub">Concepto de mecanismo rígido y repetible cuyos errores sistemáticos se identifican y compensan con aprendizaje automático. Tres versiones: la primera propuesta, una iteración compacta y un diseño desde cero. Esquema conceptual.</p>
 
 <div class="row" style="margin:0 0 10px">
 <button class="btn" data-mode="v1">Versión 1</button>
 <button class="btn" data-mode="v2">Versión compacta</button>
-<button class="btn" data-mode="both">Las dos a escala</button>
+<button class="btn" data-mode="v3">Versión 3 (desde cero)</button>
+<button class="btn" data-mode="all">Las tres a escala</button>
 </div>
 <div id="wrap"></div>
 <div class="row">
@@ -49,7 +50,7 @@ footer{margin-top:36px;font-size:12px;color:var(--fg2)}
 <button class="btn" id="bCab">Ocultar cabinas</button>
 <button class="btn" id="bView">Vista inicial</button>
 </div>
-<p class="hint">Arrastra para girar · rueda o pellizco para acercar. En ambas versiones la altura de cada carro se calcula con la cinemática inversa real de la delta. En «Las dos a escala» las máquinas tienen su tamaño relativo real.</p>
+<p class="hint">Arrastra para girar · rueda o pellizco para acercar. En ambas versiones la altura de cada carro se calcula con la cinemática inversa real de la delta. En «Las tres a escala» las máquinas tienen su tamaño relativo real.</p>
 <div class="legend">
 <span><span class="sw" style="background:#5F5E5A"></span>Estructura y bancada</span>
 <span><span class="sw" style="background:#534AB7"></span>Sistema grueso móvil</span>
@@ -59,24 +60,36 @@ footer{margin-top:36px;font-size:12px;color:var(--fg2)}
 <span><span class="sw" style="background:#E24B4A"></span>Termopares</span>
 </div>
 
-<h2>Comparación de las dos versiones</h2>
+<h2>Comparación de las tres versiones</h2>
 <table>
-<tr><th></th><th>Versión 1</th><th>Versión compacta</th></tr>
-<tr><td>Altura de la estructura</td><td>~1,2 m</td><td>~0,4 m</td></tr>
-<tr><td>Diámetro en planta</td><td>~1,4 m</td><td>~0,4 m</td></tr>
-<tr><td>Longitud de barras</td><td>650 mm</td><td>160 mm</td></tr>
-<tr><td>Espacio de trabajo grueso</td><td>Ø ~300 mm</td><td>Ø 50 × 25 mm (supuesto)</td></tr>
-<tr><td>Ángulo de las barras (respecto a la horizontal)</td><td>variable, cae en los bordes</td><td>50–65° en todo el espacio de trabajo</td></tr>
-<tr><td>Estructura</td><td>3 columnas unidas arriba y abajo</td><td>Tubo monolítico con 3 ventanas (sección cerrada)</td></tr>
-<tr><td>Etapa fina</td><td>Colgada de la plataforma</td><td>Bajo la muestra, sobre la bancada, dentro del marco de Invar</td></tr>
-<tr><td>Medida de la herramienta</td><td>Reglas lineales en los carros</td><td>Reglas lineales + rejilla 2D de Zerodur leída desde la herramienta</td></tr>
-<tr><td>Electrónica</td><td>Armario fuera de la cabina, con extracción a la sala y pasacables sellado</td><td>Armario fuera de la doble envolvente</td></tr>
-<tr><td>Motores</td><td>Encima de las columnas</td><td>Fuera de la envolvente interior, con banda de acero hasta el carro</td></tr>
-<tr><td>Control térmico</td><td>Una cabina</td><td>Doble envolvente, camisa de agua en tubo y bancada, electrónica fuera</td></tr>
-<tr><td>Error térmico del bucle a ±0,01 K (orientativo)</td><td>~140 nm (acero, 1,2 m)</td><td>~40 nm (acero, 0,35 m) · ~4 nm en el bucle de Invar</td></tr>
-<tr><td>Rigidez a flexión / 1.ª frecuencia propia (misma sección, orientativo)</td><td>referencia</td><td>~27× más rígida · ~9× más frecuencia</td></tr>
+<tr><th></th><th>Versión 1</th><th>Versión compacta</th><th>Versión 3 (desde cero)</th></tr>
+<tr><td>Arquitectura</td><td>Delta lineal + etapa fina</td><td>Delta lineal compacta + etapa fina</td><td>Mesa XY de ejes ortogonales + etapa corta de 6 GDL</td></tr>
+<tr><td>Tamaño aproximado</td><td>1,2 m alto · Ø 1,4 m</td><td>0,4 m alto · Ø 0,4 m</td><td>0,6 × 0,6 m en planta · ~0,5 m alto con aislamiento</td></tr>
+<tr><td>Recorrido grueso</td><td>Ø ~300 mm</td><td>Ø 50 × 25 mm (supuesto)</td><td>100 × 100 mm en XY (supuesto); Z e inclinaciones solo finas</td></tr>
+<tr><td>Recorrido fino</td><td>Decenas de µm</td><td>Decenas de µm</td><td>±50 µm en los 6 grados de libertad</td></tr>
+<tr><td>Guiado</td><td>Guías de rodadura precargadas + rótulas flexibles</td><td>Igual, en tubo monolítico</td><td>Cojinetes de aire, sin contacto ni rozamiento</td></tr>
+<tr><td>Accionamiento</td><td>Husillos, motores encima</td><td>Husillos, motores fuera con banda de acero</td><td>Motores lineales sin hierro en H + bobinas en la etapa corta</td></tr>
+<tr><td>Reacciones de la aceleración</td><td>Pasan por la estructura</td><td>Pasan por la estructura</td><td>Las absorbe una masa de reacción libre</td></tr>
+<tr><td>Medida del punto de trabajo</td><td>Reglas en los carros + capacitivos</td><td>Reglas + rejilla 2D leída desde la herramienta</td><td>Rejilla 2D sobre Zerodur leída desde la mesa: 6 GDL directos</td></tr>
+<tr><td>Marco metrológico</td><td>Invar</td><td>Invar + rejilla de Zerodur</td><td>Zerodur sobre apoyos aislados propios</td></tr>
+<tr><td>Modelo de error</td><td>No lineal, errores de las patas acoplados</td><td>Igual, en menos espacio</td><td>Ejes ortogonales: modelo estándar de 21 errores geométricos, separables</td></tr>
+<tr><td>Control térmico</td><td>Cabina, electrónica en armario fuera</td><td>Doble envolvente, camisa de agua, electrónica fuera</td><td>Doble envolvente, agua en bancada, disipación constante, electrónica y aire fuera</td></tr>
+<tr><td>Error térmico del bucle a ±0,01 K (orientativo)</td><td>~140 nm</td><td>~40 nm (acero) · ~4 nm (Invar)</td><td>&lt; 1 nm en el bucle de Zerodur</td></tr>
+<tr><td>Principal inconveniente</td><td>Grande y poco rígido para su tamaño</td><td>Poco espacio de trabajo y acceso</td><td>Coste: cojinetes de aire, aire limpio y seco, aislamiento activo</td></tr>
 </table>
 <p class="hint">Cifras de orden de magnitud para comparar las versiones, no el cálculo de un diseño concreto.</p>
+
+<h2>Versión 3: cómo la diseñaría desde cero</h2>
+<p>Parte de una idea distinta: diseñar una máquina determinista, que haga siempre lo mismo, y dejar que el aprendizaje automático corrija solo errores sistemáticos que se puedan identificar.</p>
+<ul>
+<li><strong>Nada que dependa de la historia.</strong> Sin rozamiento ni holgura: cojinetes de aire en el recorrido largo y flexiones en el corto. Uniones monolíticas, pegadas o cinemáticas en lugar de atornilladas.</li>
+<li><strong>Ejes ortogonales en lugar de una delta.</strong> Cada error se puede separar y medir con el modelo estándar de 21 errores geométricos, que es la mejor base para la calibración paramétrica y el proceso gaussiano encima.</li>
+<li><strong>Masa de reacción.</strong> Al acelerar la mesa, una masa libre se mueve en sentido contrario y absorbe la reacción, así que la bancada y el marco metrológico no notan las fuerzas.</li>
+<li><strong>Medir el punto de trabajo directamente.</strong> Cuatro cabezales en la mesa leen una rejilla 2D bajo el marco de Zerodur y dan los 6 grados de libertad de la muestra respecto a la herramienta, que va fija en el marco.</li>
+<li><strong>Metrología aislada.</strong> El marco de Zerodur se apoya sobre sus propios aisladores y no soporta ninguna carga.</li>
+<li><strong>Calor constante.</strong> Doble envolvente, agua en la bancada, electrónica y suministro de aire fuera, y disipación constante (resistencias que compensan cuando los motores no consumen) para que el estado térmico sea estacionario.</li>
+<li><strong>Diseñada para identificar sus errores.</strong> Muchos sensores repartidos como entradas del modelo y una cinemática que permite autocalibración por inversión y cierre, sin depender de un patrón externo perfecto.</li>
+</ul>
 
 <h2>Qué cambia en la versión compacta</h2>
 <ul>
@@ -215,7 +228,7 @@ const v1=new THREE.Group();scene.add(v1);
  addLabel('Armario de electrónica',G,['v1'],V(-2.35,1.05,0.35));
  addLabel('Extracción de aire a la sala',G,['v1'],V(-2.35,1.62,0));
  addLabel('Pasacables sellado',G,['v1'],V(-1.55,3.25,-0.2));
- addLabel('Versión 1 · ~1,2 m',G,['both'],V(0,3.0,0),true);
+ addLabel('Versión 1 · ~1,2 m',G,['all'],V(0,3.0,0),true);
 })();
 
 /* ---------- Versión compacta (cotas en mm) ---------- */
@@ -305,15 +318,84 @@ const v2=new THREE.Group();scene.add(v2);
  addLabel('Granito refrigerado',G,['v2'],V(0,-50,-200));
  addLabel('Doble envolvente',G,['v2'],V(330,540,330));
  addLabel('Electrónica fuera',G,['v2'],V(430,30,0));
- addLabel('Compacta · ~0,4 m',G,['both'],V(0,600,0),true);
+ addLabel('Compacta · ~0,4 m',G,['all'],V(0,600,0),true);
+})();
+
+/* ---------- Versión 3: desde cero (cotas en mm) ---------- */
+const v3=new THREE.Group();scene.add(v3);
+(function(){
+ const G=v3;const s=1/500;
+ const B=(w,h,d,c,o)=>new THREE.Mesh(new THREE.BoxGeometry(w*s,h*s,d*s),M(c,o));
+ const C=(r1,r2,h,c,seg,o)=>cyl(r1*s,r2*s,h*s,c,seg,o);
+ const S=(r,c)=>sph(r*s,c);
+ const at=(m,x,y,z,par)=>{m.position.set(x*s,y*s,z*s);(par||G).add(m);return m;};
+ function sqHole(w,r,h,c,o){const sh=new THREE.Shape();const a=w/2*s;sh.moveTo(-a,-a);sh.lineTo(a,-a);sh.lineTo(a,a);sh.lineTo(-a,a);sh.lineTo(-a,-a);
+  const ho=new THREE.Path();ho.absarc(0,0,r*s,0,Math.PI*2,true);sh.holes.push(ho);
+  const m=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:h*s,bevelEnabled:false,curveSegments:32}),M(c,o));m.rotation.x=-Math.PI/2;return m;}
+ const corners=[[-250,-250],[250,-250],[250,250],[-250,250]];
+ corners.forEach(([x,z])=>{at(C(45,45,60,0x444441),x,-130,z);at(C(32,32,8,0x378ADD),x,-104,z);});
+ at(B(600,100,600,0x5F5E5A),0,-50,0);
+ [-305,305].forEach(z=>{[-30,-70].forEach(y=>{const p=C(5,5,600,0x378ADD,8);p.rotation.z=Math.PI/2;at(p,0,y,z);});});
+ [-305,305].forEach(x=>{[-30,-70].forEach(y=>{const p=C(5,5,600,0x378ADD,8);p.rotation.x=Math.PI/2;at(p,x,y,0);});});
+ const bm=new THREE.Group();G.add(bm);
+ [-225,225].forEach(z=>at(B(520,40,70,0x444441),0,20,z,bm));
+ [-225,225].forEach(x=>{at(B(70,40,380,0x444441),x,20,0,bm);at(B(30,6,370,0x2C2C2A),x,43,0,bm);});
+ const yc=[-225,225].map(x=>at(B(60,40,60,0x534AB7),x,60,0));
+ const beam=at(B(450,20,40,0x7F77DD),0,60,0);
+ const mov=new THREE.Group();G.add(mov);
+ at(B(180,70,180,0x534AB7),0,45,0,mov);
+ [[-60,-60],[60,-60],[60,60],[-60,60]].forEach(([x,z])=>at(C(18,18,7,0xD3D1C7,16),x,6.5,z,mov));
+ const fine=at(B(140,20,140,0xD85A30),0,90,0,mov);
+ at(C(55,55,8,0xB4B2A9,32),0,104,0,mov);
+ at(B(50,4,50,0x888780),0,110,0,mov);
+ [[-65,-65],[65,-65],[65,65],[-65,65]].forEach(([x,z])=>{at(C(5,5,65,0x0F6E56,8),x,132.5,z,mov);at(B(16,7,16,0x0F6E56),x,168.5,z,mov);});
+ at(S(6,0xE24B4A),92,45,0,mov);
+ [[-285,-285],[285,-285],[285,285],[-285,285]].forEach(([x,z])=>{at(C(22,22,10,0x378ADD),x,5,z);at(C(12,12,170,0x1D9E75,12),x,95,z);});
+ const grat=sqHole(560,30,4,0x9FE1CB,0.7);grat.position.y=176*s;G.add(grat);
+ const mf=sqHole(600,30,30,0x1D9E75,0.55);mf.position.y=180*s;G.add(mf);
+ at(C(14,14,105,0x444441),0,177.5,0);
+ const tip=new THREE.Mesh(new THREE.ConeGeometry(8*s,12*s,16),M(0x993C1D));tip.rotation.x=Math.PI;at(tip,0,119,0);
+ at(C(30,30,30,0x2C2C2A),0,245,0);
+ at(S(6,0xE24B4A),302,-50,100);at(S(6,0xE24B4A),0,212,200);
+ at(B(140,320,180,0x2C2C2A),640,0,0);
+ at(B(80,120,90,0x5F5E5A),640,-100,180);
+ const duct=(a,b)=>{const d=C(8,8,1,0x444441,10);d.geometry=new THREE.CylinderGeometry(8*s,8*s,1,10);G.add(d);setRod(d,a,b);};
+ const V3=(x,y,z)=>new THREE.Vector3(x*s,y*s,z*s);
+ duct(V3(600,160,-40),V3(600,380,-40));duct(V3(600,380,-40),V3(380,380,-40));
+ at(B(8,30,30,0x378ADD),480,380,-40);
+ const mkCab=(w,h,yc0,col,op)=>{const l=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(w*s,h*s,w*s)),new THREE.LineBasicMaterial({color:col,transparent:true,opacity:op}));l.position.y=yc0*s;G.add(l);cabs.push(l);};
+ mkCab(820,560,70,0x378ADD,0.7);mkCab(960,680,80,0x888780,0.55);
+ G.userData.update=function(t){
+  const X=40*Math.cos(t),Z=40*Math.sin(1.3*t),bx=-X/6,bz=-Z/6;
+  bm.position.set(bx*s,0,bz*s);
+  yc[0].position.set((-225+bx)*s,60*s,Z*s);yc[1].position.set((225+bx)*s,60*s,Z*s);
+  beam.position.set(bx*s,60*s,Z*s);
+  mov.position.set(X*s,0,Z*s);
+  fine.position.x=2*Math.sin(9*t)*s;
+ };
+ const L=(x,y,z)=>()=>new THREE.Vector3(x*s,y*s,z*s);
+ addLabel('Aislamiento activo',G,['v3'],L(250,-130,250));
+ addLabel('Bancada de granito',G,['v3'],L(-300,-50,0));
+ addLabel('Masa de reacción',G,['v3'],()=>bm.position.clone().add(new THREE.Vector3(0,20*s,260*s)));
+ addLabel('Motores lineales (accionamiento en H)',G,['v3'],()=>yc[1].position.clone());
+ addLabel('Mesa XY sobre cojinetes de aire',G,['v3'],()=>mov.position.clone().add(new THREE.Vector3(-90*s,45*s,0)));
+ addLabel('Etapa corta 6 GDL',G,['v3'],()=>mov.position.clone().add(new THREE.Vector3(70*s,90*s,70*s)));
+ addLabel('Cabezales de lectura 2D',G,['v3'],()=>mov.position.clone().add(new THREE.Vector3(-65*s,168*s,65*s)));
+ addLabel('Rejilla 2D',G,['v3'],L(-240,176,240));
+ addLabel('Marco metrológico Zerodur',G,['v3'],L(200,210,-280));
+ addLabel('Herramienta / sonda fija',G,['v3'],L(0,250,0));
+ addLabel('Tuberías de agua',G,['v3'],L(0,-30,305));
+ addLabel('Electrónica y aire fuera',G,['v3'],L(640,170,0));
+ addLabel('Doble envolvente',G,['v3'],L(480,420,480));
+ addLabel('Versión 3 · desde cero',G,['all'],L(0,470,0),true);
 })();
 
 /* ---------- Modos y cámara ---------- */
-const views={v1:{t:[-0.6,1.15,0],d:9.6,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},both:{t:[-0.35,1.05,0],d:12,th:0.6,ph:1.2}};
-let mode='both';
+const views={v1:{t:[-0.6,1.15,0],d:9.6,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},v3:{t:[0.2,0.1,0],d:3.4,th:0.75,ph:1.0},all:{t:[0.2,0.9,0],d:15.5,th:0.35,ph:1.2}};
+let mode='all';
 function setMode(m){mode=m;
- v1.visible=(m!=='v2');v2.visible=(m!=='v1');
- v1.position.x=(m==='both')?-1.05:0;v2.position.x=(m==='both')?1.65:0;
+ v1.visible=(m==='v1'||m==='all');v2.visible=(m==='v2'||m==='all');v3.visible=(m==='v3'||m==='all');
+ v1.position.x=(m==='all')?-1.6:0;v2.position.x=(m==='all')?1.25:0;v3.position.x=(m==='all')?3.2:0;
  document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));
  resetView();}
 function resetView(){const v=views[mode];target.set(v.t[0],v.t[1],v.t[2]);dist=v.d;th=v.th;ph=v.ph;placeCam();}
@@ -327,11 +409,11 @@ function drawLabels(){const w=wrap.clientWidth,h=HH();labels.forEach(o=>{
 let anim=true,t=0,last=performance.now();
 function loop(now){const dt=Math.min((now-last)/1000,0.05);last=now;
  if(anim)t+=dt*0.8;
- v1.updateMatrixWorld();v2.updateMatrixWorld();
- v1.userData.update(t);v2.userData.update(t);
+ v1.updateMatrixWorld();v2.updateMatrixWorld();v3.updateMatrixWorld();
+ v1.userData.update(t);v2.userData.update(t);v3.userData.update(t);
  scene.updateMatrixWorld();
  renderer.render(scene,camera);drawLabels();requestAnimationFrame(loop);}
-setMode('both');
+setMode('all');
 requestAnimationFrame(loop);
 const pts=new Map();let pinch=0;
 wrap.addEventListener('pointerdown',e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});wrap.style.cursor='grabbing';try{wrap.setPointerCapture(e.pointerId);}catch(_){}});
