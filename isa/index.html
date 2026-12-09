@@ -136,6 +136,50 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .steps{margin:0;padding-left:1.4em}
 .steps li{margin:7px 0;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.imgops{grid-template-columns:minmax(0,1fr)}.nv input{width:5.4em}}
+/* v9: readings, exam problems, study plan */
+.reading{max-width:80ch;margin-bottom:26px}
+.reading h3,.gobox h3{font-size:22px;margin:0 0 4px}
+.tag{font-size:13px;font-weight:600;color:var(--cr);border:1px solid var(--cr);border-radius:999px;padding:1px 8px;vertical-align:middle;margin-left:6px}
+details.rd{border-top:1px solid var(--rule);padding:8px 0;scroll-margin-top:16px;border-radius:6px}
+details.rd summary{cursor:pointer;font-weight:700;color:var(--pr);font-size:18px;list-style-position:outside}
+.rdb{padding:6px 0 2px;overflow-wrap:anywhere}.rdb p{margin:0 0 10px}.rdb ul{margin:0 0 10px;padding-left:1.3em}
+.flash{animation:fl 2.4s ease-out 1}@keyframes fl{0%,40%{background:color-mix(in srgb,#ffd400 35%,var(--bg))}100%{background:transparent}}
+.rail a .tick{margin-left:auto;color:var(--ok);font-style:normal;font-weight:700}
+.rail a.pdfl{margin-top:12px;color:var(--lnk);font-weight:600}
+.gobox{margin-top:24px;border:1px solid var(--rule);border-radius:12px;padding:14px 16px}
+.why{margin:10px 0 0}.why a,.rlist a,.next a:not(.btn),.pcard b{color:var(--lnk)}
+.rlist{margin:6px 0 0;padding-left:1.2em}.rlist li{margin:4px 0}
+.fcs{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;max-width:70ch;font-size:15px;cursor:pointer}.fcs input{width:20px;height:20px;margin-top:2px;accent-color:var(--pr)}
+.pch{font-size:20px;margin:22px 0 10px;color:var(--cr)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.pcard{display:flex;flex-direction:column;gap:4px;border:1px solid var(--rule);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink)}
+.pcard:hover{border-color:var(--pr)}.pcard b{font-size:17px;line-height:1.25}.pcard .chap{font-size:13px}
+.pcard .pst{font-size:13px;color:var(--mut);margin-top:auto;padding-top:6px}.pcard.solved{border-color:var(--ok)}.pcard.solved .pst{color:var(--ok);font-weight:600}
+.pwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.pstate{position:sticky;top:12px;background:var(--pan);border-radius:12px;padding:14px 16px;overflow-wrap:anywhere}.pstate p{margin:0 0 10px}
+.pfig{max-width:420px;margin-top:8px}
+.psteps{margin:0;padding-left:1.5em;display:grid;gap:10px}
+.pstep{border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.pstep.lock{opacity:.45}.pstep.ok{border-color:var(--ok)}.pstep.shown{border-color:#d99a00}
+.pq{margin-bottom:8px}
+.pin{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.pin input{width:9em;font:17px "Times New Roman",Tinos,Times,serif;padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:40px;font-variant-numeric:tabular-nums}
+.pin i{font-style:normal;color:var(--mut);font-size:14px;min-width:3em}
+.btn.sm,.chip.sm{min-height:38px;padding:7px 12px;font-size:14px}
+.pfb>div{margin-top:8px;padding:8px 10px;border-radius:8px;font-size:15px}
+.pok{background:color-mix(in srgb,var(--ok) 12%,var(--bg))}.pbad{background:color-mix(in srgb,var(--cr) 10%,var(--bg))}.phint{background:var(--pan)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px;margin:8px 0 16px}
+.kpis div{background:var(--pan);border-radius:10px;padding:10px 12px}.kpis span{display:block;font-size:13px;color:var(--mut)}.kpis strong{font-size:22px}.kpis a{color:var(--lnk)}
+.next{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;border-left:4px solid var(--pr);background:var(--pan);border-radius:0 12px 12px 0;padding:12px 16px}
+.next .wk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%}
+.prow{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(60px,180px) auto;gap:10px 14px;align-items:center;padding:9px 4px;border-top:1px solid var(--rule)}
+.prow.dn .pt a{color:var(--mut)}.pt a{color:var(--ink);text-decoration:none}.pt a:hover{color:var(--lnk)}.pt .cap{display:block;margin:2px 0 0}
+.pchk input{width:22px;height:22px;accent-color:var(--ok)}
+.pbar{display:block;height:10px;border-radius:5px;background:var(--rule);overflow:hidden}.pbar u{display:block;height:100%}
+.pgo{display:flex;gap:6px}
+@media(max-width:900px){.pwrap{grid-template-columns:minmax(0,1fr)}.pstate{position:static}}
+@media(max-width:600px){.prow{grid-template-columns:auto minmax(0,1fr)}.prow .pbar,.prow .pgo{grid-column:2}nav.tabs a{padding:9px 10px;font-size:15px}}
+@media print{header,.rail,.toc,.gobox,#lab{display:none}}
 </style>
 </head>
 <body>
@@ -144,12 +188,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
     <div><h1>Structural Analysis, interactive</h1><p>Introduction to Structural Analysis · Bachelor in Aerospace Engineering · 2025/26</p></div>
     <button id="thm" class="thm" type="button" aria-label="Switch to night mode">🌙 Night</button>
   </div>
-  <nav class="tabs" id="tabs"><a href="#s1" data-t="notes">Notes</a><a href="#quiz" data-t="quiz">Concept quiz</a><a href="#calc" data-t="calc">Calculators</a></nav>
+  <nav class="tabs" id="tabs"><a href="#plan" data-t="plan">Study plan</a><a href="#s1" data-t="notes">Notes</a><a href="#quiz" data-t="quiz">Concept quiz</a><a href="#prob" data-t="prob">Exam problems</a><a href="#calc" data-t="calc">Calculators</a></nav>
 </header>
 <main id="app"><p>Loading…</p></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script src="content.js"></script>
+<script src="readings.js"></script>
+<script src="problems.js"></script>
 <script src="app.js"></script>
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body>
