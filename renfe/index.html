@@ -337,7 +337,7 @@ VIEWS.home = () => {
   const fails = D.questions.filter(q => isFailed(q.id)).length;
   const lastEx = P.exams.filter(e => e.kind !== "custom" && e.kind !== "ofi" && e.kind !== "cayo").slice(-1)[0];
   const resume = ls("renfe-session");
-  const OFI = D.topics.filter(t => /Ofimática/.test(t.block)), casos = D.questions.filter(q => q.k).length, cayo = D.questions.filter(q => q.x).length;
+  const PS = D.topics.filter(t => /Psicot/.test(t.block)), OFI = D.topics.filter(t => /Ofimática/.test(t.block)), casos = D.questions.filter(q => q.k).length, cayo = D.questions.filter(q => q.x).length;
   $("#app").innerHTML = `<div class="stack">
     <div class="hero">
       <div class="stat"><b>${pct(seen,total)}%</b><span>preguntas vistas</span></div>
@@ -352,10 +352,11 @@ VIEWS.home = () => {
       <button class="mode" id="m-fails"><span class="tag">${fails} pendientes</span><h3>Repasar fallos</h3><p>Las preguntas que fallaste la última vez que salieron.</p></button>
       <button class="mode" id="m-mix"><span class="tag">Repaso</span><h3>No vistas</h3><p>20 preguntas que aún no te han salido, de todo el temario.</p></button>
       ${OFI.length ? `<button class="mode" id="m-ofi"><span class="tag">Ofimática · 30 min</span><h3>Prueba de ofimática</h3><p>45 preguntas como en la OEP 2025: 15 de Word, 15 de Excel y 15 de PowerPoint. Restan 0,44; apto con 15 netas.</p></button>` : ""}
+      ${PS.length ? `<button class="mode" id="m-psico"><span class="tag">🧩 ${PS.length} tipos · ${PS.reduce((s,t)=>s+(QBY[t.id]||[]).length,0)} preguntas</span><h3>Psicotécnicos</h3><p>Instrucciones complejas: billetes, figuras, tarifas, condicionales, cuadrículas, clasificación y horarios.</p></button>` : ""}
       ${cayo ? `<button class="mode" id="m-cayo"><span class="tag">⭐ ${cayo} preguntas</span><h3>Lo que ha caído</h3><p>Datos marcados por la academia como preguntados en exámenes oficiales (OEP 2025, Comercial 2026 y anteriores).</p></button>` : ""}
     </div>
     <div class="eyebrow">Temario</div>
-    ${[...new Set(D.topics.map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
+    ${[...new Set(D.topics.filter(t=>!/Psicot/.test(t.block)).map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
       return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 && !ts[0].extra ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Examen de todo el bloque</b><small>Preguntas de los ${ts.length} temas · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas en ${D.topics.length} temas, sacadas del temario oficial de la OPE 2026 del Grupo Renfe (Operador/a de Entrada de Centros de Gestión de Incidencias y Operaciones).</p>
@@ -365,6 +366,7 @@ VIEWS.home = () => {
   $("#m-hard").onclick = () => go({ name:"examsetup", kind:"hard" });
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
   if($("#m-ofi")) $("#m-ofi").onclick = () => { const ids = shuffle(OFI.flatMap(t => weightedPick(QBY[t.id] || [], 15, {1:1,2:3,3:3,4:2}).map(q => q.id))); startSession({ title:"Prueba de ofimática", ids, mode:"exam", kind:"ofi", minutes:30 }); };
+  if($("#m-psico")) $("#m-psico").onclick = () => go({ name:"psico" });
   if($("#m-cayo")) $("#m-cayo").onclick = () => startSession({ title:"Lo que ha caído", ids: shuffle(D.questions.filter(q=>q.x).map(q=>q.id)), mode:"study", kind:"cayo" });
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>!P.q[q.id]).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("Ya has visto todas las preguntas"); startSession({ title:"No vistas", ids, mode:"study", kind:"mix" }); };
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
@@ -526,6 +528,20 @@ function drawMM(t, center){
   if(center){ const w = $("#mmw"); w.scrollLeft = narrow ? 0 : ((0 - minX) * z) - w.clientWidth / 2; w.scrollTop = (H / 2 + 20) * z - w.clientHeight / 2; }
 }
 
+VIEWS.psico = () => {
+  topbar("Psicotécnicos");
+  const PS = D.topics.filter(t => /Psicot/.test(t.block));
+  $("#app").innerHTML = `<div class="stack">
+    <h2 style="font-size:28px">Psicotécnicos · instrucciones complejas</h2>
+    <p class="small muted" style="margin:0">Preguntas de práctica con datos inventados: en el examen cambian las tablas, pero el método es el mismo. Mira «Cómo se resuelve» antes de empezar cada tipo.</p>
+    <button class="btn primary" id="ps-mix">Test mezclado de todos los tipos (20)</button>
+    <div class="list">${PS.map(t => `<div class="row" style="display:block"><div class="txt"><b>${esc(t.icon)} · ${esc(t.title.replace(/^Psicotécnicos: /, ""))}</b><small>${esc(t.summary)} · ${(QBY[t.id]||[]).length} preguntas</small></div>
+      <div class="btns" style="margin-top:8px"><button class="btn primary" data-ps="${t.id}">Practicar</button><button class="btn" data-psn="${t.id}">Cómo se resuelve</button></div></div>`).join("")}</div>
+  </div>`;
+  document.querySelectorAll("[data-ps]").forEach(b => b.onclick = () => { const t = TOP[b.dataset.ps]; startSession({ title: t.title.replace(/^Psicotécnicos: /, ""), ids: shuffle((QBY[t.id]||[]).map(q=>q.id)), mode:"study", kind:"psico" }); });
+  document.querySelectorAll("[data-psn]").forEach(b => b.onclick = () => go({ name:"notes", id:b.dataset.psn }));
+  $("#ps-mix").onclick = () => startSession({ title:"Psicotécnicos variados", ids: shuffle(PS.flatMap(t => (QBY[t.id]||[]).map(q=>q.id))).slice(0, 20), mode:"study", kind:"psico" });
+};
 VIEWS.notes = () => {
   const t = TOP[view.id];
   topbar(`Apuntes · ${t.lab}`);
