@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecanismo delta grueso + fino con compensación por aprendizaje automático</title>
+<style>
+:root{--bg:#ffffff;--fg:#1f1f1e;--fg2:#5f5e5a;--card:#f7f6f2;--bd:#d3d1c7;--accent:#534AB7}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1c1b;--fg:#ecebe6;--fg2:#b4b2a9;--card:#262624;--bd:#444441;--accent:#AFA9EC}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+main{max-width:1000px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:24px;font-weight:500;margin:0 0 6px}
+h2{font-size:18px;font-weight:500;margin:32px 0 8px}
+p.sub{color:var(--fg2);margin:0 0 20px}
+#wrap{position:relative;width:100%;height:560px;touch-action:none;cursor:grab;overflow:hidden;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+.lbl{position:absolute;font-size:12px;line-height:1.2;color:var(--fg);background:var(--bg);border:1px solid var(--bd);border-radius:4px;padding:2px 6px;white-space:nowrap;pointer-events:none;transform:translate(-50%,-120%)}
+.btn{font-size:13px;padding:6px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);cursor:pointer}
+.btn:hover{border-color:var(--fg2)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--fg2)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.hint{font-size:13px;color:var(--fg2);margin-top:8px}
+ul{padding-left:20px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}
+th,td{border-bottom:1px solid var(--bd);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-weight:500}
+footer{margin-top:36px;font-size:12px;color:var(--fg2)}
+</style>
+</head>
+<body>
+<main>
+<h1>Mecanismo delta grueso + fino</h1>
+<p class="sub">Concepto de mecanismo rígido y repetible cuyos errores sistemáticos se identifican y compensan con aprendizaje automático. Esquema conceptual, no a escala.</p>
+
+<div id="wrap"></div>
+<div class="row">
+<button class="btn" id="bAnim">Pausar</button>
+<button class="btn" id="bLbl">Ocultar etiquetas</button>
+<button class="btn" id="bCab">Ocultar cabina</button>
+<button class="btn" id="bView">Vista inicial</button>
+</div>
+<p class="hint">Arrastra para girar · rueda o pellizco para acercar. La altura de cada carro se calcula con la cinemática inversa real de la delta.</p>
+<div class="legend">
+<span><span class="sw" style="background:#5F5E5A"></span>Estructura y bancada</span>
+<span><span class="sw" style="background:#534AB7"></span>Sistema grueso móvil</span>
+<span><span class="sw" style="background:#D85A30"></span>Etapa fina con piezos</span>
+<span><span class="sw" style="background:#1D9E75"></span>Bucle metrológico</span>
+<span><span class="sw" style="background:#E24B4A"></span>Termopares</span>
+</div>
+
+<h2>Idea principal</h2>
+<ul>
+<li><strong>Grueso:</strong> delta lineal con marco cerrado, husillos y guías precargados, motores dobles antagonistas, rótulas flexibles y reglas ópticas absolutas. Objetivo: repetibilidad de 1–5 µm.</li>
+<li><strong>Fino:</strong> etapa de flexión con actuadores piezoeléctricos, realimentada con sensores capacitivos. Recorrido de decenas de micras y resolución nanométrica.</li>
+<li><strong>Bucle metrológico separado:</strong> anillo de Invar y placa de referencia sobre apoyos cinemáticos. Solo mide; no soporta cargas.</li>
+<li><strong>Entorno:</strong> bancada de granito, aislamiento antivibración y cabina térmica (±0,01 K). Los termopares entran como variables al modelo.</li>
+<li><strong>Compensación:</strong> calibración cinemática paramétrica y, sobre el residuo, un proceso gaussiano con entradas de posición, temperatura, sentido de aproximación y velocidad. Medida externa fuera de línea (láser o DIC) y recalibración cuando haya deriva.</li>
+</ul>
+
+<h2>Presupuesto de error orientativo</h2>
+<table>
+<tr><th>Fuente</th><th>Sin compensar</th><th>¿Compensable con aprendizaje automático?</th></tr>
+<tr><td>Geometría de la delta</td><td>50–200 µm</td><td>Sí, casi todo</td></tr>
+<tr><td>Deformación térmica</td><td>1–20 µm</td><td>En parte, con termopares</td></tr>
+<tr><td>Holgura y rozamiento en rótulas</td><td>1–10 µm</td><td>No: hay que eliminarlos en el diseño</td></tr>
+<tr><td>Histéresis de los piezos</td><td>10–15 % del recorrido</td><td>Sí (Preisach, redes neuronales)</td></tr>
+<tr><td>Ruido de sensores y vibraciones</td><td>0,1–5 nm</td><td>No: es el límite físico</td></tr>
+</table>
+<p class="hint">Regla: el diseño mecánico elimina lo aleatorio; el aprendizaje automático solo corrige lo sistemático.</p>
+
+<footer>Esquema conceptual interactivo. Movimiento de la etapa fina exagerado para que se vea.</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const wrap=document.getElementById('wrap');
+const HH=()=>wrap.clientHeight;
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+renderer.setSize(wrap.clientWidth,HH());wrap.appendChild(renderer.domElement);
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(35,wrap.clientWidth/HH(),0.1,100);
+let th=0.6,ph=1.2,dist=8.2;const target=new THREE.Vector3(0,1.15,0);
+function placeCam(){camera.position.set(target.x+dist*Math.sin(ph)*Math.sin(th),target.y+dist*Math.cos(ph),target.z+dist*Math.sin(ph)*Math.cos(th));camera.lookAt(target);}
+placeCam();
+scene.add(new THREE.HemisphereLight(0xffffff,0x777777,0.8));
+const dl=new THREE.DirectionalLight(0xffffff,0.75);dl.position.set(3,6,4);scene.add(dl);
+const M=(c,o)=>{const m=new THREE.MeshStandardMaterial({color:c,roughness:0.65,metalness:0.1});if(o!==undefined){m.transparent=true;m.opacity=o;}return m;};
+const box=(w,h,d,c)=>new THREE.Mesh(new THREE.BoxGeometry(w,h,d),M(c));
+const cyl=(r1,r2,h,c,s,o)=>new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,s||24),M(c,o));
+const sph=(r,c)=>new THREE.Mesh(new THREE.SphereGeometry(r,16,12),M(c));
+const A=[0,1,2].map(i=>Math.PI/2+i*2*Math.PI/3);
+const U=A.map(a=>new THREE.Vector3(Math.cos(a),0,Math.sin(a)));
+const T=A.map(a=>new THREE.Vector3(-Math.sin(a),0,Math.cos(a)));
+const base=cyl(1.4,1.4,0.25,0x5F5E5A,6);base.position.y=-0.125;scene.add(base);
+A.forEach(a=>{const d=cyl(0.13,0.13,0.1,0x444441);d.position.set(Math.cos(a+Math.PI/3),-0.3,Math.sin(a+Math.PI/3));scene.add(d);});
+const top=cyl(1.25,1.25,0.1,0x888780,3);top.position.y=2.45;scene.add(top);
+const carr=[];
+U.forEach((u,i)=>{
+ const c=box(0.16,2.4,0.16,0x888780);c.position.set(u.x,1.2,u.z);c.rotation.y=-A[i];scene.add(c);
+ const e=box(0.012,2.2,0.07,0x1D9E75);e.position.set(u.x*0.915,1.2,u.z*0.915);e.rotation.y=-A[i];scene.add(e);
+ const s=cyl(0.018,0.018,2.3,0xB4B2A9,10);s.position.set(u.x*0.87,1.2,u.z*0.87);scene.add(s);
+ [-1,1].forEach(k=>{const m=box(0.17,0.17,0.17,0x2C2C2A);m.position.set(u.x+T[i].x*0.1*k,2.59,u.z+T[i].z*0.1*k);m.rotation.y=-A[i];scene.add(m);});
+ const ca=box(0.1,0.22,0.2,0x534AB7);ca.rotation.y=-A[i];scene.add(ca);carr.push(ca);
+ const tc=sph(0.035,0xE24B4A);tc.position.set(u.x*1.09,1.0,u.z*1.09);scene.add(tc);
+});
+const tcb=sph(0.035,0xE24B4A);tcb.position.set(0,0.02,1.25);scene.add(tcb);
+const eff=new THREE.Group();scene.add(eff);
+eff.add(cyl(0.24,0.24,0.05,0x534AB7,6));
+const fine=box(0.26,0.07,0.26,0xD85A30);fine.position.y=-0.07;eff.add(fine);
+const tool=new THREE.Mesh(new THREE.ConeGeometry(0.035,0.12,16),M(0x993C1D));tool.rotation.x=Math.PI;tool.position.y=-0.165;eff.add(tool);
+U.forEach(u=>{const cs=cyl(0.025,0.025,0.05,0x0F6E56,12);cs.position.set(u.x*0.1,-0.13,u.z*0.1);eff.add(cs);});
+const r=0.18,Rc=0.82,L=1.3,off=0.07;
+const pj=[],cj=[],rods=[];
+U.forEach((u,i)=>[-1,1].forEach(k=>{
+ const p=sph(0.03,0xD3D1C7);p.position.set(u.x*r+T[i].x*off*k,0,u.z*r+T[i].z*off*k);eff.add(p);pj.push(p);
+ const q=sph(0.03,0xD3D1C7);scene.add(q);cj.push(q);
+ const rd=cyl(0.017,0.017,1,0x7F77DD,10);scene.add(rd);rods.push(rd);
+}));
+const ring=new THREE.Mesh(new THREE.TorusGeometry(0.5,0.03,10,48),M(0x1D9E75));ring.rotation.x=Math.PI/2;ring.position.y=0.33;scene.add(ring);
+A.forEach(a=>{const aa=a+Math.PI/3;const p=cyl(0.03,0.03,0.27,0x1D9E75,12);p.position.set(0.5*Math.cos(aa),0.195,0.5*Math.sin(aa));scene.add(p);
+ const b=sph(0.045,0x0F6E56);b.position.set(0.5*Math.cos(aa),0.045,0.5*Math.sin(aa));scene.add(b);});
+const zer=cyl(0.47,0.47,0.03,0x9FE1CB,48,0.55);zer.position.y=0.36;scene.add(zer);
+const wp=box(0.18,0.06,0.18,0xB4B2A9);wp.position.y=0.405;scene.add(wp);
+const tcr=sph(0.035,0xE24B4A);tcr.position.set(0.5,0.33,0.03);scene.add(tcr);
+const cab=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(3.1,3.5,3.1)),new THREE.LineBasicMaterial({color:0x888780,transparent:true,opacity:0.6}));cab.position.y=1.3;scene.add(cab);
+const up=new THREE.Vector3(0,1,0),tmp=new THREE.Vector3();
+function setRod(m,a,b){tmp.subVectors(b,a);const len=tmp.length();m.position.copy(a).add(b).multiplyScalar(0.5);m.scale.set(1,len,1);m.quaternion.setFromUnitVectors(up,tmp.normalize());}
+const P=new THREE.Vector3(0,0.78,0);
+function solve(){
+ eff.position.copy(P);eff.updateMatrixWorld();
+ U.forEach((u,i)=>{
+  const jx=P.x+u.x*r,jz=P.z+u.z*r;const dx=u.x*Rc-jx,dz=u.z*Rc-jz;
+  const h=P.y+Math.sqrt(L*L-dx*dx-dz*dz);
+  carr[i].position.set(u.x*0.87,h,u.z*0.87);
+  [-1,1].forEach((k,j)=>{const n=i*2+j;
+   const a=new THREE.Vector3();pj[n].getWorldPosition(a);
+   const b=new THREE.Vector3(u.x*Rc+T[i].x*off*k,h,u.z*Rc+T[i].z*off*k);
+   cj[n].position.copy(b);setRod(rods[n],a,b);});
+ });
+}
+const labels=[
+ ['Motores dobles antagonistas',()=>new THREE.Vector3(U[0].x,2.75,U[0].z)],
+ ['Marco cerrado',()=>new THREE.Vector3(U[1].x*1.15,2.5,U[1].z*1.15)],
+ ['Husillo + guía precargados',()=>carr[2].position.clone()],
+ ['Regla óptica',()=>new THREE.Vector3(U[1].x*0.915,0.55,U[1].z*0.915)],
+ ['Rótulas flexibles',()=>cj[0].position.clone()],
+ ['Etapa fina + piezos',()=>eff.position.clone().add(new THREE.Vector3(0,-0.07,0))],
+ ['Marco metrológico Invar',()=>new THREE.Vector3(0.5*Math.cos(A[2]+Math.PI/3),0.36,0.5*Math.sin(A[2]+Math.PI/3))],
+ ['Termopar',()=>new THREE.Vector3(U[2].x*1.09,1.0,U[2].z*1.09)],
+ ['Bancada de granito',()=>new THREE.Vector3(0,0,-1.3)],
+ ['Aislamiento',()=>new THREE.Vector3(Math.cos(A[0]+Math.PI/3),-0.3,Math.sin(A[0]+Math.PI/3))]
+].map(([t,f])=>{const d=document.createElement('div');d.className='lbl';d.textContent=t;wrap.appendChild(d);return{d,f};});
+let showL=true;
+function drawLabels(){const w=wrap.clientWidth,h=HH();labels.forEach(o=>{if(!showL){o.d.style.display='none';return;}const v=o.f().project(camera);
+ if(v.z>1){o.d.style.display='none';return;}o.d.style.display='block';o.d.style.left=((v.x+1)/2*w)+'px';o.d.style.top=((1-v.y)/2*h)+'px';});}
+let anim=true,t=0,last=performance.now();
+function loop(now){const dt=Math.min((now-last)/1000,0.05);last=now;
+ if(anim){t+=dt*0.8;P.set(0.15*Math.cos(t),0.78+0.07*Math.sin(2*t),0.15*Math.sin(t));fine.position.x=0.012*Math.sin(9*t);}
+ solve();renderer.render(scene,camera);drawLabels();requestAnimationFrame(loop);}
+requestAnimationFrame(loop);
+const pts=new Map();let pinch=0;
+wrap.addEventListener('pointerdown',e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});wrap.style.cursor='grabbing';try{wrap.setPointerCapture(e.pointerId);}catch(_){}});
+wrap.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;const p=pts.get(e.pointerId);
+ if(pts.size===1){th-=(e.clientX-p.x)*0.008;ph=Math.max(0.25,Math.min(1.55,ph-(e.clientY-p.y)*0.006));}
+ pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pts.size===2){const [a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);if(pinch)dist=Math.max(4,Math.min(14,dist*pinch/d));pinch=d;}
+ placeCam();});
+const end=e=>{pts.delete(e.pointerId);pinch=0;if(!pts.size)wrap.style.cursor='grab';};
+wrap.addEventListener('pointerup',end);wrap.addEventListener('pointercancel',end);
+wrap.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(4,Math.min(14,dist*(1+Math.sign(e.deltaY)*0.08)));placeCam();},{passive:false});
+document.getElementById('bAnim').onclick=function(){anim=!anim;this.textContent=anim?'Pausar':'Animar';};
+document.getElementById('bLbl').onclick=function(){showL=!showL;this.textContent=showL?'Ocultar etiquetas':'Mostrar etiquetas';};
+document.getElementById('bCab').onclick=function(){cab.visible=!cab.visible;this.textContent=cab.visible?'Ocultar cabina':'Mostrar cabina';};
+document.getElementById('bView').onclick=()=>{th=0.6;ph=1.2;dist=8.2;placeCam();};
+new ResizeObserver(()=>{const w=wrap.clientWidth,h=HH();renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();}).observe(wrap);
+</script>
+</body>
+</html>
