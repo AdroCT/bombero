@@ -386,12 +386,12 @@ const v3=new THREE.Group();scene.add(v3);
  addLabel('Herramienta / sonda fija',G,['v3'],L(0,250,0));
  addLabel('Tuberías de agua',G,['v3'],L(0,-30,305));
  addLabel('Electrónica y aire fuera',G,['v3'],L(640,170,0));
- addLabel('Doble envolvente',G,['v3'],L(480,420,480));
+ addLabel('Doble envolvente',G,['v3'],L(-480,420,-480));
  addLabel('Versión 3 · desde cero',G,['all'],L(0,470,0),true);
 })();
 
 /* ---------- Modos y cámara ---------- */
-const views={v1:{t:[-0.6,1.15,0],d:9.6,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},v3:{t:[0.25,0.05,0],d:5.2,th:0.75,ph:1.18},all:{t:[0.3,0.85,0],d:13.5,th:0.35,ph:1.2}};
+const views={v1:{t:[-0.6,1.15,0],d:9.6,th:0.6,ph:1.2},v2:{t:[0,0.3,0],d:2.6,th:-1.05,ph:1.08},v3:{t:[0.2,0.05,0],d:4.0,th:0.7,ph:0.92},all:{t:[0.3,0.85,0],d:13.5,th:0.35,ph:1.2}};
 let mode='all';
 function setMode(m){mode=m;
  v1.visible=(m==='v1'||m==='all');v2.visible=(m==='v2'||m==='all');v3.visible=(m==='v3'||m==='all');
