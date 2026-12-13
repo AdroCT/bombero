@@ -357,12 +357,16 @@ VIEWS.home = () => {
     </div>
     <div class="eyebrow">Temario</div>
     ${[...new Set(D.topics.filter(t=>!/Psicot/.test(t.block)).map(t=>t.block))].map(b => { const ts = D.topics.filter(t=>t.block===b), nq = ts.reduce((s,t)=>s+QBY[t.id].length,0);
-      return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 && !ts[0].extra ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Examen de todo el bloque</b><small>Preguntas de los ${ts.length} temas · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
+      return `<div class="eyebrow" style="margin-top:4px">${esc(b)}</div><div class="list">${ts.map(topicRow).join("")}${ts.length > 1 && !ts[0].extra ? `<button class="row blockex" data-bex="${ts[0].bn}"><div class="num" style="font-size:20px">★</div><div class="txt"><b>Test rápido de todo el bloque</b><small>20 preguntas de los ${ts.length} temas, corregidas al momento · ${nq} en total</small></div>${chev}</button>` : ""}</div>`; }).join("")}
     <button class="btn" id="m-rand">Test rápido de 20 preguntas variadas</button>
     <p class="small muted">${total} preguntas en ${D.topics.length} temas, sacadas del temario oficial de la OPE 2026 del Grupo Renfe (Operador/a de Entrada de Centros de Gestión de Incidencias y Operaciones).</p>
   </div>`;
   $("#m-sim").onclick = () => go({ name:"examsetup", kind:"sim" });
-  document.querySelectorAll("[data-bex]").forEach(b => b.onclick = () => go({ name:"examsetup", kind:"block", b:+b.dataset.bex }));
+  document.querySelectorAll("[data-bex]").forEach(b => b.onclick = () => {
+    const ts = D.topics.filter(t => t.bn === +b.dataset.bex && !t.extra), per = Math.floor(20 / ts.length); let extra = 20 - per * ts.length;
+    const ids = shuffle(ts.flatMap(t => shuffle((QBY[t.id]||[]).map(q => q.id)).slice(0, per + (extra-- > 0 ? 1 : 0))));
+    startSession({ title:"Test rápido · " + ts[0].block, ids, mode:"study", kind:"mix" });
+  });
   $("#m-hard").onclick = () => go({ name:"examsetup", kind:"hard" });
   $("#m-fails").onclick = () => { const ids = shuffle(D.questions.filter(q => isFailed(q.id)).map(q => q.id)); if(!ids.length) return toast("No tienes fallos pendientes"); startSession({ title:"Repaso de fallos", ids:ids.slice(0,40), mode:"study", kind:"fails" }); };
   if($("#m-ofi")) $("#m-ofi").onclick = () => { const ids = shuffle(OFI.flatMap(t => weightedPick(QBY[t.id] || [], 15, {1:1,2:3,3:3,4:2}).map(q => q.id))); startSession({ title:"Prueba de ofimática", ids, mode:"exam", kind:"ofi", minutes:30 }); };
