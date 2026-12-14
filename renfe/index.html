@@ -205,6 +205,14 @@ mark{background:var(--quote);color:inherit;border-bottom:2px solid var(--quote-l
 .hist i.fail{background:var(--line)}
 @media (max-width:380px){.modes{grid-template-columns:1fr}.kv{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#gate{position:fixed;inset:0;z-index:9999;background:rgba(10,12,20,.92);display:flex;align-items:center;justify-content:center;padding:24px}
+#gate .card{background:var(--surface);color:var(--ink);border-radius:18px;padding:24px;max-width:420px;width:100%;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+#gate h2{margin:0 0 18px;font-size:24px}
+#gate button{display:block;width:100%;margin:10px 0;padding:14px;font-size:18px;border-radius:12px;border:2px solid var(--line);background:var(--sunken);color:var(--ink);font-weight:700}
+#gate .no{color:#c0392b;font-weight:700;min-height:22px;margin-top:6px}
+@keyframes gshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+#gate .card.shake{animation:gshake .3s 2}
 </style>
 </head>
 <body>
@@ -893,5 +901,18 @@ if("serviceWorker" in navigator){ window.addEventListener("load", () => navigato
 })();
 </script>
 
+<script>
+/* pregunta de entrada (broma): sale cada vez que se abre la app y no deja pasar hasta elegir a Inés */
+(function(){
+  const g = document.createElement("div"); g.id = "gate";
+  g.innerHTML = '<div class="card"><h2>¿Quién es una mierda seca?</h2><button id="g1">1. Cima</button><button id="g2">2. Inés inesita</button><div class="no" id="gno"></div></div>';
+  const put = () => document.body.appendChild(g);
+  if(document.body) put(); else document.addEventListener("DOMContentLoaded", put);
+  g.addEventListener("click", e => {
+    if(e.target.id === "g2") g.remove();
+    else if(e.target.id === "g1"){ const c = g.querySelector(".card"); c.classList.remove("shake"); void c.offsetWidth; c.classList.add("shake"); g.querySelector("#gno").textContent = "Respuesta incorrecta. Inténtalo otra vez."; }
+  });
+})();
+</script>
 </body>
 </html>
