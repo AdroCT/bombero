@@ -246,7 +246,7 @@ function merge(remote){
 }
 async function initStore(){
   try{
-    const c = window.claude; if(!c || !c.use) return;
+    const c = window.claude; if(!c || !c.use) return initSB();
     const [db, user] = await Promise.all([c.use("db"), c.use("user")]);
     if(!db || !user) return;
     const uid = await user.id(); if(!uid) return;
@@ -257,6 +257,44 @@ async function initStore(){
     if(dirty) scheduleSave();
     if(view.name === "home") render();
   }catch(e){ setSync("Progreso guardado solo en este dispositivo"); }
+}
+
+/* ---------- sincronización entre dispositivos con un código personal (Supabase) ---------- */
+const SB_URL = "https://tzmidjnedfddfiesdsbx.supabase.co", SB_KEY = "sb_publishable_oEWuhrBK3rCMpOa5ds6JtA_LdxRQ_H_", SB_APP = "bomberos";
+const syncCode = () => { try{ return localStorage.getItem("opo-sync-code") || ""; }catch(e){ return ""; } };
+async function sbRpc(fn, body){
+  const r = await fetch(SB_URL + "/rest/v1/rpc/" + fn, { method:"POST", headers:{ apikey:SB_KEY, "Content-Type":"application/json" }, body:JSON.stringify(body) });
+  if(!r.ok) throw new Error("sync " + r.status);
+  const t = await r.text(); return t ? JSON.parse(t) : null;
+}
+function mergeExtra(remote){ // datos propios de cada app (p. ej. instancias o marcas físicas): si aquí no hay, se toman los del otro dispositivo
+  if(!remote) return;
+  for(const k of Object.keys(remote)) if(!["q","exams","v","updated"].includes(k)){
+    const l = P[k]; const empty = l == null || (typeof l === "object" && !Object.keys(l).length);
+    if(empty) P[k] = remote[k];
+  }
+}
+async function initSB(){
+  const code = syncCode(); if(!code) { setSync("Progreso solo en este dispositivo · Actívalo en Estadísticas para usarlo en el móvil y el PC"); return; }
+  try{
+    const remote = await sbRpc("get_progress", { p_app:SB_APP, p_code:code });
+    if(remote){ merge(remote); mergeExtra(remote); ls("bm-progress", P); }
+    store = { set: async obj => {
+      const rem = await sbRpc("get_progress", { p_app:SB_APP, p_code:code }); // por si el otro dispositivo guardó entretanto
+      if(rem){ merge(rem); mergeExtra(rem); ls("bm-progress", P); }
+      await sbRpc("save_progress", { p_app:SB_APP, p_code:code, p_data:Object.assign({}, P, obj, { q:P.q, exams:P.exams, updated:Date.now() }) });
+    } };
+    setSync("Sincronizado con el código «" + code + "»");
+    dirty = true; scheduleSave();
+    if(view.name === "home") render();
+  }catch(e){ setSync("Sin conexión: progreso guardado en este dispositivo"); }
+}
+async function setSyncCode(code){
+  code = String(code || "").trim().toLowerCase();
+  if(code && !/^[a-z0-9_-]{6,64}$/.test(code)) return toast("El código debe tener al menos 6 letras o números, sin espacios");
+  try{ code ? localStorage.setItem("opo-sync-code", code) : localStorage.removeItem("opo-sync-code"); }catch(e){}
+  store = null; await initSB(); render();
+  toast(code ? "Sincronización activada" : "Sincronización desactivada en este dispositivo");
 }
 let syncMsg = "Progreso guardado en este dispositivo. Haz una copia desde Estadísticas.";
 function setSync(m){ syncMsg = m; const el = $("#syncline"); if(el) el.textContent = m; }
@@ -783,12 +821,18 @@ VIEWS.stats = () => {
     <div class="list">${lvls.map(x => `<div class="row" style="cursor:default"><div class="txt"><b>${LVL[x.l]}</b><small>${x.seen} de ${x.n} vistas · ${x.seen ? pct(x.ok,x.seen)+"% acierto" : "sin datos"}</small><div class="bar"><i class="g" style="width:${pct(x.ok,x.n)}%"></i><i class="r" style="width:${pct(x.seen-x.ok,x.n)}%"></i></div></div></div>`).join("")}</div>
     <div class="eyebrow">Por tema</div>
     <div class="list">${rows.map(({t,s}) => `<button class="row" data-topic="${t.id}"><div class="num">${t.bloque==="I"?"I-":""}${t.num}</div><div class="txt"><b>${esc(t.title)}</b><small>${s.seen}/${s.n} vistas · ${s.seen ? pct(s.ok,s.seen)+"% acierto" : "sin empezar"}</small><div class="bar"><i class="g" style="width:${pct(s.ok,s.n)}%"></i><i class="r" style="width:${pct(s.ko,s.n)}%"></i></div></div>${chev}</button>`).join("")}</div>
+    <div class="eyebrow">Sincronizar entre dispositivos</div>
+    <div class="card stack small"><div>Elige un código personal (mín. 6 letras o números, poco obvio, por ejemplo <b>adrian-opo-4821</b>) y ponlo igual en el móvil y en el ordenador: el progreso se juntará solo. El mismo código vale para todas las apps.</div>
+    <div>${syncCode() ? `Código activo en este dispositivo: <b>${esc(syncCode())}</b>` : "Todavía no hay código en este dispositivo."}</div>
+    <input id="sync-code" type="text" autocomplete="off" autocapitalize="none" placeholder="tu-codigo-personal" value="${esc(syncCode())}" style="padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px">
+    <div class="btns"><button class="btn primary" id="sync-on">Activar / cambiar</button>${syncCode() ? `<button class="btn" id="sync-off">Desactivar aquí</button>` : ""}</div></div>
     <div class="eyebrow">Copia de seguridad</div>
     <div class="card stack small"><div>Tu progreso se guarda solo en este dispositivo y navegador (el móvil y el ordenador llevan cada uno el suyo). Si borras los datos del navegador o cambias de móvil se pierde, así que exporta una copia de vez en cuando; con «Importar copia» la pasas de un dispositivo a otro.</div>
     <div class="btns"><button class="btn" id="exp">Exportar progreso</button><label class="btn" for="imp">Importar copia</label><input id="imp" type="file" accept="application/json,.json" hidden></div></div>
     <button class="btn ghost" id="reset">Borrar todo mi progreso</button>
   </div>`;
   document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => go({ name:"topic", id:b.dataset.topic }));
+  $("#sync-on").onclick = () => setSyncCode($("#sync-code").value); if($("#sync-off")) $("#sync-off").onclick = () => setSyncCode("");
   $("#exp").onclick = async () => {
     const txt = JSON.stringify(P), name = "progreso-bombero-" + new Date().toISOString().slice(0,10) + ".json";
     const file = new File([txt], name, { type:"application/json" });
