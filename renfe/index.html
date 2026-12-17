@@ -248,6 +248,7 @@ async function loadData(){
   D.topics.sort((a,b)=>a.order-b.order); D.topics.forEach(t => { const nums = String(t.temas).match(/\d+/g) || [""]; t.num = nums.length > 1 ? nums[0] + "–" + nums[nums.length-1] : nums[0]; t.lab = (nums.length > 1 ? "Temas " : "Tema ") + t.temas; t.bn = +(String(t.block).match(/\d+/)||[0])[0]; if(t.extra){ t.num = t.icon || "★"; t.lab = t.short || t.title; } TOP[t.id] = t; QBY[t.id] = []; t.sections.forEach(s => SEC[s.id] = s); });
   D.questions.forEach(q => { Q[q.id] = q; (QBY[q.t] ||= []).push(q); });
   (D.ultimos || []).forEach(q => { Q[q.id] = q; });
+  (D.reales || []).forEach(q => { Q[q.id] = q; });
 }
 
 /* ---------- progreso (por persona: base de datos privada; copia local como respaldo) ---------- */
@@ -393,6 +394,7 @@ VIEWS.home = () => {
       <button class="mode" id="m-mix"><span class="tag">Repaso</span><h3>No vistas</h3><p>20 preguntas que aún no te han salido, de todo el temario.</p></button>
       ${OFI.length ? `<button class="mode" id="m-ofi"><span class="tag">Ofimática · 30 min</span><h3>Prueba de ofimática</h3><p>45 preguntas como en la OEP 2025: 15 de Word, 15 de Excel y 15 de PowerPoint. Restan 0,44; apto con 15 netas.</p></button>` : ""}
       ${PS.length ? `<button class="mode" id="m-psico"><span class="tag">🧩 ${PS.length} tipos · ${PS.reduce((s,t)=>s+(QBY[t.id]||[]).length,0)} preguntas</span><h3>Psicotécnicos</h3><p>Instrucciones complejas: billetes, figuras, tarifas, condicionales, cuadrículas, clasificación y horarios.</p></button>` : ""}
+      ${(D.realsims||[]).length ? `<button class="mode primary" id="m-real"><span class="tag">🎯 ${D.realsims.length} simulacros · ${D.reales.length} preguntas nuevas</span><h3>Simulacro realista</h3><p>Como el examen de verdad: preguntas generales de los 5 bloques, pero con respuestas muy parecidas entre sí. Fíjate en cada palabra.</p></button>` : ""}
       ${(D.ultsims||[]).length ? `<button class="mode primary" id="m-ult"><span class="tag">🏁 ${D.ultsims.length} simulacros · ${D.ultimos.length} preguntas nuevas</span><h3>Últimos simulacros</h3><p>Preguntas inéditas de Conocimientos ferroviarios (temas 11-15) que no salen en ningún otro test. Guárdalos para el final.</p></button>` : ""}
       ${cayo ? `<button class="mode" id="m-cayo"><span class="tag">⭐ ${cayo} preguntas</span><h3>Lo que ha caído</h3><p>Datos marcados por la academia como preguntados en exámenes oficiales (OEP 2025, Comercial 2026 y anteriores).</p></button>` : ""}
     </div>
@@ -413,6 +415,7 @@ VIEWS.home = () => {
   if($("#m-ofi")) $("#m-ofi").onclick = () => { const ids = shuffle(OFI.flatMap(t => weightedPick(QBY[t.id] || [], 15, {1:1,2:3,3:3,4:2}).map(q => q.id))); startSession({ title:"Prueba de ofimática", ids, mode:"exam", kind:"ofi", minutes:30 }); };
   if($("#m-psico")) $("#m-psico").onclick = () => go({ name:"psico" });
   if($("#m-ult")) $("#m-ult").onclick = () => go({ name:"ultimos" });
+  if($("#m-real")) $("#m-real").onclick = () => go({ name:"reales" });
   if($("#m-cayo")) $("#m-cayo").onclick = () => startSession({ title:"Lo que ha caído", ids: shuffle(D.questions.filter(q=>q.x).map(q=>q.id)), mode:"study", kind:"cayo" });
   $("#m-mix").onclick = () => { const ids = shuffle(D.questions.filter(q=>!P.q[q.id]).map(q=>q.id)).slice(0,20); if(!ids.length) return toast("Ya has visto todas las preguntas"); startSession({ title:"No vistas", ids, mode:"study", kind:"mix" }); };
   $("#m-rand").onclick = () => startSession({ title:"Test rápido", ids:shuffle(D.questions.map(q=>q.id)).slice(0,20), mode:"study", kind:"mix" });
@@ -589,6 +592,23 @@ VIEWS.ultimos = () => {
       return `<button class="row" data-ult="${i}"><div class="num" style="font-size:20px">${i+1}</div><div class="txt"><b>Último simulacro ${i+1} · ${ids.length} preguntas</b><small>${rep}${last ? ` · Última nota: ${fmt1(last.nota)} (${ex.length} ${ex.length===1?"intento":"intentos"})` : " · Sin hacer"}</small></div>${chev}</button>`; }).join("")}</div>
   </div>`;
   document.querySelectorAll("[data-ult]").forEach(b => b.onclick = () => { const i = +b.dataset.ult, ids = S[i].filter(id => Q[id]); startSession({ title:`Último simulacro ${i+1}`, ids, mode:"exam", kind:"ult" + (i+1), minutes: ids.length }); });
+};
+VIEWS.reales = () => {
+  topbar("Simulacro realista");
+  const S = D.realsims || [];
+  const bl = id => { const n = +id.slice(1); return n <= 4 ? "RD 929" : n <= 7 ? "Igualdad" : n === 8 ? "Libro Blanco" : n <= 10 ? "Cliente" : "Ferroviarios"; };
+  $("#app").innerHTML = `<div class="stack">
+    <h2 style="font-size:28px">Simulacro realista</h2>
+    <div class="card stack small">
+      <div>Preguntas <b>generales</b> sobre lo importante de cada tema, como suelen caer, pero con <b>cuatro respuestas muy parecidas</b>: cambian en una palabra, una cifra, un plazo o un organismo. Muchas son del tipo «señale la afirmación correcta».</div>
+      <div>${D.reales.length} preguntas nuevas en ${S.length} simulacros de 80, con el mismo reparto que el examen: RD 929/2020 25 %, Igualdad 15 %, Libro Blanco 13 %, Cliente 15 % y Ferroviarios 32 %. No salen en ningún otro modo.</div>
+      <div>Acierto +1, fallo −0,44, en blanco 0. Un minuto por pregunta y sin corrección hasta entregar.</div>
+    </div>
+    <div class="list">${S.map((ids, i) => { const k = "real" + (i+1), ex = P.exams.filter(e => e.kind === k), last = ex[ex.length-1];
+      const rep = Object.entries(ids.reduce((m, id) => (m[bl(Q[id].t)] = (m[bl(Q[id].t)]||0) + 1, m), {})).map(([b,n]) => `${b} ${n}`).join(" · ");
+      return `<button class="row" data-real="${i}"><div class="num" style="font-size:20px">${i+1}</div><div class="txt"><b>Simulacro realista ${i+1} · ${ids.length} preguntas</b><small>${rep}${last ? ` · Última nota: ${fmt1(last.nota)} (${ex.length} ${ex.length===1?"intento":"intentos"})` : " · Sin hacer"}</small></div>${chev}</button>`; }).join("")}</div>
+  </div>`;
+  document.querySelectorAll("[data-real]").forEach(b => b.onclick = () => { const i = +b.dataset.real, ids = S[i].filter(id => Q[id]); startSession({ title:`Simulacro realista ${i+1}`, ids, mode:"exam", kind:"real" + (i+1), minutes: ids.length }); });
 };
 VIEWS.psico = () => {
   topbar("Psicotécnicos");
@@ -896,7 +916,7 @@ VIEWS.stats = () => {
   $("#app").innerHTML = `<div class="stack">
     <div class="eyebrow">Simulacros (${P.exams.length})</div>
     ${ex.length ? `<div class="card"><div class="hist" role="img" aria-label="Notas de los últimos simulacros">${ex.map(e => `<i class="${e.nota<5?"fail":""}" style="height:${Math.max(4, e.nota*10)}%" title="${fmt1(e.nota)}"></i>`).join("")}</div><p class="small muted" style="margin:8px 0 0">Últimos ${ex.length} simulacros y exámenes. En gris, los no aptos. Media: <b>${fmt1(ex.reduce((s,e)=>s+e.nota,0)/ex.length)}</b></p></div>
-      <div class="list">${ex.slice().reverse().slice(0,10).map(e => `<div class="row" style="cursor:default"><div class="txt"><b>${e.kind==="hard"?"Muy difícil":e.kind==="sim"?"Simulacro":/^ult\d/.test(e.kind)?"Último simulacro " + e.kind.slice(3):"Examen de tema"} · ${e.n} preguntas</b><small>${new Date(e.at).toLocaleDateString("es-ES",{day:"numeric",month:"short"})} · ${e.ok} aciertos, ${e.ko} errores, ${e.blank} en blanco</small></div><b style="font-family:var(--display);font-size:22px">${fmt1(e.nota)}</b></div>`).join("")}</div>` : `<div class="card empty">Aún no has hecho ningún simulacro.</div>`}
+      <div class="list">${ex.slice().reverse().slice(0,10).map(e => `<div class="row" style="cursor:default"><div class="txt"><b>${e.kind==="hard"?"Muy difícil":e.kind==="sim"?"Simulacro":/^ult\d/.test(e.kind)?"Último simulacro " + e.kind.slice(3):/^real\d/.test(e.kind)?"Simulacro realista " + e.kind.slice(4):"Examen de tema"} · ${e.n} preguntas</b><small>${new Date(e.at).toLocaleDateString("es-ES",{day:"numeric",month:"short"})} · ${e.ok} aciertos, ${e.ko} errores, ${e.blank} en blanco</small></div><b style="font-family:var(--display);font-size:22px">${fmt1(e.nota)}</b></div>`).join("")}</div>` : `<div class="card empty">Aún no has hecho ningún simulacro.</div>`}
     <div class="eyebrow">Por nivel</div>
     <div class="list">${lvls.map(x => `<div class="row" style="cursor:default"><div class="txt"><b>${LVL[x.l]}</b><small>${x.seen} de ${x.n} vistas · ${x.seen ? pct(x.ok,x.seen)+"% acierto" : "sin datos"}</small><div class="bar"><i class="g" style="width:${pct(x.ok,x.n)}%"></i><i class="r" style="width:${pct(x.seen-x.ok,x.n)}%"></i></div></div></div>`).join("")}</div>
     <div class="eyebrow">Por tema</div>
