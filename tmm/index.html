@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecanismos en movimiento</title>
+<meta name="claude:search" content="Prototipo de app para estudiar Teoría de Máquinas y Mecanismos. Muestra máquinas reales y su esquema cinemático, ocho mecanismos de examen que se animan al pulsar un botón, un ejercicio guiado para plantear la ecuación de velocidades relativas y un banco filtrable con los problemas de examen de 2018 a 2025 con su figura.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--l2:#ff4f00;--l3:light-dark(#1f5fd1,#5b93ff);--l4:light-dark(#0b7f5f,#2fc597);--l5:light-dark(#a3237a,#e062b8);--gnd:light-dark(#7d828a,#8b9098)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+header{padding:20px max(4vw,16px) 8px}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--mute);max-width:70ch}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(4vw,16px);scroll-snap-type:x proximity}
+nav button{flex:none;scroll-snap-align:start;min-height:44px;padding:8px 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font:500 15px Geist,system-ui,sans-serif;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:16px;padding:0 max(4vw,16px) 28px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:10px}
+svg#sv{width:100%;height:auto;max-height:62vh;display:block;aspect-ratio:16/10}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#play{min-height:48px;padding:10px 20px;border:0;border-radius:10px;background:var(--acc);color:#fff;font:700 16px Geist,system-ui,sans-serif;cursor:pointer}
+#play:focus-visible,nav button:focus-visible,label:focus-within{outline:3px solid var(--l3);outline-offset:2px}
+.rng{flex:1 1 220px;display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px}
+.rng input{flex:1;accent-color:var(--acc);min-height:44px}
+.tg{display:flex;flex-wrap:wrap;gap:6px}
+.tg label{display:flex;align-items:center;gap:6px;min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px;cursor:pointer;user-select:none}
+.tg input{width:18px;height:18px;accent-color:var(--acc)}
+select{font:15px Geist,system-ui,sans-serif;min-height:40px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+aside{display:flex;flex-direction:column;gap:14px}
+aside section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+aside h2{font-size:22px;line-height:1.15;margin:0 0 4px}
+aside h3{font-size:14px;margin:12px 0 4px;color:var(--mute);font-weight:500}
+aside p{margin:4px 0}
+.ro{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-variant-numeric:tabular-nums}
+.ro b{font-weight:500;color:var(--mute)}
+.ro span{text-align:end;font-weight:700}
+.kz{font-variant-numeric:tabular-nums;background:var(--bg);border-radius:8px;padding:8px 10px;margin-top:6px}
+ul{margin:4px 0;padding-left:20px}
+.note{font-size:13px;color:var(--mute);padding:0 max(4vw,16px) 24px}
+h2.sec{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:18px max(4vw,16px) 4px}
+p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding:10px max(4vw,16px) 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.pic{background:#fff;border-radius:10px;aspect-ratio:4/3;position:relative;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;transition:opacity .35s}
+.pic img.off{opacity:0}
+.card h3{margin:4px 0 0;font-size:19px}
+.card .src{font-size:13px;color:var(--mute);margin:0}
+.card label{font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card input{width:74px;font:16px Geist,system-ui,sans-serif;min-height:40px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+.b{min-height:42px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Geist,system-ui,sans-serif;cursor:pointer}
+.b.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fb{font-size:14px;margin:2px 0}.ok{color:var(--l4)}.ko{color:#d1342f}
+.mode{display:flex;gap:6px;flex-wrap:wrap}
+.mode button{min-height:42px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--l3);border-color:var(--l3);color:#fff}
+#ex{border-top:1px solid var(--line);padding-top:8px}
+#ex h3{font-size:16px;margin:10px 0 6px}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:20px}
+.tw{overflow-x:auto}
+#ex table{border-collapse:collapse;width:100%;font-size:15px}
+#ex th,#ex td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line)}
+#ex td select{width:100%}
+.poly{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;align-items:center}
+@media(max-width:600px){.poly{grid-template-columns:minmax(0,1fr)}}
+#pv{width:100%;height:auto;background:var(--bg);border-radius:10px}
+.vals div{display:flex;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums;padding:3px 0;border-bottom:1px solid var(--line)}
+.exp{font-size:14px;margin:4px 0;padding-left:18px}
+</style>
+</head>
+<body>
+<header>
+<h1>Mecanismos en movimiento</h1>
+<p>Primero la máquina real y su esquema. Después el mecanismo quieto, como en el enunciado, que se mueve cuando pulsas «Ver cómo se mueve». Y por último, plantea tú la ecuación de velocidades.</p>
+</header>
+<h2 class="sec">De la máquina real al esquema</h2>
+<p class="sec">Cuenta los eslabones mirando la máquina, incluida la bancada, y comprueba con el esquema del examen.</p>
+<div class="gal" id="gal"></div>
+<h2 class="sec" id="mov">Mecanismos en movimiento</h2>
+<nav id="nav" aria-label="Mecanismos"></nav>
+<main>
+<div class="stage">
+<div class="mode"><button type="button" id="mMov" aria-pressed="true">Ver movimiento</button><button type="button" id="mEq" aria-pressed="false">Plantear velocidades</button></div>
+<svg id="sv" role="img" aria-label="Dibujo del mecanismo"></svg>
+<div class="ctl">
+<button id="play" type="button">▶ Ver cómo se mueve</button>
+<label class="rng" for="pos">Entrada <input id="pos" type="range" min="0" max="360" step="1" value="40"><output id="posv">40°</output></label>
+<label class="rng" for="spd" style="flex:0 1 auto">Velocidad <select id="spd"><option value="0.35">Lenta</option><option value="0.8" selected>Normal</option><option value="1.6">Rápida</option></select></label>
+</div>
+<div class="tg">
+<label><input id="tNum" type="checkbox" checked> Números de eslabón</label>
+<label><input id="tTr" type="checkbox"> Trayectoria</label>
+<label><input id="tVel" type="checkbox"> Vectores velocidad</label>
+</div>
+<div id="ex" hidden></div>
+</div>
+<aside>
+<section>
+<h2 id="mName"></h2>
+<p id="mWhere" style="color:var(--mute);font-size:14px"></p>
+<h3>Qué observar al moverlo</h3>
+<p id="mLook"></p>
+</section>
+<section>
+<h3 style="margin-top:0">En este instante</h3>
+<div class="ro" id="ro"></div>
+<h3>Eslabones y pares</h3>
+<ul id="mLinks"></ul>
+<div class="kz" id="mKz"></div>
+</section>
+</aside>
+</main>
+<h2 class="sec" id="banco">Problemas de examen, 2018–2025</h2>
+<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema; si el mecanismo tiene modelo, puedes verlo moverse o plantear sus velocidades.</p>
+<nav id="fil" aria-label="Filtrar por tema"></nav>
+<div class="gal" id="bank"></div>
+<p class="note">Prototipo. Las imágenes de máquinas y sus esquemas están recortadas de los exámenes resueltos; para una app pública habría que sustituirlas por imágenes propias o con licencia. Las geometrías salen de enunciados de examen reales de TMM o se aproximan a ellos; las velocidades se calculan con la entrada girando a 1 rad/s en sentido antihorario.</p>
+
+<script>
+{
+const D2R = Math.PI/180;
+const V = (x,y)=>({x,y});
+const add=(a,b)=>V(a.x+b.x,a.y+b.y), sub=(a,b)=>V(a.x-b.x,a.y-b.y), mul=(a,k)=>V(a.x*k,a.y*k);
+const len=a=>Math.hypot(a.x,a.y), pol=(r,t)=>V(r*Math.cos(t),r*Math.sin(t)), mid=(a,b)=>mul(add(a,b),.5);
+function circ(p0,r0,p1,r1,s){const d=len(sub(p1,p0)),a=(r0*r0-r1*r1+d*d)/(2*d),h=Math.sqrt(Math.max(0,r0*r0-a*a)),u=mul(sub(p1,p0),1/d),m=add(p0,mul(u,a));return add(m,mul(V(-u.y,u.x),s*h));}
+
+/* Cada mecanismo: solve(q) -> {p: puntos, a: ángulos, s: desplazamientos}; draw(st,u) -> svg */
+const M = [
+{id:'cuadrilatero',name:'Cuadrilátero articulado',where:'Bicicleta elíptica: Grashof en el test de enero de 2023 y en el problema 3 de junio de 2023 (estas son sus cotas, en mm).',
+ look:'La barra 2 (el disco) da vueltas completas y la 4 solo oscila: es manivela-balancín porque L1 + L2 = 1172 ≤ L3 + L4 = 1550 y la más corta está junto a la bancada. Activa la trayectoria para ver la curva de un punto de la acopladora.',
+ links:['1 bancada: O2–O4 = 981 mm','2 manivela (disco): 190,5 mm','3 acopladora: 840,5 mm','4 balancín: 709,3 mm','4 pares de rotación: O2, A, B, O4'],
+ kz:'m = 3(b−1) − 2j1 − j2 = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O2=V(0,0),O4=V(981.19,0),A=pol(190.5,q),B=circ(A,840.5,O4,709.3,1),u=mul(sub(B,A),1/840.5),C=add(add(A,mul(sub(B,A),.45)),mul(V(-u.y,u.x),-260));return{p:{O2,O4,A,B,C},a:{t2:q,t3:Math.atan2(B.y-A.y,B.x-A.x),t4:Math.atan2(B.y-O4.y,B.x-O4.x)}};},
+ tr:'C', vec:['A','B'], rates:[['ω3 / ω2','t3'],['ω4 / ω2','t4']],
+ draw(s,u){const p=s.p;return gnd(p.O2,u)+gnd(p.O4,u)+tri(p.A,p.B,p.C,'var(--l3)')+bar(p.A,p.B,'var(--l3)')+bar(p.O2,p.A,'var(--l2)')+bar(p.O4,p.B,'var(--l4)')+pins([p.O2,p.O4,p.A,p.B],u)+lbl(p.C,'C',u)+lbl(p.A,'A',u)+lbl(p.B,'B',u);},
+ nums(s){const p=s.p;return[[1,V(720,-80)],[2,mid(p.O2,p.A)],[3,mid(p.A,p.B)],[4,mid(p.O4,p.B)]];}},
+
+{id:'biela',name:'Biela-manivela',where:'Base del motor de pistón y del disco excéntrico con pistón (problema 2 de enero de 2025); fuerzas de inercia en el test de enero de 2024 y 2025.',
+ look:'El pistón 4 se detiene en los dos extremos (puntos muertos) aunque la manivela gire a velocidad constante. Con los vectores verás que la velocidad del pistón es máxima cerca de cuando manivela y biela forman 90°.',
+ links:['1 bancada y guía','2 manivela O2A = 50 mm','3 biela AB = 160 mm','4 pistón (corredera)','3 pares de rotación + 1 prismático (4–1)'],
+ kz:'m = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O2=V(0,0),A=pol(50,q),B=V(A.x+Math.sqrt(160*160-A.y*A.y),0);return{p:{O2,A,B,G:mid(A,B)},a:{t2:q,t3:Math.atan2(B.y-A.y,B.x-A.x)},s:{xB:B.x}};},
+ tr:'G', vec:['A','B'], rates:[['ω3 / ω2','t3']], lin:[['vB / ω2 (mm)','xB']],
+ draw(s,u){const p=s.p;return guide(V(95,-9),V(230,-9),u)+gnd(p.O2,u)+bar(p.A,p.B,'var(--l3)')+bar(p.O2,p.A,'var(--l2)')+block(p.B,0,30,18,'var(--l4)')+pins([p.O2,p.A,p.B],u)+lbl(p.A,'A',u)+lbl(p.B,'B',u);},
+ nums(s){const p=s.p;return[[1,V(160,-22)],[2,mid(p.O2,p.A)],[3,add(mid(p.A,p.B),V(0,8))],[4,add(p.B,V(0,20))]];}},
+
+{id:'retorno',name:'Corredera en guía giratoria',where:'Problema 2 de enero de 2018 y problema 1 de junio de 2023; la misma idea que el disco con ranura de enero de 2023.',
+ look:'La corredera 3 gira exactamente igual que la barra 4 pero además se desliza a lo largo de ella. Ese deslizamiento sobre una barra que gira es lo que crea la aceleración de Coriolis 2·ω4 × v(A3/4). Observa también que la barra 4 va más despacio en un sentido que en el otro: es un mecanismo de retorno rápido.',
+ links:['1 bancada (O2 y O4)','2 manivela O2A = 40 mm','3 corredera (taco en A)','4 barra guía, gira en O4 (O2O4 = 100 mm)','3 pares de rotación + 1 prismático (3–4)'],
+ kz:'m = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O2=V(0,0),O4=V(0,-100),A=pol(40,q),d=sub(A,O4),r=len(d),uu=mul(d,1/r),E=add(O4,mul(uu,190));return{p:{O2,O4,A,E},a:{t2:q,t4:Math.atan2(d.y,d.x)},s:{O4A:r}};},
+ tr:'E', vec:['A'], rates:[['ω4 / ω2','t4']], lin:[['v(A3/4) / ω2 (mm)','O4A']],
+ draw(s,u){const p=s.p;const ang=Math.atan2(p.E.y-p.O4.y,p.E.x-p.O4.x);return gnd(p.O4,u)+gnd(p.O2,u)+bar(p.O4,p.E,'var(--l4)')+bar(p.O2,p.A,'var(--l2)')+block(p.A,ang,26,13,'var(--l3)')+pins([p.O2,p.O4,p.A],u)+lbl(p.A,'A',u);},
+ nums(s){const p=s.p;return[[1,add(p.O4,V(22,-6))],[2,mid(p.O2,p.A)],[3,add(p.A,V(14,14))],[4,add(p.O4,mul(sub(p.E,p.O4),.72))]];}},
+
+{id:'yugo',name:'Yugo escocés',where:'Problema 1 de junio de 2024 (mecanismo de ocho barras basado en el yugo escocés).',
+ look:'El pasador P gira en círculo, la corredera 3 sube y baja dentro de la ranura y el yugo 4 solo se mueve en horizontal. La posición del yugo es x = r·cos θ2: un movimiento armónico puro, sin la distorsión de la biela-manivela.',
+ links:['1 bancada y guías','2 disco con pasador P, r = 50 mm','3 corredera en la ranura','4 yugo, traslación horizontal','2 pares de rotación + 2 prismáticos (3–4 y 4–1)'],
+ kz:'m = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O=V(0,0),P=pol(50,q);return{p:{O,P,Y:V(P.x,0),R:V(P.x+175,0)},a:{t2:q},s:{xY:P.x}};},
+ tr:'P', vec:['P','Y'], rates:[], lin:[['v yugo / ω2 (mm)','xY']],
+ draw(s,u){const p=s.p,x=p.P.x;let g=guide(V(128,14),V(168,14),u,1)+guide(V(128,-14),V(168,-14),u);g+=`<circle cx="0" cy="0" r="58" fill="var(--l2)" fill-opacity=".14" stroke="var(--l2)" stroke-width="2" vector-effect="non-scaling-stroke"/>`+gnd(p.O,u);
+ g+=`<path d="M${x-9} 66 L${x-9} -66 M${x+9} 66 L${x+9} -66 M${x-9} -66 L${x+9} -66 M${x-9} 66 L${x+9} 66" stroke="var(--l4)" stroke-width="7" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`+bar(V(x+9,0),p.R,'var(--l4)')+bar(p.O,p.P,'var(--l2)')+block(p.P,0,16,16,'var(--l3)')+pins([p.O,p.P],u)+lbl(p.P,'P',u);return g;},
+ nums(s){const p=s.p;return[[1,V(148,-30)],[2,V(-34,-34)],[3,add(p.P,V(-18,12))],[4,V(p.P.x+60,12)]];}},
+
+{id:'malta',name:'Cruz de Malta',where:'Problema 1 de junio de 2025: velocidad y aceleración angular de la rueda 3 (O2O3 = 82 mm).',
+ look:'La barra 2 gira sin parar, pero la rueda 3 solo avanza un cuarto de vuelta mientras el pasador está dentro de una ranura y luego queda quieta. Fíjate en la relación ω3/ω2: vale 0 fuera de la ranura y es máxima cuando el pasador pasa por la línea O2O3.',
+ links:['1 bancada (O2 y O3)','2 manivela con pasador A, O2A = 58 mm','3 rueda de 4 ranuras','2 pares de rotación + 1 par superior (pasador en ranura, 2 GDL)'],
+ kz:'m = 3·2 − 2·2 − 1 = 1',
+ solve(q){const c=82,r=58,O2=V(0,0),O3=V(c,0),A=pol(r,q);const n=Math.floor((q+Math.PI)/(2*Math.PI)),w=q-2*Math.PI*n;let rho;
+  if(w<-Math.PI/4)rho=-135;else if(w>Math.PI/4)rho=-225;else{let b=Math.atan2(A.y,A.x-c)/D2R;if(b>0)b-=360;rho=b;}rho=(rho-90*n)*D2R;return{p:{O2,O3,A},a:{t2:q,t3:rho}};},
+ tr:'A', vec:['A'], rates:[['ω3 / ω2','t3']],
+ draw(s,u){const p=s.p,R=58,rho=s.a.t3;let g=gnd(p.O2,u)+gnd(p.O3,u)+`<g transform="translate(${p.O3.x} ${-p.O3.y}) rotate(${-rho/D2R})"><circle r="${R}" fill="var(--l3)" fill-opacity=".18" stroke="var(--l3)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+  for(let k=0;k<4;k++)g+=`<rect x="${82-58-4}" y="-5.5" width="${R-82+58+6}" height="11" rx="5" fill="var(--panel)" stroke="var(--l3)" stroke-width="2" vector-effect="non-scaling-stroke" transform="rotate(${-k*90})"/>`;
+  for(let k=0;k<4;k++)g+=`<circle r="${R*0.62}" cx="0" cy="0" fill="none"/>`;
+  g+=`</g>`+bar(p.O2,p.A,'var(--l2)')+pins([p.O2,p.O3],u)+`<circle cx="${p.A.x}" cy="${-p.A.y}" r="${u*1.6}" fill="var(--l2)"/>`+lbl(p.A,'A',u);return g;},
+ nums(s){const p=s.p;return[[1,V(40,-70)],[2,mul(p.A,.5)],[3,add(p.O3,V(0,40))]];}},
+
+{id:'engranajes',name:'Par de engranajes',where:'Problema 2 de enero de 2024 (Z2 = 16, Z3 = 40) y preguntas de trenes en todos los tests desde 2023.',
+ look:'Las dos ruedas giran en sentidos contrarios y la grande va 40/16 = 2,5 veces más despacio. Activa los vectores: en el punto de contacto las dos ruedas tienen la misma velocidad lineal, ω2·r2 = ω3·r3. De ahí sale la relación de transmisión.',
+ links:['1 bancada (ejes O2 y O3)','2 piñón, Z2 = 16, r2 = 32 mm','3 rueda, Z3 = 40, r3 = 80 mm','2 pares de rotación + 1 par superior (contacto entre dientes)'],
+ kz:'m = 3·2 − 2·2 − 1 = 1',
+ solve(q){const O2=V(0,0),O3=V(112,0),t3=-q*16/40+Math.PI/40+Math.PI;return{p:{O2,O3,M2:pol(32,q),M3:add(O3,pol(80,t3))},a:{t2:q,t3}};},
+ tr:null, vec:['M2','M3'], rates:[['ω3 / ω2','t3']],
+ draw(s,u){const p=s.p;return gear(p.O2,16,4,s.a.t2,'var(--l2)')+gear(p.O3,40,4,s.a.t3,'var(--l3)')+bar(p.O2,p.M2,'var(--l2)',3)+bar(p.O3,p.M3,'var(--l3)',3)+pins([p.O2,p.O3],u)+`<circle cx="${p.M2.x}" cy="${-p.M2.y}" r="${u*1.2}" fill="var(--l2)"/><circle cx="${p.M3.x}" cy="${-p.M3.y}" r="${u*1.2}" fill="var(--l3)"/>`;},
+ nums(s){return[[2,V(0,-18)],[3,V(112,-40)]];}},
+
+{id:'excentrica',name:'Disco excéntrico con pistón',where:'Problema 2 de enero de 2025: disco 2 que gira alrededor de O con el centro C desplazado 25 mm, biela 3 y pistón 4 vertical (cotas del enunciado).',
+ look:'El disco no gira alrededor de su centro C sino de O: por eso su centro de masas tiene aceleración y aparece una fuerza de inercia. El pistón 4 baja y sube por la guía vertical que pasa por debajo de O.',
+ links:['1 bancada (eje O y guía vertical)','2 disco: OA = 116,16 mm, OC = 25 mm','3 biela AB = 350 mm','4 pistón vertical','3 pares de rotación + 1 prismático (4–1)'],
+ kz:'m = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O=V(0,0),A=pol(116.16,q),C=pol(25,q+(90-45.15)*D2R),B=V(0,A.y-Math.sqrt(350*350-A.x*A.x));return{p:{O,A,B,C},a:{t2:q,t3:Math.atan2(B.y-A.y,B.x-A.x)},s:{yB:B.y}};},
+ tr:'C', vec:['A','B'], rates:[['ω3 / ω2','t3']], lin:[['vB / ω2 (mm)','yB']],
+ draw(s,u){const p=s.p;return guide(V(-22,-200),V(-22,-320),u)+guide(V(22,-200),V(22,-320),u,1)+`<circle cx="${p.C.x}" cy="${-p.C.y}" r="150" fill="var(--l2)" fill-opacity=".12" stroke="var(--l2)" stroke-width="2.5" vector-effect="non-scaling-stroke"/><circle cx="${p.C.x}" cy="${-p.C.y}" r="100" fill="none" stroke="var(--l2)" stroke-dasharray="5 5" stroke-width="1" vector-effect="non-scaling-stroke"/>`+gnd(p.O,u)+bar(p.A,p.B,'var(--l3)')+bar(p.O,p.A,'var(--l2)',4)+block(p.B,Math.PI/2,40,26,'var(--l4)')+pins([p.O,p.A,p.B],u)+`<circle cx="${p.C.x}" cy="${-p.C.y}" r="${u*.8}" fill="var(--ink)"/>`+lbl(p.A,'A',u)+lbl(p.B,'B',u)+lbl(p.C,'C',u);},
+ nums(s){const p=s.p;return[[1,V(85,-330)],[2,add(p.C,V(-100,60))],[3,add(mid(p.A,p.B),V(18,0))],[4,add(p.B,V(40,0))]];}},
+
+{id:'rodadura',name:'Rueda que rueda con clavija en ranura',where:'Problema 1 de enero de 2024: la clavija B de la rueda 2 desliza por la ranura de la barra 3 (r = 150 mm, AB = 600 mm en la posición del enunciado).',
+ look:'La rueda avanza y retrocede rodando sin deslizar: su centro se mueve r·ω y el punto de contacto con el suelo tiene velocidad nula. La clavija B dibuja un trozo de cicloide y obliga a la barra 3 a oscilar mientras B se desliza por su ranura (aquí también hay Coriolis).',
+ links:['1 bancada (suelo y articulación A)','2 rueda de radio 150 mm con la clavija B','3 barra ranurada, gira en A','Rodadura sin deslizar 1–2 (1 GDL), rotación en A, clavija en ranura 2–3 (par de 2 GDL)'],
+ kz:'m = 3·2 − 2·2 − 1 = 1',
+ map:t=>1.25*Math.sin(t),
+ solve(q){const r=150,O=V(-r*q,0),B=add(O,pol(r,q+Math.PI/2)),A=V(519.6,-150),d=sub(B,A),uu=mul(d,1/len(d)),E=add(A,mul(uu,760));return{p:{O,B,A,E,C:V(O.x,-150)},a:{t2:q,t3:Math.atan2(d.y,d.x)},s:{AB:len(d)}};},
+ tr:'B', vec:['O','B','C'], rates:[['ω3 / ω2','t3']], lin:[['v(B/3) / ω2 (mm)','AB']],
+ draw(s,u){const p=s.p;let g=guide(V(-420,-150),V(700,-150),u,0,1)+`<circle cx="${p.O.x}" cy="${-p.O.y}" r="150" fill="var(--l2)" fill-opacity=".14" stroke="var(--l2)" stroke-width="3" vector-effect="non-scaling-stroke"/>`;
+  const sp=[0,1,2].map(k=>pol(150,s.a.t2+k*2*Math.PI/3));sp.forEach(v=>g+=bar(p.O,add(p.O,v),'var(--l2)',2));
+  const ang=Math.atan2(p.E.y-p.A.y,p.E.x-p.A.x);g+=`<g transform="translate(${p.A.x} ${-p.A.y}) rotate(${-ang/D2R})"><rect x="-12" y="-14" width="784" height="28" rx="14" fill="var(--l4)" fill-opacity=".22" stroke="var(--l4)" stroke-width="3" vector-effect="non-scaling-stroke"/><line x1="40" y1="0" x2="756" y2="0" stroke="var(--l4)" stroke-width="2" stroke-dasharray="1 0" vector-effect="non-scaling-stroke"/></g>`;
+  g+=gnd(p.A,u)+pins([p.O,p.A],u)+`<circle cx="${p.B.x}" cy="${-p.B.y}" r="${u*1.5}" fill="var(--l2)"/>`+lbl(p.B,'B',u)+lbl(p.O,'O',u)+lbl(p.A,'A',u);return g;},
+ nums(s){const p=s.p;return[[1,V(300,-185)],[2,add(p.O,V(-60,-60))],[3,add(p.A,mul(sub(p.E,p.A),.8))]];}}
+];
+
+/* ---- dibujo ---- */
+const fmt=v=>`${v.x.toFixed(2)} ${(-v.y).toFixed(2)}`;
+function bar(a,b,c,w=9){return`<line x1="${a.x}" y1="${-a.y}" x2="${b.x}" y2="${-b.y}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;}
+function tri(a,b,c,col){return`<path d="M${fmt(a)} L${fmt(b)} L${fmt(c)} Z" fill="${col}" fill-opacity=".16" stroke="${col}" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`;}
+function pins(ps,u){return ps.map(p=>`<circle cx="${p.x}" cy="${-p.y}" r="${u*1.1}" fill="var(--panel)" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/>`).join('');}
+function gnd(p,u){const h=u*4,w=u*3.2;let s=`<path d="M${p.x} ${-p.y} L${p.x-w} ${-p.y+h} L${p.x+w} ${-p.y+h} Z" fill="var(--gnd)" fill-opacity=".25" stroke="var(--gnd)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;s+=`<line x1="${p.x-w*1.5}" y1="${-p.y+h}" x2="${p.x+w*1.5}" y2="${-p.y+h}" stroke="var(--gnd)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;for(let i=-3;i<=2;i++){const x=p.x+i*w*.5+w*.25;s+=`<line x1="${x}" y1="${-p.y+h}" x2="${x-w*.4}" y2="${-p.y+h+w*.5}" stroke="var(--gnd)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`;}return s;}
+function guide(a,b,u,up=0,thick=0){const dir=up?-1:1,n=Math.max(4,Math.round(len(sub(b,a))/(u*3)));let s=`<line x1="${a.x}" y1="${-a.y}" x2="${b.x}" y2="${-b.y}" stroke="var(--gnd)" stroke-width="${thick?3:2}" vector-effect="non-scaling-stroke"/>`;for(let i=0;i<=n;i++){const x=a.x+(b.x-a.x)*i/n,y=-(a.y+(b.y-a.y)*i/n);s+=`<line x1="${x}" y1="${y}" x2="${x-u*1.2}" y2="${y+dir*u*1.6}" stroke="var(--gnd)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`;}return s;}
+function block(p,ang,w,h,c){return`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="2" fill="${c}" fill-opacity=".85" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke" transform="translate(${p.x} ${-p.y}) rotate(${-ang/D2R})"/>`;}
+function gear(o,Z,m,rot,c){const rp=m*Z/2,ra=rp+m,rr=rp-1.25*m,pt=2*Math.PI/Z;let d='';for(let k=0;k<Z;k++){const a=rot+k*pt;[[rr,-.5],[rr,-.28],[ra,-.12],[ra,.12],[rr,.28]].forEach(([r,f],i)=>{const v=add(o,pol(r,a+f*pt));d+=(k||i?'L':'M')+fmt(v)+' ';});}
+ return`<path d="${d}Z" fill="${c}" fill-opacity=".18" stroke="${c}" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="${o.x}" cy="${-o.y}" r="${rp}" fill="none" stroke="${c}" stroke-width="1" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`;}
+function lbl(p,t,u){return`<text x="${p.x+u*2}" y="${-p.y-u*2}" font-size="${u*3.6}" fill="var(--ink)" font-weight="500">${t}</text>`;}
+function num(n,p,u){const c=['var(--gnd)','var(--gnd)','var(--l2)','var(--l3)','var(--l4)','var(--l5)'][n]||'var(--ink)';return`<g><circle cx="${p.x}" cy="${-p.y}" r="${u*2.6}" fill="var(--panel)" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/><text x="${p.x}" y="${-p.y+u*1.25}" text-anchor="middle" font-size="${u*3.4}" font-weight="700" fill="${c}">${n}</text></g>`;}
+function arrow(p,v,u,c){const e=add(p,v),L=len(v);if(L<u*.6)return'';const d=mul(v,1/L),h=u*2.4,b=sub(e,mul(d,h)),n=V(-d.y,d.x);const a1=add(b,mul(n,h*.45)),a2=sub(b,mul(n,h*.45));return`<line x1="${p.x}" y1="${-p.y}" x2="${b.x}" y2="${-b.y}" stroke="${c}" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M${fmt(e)} L${fmt(a1)} L${fmt(a2)} Z" fill="${c}"/>`;}
+
+/* ---- estado ---- */
+const $=i=>document.getElementById(i);
+const sv=$('sv'),nav=$('nav');
+let cur=0,t=40*D2R,playing=false,last=0,box=null,vscale=1,trace='';
+const st0=window.claude?.hot?.data||{};
+if(Number.isInteger(st0.cur)&&M[st0.cur])cur=st0.cur;if(typeof st0.t==='number')t=st0.t;
+const qOf=(m,tt)=>m.map?m.map(tt):tt;
+const S=(m,tt)=>m.solve(qOf(m,tt));
+
+function prep(){const m=M[cur];let xs=[],ys=[],vmax=0;const N=360;trace='';const tp=[];
+ for(let i=0;i<N;i++){const tt=i/N*2*Math.PI,s=S(m,tt);Object.values(s.p).forEach(v=>{xs.push(v.x);ys.push(v.y);});if(m.tr)tp.push(s.p[m.tr]);
+  m.vec.forEach(k=>{const v=vel(m,tt,k);vmax=Math.max(vmax,len(v));});}
+ let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ if(m.id==='engranajes'){x0=-56;x1=212;y0=-104;y1=104;}if(m.id==='malta'){x0=-70;x1=150;y0=-70;y1=70;}if(m.id==='yugo'){x0=-70;x1=240;y0=-75;y1=75;}if(m.id==='excentrica'){x0=-190;x1=190;y0=-335;y1=190;}
+ const w=x1-x0,h=y1-y0,pad=Math.max(w,h)*.1;x0-=pad;x1+=pad;y0-=pad*1.2;y1+=pad*1.7;
+ let W=x1-x0,H=y1-y0;const asp=1.6;if(W/H<asp){const nw=H*asp;x0-=(nw-W)/2;W=nw;}else{const nh=W/asp;y0-=(nh-H)/2;H=nh;}
+ box={x0,y0,W,H,u:W/100};sv.setAttribute('viewBox',`${x0} ${-(y0+H)} ${W} ${H}`);
+ vscale=vmax>0?box.u*16/vmax:1;
+ if(m.tr&&tp.length)trace=`<path d="M${tp.map(fmt).join(' L')}" fill="none" stroke="var(--acc)" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke" opacity=".85"/>`;
+ $('mName').textContent=m.name;$('mWhere').textContent=m.where;$('mLook').textContent=m.look;
+ $('mLinks').innerHTML=m.links.map(x=>`<li>${x}</li>`).join('');$('mKz').textContent='Kutzbach: '+m.kz;
+ [...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));
+ sv.setAttribute('aria-label','Dibujo animable: '+m.name);}
+
+function vel(m,tt,k){const h=1e-4,a=S(m,tt+h).p[k],b=S(m,tt-h).p[k];return mul(sub(a,b),1/(2*h));}
+function rate(m,tt,fn){const q=qOf(m,tt),h=1e-4;const a=fn(m.solve(q+h)),b=fn(m.solve(q-h));let d=a-b;return d/(2*h);}
+function wrap(d){while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d;}
+
+function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
+ if($('tTr').checked)g+=trace;
+ g+=m.draw(s,u);
+ if($('tVel').checked)m.vec.forEach(k=>{g+=arrow(s.p[k],mul(vel(m,t,k),vscale),u,'var(--l5)')+`<text x="${s.p[k].x+mul(vel(m,t,k),vscale).x}" y="${-(s.p[k].y+mul(vel(m,t,k),vscale).y)-u*1.5}" font-size="${u*3.2}" fill="var(--l5)" font-weight="700">v${k}</text>`;});
+ if($('tNum').checked)g+=m.nums(s).map(([n,p])=>num(n,p,u)).join('');
+ sv.innerHTML=g;
+ const q=qOf(m,t),deg=((q/D2R)%360+360)%360;
+ let ro=`<b>θ2 (entrada)</b><span>${deg.toFixed(0)}°</span>`;
+ (m.rates||[]).forEach(([l,k])=>{const h=1e-4,a=m.solve(q+h).a[k],b=m.solve(q-h).a[k];ro+=`<b>${l}</b><span>${(wrap(a-b)/(2*h)).toFixed(2)}</span>`;});
+ (m.lin||[]).forEach(([l,k])=>{const v=rate(m,t,s=>s.s[k]);ro+=`<b>${l}</b><span>${v.toFixed(1)}</span>`;});
+ $('ro').innerHTML=ro;
+ updPoly();
+ const pd=Math.round(((t/D2R)%360+360)%360);$('pos').value=pd;$('posv').textContent=pd+'°';}
+
+function save(){window.claude?.hot?.snapshot?.(()=>({cur,t}));}
+nav.innerHTML=M.map((m,i)=>`<button type="button" data-i="${i}">${m.name}</button>`).join('');
+nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;prep();render();save();});
+function setPlay(on){playing=on;$('play').textContent=on?'❚❚ Parar':'▶ Ver cómo se mueve';if(on){last=performance.now();requestAnimationFrame(tick);}}
+$('play').addEventListener('click',()=>setPlay(!playing));
+function tick(now){if(!playing)return;const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt*parseFloat($('spd').value)*2.2;render();requestAnimationFrame(tick);}
+$('pos').addEventListener('input',e=>{setPlay(false);t=e.target.value*D2R;render();save();});
+['tNum','tTr','tVel'].forEach(i=>$(i).addEventListener('change',render));
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;if(e.key===' '){e.preventDefault();setPlay(!playing);}});
+/* ---- ejercicio: plantear velocidades ---- */
+const hq=1e-4;
+const velQ=(m,q,k)=>mul(sub(m.solve(q+hq).p[k],m.solve(q-hq).p[k]),1/(2*hq));
+const angQ=(m,q,k)=>wrap(m.solve(q+hq).a[k]-m.solve(q-hq).a[k])/(2*hq);
+const crs=(w,r)=>V(-w*r.y,w*r.x);
+const EX={
+ cuadrilatero:{chips:['V_B','V_A','V_BA','V_AB','V_O4'],eq:['V_B',['V_A','V_BA']],rev:['V_A',['V_B','V_AB']],neg:{V_AB:'V_BA'},
+  dirs:['⊥ O2A','⊥ AB','⊥ O4B','∥ AB','∥ O4B','Horizontal'],hint:'Relaciona B, que es lo que buscas, con un punto del mismo eslabón cuya velocidad conozcas.',
+  ans:{V_B:['u','⊥ O4B','B pertenece a la barra 4, que gira alrededor de O4: su velocidad es perpendicular a O4B, pero ω4 no se conoce.'],V_A:['k','⊥ O2A','A gira con la manivela alrededor de O2: módulo ω2·O2A, perpendicular a O2A.'],V_BA:['u','⊥ AB','Es el giro de B alrededor de A dentro de la acopladora 3: perpendicular a AB, módulo ω3·AB con ω3 desconocida.']},
+  vec(m,q){const A=velQ(m,q,'A'),B=velQ(m,q,'B');return{V_B:B,V_A:A,V_BA:sub(B,A)};}},
+ biela:{chips:['V_B','V_A','V_BA','V_AB','V_O2'],eq:['V_B',['V_A','V_BA']],rev:['V_A',['V_B','V_AB']],neg:{V_AB:'V_BA'},
+  dirs:['⊥ O2A','⊥ AB','∥ AB','Horizontal (guía)','Vertical'],hint:'Relaciona el pistón B con el punto A de la biela, cuya velocidad conoces por la manivela.',
+  ans:{V_B:['u','Horizontal (guía)','El pistón 4 solo puede moverse a lo largo de la guía: la dirección se conoce, el módulo no.'],V_A:['k','⊥ O2A','A gira alrededor de O2: módulo ω2·O2A, perpendicular a la manivela.'],V_BA:['u','⊥ AB','Velocidad de B respecto de A en la biela 3: perpendicular a AB, módulo ω3·AB con ω3 desconocida.']},
+  vec(m,q){const A=velQ(m,q,'A'),B=velQ(m,q,'B');return{V_B:B,V_A:A,V_BA:sub(B,A)};}},
+ retorno:{chips:['V_A3','V_A2','V_A4','V_A3/4','V_A4/3','V_O4'],alias:{V_A2:'V_A3'},eq:['V_A3',['V_A4','V_A3/4']],rev:['V_A4',['V_A3','V_A4/3']],neg:{'V_A4/3':'V_A3/4'},
+  dirs:['⊥ O2A','⊥ O4A','∥ O4A (barra 4)','Horizontal','Vertical'],hint:'En A coinciden tres puntos: A2, A3 y A4. Relaciona la corredera A3 con el punto A4 de la barra sobre la que desliza.',
+  ans:{V_A3:['k','⊥ O2A','La corredera 3 está articulada a la manivela en A, así que V_A3 = V_A2 = ω2·O2A, perpendicular a O2A.'],V_A4:['u','⊥ O4A','A4 es el punto de la barra 4 que coincide con A: gira alrededor de O4, perpendicular a O4A, con ω4 desconocida.'],'V_A3/4':['u','∥ O4A (barra 4)','La corredera solo puede deslizar a lo largo de la barra 4: la velocidad relativa va según la barra, con módulo desconocido.']},
+  vec(m,q){const s=m.solve(q),w4=angQ(m,q,'t4'),a3=velQ(m,q,'A'),a4=crs(w4,sub(s.p.A,s.p.O4));return{V_A3:a3,V_A4:a4,'V_A3/4':sub(a3,a4)};}},
+ yugo:{chips:['V_P3','V_P2','V_P4','V_P3/4','V_P4/3','V_O'],alias:{V_P2:'V_P3'},eq:['V_P3',['V_P4','V_P3/4']],rev:['V_P4',['V_P3','V_P4/3']],neg:{'V_P4/3':'V_P3/4'},
+  dirs:['⊥ OP','∥ OP','Horizontal','Vertical (ranura)'],hint:'Relaciona la corredera P3 con el punto P4 del yugo sobre el que desliza.',
+  ans:{V_P3:['k','⊥ OP','La corredera 3 va unida al pasador P del disco: V_P3 = V_P2 = ω2·OP, perpendicular a OP.'],V_P4:['u','Horizontal','El yugo 4 está en traslación horizontal: todos sus puntos tienen la misma velocidad horizontal, de módulo desconocido.'],'V_P3/4':['u','Vertical (ranura)','La corredera solo desliza a lo largo de la ranura vertical del yugo.']},
+  vec(m,q){const p3=velQ(m,q,'P'),p4=velQ(m,q,'Y');return{V_P3:p3,V_P4:p4,'V_P3/4':sub(p3,p4)};}},
+ malta:{chips:['V_A2','V_A3','V_A2/3','V_A3/2','V_O3'],eq:['V_A2',['V_A3','V_A2/3']],rev:['V_A3',['V_A2','V_A3/2']],neg:{'V_A3/2':'V_A2/3'},
+  dirs:['⊥ O2A','⊥ O3A','∥ O3A (ranura)','∥ O2A'],hint:'Relaciona el pasador A2 con el punto A3 de la rueda que está bajo él.',
+  ans:{V_A2:['k','⊥ O2A','El pasador A gira con la manivela 2: ω2·O2A, perpendicular a O2A.'],V_A3:['u','⊥ O3A','A3 es el punto de la rueda 3 que coincide con el pasador: gira alrededor de O3, perpendicular a O3A, con ω3 desconocida.'],'V_A2/3':['u','∥ O3A (ranura)','El pasador desliza a lo largo de la ranura, que apunta hacia O3: dirección O3A.']},
+  ok(m,q){return Math.abs(wrap(q))<=Math.PI/4;},
+  vec(m,q){const s=m.solve(q),w3=angQ(m,q,'t3'),a2=velQ(m,q,'A'),a3=crs(w3,sub(s.p.A,s.p.O3));return{V_A2:a2,V_A3:a3,'V_A2/3':sub(a2,a3)};}},
+ excentrica:{chips:['V_B','V_A','V_BA','V_AB','V_C'],eq:['V_B',['V_A','V_BA']],rev:['V_A',['V_B','V_AB']],neg:{V_AB:'V_BA'},
+  dirs:['⊥ OA','⊥ CA','⊥ AB','∥ AB','Vertical (guía)','Horizontal'],hint:'Relaciona el pistón B con el punto A, que pertenece al disco y a la biela.',
+  ans:{V_B:['u','Vertical (guía)','El pistón 4 solo se mueve por la guía vertical: dirección conocida, módulo desconocido.'],V_A:['k','⊥ OA','El disco gira alrededor de O (no de su centro C): V_A = ω2·OA, perpendicular a OA.'],V_BA:['u','⊥ AB','Giro de B alrededor de A en la biela 3: perpendicular a AB, con ω3 desconocida.']},
+  vec(m,q){const A=velQ(m,q,'A'),B=velQ(m,q,'B');return{V_B:B,V_A:A,V_BA:sub(B,A)};}},
+ rodadura:{chips:['V_B2','V_B3','V_B2/3','V_B3/2','V_O','V_C'],eq:['V_B2',['V_B3','V_B2/3']],rev:['V_B3',['V_B2','V_B3/2']],neg:{'V_B3/2':'V_B2/3'},
+  dirs:['⊥ OB','⊥ CB (C: punto de contacto)','⊥ AB','∥ AB (ranura)','Horizontal'],hint:'Relaciona la clavija B2 de la rueda con el punto B3 de la barra ranurada.',
+  ans:{V_B2:['k','⊥ CB (C: punto de contacto)','La rueda rueda sin deslizar: su CIR es el punto de contacto C. V_B2 = ω2·CB, perpendicular a CB (no a OB, porque el centro O también se mueve).'],V_B3:['u','⊥ AB','B3 es el punto de la barra 3 bajo la clavija: gira alrededor de A, perpendicular a AB, con ω3 desconocida.'],'V_B2/3':['u','∥ AB (ranura)','La clavija desliza por la ranura de la barra 3: dirección de AB.']},
+  vec(m,q){const s=m.solve(q),w3=angQ(m,q,'t3'),b2=velQ(m,q,'B'),b3=crs(w3,sub(s.p.B,s.p.A));return{V_B2:b2,V_B3:b3,'V_B2/3':sub(b2,b3)};}}
+};
+const vn=s=>s.replace(/^V_(.+)$/,'V<sub>$1</sub>');
+const vt=s=>s.replace('_',' ');
+let mode='mov',ex={step:1};
+const exOf=()=>EX[M[cur].id];
+function norm(e,s){return(e.alias&&e.alias[s])||s;}
+function same(a,b){return a.length===b.length&&a.every(x=>b.includes(x));}
+function opts(list,sel,ph){return`<option value="">${ph}</option>`+list.map(x=>`<option value="${x}"${x===sel?' selected':''}>${x}</option>`).join('');}
+function buildEx(){const box=$('ex'),e=exOf();if(!e){box.innerHTML='<p>Este mecanismo no lleva ecuación de velocidad relativa: en el punto de contacto de dos engranajes la velocidad es la misma, ω2·r2 = ω3·r3. Elige otro mecanismo para plantear velocidades.</p>';return;}
+ const c=e.chips.map(x=>[x,vt(x)]);const o=(i)=>`<select id="e${i}" aria-label="Término ${i+1}"><option value="">elige</option>${c.map(([v,t])=>`<option value="${v}"${ex.eq&&ex.eq[i]===v?' selected':''}>${t}</option>`).join('')}</select>`;
+ let h=`<h3>1. Escribe la ecuación de velocidades</h3><div class="eq">${o(0)}<span>=</span>${o(1)}<span>+</span>${o(2)}<button class="b p" type="button" data-a="c1">Comprobar</button></div><p class="fb" id="f1">${ex.f1||''}</p>`;
+ if(ex.step>=2){h+=`<h3>2. ¿Qué sabes de cada vector?</h3><div class="tw"><table><thead><tr><th>Vector</th><th>Módulo</th><th>Dirección</th><th></th></tr></thead><tbody>`;
+  ex.terms.forEach((t,i)=>{const r=(ex.tb||{})[t]||{};h+=`<tr><td>${vn(t)}</td><td><select id="m${i}" aria-label="Módulo de ${vt(t)}">${opts(['Conocido','Desconocido'],r.m,'elige')}</select></td><td><select id="d${i}" aria-label="Dirección de ${vt(t)}">${opts(e.dirs,r.d,'elige')}</select></td><td id="k${i}">${r.ok===true?'<span class="ok">✓</span>':r.ok===false?'<span class="ko">✗</span>':''}</td></tr>`;});
+  h+=`</tbody></table></div><div class="btns" style="margin-top:8px"><button class="b p" type="button" data-a="c2">Comprobar tabla</button></div><div id="f2">${ex.f2||''}</div>`;}
+ if(ex.step>=3){const un=ex.terms.filter(t=>e.ans[e.neg[t]||t][0]==='u');
+  h+=`<h3>3. Incógnitas y polígono de velocidades</h3><p>Incógnitas: ${un.map(t=>'módulo de '+vn(t)).join(' y ')}. Las direcciones ya las conoces. Una ecuación vectorial en el plano da 2 ecuaciones escalares (componentes x e y), así que con 2 incógnitas se resuelve. Mueve la entrada y mira cómo cambia el polígono.</p><div class="poly"><svg id="pv" viewBox="0 0 360 260" role="img" aria-label="Polígono de velocidades"></svg><div class="vals" id="pvals"></div></div>`;}
+ box.innerHTML=h;updPoly();}
+function chk1(){const e=exOf(),r=[0,1,2].map(i=>$('e'+i).value);ex.eq=r;if(r.some(x=>!x)){ex.f1='<span class="ko">Elige los tres vectores.</span>';return buildEx();}
+ const n=r.map(x=>norm(e,x)),rhs=[n[1],n[2]];
+ if((n[0]===e.eq[0]&&same(rhs,e.eq[1]))||(n[0]===e.rev[0]&&same(rhs,e.rev[1]))){ex.terms=n;ex.step=Math.max(ex.step,2);ex.tb={};ex.f2='';ex.f1=`<span class="ok">Correcta: ${vn(n[0])} = ${vn(n[1])} + ${vn(n[2])}.</span>`+(r.some(x=>e.alias&&e.alias[x])?' Recuerda que en el pasador las velocidades de los dos eslabones articulados son iguales.':'');}
+ else{ex.step=1;let msg=e.hint;if(n[0]===e.eq[0]&&rhs.some(x=>e.neg[x]))msg='Casi. El término relativo tiene que ser el del punto de la izquierda respecto del otro (fíjate en el orden de los subíndices).';
+  ex.f1=`<span class="ko">No es correcta.</span> ${msg}`;}
+ buildEx();}
+function chk2(){const e=exOf();let all=true,ex2='';ex.tb={};
+ ex.terms.forEach((t,i)=>{const a=e.ans[e.neg[t]||t],m=$('m'+i).value,d=$('d'+i).value,okm=(m==='Conocido')===(a[0]==='k')&&!!m,okd=d===a[1],ok=okm&&okd;ex.tb[t]={m,d,ok};if(!ok){all=false;ex2+=`<p class="exp"><b>${vn(t)}</b>: ${!okm?'módulo '+(a[0]==='k'?'conocido':'desconocido')+'. ':''}${!okd?'dirección '+a[1]+'. ':''}${a[2]}</p>`;}});
+ if(all){ex.step=3;ex.f2='<p class="fb ok">Todo correcto.</p>'+ex.terms.map(t=>`<p class="exp"><b>${vn(t)}</b>: ${e.ans[e.neg[t]||t][2]}</p>`).join('');}
+ else{ex.step=2;ex.f2='<p class="fb ko">Revisa las filas marcadas con ✗.</p>'+ex2;}
+ buildEx();}
+function updPoly(){if(mode!=='eq'||ex.step<3||!$('pv'))return;const m=M[cur],e=exOf(),q=qOf(m,t),pv=$('pv'),pvals=$('pvals');
+ if(e.ok&&!e.ok(m,q)){pv.innerHTML=`<text x="180" y="125" text-anchor="middle" font-size="13" fill="var(--mute)">El pasador está fuera de la ranura:</text><text x="180" y="145" text-anchor="middle" font-size="13" fill="var(--mute)">mueve la entrada entre 315° y 45°.</text>`;pvals.innerHTML='';return;}
+ const vs=e.vec(m,q),g=k=>e.neg[k]?mul(vs[e.neg[k]],-1):vs[k],[L,R1,R2]=ex.terms,o=V(0,0),a=g(R1),b=add(a,g(R2));
+ const xs=[0,a.x,b.x],ys=[0,a.y,b.y],w=Math.max(...xs)-Math.min(...xs),h=Math.max(...ys)-Math.min(...ys),sz=Math.max(w,h);
+ if(sz<1e-6){pv.innerHTML='<text x="180" y="130" text-anchor="middle" font-size="13" fill="var(--mute)">Posición singular: todas las velocidades son nulas.</text>';pvals.innerHTML='';return;}
+ const sc=Math.min(280/Math.max(w,1e-9),190/Math.max(h,1e-9)),cx=180-sc*(Math.min(...xs)+w/2),cy=130+sc*(Math.min(...ys)+h/2),P=v=>V(cx+sc*v.x,cy-sc*v.y);
+ const unk=k=>e.ans[e.neg[k]||k][0]==='u';let s='';
+ [[L,o],[R1,o],[R2,a]].forEach(([k,st])=>{if(!unk(k))return;const d=g(k),l=len(d);if(l<1e-9)return;const u=mul(d,1/l),p1=P(add(st,mul(u,-sz*2))),p2=P(add(st,mul(u,sz*2)));s+=`<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="var(--mute)" stroke-dasharray="4 4" stroke-width="1"/>`;});
+ const ar=(p,q2,c,lab)=>{const A=P(p),B=P(q2),d=sub(B,A),l=len(d);if(l<2)return'';const u=mul(d,1/l),n=V(-u.y,u.x),bb=sub(B,mul(u,9)),m2=mid(A,B);return`<line x1="${A.x}" y1="${A.y}" x2="${bb.x}" y2="${bb.y}" stroke="${c}" stroke-width="3"/><path d="M${B.x} ${B.y} L${bb.x+n.x*4.5} ${bb.y+n.y*4.5} L${bb.x-n.x*4.5} ${bb.y-n.y*4.5} Z" fill="${c}"/><text x="${m2.x+n.x*14}" y="${m2.y+n.y*14+4}" text-anchor="middle" font-size="13" font-weight="700" fill="${c}">${lab}</text>`;};
+ s+=ar(o,b,'var(--acc)',vt(L))+ar(o,a,'var(--l3)',vt(R1))+ar(a,b,'var(--l4)',vt(R2));const O=P(o);s+=`<circle cx="${O.x}" cy="${O.y}" r="3.5" fill="var(--ink)"/><text x="${O.x-8}" y="${O.y-6}" font-size="12" fill="var(--ink)" text-anchor="end">o</text>`;
+ pv.innerHTML=s;pvals.innerHTML=[[L,b],[R1,a],[R2,g(R2)]].map(([k,v])=>`<div><span>|${vn(k)}|</span><b>${len(v).toFixed(1)} mm/s</b></div>`).join('')+'<p class="fb" style="color:var(--mute)">Con ω2 = 1 rad/s antihoraria.</p>';}
+$('ex').addEventListener('click',ev=>{const a=ev.target.closest('[data-a]');if(!a)return;if(a.dataset.a==='c1')chk1();if(a.dataset.a==='c2')chk2();save();});
+function setMode(md){mode=md;$('mMov').setAttribute('aria-pressed',md==='mov');$('mEq').setAttribute('aria-pressed',md==='eq');$('ex').hidden=md!=='eq';if(md==='eq'){setPlay(false);buildEx();}save();}
+$('mMov').addEventListener('click',()=>setMode('mov'));$('mEq').addEventListener('click',()=>setMode('eq'));
+nav.addEventListener('click',()=>{ex={step:1};if(mode==='eq')buildEx();});
+
+/* ---- galería de máquinas reales ---- */
+const G=[
+ {k:'bici',f:'bici',name:'Bicicleta elíptica',src:'Test de enero de 2023 y problema 3 de junio de 2023',n:4,txt:'1 bastidor (bancada), 2 disco que hace de manivela, 3 barra del pedal, 4 brazo del manillar. Es un cuadrilátero articulado manivela-balancín: m = 3·3 − 2·4 = 1.',anim:0},
+ {k:'prensa',f:'prensa',name:'Prensa mecánica',src:'Test de enero de 2023, pregunta 1',n:6,txt:'Bancada 1, palanca 2, bielas 3 y 4, corredera 5 y biela 6. En E/F se unen tres eslabones (par doble). 7 pares de 1 GDL: m = 3·5 − 2·7 = 1.'},
+ {k:'prm',f:'prm',name:'Prensa manual de corte',src:'Problema 2 de junio de 2024',n:4,txt:'Bancada 1, herramienta 2 (corredera vertical), biela 3 (AB) y palanca 4 (P, B, C). 3 pares de rotación y 1 prismático: m = 3·3 − 2·4 = 1. Tiene la estructura de una biela-manivela: la palanca 4 hace de manivela y la herramienta de pistón.',anim:1},
+ {k:'tab',f:'tab',name:'Taburete plegable',src:'Test de junio de 2023, pregunta 1',n:4,txt:'Tomando el lateral izquierdo como bancada quedan 4 barras con 4 pares de rotación: m = 3·3 − 2·4 = 1. Es un cuadrilátero articulado.',anim:0},
+ {k:'excav',f:'excav',name:'Excavadora',src:'Problema 1 de enero de 2019',n:11,txt:'11 eslabones (contando los dos cilindros hidráulicos como camisa + vástago) y 14 pares de 1 GDL (12 de rotación y 2 prismáticos): m = 3·10 − 2·14 = 2. No es desmodrómico: hacen falta dos entradas.'},
+ {k:'poleas',f:'poleas',name:'Tren de poleas y ruedas',src:'Problema 1 de enero de 2020',n:6,txt:'Bancada 1, polea A con su árbol 2, correa 3, polea B y rueda C solidarias 4, ruedas D (5) y E (6). j1 = 6 (rotaciones y correa-polea), j2 = 2 (engranajes): D = 3·5 − 2·6 − 2 = 1, desmodrómico.'}
+];
+$('gal').innerHTML=G.map((c,i)=>`<article class="card"><div class="pic" id="pic${i}"><img src="img/${c.f}_foto.jpg" alt="${c.name}: máquina real"><img class="off" src="img/${c.f}_esq.jpg" alt="${c.name}: esquema cinemático"></div><h3>${c.name}</h3><p class="src">${c.src}</p><label for="n${i}">¿Cuántos eslabones ves? <input id="n${i}" type="number" min="1" max="20" inputmode="numeric"></label><div class="btns"><button class="b p" type="button" data-g="chk" data-i="${i}">Comprobar y ver esquema</button><button class="b" type="button" data-g="flip" data-i="${i}">Máquina / esquema</button>${c.anim!==undefined?`<button class="b" type="button" data-g="anim" data-i="${i}">Verlo moverse</button>`:''}</div><p class="fb" id="gf${i}"></p></article>`).join('');
+function show(i,esq){const im=$('pic'+i).querySelectorAll('img');im[0].classList.toggle('off',esq);im[1].classList.toggle('off',!esq);}
+$('gal').addEventListener('click',ev=>{const b=ev.target.closest('[data-g]');if(!b)return;const i=+b.dataset.i,c=G[i];
+ if(b.dataset.g==='flip'){show(i,!$('pic'+i).querySelectorAll('img')[0].classList.contains('off'));}
+ if(b.dataset.g==='chk'){const v=parseInt($('n'+i).value,10);const f=$('gf'+i);f.innerHTML=(isNaN(v)?'':v===c.n?`<span class="ok">Bien: ${c.n} eslabones.</span> `:`<span class="ko">Son ${c.n}, no ${v}.</span> `)+c.txt;show(i,true);}
+ if(b.dataset.g==='anim'){cur=c.anim;ex={step:1};prep();render();if(mode==='eq')buildEx();$('mov').scrollIntoView({behavior:'smooth'});setPlay(true);}
+});
+/* ---- banco de problemas de examen ---- */
+const T={rel:'Movimiento relativo',eq:'Equilibrio y dinámica',cir:'CIR y polígonos',gdl:'GDL y esquema',tr:'Transmisiones'};
+const B=[
+ ['2025e-1','Junio 2025','P1 · 3 puntos','rel','Cruz de Malta','La barra 2 gira a ω2 = 10 rad/s constante y mueve la rueda 3 de forma intermitente. O2O3 = 82 mm, O2A = 60 mm, θ2 = 120°.','ω3 y α3 de la rueda, analíticamente.',4],
+ ['2025e-2','Junio 2025','P2 · 3 puntos','eq','Punzonadora de pedal','Pedal en escuadra con F = 200 N en un plano vertical; barras 3, 4 y 6 concurren en M y empujan el punzón 5.','Fuerza de punzonado en equilibrio estático y después dinámico, con peso e inercia del punzón.'],
+ ['2025e-3','Junio 2025','P3 · 1 punto','tr','Tren de poleas con carga','Poleas con diámetros, velocidad y potencia de entrada y rendimientos dados; la carga cuelga de la última polea.','Relación de transmisión, rpm y sentido de salida, potencia de salida y carga máxima.'],
+ ['2025o-1','Enero 2025','P1 · 4 puntos','rel','Pasador en guía curva que traslada','La barra 2 gira a 2 rad/s constante; su pasador P desliza por la ranura curva (R = 0,2 m) de la placa 3, que solo traslada en horizontal.','Dirección de la velocidad relativa, velocidad de la placa, aceleración normal aparente y aceleración de la placa.'],
+ ['2025o-2','Enero 2025','P2 · 4 puntos','eq','Disco excéntrico con biela y pistón','Disco de 5,55 kg que gira alrededor de O con su centro C a 25 mm; ω2 = 10 rad/s, α2 = 20 rad/s², plano vertical, fuerza vertical en B.','Fuerzas y momentos que equilibran dinámicamente el disco, la biela y el pistón.',6],
+ ['2025o-3','Enero 2025','P3','tr','Torno con reductora','Motor a 400 rpm, reductora de engranajes, torno de 200 mm que sube 10.000 N a velocidad constante con rendimiento del 90 %.','Relación de transmisión, velocidad de subida y par del motor.'],
+ ['2024e-1','Junio 2024','P1 · 3 puntos','rel','Yugo escocés de 8 barras','Disco que gira a 1 rad/s constante con R = 5 cm; el yugo en T mueve dos barras con correderas verticales.','Velocidad y aceleración de los puntos B y C.',3],
+ ['2024e-2','Junio 2024','P2 · 1,5 puntos','cir','Prensa manual de corte','Se acciona en P y la herramienta baja en vertical; vA = 15 cm/s.','Dibujar el diagrama de barras, localizar todos los CIR y hallar la velocidad en P por CIR.'],
+ ['2024e-3','Junio 2024','P3 · 2,5 puntos','eq','Elevador de tijera','Carga de 228 kg con el centro de masas en G, sostenida por una fuerza F de dirección dada.','Dibujar el diagrama, reacción de BCD sobre DE, fuerza F y reacción en A.'],
+ ['2024o-1','Enero 2024','P1 · 4 puntos','rel','Rueda con clavija en una barra ranurada','La rueda rueda sin deslizar (vO = 3 m/s, aO = 1,5 m/s²); su clavija B desliza por la ranura de la barra 3 (r = 150 mm, AB = 600 mm).','ω2 y α2, ω3 y α3, velocidad y aceleración de B, y velocidad y aceleración relativas.',7],
+ ['2024o-2','Enero 2024','P2 · 2 puntos','tr','Engranajes y poleas','ω2 = 180 rad/s; Z2 = 16, Z3 = 40, d4 = 228 mm, d5 = 513 mm, Z6 = 15, Z7 = 30.','Relación de transmisión, sentidos de giro y velocidad de las ruedas 3, 5 y 7.',5],
+ ['2024o-3','Enero 2024','P3 · 4 puntos','eq','Barra con extremos guiados','Barra AB de 0,6 m y 10 kg en plano vertical; A se mueve a velocidad constante; actúa F2 = 200 N.','Aceleración de G, fuerza vertical F4 que equilibra dinámicamente y reacciones en A y B.'],
+ ['2023e-1','Junio 2023','P1 · 3 puntos','rel','Corredera en guía giratoria','El punto C se mueve hacia la derecha a 100 mm/s constante y arrastra la barra 2 a través de la corredera 3.','ω2, velocidad de B, α2 y aceleración de B, analíticamente.',2],
+ ['2023e-2','Junio 2023','P2 · 3 puntos','eq','Barra suspendida de dos bielas','La biela BE gira a 5 rad/s y frena a 4 rad/s²; BE = CF = 300 mm; barra AD de 6 kg en plano vertical.','Fuerza P que equilibra dinámicamente y reacciones en E y F.'],
+ ['2023e-3','Junio 2023','P3 · 1 punto','gdl','Bicicleta elíptica (Grashof)','Bicicleta de gimnasio con sus cotas en mm.','Comprobar con Grashof que el disco da vueltas completas.',0],
+ ['2023o-1','Enero 2023','P1 · 3 puntos','cir','Rueda que rueda y mecanismo de barras','ω2 = 1 rad/s antihoraria; la rueda 5 rueda sin deslizar sobre el suelo y con deslizamiento sobre la barra 2.','Localizar I12, I13, I14, I15, I23 e I25, ω5 por CIR y velocidad de B.'],
+ ['2023o-2','Enero 2023','P2 · 3 puntos','eq','Mecanismo de 8 eslabones','F = 1000 N en C equilibrada por un par en el eslabón 2.','Reacciones de la bancada sobre 6 y 8, fuerza de 4 sobre 3 y par en 2, analíticamente.'],
+ ['2023o-3','Enero 2023','P3 · 4 puntos','rel','Disco con ranura y corredera','El disco 2 gira a 10,53 rad/s; la corredera 3 desliza por su ranura y mueve la barra 4 en horizontal.','Velocidad y aceleración de B.'],
+ ['2021-1','Junio 2021','1 · 1,5 puntos','gdl','Grados de libertad','Sistema de 7 barras con pares de rotación y prismáticos.','Numerar las barras y aplicar Kutzbach.'],
+ ['2021-2','Junio 2021','2 · 1,5 puntos','cir','Corredera en una placa','La barra 2 mueve una corredera por una ranura curva de la placa 4, que traslada.','Localizar los CIR.'],
+ ['2021-3','Junio 2021','3 · 1 punto','tr','Engranajes y correa','Par de engranajes R2, R3 que mueve una polea R4 unida por correa a otra R5.','Relación de transmisión entre entrada y salida.'],
+ ['2021-4','Junio 2021','4 · 3 puntos','cir','Mecanismo con par superior','Tres barras; la 2 se une a la 3 con un par de 2 GDL en A; ω2 = 200 rad/s.','ω3 y α3 con los polígonos de velocidades y aceleraciones a escala.'],
+ ['2021-5','Junio 2021','5 · 3 puntos','eq','Disco, biela y collarín','Disco de 8 kg con par motor T, biela de masa despreciable y collarín de 25 kg en plano vertical.','Fuerzas y momentos de inercia, reacción de la bancada sobre 4 y par motor.'],
+ ['2020-1','Enero 2020','P1 · 1 punto','gdl','Tren de poleas y ruedas','Dos poleas A y B y tres ruedas dentadas C, D y E solidarias a sus árboles.','Grados de libertad por Kutzbach, tipo de cada par y tipo de mecanismo.'],
+ ['2020-2','Enero 2020','P2 · 3 puntos','cir','Mecanismo de seis barras','ω2 = 10 rad/s y α2 = 15 rad/s² horarias; O2A = 60 mm, AB = BC = BD = 240 mm.','Polígonos de velocidades y aceleraciones: velocidad de C y D y ω3, ω4.'],
+ ['2020-3','Enero 2020','P3 · 3 puntos','rel','Bola sobre un disco giratorio','La bola sigue una trayectoria circular sobre el disco a 1,2 m/s relativa; R = 0,3 m.','ω del disco y aceleración absoluta de la bola, con Coriolis.'],
+ ['2020-4','Enero 2020','P4 · 3 puntos','eq','Pala de excavadora','Pala de 100 kg con I = 102,5 kg·m², ω = 0,5 rad/s, α = 1 rad/s², resistencia del suelo FH = 1000 N.','Fuerza del pistón en A y reacciones en O2.'],
+ ['2019-1','Enero 2019','P1 · 1 punto','gdl','Excavadora','Brazo y pala de una excavadora con dos cilindros hidráulicos.','Numerar las barras y calcular los GDL por Kutzbach.'],
+ ['2019-2','Enero 2019','P2 · 3 puntos','rel','Disco que rueda con barra prismática','Disco de R = 1,5 m que rueda sin deslizar a 2 rad/s constante; la barra 3 desliza por el eslabón 4.','ω3 y α3, analíticamente.'],
+ ['2019-3','Enero 2019','P3','cir','Mecanismo de seis barras (CIR)','vD = 15 cm/s, dibujado a escala.','Velocidad de E por el método de los CIR.'],
+ ['2019-4','Enero 2019','P4 · 3 puntos','eq','Barra semicircular guiada','Barra semicircular de 1,5 kg guiada por dos bloques; B debe moverse a 5 m/s constante.','Fuerza P necesaria, analíticamente.'],
+ ['2018-1','Enero 2018','P1','gdl','Grübler','Dos mecanismos dados por su lista de barras y pares.','Grados de libertad por Grübler.'],
+ ['2018-2','Enero 2018','P2','cir','Pistón en barra giratoria','ω4 = 1 rad/s constante; el pistón 3 desliza por la barra 4 y mueve la placa triangular 2.','Velocidad y aceleración de B con los polígonos a escala.'],
+ ['2018-3','Enero 2018','P3','rel','Pasador en ranura circular','El pasador P desliza a 16 cm/s por la ranura circular de una placa que gira a 6 rad/s y acelera a 20 rad/s².','Velocidad y aceleración absolutas de P para θ = 120°.'],
+ ['2018-4','Enero 2018','P4','eq','Equilibrio estático gráfico','Mecanismo con las fuerzas P y Q conocidas.','Momento en la barra 2 por el método gráfico.']
+];
+let fil='all';
+$('fil').innerHTML=[['all','Todos'],...Object.entries(T)].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fil}">${v}</button>`).join('');
+function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${ok?`<div class="btns"><button class="b p" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>${hasEx?`<button class="b" type="button" data-b="eq" data-m="${an}">Plantear velocidades</button>`:''}</div>`:''}</article>`;}).join('');}
+$('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
+$('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
+drawBank();
+prep();render();
+}
+</script>
+</body>
+</html>
