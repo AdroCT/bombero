@@ -119,11 +119,12 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 </aside>
 </main>
 <h2 class="sec" id="banco">Problemas de examen, 2018–2025</h2>
-<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema; si el mecanismo tiene modelo, puedes verlo moverse o plantear sus velocidades.</p>
+<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema. En los de cinemática puedes plantear paso a paso las ecuaciones de velocidades y aceleraciones, y en todos puedes ver la solución del examen.</p>
 <nav id="fil" aria-label="Filtrar por tema"></nav>
 <div class="gal" id="bank"></div>
 <p class="note">Prototipo. Las imágenes de máquinas y sus esquemas están recortadas de los exámenes resueltos; para una app pública habría que sustituirlas por imágenes propias o con licencia. Las geometrías salen de enunciados de examen reales de TMM o se aproximan a ellos; las velocidades se calculan con la entrada girando a 1 rad/s en sentido antihorario.</p>
 
+<script src="plantear.js"></script>
 <script>
 {
 const D2R = Math.PI/180;
@@ -417,9 +418,9 @@ const B=[
 ];
 let fil='all';
 $('fil').innerHTML=[['all','Todos'],...Object.entries(T)].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fil}">${v}</button>`).join('');
-function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${ok?`<div class="btns"><button class="b p" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>${hasEx?`<button class="b" type="button" data-b="eq" data-m="${an}">Plantear velocidades</button>`:''}</div>`:''}</article>`;}).join('');}
+function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p><div class="btns">${window.TMM_PL[img]?`<button class="b p" type="button" data-b="pl" data-k="${img}">Plantear velocidades y aceleraciones</button>`:''}${ok?`<button class="b" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>`:''}<button class="b" type="button" data-b="sol" data-k="${img}">Ver solución</button></div></article>`;}).join('');}
 $('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
-$('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
+$('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;if(b.dataset.k){const r=B.find(x=>x[0]===b.dataset.k);window.TMM_open(r[0],b.dataset.b,{conv:r[1],pp:r[2],tit:r[4],pide:r[6]});return;}cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
 drawBank();
 prep();render();
 }
