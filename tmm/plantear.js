@@ -131,11 +131,18 @@ const MOD={k:'Conocido',u:'Desconocido','0':'Nulo'};
 const tn=s=>{const[k,x]=s.split(':');const sub=`<sub>${x}</sub>`;return k==='V'?'V'+sub:k==='A'?'A'+sub:'A<sup>'+k[1]+'</sup>'+sub;};
 const tt=s=>tn(s).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 let D,st;
+const PR=window.TMM_PR,EN=new Set(['2025e-1','2025e-2','2025e-3','2025o-1','2025o-2','2025o-3','2024e-1','2024e-2','2024e-3','2024o-1','2024o-2','2024o-3','2023e-1','2023e-2','2023e-3','2023o-1','2023o-2','2023o-3']);
+window.TMM_EN=EN;
+const plSt={};// estado del planteamiento por problema mientras la página está abierta
+const MET={rel:'Movimiento relativo: ecuación vectorial de velocidades y aceleraciones',eq:'Equilibrio: diagrama de sólido libre, con inercia si hay aceleración',cir:'CIR o polígonos a escala',gdl:'Contar barras y pares: Kutzbach o Grashof',tr:'Relación de transmisión y potencia'};
+const KIND=['No supe empezar','Planteamiento','Dirección de un vector','Signo o sentido','Cálculo o unidades'];
+const fig=k=>EN.has(k)?`<div class="plfig en"><img src="img/en/${k}.jpg" alt="Enunciado del examen"></div>`:`<div class="plfig"><img src="img/ex/${k}.jpg" alt="Figura del enunciado"></div>`;
 function css(){if(document.getElementById('plcss'))return;const s=document.createElement('style');s.id='plcss';s.textContent=`
 #pldlg{border:0;padding:0;border-radius:16px;width:min(920px,96vw);max-height:94vh;background:var(--panel);color:var(--ink)}
 #pldlg::backdrop{background:#0008}
 .plh{position:sticky;top:0;background:var(--panel);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);z-index:2}
 .plh h2{margin:0;font-size:20px;line-height:1.2}
+@media(max-width:560px){.plh{display:block;padding:10px 14px}.plh>div:first-child{padding-right:48px}.plh .btns{flex-wrap:nowrap;margin-top:8px}.plh .btns .b{padding:6px 8px;font-size:13px}.plh [data-pl=close]{position:absolute;top:10px;right:14px;min-width:42px}}
 .plb{padding:12px 16px 20px}
 .plfig{background:#fff;border-radius:10px;padding:6px;text-align:center}.plfig img{max-width:100%;max-height:42vh}
 .pltabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 6px}
@@ -148,46 +155,78 @@ function css(){if(document.getElementById('plcss'))return;const s=document.creat
 .pleq{font-size:20px;padding:10px 12px;background:var(--bg);border-radius:10px;margin:8px 0;min-height:48px}
 .plt{border-collapse:collapse;width:100%;font-size:15px}.plt td,.plt th{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}.plt select{width:100%}
 .plsol img{width:100%;border:1px solid var(--line);border-radius:6px;margin-bottom:10px;background:#fff}
-.plnote{font-size:14px;color:var(--mute)}`;document.head.appendChild(s);}
+.plnote{font-size:14px;color:var(--mute)}
+.plfig.en img{max-height:none;width:100%}
+.plb h3{margin:16px 0 4px;font-size:17px}
+.fzo{display:flex;flex-direction:column;gap:6px;margin:6px 0}.fzo .b{text-align:left;font-size:15px}.b.fok{border-color:var(--l4);box-shadow:inset 0 0 0 2px var(--l4)}.b.fko{border-color:#d1342f;box-shadow:inset 0 0 0 2px #d1342f}
+.fzo .b.fok:disabled{opacity:1}.b:disabled{opacity:.5;cursor:default}
+.fzq{padding:10px 0;border-bottom:1px solid var(--line)}.fzn{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fzn input,.plta{font:17px Geist,system-ui,sans-serif;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}.fzn input{width:130px}.plta{width:100%;font-size:16px}
+.fzd{width:100%;max-width:560px;height:auto;background:var(--bg);border-radius:10px;display:block;margin:10px 0 0}`;document.head.appendChild(s);}
 function dlg(){css();if(!D){D=document.createElement('dialog');D.id='pldlg';D.setAttribute('aria-label','Problema de examen');document.body.appendChild(D);D.addEventListener('click',onClick);D.addEventListener('change',onChange);}return D;}
-function open(key,mode,meta){st={key,mode,meta,step:0,steps:{}};draw();const d=dlg();if(!d.open)d.showModal();d.scrollTop=0;}
-function head(){const m=st.meta;return`<div class="plh"><div><p class="plnote" style="margin:0">${m.conv} · ${m.pp}</p><h2>${m.tit}</h2></div><div class="btns">${PL[st.key]?`<button class="b ${st.mode==='pl'?'p':''}" data-pl="mode" data-m="pl">Plantear</button>`:''}<button class="b ${st.mode==='sol'?'p':''}" data-pl="mode" data-m="sol">Ver solución</button><button class="b" data-pl="close" aria-label="Cerrar">✕</button></div></div>`;}
+function open(key,mode,meta){st={key,mode,meta,step:0,steps:plSt[key]=plSt[key]||{},sp:0,hide:mode==='id'};draw();const d=dlg();if(!d.open)d.showModal();d.scrollTop=0;}
+function head(){const m=st.meta;return`<div class="plh"><div><p class="plnote" style="margin:0">${m.conv} · ${m.pp}</p><h2>${st.hide?'Problema sorpresa':m.tit}</h2></div><div class="btns">${st.mode==='id'?'':`${PL[st.key]?`<button class="b ${st.mode==='pl'?'p':''}" data-pl="mode" data-m="pl">Velocidades y aceleraciones</button>`:''}${window.TMM_FZ[st.key]?`<button class="b ${st.mode==='fz'?'p':''}" data-pl="mode" data-m="fz">Fuerzas</button>`:''}<button class="b ${st.mode==='sol'?'p':''}" data-pl="mode" data-m="sol">Solución</button>`}<button class="b" data-pl="close" aria-label="Cerrar">✕</button></div></div>`;}
 function draw(){const d=dlg(),m=st.meta;let h=head()+'<div class="plb">';
- if(st.mode==='sol'){h+=`<p class="plnote">Enunciado y solución del examen resuelto, tal como están en el PDF${SOL[st.key].length>1?` (${SOL[st.key].length} páginas)`:''}.</p><div class="plsol">${SOL[st.key].map(p=>`<img src="img/sol/${p}.jpg" alt="Página de la solución" loading="lazy">`).join('')}</div>`;}
- else{const P=PL[st.key];h+=`<div class="plfig"><img src="img/ex/${st.key}.jpg" alt="Figura del enunciado"></div><p style="margin:8px 0 0">${P.dat}</p><p class="plnote" style="margin:2px 0 0"><b>Piden:</b> ${m.pide}</p>`;
+ if(st.mode==='sol')h+=solHTML();
+ else if(st.mode==='id')h+=idHTML();
+ else if(st.mode==='fz')h+=fig(st.key)+window.TMM_FZUI.html(st.key);
+ else{const P=PL[st.key];h+=fig(st.key)+`<p style="margin:8px 0 0">${P.dat}</p><p class="plnote" style="margin:2px 0 0"><b>Piden:</b> ${m.pide}</p>`;
   h+=`<div class="pltabs">${P.s.map((s,i)=>`<button data-pl="step" data-i="${i}" aria-pressed="${i===st.step}" class="${(st.steps[i]||{}).ok?'done':''}">${i+1}. ${s.t}</button>`).join('')}</div>`;
   h+=stepHTML(P,st.step);}
  d.innerHTML=h+'</div>';}
+function solHTML(){const k=st.key,pg=SOL[k],r=PR.get(k)||{};
+ if(!st.sol){if(!(PR.prof()||r.lv||st.seen)){const done=Object.values(st.steps).some(x=>x&&x.ok);
+   return fig(k)+`<h3>Antes de abrirla, cuenta qué te ha salido a ti</h3><p class="plnote">Escribe tu resultado o en qué punto te has atascado. ${done?'Ya has hecho parte del planteamiento: sigue en papel desde ahí. ':''}Mirar la solución sin haberlo intentado da sensación de saberlo, pero luego no sale en el examen.</p><textarea class="plta" id="pltry" rows="3" aria-label="Mi resultado o dónde me he atascado">${PR.esc(r.try||'')}</textarea><div class="btns" style="margin-top:8px"><button class="b p" data-pl="unlock">Abrir la solución</button></div><p class="fb ko" id="plerr" role="status"></p>`;}
+  st.sol=true;}
+ const all=st.sp>=pg.length-1;
+ let h=`<p class="plnote">Solución del examen, página ${st.sp+1} de ${pg.length}. ${r.try?`Tú escribiste: «${PR.esc(r.try)}»`:''}</p><div class="plsol">${pg.slice(0,st.sp+1).map(p=>`<img src="img/sol/${p}.jpg" alt="Página de la solución">`).join('')}</div>`;
+ if(!all)h+=`<p class="plnote">Si ya ves el paso que te faltaba, vuelve al papel y termina tú antes de seguir.</p><div class="btns"><button class="b p" data-pl="nextp">Ver la página siguiente</button></div>`;
+ if(st.graded)h+=`<div class="exp" style="margin-top:12px">${st.graded}</div>`;
+ else h+=`<h3>¿Cómo te ha salido?</h3><div class="chips">${[['solo','Bien y sin ayuda'],['ayuda','Bien, con ayuda'],['mal','Con fallos o a medias']].map(([v,t])=>`<button data-pl="g" data-v="${v}" aria-pressed="${st.g===v}">${t}</button>`).join('')}</div>`+(st.g&&st.g!=='solo'?`<p style="margin:10px 0 0">¿Qué ha fallado?</p><div class="chips">${KIND.map(t=>`<button data-pl="kind" data-v="${t}" aria-pressed="${st.kd===t}">${t}</button>`).join('')}</div><input class="plta" id="plnota" maxlength="240" aria-label="Mi error en una frase" placeholder="Tu error en una frase" value="${PR.esc(st.nota||'')}">`:'')+(st.g?`<div class="btns" style="margin-top:8px"><button class="b p" data-pl="gsave">Guardar</button></div>`:'')+'<p class="fb ko" id="plerr" role="status"></p>';
+ return h;}
+function idHTML(){const tm=st.meta.tm,ok=st.idv===tm;return fig(st.key)+`<p class="plnote"><b>Piden:</b> ${st.meta.pide}</p><h3>¿Con qué método lo atacas?</h3><p class="plnote">En el examen nadie te dice el tema. Decídelo tú antes de empezar.</p><div class="fzo">${Object.entries(MET).map(([k,t])=>`<button class="b${st.idv===k?(k===tm?' fok':' fko'):''}" data-pl="met" data-v="${k}"${ok?' disabled':''}>${t}</button>`).join('')}</div>`+(st.idv==null?'':ok?`<p class="fb ok">Sí. Es «${st.meta.tit}», ${st.meta.conv}.</p><div class="btns">${PL[st.key]?'<button class="b p" data-pl="mode" data-m="pl">Plantear velocidades y aceleraciones</button>':''}${window.TMM_FZ[st.key]?'<button class="b p" data-pl="mode" data-m="fz">Plantear las fuerzas</button>':''}<button class="b" data-pl="mode" data-m="sol">Hacerlo en papel y comparar</button></div>`:'<p class="fb ko">No es el camino corto. Mira qué te piden: ¿velocidades, fuerzas, grados de libertad, una relación de giro?</p>');}
+function hintEq(s,S){return`Pista: a la izquierda va ${s.L.map(tn).join(' + ')}, y a la derecha hay ${s.R.length} término${s.R.length>1?'s':''}. Uno de ellos es ${tn(s.R[0])}.`;}
 function stepHTML(P,i){const s=P.s[i],S=st.steps[i]=st.steps[i]||{l:[],r:[],ph:1};
  const all=[...new Set([...s.L,...s.R,...s.x])].sort();
  const row=(side)=>`<div class="chips" role="group" aria-label="Lado ${side==='l'?'izquierdo':'derecho'}">${all.map(t=>`<button data-pl="chip" data-side="${side}" data-t="${t}" aria-pressed="${S[side].includes(t)}">${tn(t)}</button>`).join('')}</div>`;
  const eq=(S.l.length?S.l.map(tn).join(' + '):'…')+' = '+(S.r.length?S.r.map(tn).join(' + '):'…');
- let h=`<h3 style="margin:10px 0 4px">a) Escribe la ecuación vectorial</h3><p class="plnote">Pulsa los vectores de cada lado. Un mismo punto con subíndice 3/2 es el movimiento de 3 visto desde 2.</p><p style="margin:6px 0 0">Lado izquierdo</p>${row('l')}<p style="margin:6px 0 0">Lado derecho</p>${row('r')}<div class="pleq">${eq}</div><div class="btns"><button class="b p" data-pl="c1">Comprobar ecuación</button><button class="b" data-pl="show1">Ver la ecuación</button></div><p class="fb">${S.f1||''}</p>`;
+ let h=`<h3 style="margin:10px 0 4px">a) Escribe la ecuación vectorial</h3><p class="plnote">Pulsa los vectores de cada lado. Un mismo punto con subíndice 3/2 es el movimiento de 3 visto desde 2.</p><p style="margin:6px 0 0">Lado izquierdo</p>${row('l')}<p style="margin:6px 0 0">Lado derecho</p>${row('r')}<div class="pleq">${eq}</div><div class="btns"><button class="b p" data-pl="c1">Comprobar ecuación</button>${S.ph>=2?'':`<button class="b" data-pl="hint1"${(S.n1||0)>=1||PR.prof()?'':' disabled'}>Pista</button><button class="b" data-pl="show1"${(S.n1||0)>=2||PR.prof()?'':' disabled'}>Ver la ecuación</button>`}</div>${S.ph>=2||PR.prof()?'':'<p class="plnote" style="margin:4px 0 0">La pista se abre tras un intento, y la ecuación, tras dos.</p>'}<p class="fb">${S.f1||''}</p>`;
  if(S.ph>=2){const terms=[...s.L,...s.R];
   h+=`<h3 style="margin:14px 0 4px">b) ¿Qué sabes de cada vector?</h3><div class="tw"><table class="plt"><thead><tr><th>Vector</th><th>Módulo</th><th>Dirección</th><th></th></tr></thead><tbody>`+
   terms.map((t,j)=>{const r=(S.tb||{})[t]||{};return`<tr><td>${tn(t)}</td><td><select data-row="${j}" data-f="m" aria-label="Módulo de ${tt(t)}"><option value="">elige</option>${Object.entries(MOD).map(([k,v])=>`<option value="${k}"${r.m===k?' selected':''}>${v}</option>`).join('')}</select></td><td>${r.m==='0'?'<span class="plnote">—</span>':`<select data-row="${j}" data-f="d" aria-label="Dirección de ${tt(t)}"><option value="">elige</option>${P.d.map(x=>`<option${r.d===x?' selected':''}>${x}</option>`).join('')}</select>`}</td><td>${r.ok===true?'<span class="ok">✓</span>':r.ok===false?'<span class="ko">✗</span>':''}</td></tr>`;}).join('')+
-  `</tbody></table></div><div class="btns" style="margin-top:8px"><button class="b p" data-pl="c2">Comprobar tabla</button><button class="b" data-pl="show2">Ver la tabla resuelta</button></div><div>${S.f2||''}</div>`;}
+  `</tbody></table></div><div class="btns" style="margin-top:8px"><button class="b p" data-pl="c2">Comprobar tabla</button>${S.ok?'':`<button class="b" data-pl="show2"${(S.n2||0)>=2||PR.prof()?'':' disabled'}>Ver la tabla${(S.n2||0)>=2||PR.prof()?' resuelta':' (tras 2 intentos)'}</button>`}</div><div>${S.f2||''}</div>`;}
  if(S.ok){const unk=[...s.L,...s.R].filter(t=>s.k[t][0]==='u');
-  h+=`<div class="exp" style="margin-top:10px">${unk.length?'Incógnitas: ':''}${unk.map(t=>s.k[t][1].startsWith('Desconocida')?'módulo y dirección de '+tn(t):'módulo de '+tn(t)).join(' y ')}${unk.length?'. ':''}${unk.length?`Una ecuación vectorial en el plano da dos ecuaciones escalares (x e y), así que con dos incógnitas se resuelve. Proyecta en x e y, o dibuja el polígono.`:'No hay incógnitas: el vector sale de sumar los conocidos. Lo usarás en el paso siguiente.'}</div><div class="btns" style="margin-top:8px">${i<PL[st.key].s.length-1?`<button class="b p" data-pl="step" data-i="${i+1}">Siguiente: ${PL[st.key].s[i+1].t} →</button>`:''}<button class="b" data-pl="mode" data-m="sol">Comparar con la solución del examen</button></div>`;}
+  h+=`<div class="exp" style="margin-top:10px">${unk.length?'Incógnitas: ':''}${unk.map(t=>s.k[t][1].startsWith('Desconocida')?'módulo y dirección de '+tn(t):'módulo de '+tn(t)).join(' y ')}${unk.length?'. ':''}${unk.length?`Una ecuación vectorial en el plano da dos ecuaciones escalares (x e y), así que con dos incógnitas se resuelve. Proyecta en x e y, o dibuja el polígono.`:'No hay incógnitas: el vector sale de sumar los conocidos. Lo usarás en el paso siguiente.'}</div><div class="btns" style="margin-top:8px">${i<PL[st.key].s.length-1?`<button class="b p" data-pl="step" data-i="${i+1}">Siguiente: ${PL[st.key].s[i+1].t} →</button>`:''}<button class="b" data-pl="mode" data-m="sol">Resuélvelo en papel y compara</button></div>`;}
  return h;}
 function same(a,b){return a.length===b.length&&a.every(x=>b.includes(x));}
-function onChange(ev){const e=ev.target;if(!e.dataset.row)return;const P=PL[st.key],s=P.s[st.step],S=st.steps[st.step],t=[...s.L,...s.R][+e.dataset.row];S.tb=S.tb||{};S.tb[t]=S.tb[t]||{};S.tb[t][e.dataset.f]=e.value;delete S.tb[t].ok;if(e.dataset.f==='m')draw();}
-function onClick(ev){const b=ev.target.closest('[data-pl]');if(!b)return;const a=b.dataset.pl;
+function onChange(ev){const e=ev.target;if(e.dataset.fz){if(window.TMM_FZUI.change(e))draw();return;}if(!e.dataset.row)return;const P=PL[st.key],s=P.s[st.step],S=st.steps[st.step],t=[...s.L,...s.R][+e.dataset.row];S.tb=S.tb||{};S.tb[t]=S.tb[t]||{};S.tb[t][e.dataset.f]=e.value;delete S.tb[t].ok;if(e.dataset.f==='m')draw();}
+function onClick(ev){const z=ev.target.closest('button[data-fz]');if(z){if(window.TMM_FZUI.click(z)){draw();if(z.dataset.fz==='tab'){const t=D.querySelector('.pltabs');if(t)t.scrollIntoView({block:'nearest'});}}return;}
+ const b=ev.target.closest('[data-pl]');if(!b)return;const a=b.dataset.pl;
+ const keep=()=>{const n=document.getElementById('plnota');if(n)st.nota=n.value;};
+ if(a==='unlock'){const v=document.getElementById('pltry').value.trim();if(v.length<4){document.getElementById('plerr').textContent='Escribe algo antes: un número, una ecuación o dónde te paras.';return;}PR.touch(st.key,{try:v.slice(0,400),t:Date.now()});st.seen=true;st.sol=true;draw();return;}
+ if(a==='nextp'){keep();st.sp++;draw();return;}
+ if(a==='g'){keep();st.g=b.dataset.v;draw();return;}
+ if(a==='kind'){keep();st.kd=b.dataset.v;draw();return;}
+ if(a==='gsave'){keep();if(st.g!=='solo'&&!st.kd){document.getElementById('plerr').textContent='Elige qué ha fallado.';return;}PR.problem(st.key,st.g);if(st.g!=='solo')PR.error(st.key,st.kd,st.nota);st.graded=st.g==='solo'?'Guardado: resuelto solo.':`Guardado. Este problema volverá a salir en ${st.g==='mal'?2:3} días.`;draw();return;}
+ if(a==='met'){st.idv=b.dataset.v;if(st.idv===st.meta.tm)st.hide=false;draw();return;}
  if(a==='close')return D.close();
- if(a==='mode'){st.mode=b.dataset.m;draw();D.scrollTop=0;return;}
+ if(a==='mode'){st.mode=b.dataset.m;st.hide=false;draw();D.scrollTop=0;return;}
  if(a==='step'){st.step=+b.dataset.i;draw();return;}
  const P=PL[st.key],s=P.s[st.step],S=st.steps[st.step];
  if(a==='chip'){const side=b.dataset.side,t=b.dataset.t,o=side==='l'?'r':'l';S[side]=S[side].includes(t)?S[side].filter(x=>x!==t):[...S[side],t];S[o]=S[o].filter(x=>x!==t);draw();return;}
- if(a==='c1'||a==='show1'){if(a==='show1'){S.l=[...s.L];S.r=[...s.R];}
+ if(a==='hint1'){S.h=1;S.f1=hintEq(s,S);draw();return;}
+ if(a==='c1'&&!(S.l.length&&S.r.length)){S.f1='<span class="ko">Pon al menos un vector a cada lado.</span>';draw();return;}
+ if(a==='c1'||a==='show1'){if(a==='show1'){S.h=1;S.l=[...s.L];S.r=[...s.R];}
   const ok=(same(S.l,s.L)&&same(S.r,s.R))||(same(S.l,s.R)&&same(S.r,s.L));
   if(ok){S.ph=Math.max(S.ph,2);S.f1='<span class="ok">Correcta.</span>';}
-  else{const want=[...s.L,...s.R],have=[...S.l,...S.r],extra=have.filter(t=>!want.includes(t)),miss=want.filter(t=>!have.includes(t));
+  else{S.n1=(S.n1||0)+1;const want=[...s.L,...s.R],have=[...S.l,...S.r],extra=have.filter(t=>!want.includes(t)),miss=want.filter(t=>!have.includes(t));
    S.f1=`<span class="ko">No es correcta.</span> `+(extra.length?`Sobra algún término (${extra.map(tn).join(', ')}). `:'')+(miss.length?`Falta${miss.length>1?'n':''} ${miss.length} término${miss.length>1?'s':''}. `:'')+(!extra.length&&!miss.length?'Los términos están bien, pero no en el lado correcto.':'');}
   draw();return;}
- if(a==='c2'||a==='show2'){let all=true,msg='';S.tb=S.tb||{};
-  [...s.L,...s.R].forEach(t=>{const k=s.k[t];if(a==='show2')S.tb[t]={m:k[0],d:k[1]};const r=S.tb[t]=S.tb[t]||{};const ok=r.m===k[0]&&(k[0]==='0'||r.d===k[1]);r.ok=ok;if(!ok){all=false;msg+=`<p class="exp"><b>${tn(t)}</b>: ${MOD[k[0]].toLowerCase()}${k[0]==='0'?'':', '+k[1]}. ${k[2]}</p>`;}});
-  if(all){S.ok=true;S.f2='<p class="fb ok">Todo correcto.</p>'+[...s.L,...s.R].map(t=>`<p class="exp"><b>${tn(t)}</b>: ${s.k[t][2]}</p>`).join('');}
-  else{S.ok=false;S.f2='<p class="fb ko">Revisa las filas con ✗.</p>'+msg;}
+ if(a==='c2'&&[...s.L,...s.R].some(t=>{const r=(S.tb||{})[t]||{};return!r.m||(r.m!=='0'&&!r.d);})){S.f2='<p class="fb ko">Rellena todas las filas antes de comprobar.</p>';draw();return;}
+ if(a==='c2'||a==='show2'){let all=true,msg='';S.tb=S.tb||{};if(a==='show2')S.h=1;
+  [...s.L,...s.R].forEach(t=>{const k=s.k[t];if(a==='show2')S.tb[t]={m:k[0],d:k[1]};const r=S.tb[t]=S.tb[t]||{};const ok=r.m===k[0]&&(k[0]==='0'||r.d===k[1]);r.ok=ok;if(!ok){all=false;msg+=`<p class="exp"><b>${tn(t)}</b>: ${r.m!==k[0]?'revisa el módulo. ¿Es un dato, se calcula con lo anterior o se anula?':'revisa la dirección. ¿Ese punto gira, desliza o se traslada?'}</p>`;}});
+  if(all){S.ok=true;PR.touch(st.key,{pl:P.s.every((_,j)=>(st.steps[j]||{}).ok)?1:0,t:Date.now()});S.f2='<p class="fb ok">Todo correcto.</p>'+[...s.L,...s.R].map(t=>`<p class="exp"><b>${tn(t)}</b>: ${s.k[t][2]}</p>`).join('');}
+  else{S.ok=false;S.n2=(S.n2||0)+1;S.f2='<p class="fb ko">Revisa las filas con ✗.</p>'+msg;}
   draw();return;}
 }
 window.TMM_open=open;

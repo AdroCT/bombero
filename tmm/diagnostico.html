@@ -79,6 +79,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;p
 <a class="b noprint" href="index.html" style="text-decoration:none;display:inline-flex;align-items:center">← Mecanismos</a>
 </header>
 <div class="wrap" id="app"></div>
+<script src="progreso.js"></script>
 <script src="diagnostico-data.js"></script>
 <script>
 {
@@ -171,6 +172,7 @@ const answerTxt=(i,x)=>{if(!x)return'—';if(i.k==='c')return x.v==null?'—':L[
 const rightTxt=i=>i.k==='c'?L[i.a]+') '+i.o[i.a]:i.k==='n'?cm(i.a,i.a<10?2:1)+' '+i.u+(i.sen?', '+SEN[i.sen].find(s=>s[0]===i.sa)[1].toLowerCase():''):i.k==='d'?i.v.map((v,j)=>v+': '+i.o[i.a[j]]).join('; '):i.a.map(j=>i.o[j]).join('; ');
 
 function report(o,shared){document.title='Resultado del diagnóstico · TMM';const G=grade(o.a),order=[...G.sk].sort((a,b)=>b.lost-a.lost),bad=order.filter(s=>s.pc<.75),used=Math.min(D.min,Math.max(0,(o.end-o.start)/60000));let n=0;
+ if(!shared){const P=window.TMM_PR;P.d.dx={t:o.end||Date.now(),total:G.total,sk:Object.fromEntries(G.sk.map(s=>[s.k,Math.max(0,s.pc)]))};delete P.d.pl;P.save();}
  const strip=h=>h.replace(/<[^>]+>/g,''),link=location.href.split('#')[0]+'#r='+enc({a:o.a,t:o.t,start:o.start,end:o.end}),V=verdict(G,o);
  const txt=`Examen diagnóstico de TMM: ${cm(G.total,1)} de 10 en ${Math.round(used)} min.\n${bad.length?'Falla sobre todo en: '+bad.slice(0,3).map(s=>`${s.n} (${Math.round(s.pc*100)} %)`).join(', ')+'.':'Ninguna parte por debajo del 75 %.'}\n${V.map(strip).join(' ')}\nInforme completo: ${link}`;
  app.innerHTML=`<div class="box"><p class="res">${cm(G.total,1)}<span style="font-size:22px;color:var(--mute)"> / 10</span></p><p style="margin:8px 0 0">${G.total>=5?'Aprobado en este examen':'Suspenso en este examen'} · ${Math.round(used)} de ${D.min} minutos${o.start?' · '+new Date(o.start).toLocaleDateString('es-ES'):''}</p><ul>${V.map(x=>`<li>${x}</li>`).join('')}</ul>

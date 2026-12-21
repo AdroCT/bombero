@@ -89,20 +89,39 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 .bpoly{width:100%;max-width:380px;height:auto;background:var(--bg);border-radius:10px;display:block;margin:6px 0}
 .tag{display:inline-block;min-width:22px;padding:1px 6px;border-radius:6px;color:#fff;font-weight:700;font-size:13px;text-align:center}
 .dec{border-top:1px solid var(--line);padding-top:6px}.dec summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}.dec p{font-size:14px;margin:6px 0}
+.sub{padding-top:6px;padding-bottom:6px}.sub a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font-weight:500;font-size:14px;text-decoration:none}
+#hoy h2{margin:0 0 2px;font-size:26px;line-height:1.1}#hoy>p{margin:0 0 8px;color:var(--mute)}
+.tk{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.tk .n{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:700}.tk.ok .n{background:var(--l4);border-color:var(--l4);color:#fff}
+.tk b{display:block;font-size:17px;line-height:1.25}.tk p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.tk a.b,.tk .b{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:560px){.tk{grid-template-columns:28px minmax(0,1fr)}.tk>.b{grid-column:2}}
+.pg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}.pg b{color:var(--ink)}
+#hoy details{margin-top:8px;font-size:14px}#hoy summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-weight:600}
+.er{display:flex;justify-content:space-between;gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line)}.er p{margin:0}
+.st{font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;border:1px solid var(--line);align-self:start}.st.s1{color:var(--l4)}.st.s2{color:#d1342f}
+.b:disabled{opacity:.5;cursor:default}
+.dq{border-top:1px solid var(--line);padding-top:8px}.dq p{font-size:14px;margin:4px 0}
+.inp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.inp input{width:120px;font:16px Geist,system-ui,sans-serif;min-height:42px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}.inp span:first-child{min-width:74px;font-weight:600}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cmp img{width:100%;background:#fff;border-radius:8px;aspect-ratio:4/3;object-fit:contain}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;min-height:34px}.card .ck{font-size:14px;flex-wrap:nowrap}.card .ck input{flex:none;width:20px;min-height:20px;height:20px}
+.dirp{display:grid;grid-template-columns:repeat(4,52px);gap:6px;margin:8px 0}.dirp button{min-height:48px;font-size:22px}
+#pred{padding:12px;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;background:var(--bg)}#pred p{margin:0 0 6px}
 </style>
 </head>
 <body>
 <header>
 <h1>Mecanismos en movimiento</h1>
-<p>Primero la máquina real y su esquema. Después el mecanismo quieto, como en el enunciado, que se mueve cuando pulsas «Ver cómo se mueve». Y por último, plantea tú las ecuaciones de velocidades y de aceleraciones. Con «Vectores velocidad» verás también de dónde sale la dirección de cada velocidad.</p>
-<p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:10px"><a href="test.html" style="display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none">📝 Test de examen: 134 preguntas</a> <a href="diagnostico.html" style="display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none">⏱ Examen diagnóstico: 60 minutos</a></p>
+<p>Para aprobar Teoría de Máquinas y Mecanismos: intenta tú primero, en papel, y usa la ayuda después.</p>
 </header>
-<h2 class="sec" id="basicos">Los 3 mecanismos básicos, resueltos</h2>
-<p class="sec">Cualquier mecanismo de examen se puede partir en estos tres: <b style="color:var(--l2)">biela-manivela</b>, <b style="color:var(--l3)">cuadrilátero articulado</b> y <b style="color:var(--l4)">guía-deslizadera</b> (un punto que desliza sobre un eslabón que gira, con Coriolis). Domínalos aquí y luego, en cada problema del banco, mira «Cómo se descompone».</p>
+<nav class="sub" aria-label="Secciones"><a href="#basicos">Los 3 básicos</a><a href="#gal">Máquina y esquema</a><a href="#mov">En movimiento</a><a href="#banco">Problemas de examen</a><a href="test.html">Test</a><a href="simulacro.html">Simulacro</a><a href="diagnostico.html">Diagnóstico</a></nav>
+<section class="basw" id="hoy" aria-label="Plan de hoy"></section>
+<h2 class="sec" id="basicos">Los 3 mecanismos básicos</h2>
+<p class="sec">Cualquier mecanismo de examen se puede partir en estos tres: <b style="color:var(--l2)">biela-manivela</b>, <b style="color:var(--l3)">cuadrilátero articulado</b> y <b style="color:var(--l4)">guía-deslizadera</b> (un punto que desliza sobre un eslabón que gira, con Coriolis). Cada uno tiene tres pasos: míralo resuelto, complétalo con huecos y hazlo en blanco con otros datos.</p>
 <div class="mode" id="basT" style="margin:8px max(4vw,16px)"></div>
 <div id="bas" class="basw"></div>
 <h2 class="sec">De la máquina real al esquema</h2>
-<p class="sec">Cuenta los eslabones mirando la máquina, incluida la bancada, y comprueba con el esquema del examen.</p>
+<p class="sec">Cuenta eslabones y grados de libertad, dibuja el esquema en papel y solo entonces compáralo con el del examen. En el examen, dibujarlo puntúa.</p>
 <div class="gal" id="gal"></div>
 <h2 class="sec" id="mov">Mecanismos en movimiento</h2>
 <nav id="nav" aria-label="Mecanismos"></nav>
@@ -121,6 +140,8 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 <label><input id="tVel" type="checkbox"> Vectores velocidad</label>
 <label><input id="tAcc" type="checkbox"> Vectores aceleración</label>
 </div>
+<div class="mode" id="lay" hidden role="group" aria-label="Capas del dibujo"></div>
+<div id="pred" hidden></div>
 <div id="vwhy" hidden></div>
 <div id="ex" hidden></div>
 </div>
@@ -141,12 +162,15 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 </aside>
 </main>
 <h2 class="sec" id="banco">Problemas de examen, 2018–2025</h2>
-<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema. En los de cinemática puedes plantear paso a paso las ecuaciones de velocidades y aceleraciones, y en todos puedes ver la solución del examen.</p>
+<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema o pide uno por sorpresa, como en el examen. Puedes plantear paso a paso las velocidades y aceleraciones, y ahora también las fuerzas. La solución se abre cuando has escrito tu intento.</p>
 <nav id="fil" aria-label="Filtrar por tema"></nav>
 <div class="gal" id="bank"></div>
 <p class="note">Prototipo. Las imágenes de máquinas y sus esquemas están recortadas de los exámenes resueltos; para una app pública habría que sustituirlas por imágenes propias o con licencia. Las geometrías salen de enunciados de examen reales de TMM o se aproximan a ellos; las velocidades se calculan con la entrada girando a 1 rad/s en sentido antihorario.</p>
 
+<script src="progreso.js"></script>
+<script src="fuerzas-data.js"></script>
 <script src="plantear.js"></script>
+<script src="fuerzas.js"></script>
 <script src="descomp.js"></script>
 <script>
 {
@@ -269,8 +293,8 @@ function accDraw(m,s,q,u){let g='',tx='',wh='';const c='var(--l6)';
   const tot=E.L.reduce((a,k)=>add(a,A[k]),V(0,0));g+=arrow(P,mul(tot,sc),u,c);if(Lz.length===1){const e2=add(P,mul(tot,sc));tx+=lab(add(e2,mul(tot,u*3/Math.max(len(tot),1e-9))),Lz[0],c);}
   const rk=Object.keys(EX[m.id]&&EX[m.id].vec?EX[m.id].vec(m,q):{}).find(x=>x.includes('/')),vr=rk?len(EX[m.id].vec(m,q)[rk]):null;
   let om=(m.rates||[]).map(([l0,ak])=>`ω${ak.slice(1)} = ${angQ(m,q,ak).toFixed(3)} rad/s, α${ak.slice(1)} = ${alQ(m,q,ak).toFixed(3)} rad/s²`).join('; ');
-  wh+=`<p><b style="color:${c}">Ecuación en ${eqPt}</b>: ${E.L.map(tnA).join(' + ')} = ${E.R.map(tnA).join(' + ')}. Sobre el dibujo, la flecha ámbar gruesa es el lado izquierdo y la cadena (punta con cola) el derecho: deben llegar al mismo punto. Colores: <span style="color:var(--l3);font-weight:700">azul normal</span>, <span style="color:var(--l4);font-weight:700">verde tangencial</span>, <span style="color:var(--l5);font-weight:700">morado relativa</span>, <span style="color:#d1342f;font-weight:700">rojo Coriolis</span>. En trazo discontinuo, las incógnitas que se obtienen al resolver.</p><p style="color:var(--mute)">ω2 = 1 rad/s, α2 = 0${om?'; '+om:''}${vr!==null?`; |V<sub>${rk.slice(2)}</sub>| = ${vr.toFixed(1)} mm/s`:''}.</p>`;
-  wh+=[...E.L,...E.R].map(k=>`<p><span style="color:${E.L.includes(k)?c:colOf(k)};font-weight:700">${tnA(k)}</span> = ${vfTxt(m.id,k)}</p><p style="padding-left:14px;color:var(--mute)"> ${E.f[k]}${k.startsWith('Ac')&&vr!==null&&(m.rates||[]).length&&E.k[k][0]!=='0'?` = 2·${Math.abs(angQ(m,q,m.rates.slice(-1)[0][1])).toFixed(3)}·${vr.toFixed(1)}`:''}${E.k[k][0]==='0'?'':` → <b style="color:var(--ink)">${len(A[k]).toFixed(1)} mm/s²</b>`}</p>`).join('')+`<p style="color:var(--mute)">Polígono de aceleraciones (recuadro del dibujo): desde o', el lado izquierdo en negro y el derecho en color; las incógnitas en discontinuo.</p>`+((polyA=polySVG(E.L,E.R,A,k=>E.k[k][0]==='u',k=>svA(k),colA)),'');}
+  wh+=lv()<2?'':`<p><b style="color:${c}">Ecuación en ${eqPt}</b>: ${E.L.map(tnA).join(' + ')} = ${E.R.map(tnA).join(' + ')}. Sobre el dibujo, la flecha ámbar gruesa es el lado izquierdo y la cadena (punta con cola) el derecho: deben llegar al mismo punto. Colores: <span style="color:var(--l3);font-weight:700">azul normal</span>, <span style="color:var(--l4);font-weight:700">verde tangencial</span>, <span style="color:var(--l5);font-weight:700">morado relativa</span>, <span style="color:#d1342f;font-weight:700">rojo Coriolis</span>. En trazo discontinuo, las incógnitas que se obtienen al resolver.</p><p style="color:var(--mute)">ω2 = 1 rad/s, α2 = 0${om&&lv()>=3?'; '+om:''}${vr!==null&&lv()>=3?`; |V<sub>${rk.slice(2)}</sub>| = ${vr.toFixed(1)} mm/s`:''}.</p>`;
+  const wf=[...E.L,...E.R].map(k=>`<p><span style="color:${E.L.includes(k)?c:colOf(k)};font-weight:700">${tnA(k)}</span> = ${vfTxt(m.id,k)}</p><p style="padding-left:14px;color:var(--mute)"> ${E.f[k]}${k.startsWith('Ac')&&vr!==null&&(m.rates||[]).length&&E.k[k][0]!=='0'?` = 2·${Math.abs(angQ(m,q,m.rates.slice(-1)[0][1])).toFixed(3)}·${vr.toFixed(1)}`:''}${E.k[k][0]==='0'?'':` → <b style="color:var(--ink)">${len(A[k]).toFixed(1)} mm/s²</b>`}</p>`).join('')+`<p style="color:var(--mute)">Polígono de aceleraciones (recuadro del dibujo): desde o', el lado izquierdo en negro y el derecho en color; las incógnitas en discontinuo.</p>`+((polyA=polySVG(E.L,E.R,A,k=>E.k[k][0]==='u',k=>svA(k),colA)),'');if(lv()>=3)wh+=lv()>=4?wf:wf.replace(/<p style="color:var\(--mute\)">Polígono de aceleraciones[^]*$/,'');}
  [...m.vec].filter(k=>k!==eqPt).forEach(k=>{const d=(m.vd||{})[k]||{},P=s.p[k],a=aQ(m,q,k),la=len(a);
   if(la<1e-6){``&&`<text x="${P.x-u*2}" y="${-P.y-u*6}" text-anchor="end" font-size="${u*3}" fill="${c}" font-weight="700" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">a${k} = 0</text>`;wh+=`<p><b style="color:${c}">a<sub>${k}</sub> = 0</b>: ${d.g?'se mueve en línea recta a velocidad constante.':'con ω2 constante, este punto no acelera.'}</p>`;return;}
   const A=mul(a,ascale),cen=d.ac||(d.g?null:d.c);
@@ -280,6 +304,7 @@ function accDraw(m,s,q,u){let g='',tx='',wh='';const c='var(--l6)';
     wh+=`<p><b style="color:${c}">a<sub>${k}</sub></b>: ${len(an)<1e-3*la?'normal nula (ω = 0 en este instante)':'normal '+len(an).toFixed(0)+' hacia '+cen+' (ω²·r)'}${len(at)>1e-3*la?`, tangencial ${len(at).toFixed(0)} ⊥ ${cen}${k} (α·r)`:', sin tangencial (α = 0)'}${d.ac&&d.ac!==d.c?`. Ojo: se descompone respecto de ${d.ac}, que no acelera, y no respecto del CIR.`:''}</p>`;}}
   else if(d.g)wh+=`<p><b style="color:${c}">a<sub>${k}</sub></b>: va según la guía, como la velocidad: el punto solo puede moverse en esa recta.</p>`;
   g+=arrow(P,A,u,c);const e=add(add(P,A),mul(A,u*3/len(A)));tx+=`<text text-anchor="middle" x="${e.x}" y="${-e.y+u*1.2}" font-size="${u*3.2}" fill="${c}" font-weight="700" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">a${k}</text>`;});
+ if(lv()<2)wh='';
  return[g,tx,'<p style="margin-top:6px"><b style="color:'+c+'">Aceleraciones</b> (ω2 = 1 rad/s constante, en mm/s²): la total en trazo grueso y, en discontinuo, sus componentes normal (hacia el centro de giro) y tangencial.</p>'+wh];}
 function dirTxt(k,d){return d.t||('⊥ '+d.c+k);}
 function dirRef(s,k,d,v,u){if(!d)return'';const P=s.p[k],c='var(--l5)',T=[],da=`stroke="${c}" stroke-width="1.6" stroke-dasharray="6 5" opacity=".8" vector-effect="non-scaling-stroke"`,tx=(p,str)=>(T.push(`<text x="${p.x}" y="${-p.y}" font-size="${u*3}" fill="${c}" font-weight="600" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">${str}</text>`),'');
@@ -293,6 +318,9 @@ function dirRef(s,k,d,v,u){if(!d)return'';const P=s.p[k],c='var(--l5)',T=[],da=`
 /* ---- estado ---- */
 const $=i=>document.getElementById(i);
 const sv=$('sv'),nav=$('nav');
+const PR=window.TMM_PR;
+let lay=Math.min(4,Math.max(1,+PR.d.lay||1));
+const LAY=['1. Vectores','2. Por qué esa dirección','3. Fórmulas','4. Polígono'];
 let cur=0,t=40*D2R,playing=false,last=0,box=null,vscale=1,ascale=1,trace='';
 const st0=window.claude?.hot?.data||{};
 if(Number.isInteger(st0.cur)&&M[st0.cur])cur=st0.cur;if(typeof st0.t==='number')t=st0.t;
@@ -321,12 +349,14 @@ function wrap(d){while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;retu
 function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
  if($('tTr').checked)g+=trace;
  g+=m.draw(s,u);
- dirT='';polyV='';polyA='';let accT='',accW='';if($('tAcc').checked){const r=accDraw(m,s,qOf(m,t),u);g+=r[0];accT=r[1];accW=r[2];}
+ dirT='';polyV='';polyA='';let accT='',accW='';if($('tAcc').checked){const r=accDraw(m,s,qOf(m,t),u);g+=r[0];accT=r[1];accW=r[2];if(lv()<4)polyA='';}
+ drawLay();
  const vw=$('vwhy');vw.hidden=!$('tVel').checked&&!accW;if(!$('tVel').checked)vw.innerHTML=accW;
  if($('tVel').checked){let wh='<p style="margin-top:0"><b>¿De dónde sale la dirección?</b> En el dibujo, la línea discontinua con el ángulo recto es el radio desde el punto fijo (o el CIR) cuando el punto gira, o la guía cuando desliza.</p>';
-  [...m.vec,...Object.keys(m.vd||{}).filter(k=>!m.vec.includes(k))].forEach(k=>{const d=(m.vd||{})[k],P=s.p[k],v=d&&d.z?V(0,0):mul(vel(m,t,k),vscale);g+=dirRef(s,k,d,v,u)+arrow(P,v,u,'var(--l5)')+(len(v)<u*.6?'':`<text x="${P.x+v.x}" y="${-(P.y+v.y)-u*1.5}" font-size="${u*3.2}" fill="var(--l5)" font-weight="700">v${k}</text>`);
+  [...m.vec,...Object.keys(m.vd||{}).filter(k=>!m.vec.includes(k))].forEach(k=>{const d=(m.vd||{})[k],P=s.p[k],v=d&&d.z?V(0,0):mul(vel(m,t,k),vscale);g+=(lv()>=2?dirRef(s,k,d,v,u):'')+arrow(P,v,u,'var(--l5)')+(len(v)<u*.6?'':`<text x="${P.x+v.x}" y="${-(P.y+v.y)-u*1.5}" font-size="${u*3.2}" fill="var(--l5)" font-weight="700">v${k}</text>`);
    if(d)wh+=`<p><b>v<sub>${k}</sub> ${d.z?'= 0':dirTxt(k,d)}</b>: ${d.w}</p>`;});
-  vw.innerHTML=wh+velEqHTML(m,qOf(m,t))+accW;}
+  if(lv()<2)wh='<p style="margin:0">Fíjate solo en hacia dónde va cada flecha y cuánto mide. Piensa de dónde sale esa dirección y abre la capa 2 para comprobarlo.</p>';
+  const ve=velEqHTML(m,qOf(m,t));if(lv()<4)polyV='';vw.innerHTML=wh+(lv()>=3?ve:'')+accW;}
  if($('tNum').checked)g+=m.nums(s).map(([n,p])=>num(n,p,u)).join('');
  g+=dirT+accT;
  sv.setAttribute('viewBox',`${box.x0} ${-(box.y0+box.H)} ${box.W*((polyV||polyA)?1.39:1)} ${box.H}`);{let i=0;if(polyV)g+=inset(i++,'Polígono de velocidades',polyV);if(polyA)g+=inset(i++,'Polígono de aceleraciones',polyA);}
@@ -339,15 +369,34 @@ function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
  updPoly();if(typeof updAc==='function')updAc();
  const pd=Math.round(((t/D2R)%360+360)%360);$('pos').value=pd;$('posv').textContent=pd+'°';}
 
+// mientras el alumno plantea y no ha terminado, el dibujo no enseña ni fórmulas ni polígonos
+function lv(){return((mode==='eq'&&ex.step<3)||(mode==='ac'&&!ac.ok))&&!PR.prof()?1:lay;}
+function drawLay(){const el=$('lay'),on=$('tVel').checked||$('tAcc').checked;el.hidden=!on||lv()<lay;if(el.hidden||el.dataset.l===String(lay))return;el.dataset.l=lay;el.innerHTML=LAY.map((x,i)=>`<button type="button" data-l="${i+1}" aria-pressed="${i+1===lay}">${x}</button>`).join('');}
+$('lay').addEventListener('click',ev=>{const b=ev.target.closest('[data-l]');if(!b)return;lay=+b.dataset.l;PR.d.lay=lay;PR.save();render();});
 function save(){window.claude?.hot?.snapshot?.(()=>({cur,t}));}
 nav.innerHTML=M.map((m,i)=>`<button type="button" data-i="${i}">${m.name}</button>`).join('');
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;prep();render();save();});
 function setPlay(on){playing=on;$('play').textContent=on?'❚❚ Parar':'▶ Ver cómo se mueve';if(on){last=performance.now();requestAnimationFrame(tick);}}
-$('play').addEventListener('click',()=>setPlay(!playing));
+$('play').addEventListener('click',()=>{if(playing||predicted.has(cur)||$('tVel').checked||mode!=='mov')return $('pred').hidden=true,setPlay(!playing);askPred();});
+const predicted=new Set(),PQ={retorno:['t4','la barra 4'],malta:['t3','la rueda 3'],engranajes:['t3','la rueda 3'],rodadura:['t3','la barra 3'],cuadrilatero:['t4','el balancín 4']};
+const AR=['→','↗','↑','↖','←','↙','↓','↘'],ARN=['la derecha','arriba a la derecha','arriba','arriba a la izquierda','la izquierda','abajo a la izquierda','abajo','abajo a la derecha'];
+let pr=null;
+function askPred(){const m=M[cur],pq=PQ[m.id];let q=qOf(m,t);
+ if(pq){const h=1e-4,wq=()=>wrap(m.solve(q+h).a[pq[0]]-m.solve(q-h).a[pq[0]])/(2*h);let w=wq();
+  // casi en punto muerto no se distingue a ojo: se avanza la entrada antes de preguntar
+  for(let i=0;i<4&&Math.abs(w)>1e-4&&Math.abs(w)<.05;i++){t+=20*D2R;q=qOf(m,t);w=wq();render();}pr={cur,tp:'g',a:Math.abs(w)<=1e-4?2:w>0?0:1,who:pq[1]};}
+ else{const k=m.vec[m.vec.length-1],v=velQ(m,q,k);if(len(v)<1e-3){predicted.add(cur);return setPlay(true);}pr={cur,tp:'d',ang:Math.atan2(v.y,v.x),k:k==='Y'?'el yugo 4':'el punto '+k};}
+ $('pred').hidden=false;$('pred').innerHTML=`<p><b>Antes de moverlo, predice.</b> La entrada gira en sentido antihorario. En esta posición, ${pr.tp==='g'?`¿hacia dónde gira ${pr.who}?`:`¿hacia dónde se mueve ${pr.k}?`}</p>`+(pr.tp==='g'?`<div class="btns">${['Antihorario','Horario','Está parada'].map((x,i)=>`<button class="b" type="button" data-pr="${i}">${x}</button>`).join('')}</div>`:`<div class="dirp">${AR.map((x,i)=>`<button class="b" type="button" data-pr="${i}" aria-label="Hacia ${ARN[i]}">${x}</button>`).join('')}</div>`)+'<p class="fb" id="prf" role="status"></p><button class="b" type="button" data-pr="no">Moverlo sin predecir</button>';}
+$('pred').addEventListener('click',ev=>{const b=ev.target.closest('[data-pr]');if(!b||!pr)return;const x=b.dataset.pr;
+ if(x==='go'||x==='no'){predicted.add(cur);$('pred').hidden=true;return setPlay(true);}
+ let ok,msg;if(pr.tp==='g'){ok=+x===pr.a;msg=ok?'Sí.':`No: ${['gira en sentido antihorario','gira en sentido horario','en este instante está parada'][pr.a]}.`;}
+ else{const d=Math.abs(wrap(+x*Math.PI/4-pr.ang)),n=((Math.round(pr.ang/(Math.PI/4))%8)+8)%8;ok=d<=Math.PI/8+.02;msg=ok?'Sí.':(d<=Math.PI/2-.3?'Casi: ':'No: ')+`va hacia ${ARN[n]}.`;}
+ const D0=PR.d.pred=PR.d.pred||{ok:0,n:0};D0.n++;if(ok)D0.ok++;PR.save();
+ $('pred').innerHTML=`<p class="${ok?'ok':'ko'}"><b>${msg}</b></p><p>Fíjate al moverlo${ok?'':' en por qué: ¿alrededor de qué punto gira, o por qué guía desliza?'}</p><button class="b p" type="button" data-pr="go">Ver cómo se mueve</button>`;});
 function tick(now){if(!playing)return;const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt*parseFloat($('spd').value)*2.2;render();requestAnimationFrame(tick);}
-$('pos').addEventListener('input',e=>{setPlay(false);t=e.target.value*D2R;render();save();});
+$('pos').addEventListener('input',e=>{setPlay(false);$('pred').hidden=true;t=e.target.value*D2R;render();save();});
 ['tNum','tTr','tVel','tAcc'].forEach(i=>$(i).addEventListener('change',render));
-addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;if(e.key===' '){e.preventDefault();setPlay(!playing);}});
+addEventListener('keydown',e=>{if(['INPUT','SELECT','BUTTON','TEXTAREA','A','SUMMARY'].includes(e.target.tagName))return;if(e.key===' '){e.preventDefault();setPlay(!playing);}});
 /* ---- ejercicio: plantear velocidades ---- */
 const hq=1e-4;
 const velQ=(m,q,k)=>mul(sub(m.solve(q+hq).p[k],m.solve(q-hq).p[k]),1/(2*hq));
@@ -407,9 +456,9 @@ function chk1(){const e=exOf(),r=[0,1,2].map(i=>$('e'+i).value);ex.eq=r;if(r.som
   ex.f1=`<span class="ko">No es correcta.</span> ${msg}`;}
  buildEx();}
 function chk2(){const e=exOf();let all=true,ex2='';ex.tb={};
- ex.terms.forEach((t,i)=>{const a=e.ans[e.neg[t]||t],m=$('m'+i).value,d=$('d'+i).value,okm=(m==='Conocido')===(a[0]==='k')&&!!m,okd=d===a[1],ok=okm&&okd;ex.tb[t]={m,d,ok};if(!ok){all=false;ex2+=`<p class="exp"><b>${vn(t)}</b>: ${!okm?'módulo '+(a[0]==='k'?'conocido':'desconocido')+'. ':''}${!okd?'dirección '+a[1]+'. ':''}${a[2]}</p>`;}});
- if(all){ex.step=3;ex.f2='<p class="fb ok">Todo correcto.</p>'+ex.terms.map(t=>`<p class="exp"><b>${vn(t)}</b>: ${e.ans[e.neg[t]||t][2]}</p>`).join('');}
- else{ex.step=2;ex.f2='<p class="fb ko">Revisa las filas marcadas con ✗.</p>'+ex2;}
+ ex.terms.forEach((t,i)=>{const a=e.ans[e.neg[t]||t],m=$('m'+i).value,d=$('d'+i).value,okm=(m==='Conocido')===(a[0]==='k')&&!!m,okd=d===a[1],ok=okm&&okd;ex.tb[t]={m,d,ok};if(!ok){all=false;ex2+=`<p class="exp"><b>${vn(t)}</b>: ${(ex.n2||0)>=1||PR.prof()?`${!okm?'módulo '+(a[0]==='k'?'conocido':'desconocido')+'. ':''}${!okd?'dirección '+a[1]+'. ':''}${a[2]}`:`revisa ${[!okm?'el módulo':'',!okd?'la dirección':''].filter(Boolean).join(' y ')}. ¿De qué eslabón es ese punto y cómo se mueve?`}</p>`;}});
+ if(all){ex.step=3;setTimeout(render,0);ex.f2='<p class="fb ok">Todo correcto.</p>'+ex.terms.map(t=>`<p class="exp"><b>${vn(t)}</b>: ${e.ans[e.neg[t]||t][2]}</p>`).join('');}
+ else{ex.step=2;ex.n2=(ex.n2||0)+1;ex.f2='<p class="fb ko">Revisa las filas marcadas con ✗.</p>'+ex2;}
  buildEx();}
 function updPoly(){if(mode!=='eq'||ex.step<3||!$('pv'))return;const m=M[cur],e=exOf(),q=qOf(m,t),pv=$('pv'),pvals=$('pvals');
  if(e.ok&&!e.ok(m,q)){pv.innerHTML=`<text x="180" y="125" text-anchor="middle" font-size="13" fill="var(--mute)">El pasador está fuera de la ranura:</text><text x="180" y="145" text-anchor="middle" font-size="13" fill="var(--mute)">mueve la entrada entre 315° y 45°.</text>`;pvals.innerHTML='';return;}
@@ -471,11 +520,11 @@ function buildAc(){const box=$('ex'),e=acOf();if(!e){box.innerHTML='<p>En el par
  const row=side=>`<div class="chips" role="group" aria-label="Lado ${side==='l'?'izquierdo':'derecho'}">${all.map(t=>`<button type="button" data-c="chip" data-side="${side}" data-t="${t}" aria-pressed="${S[side].includes(t)}">${tnA(t)}</button>`).join('')}</div>`;
  const eq=(S.l.length?S.l.map(tnA).join(' + '):'…')+' = '+(S.r.length?S.r.map(tnA).join(' + '):'…');
  let h=`<p class="fb" style="color:var(--mute)">ω2 constante (α2 = 0). Las velocidades del instante ya las tienes del apartado «Plantear velocidades». A<sup>n</sup> normal, A<sup>t</sup> tangencial, A<sup>c</sup> Coriolis; el subíndice 3/2 es el movimiento de 3 visto desde 2.</p>
-<h3>1. Escribe la ecuación de aceleraciones</h3><p style="margin:6px 0 0">Lado izquierdo</p>${row('l')}<p style="margin:6px 0 0">Lado derecho</p>${row('r')}<div class="pleq">${eq}</div><div class="btns"><button class="b p" type="button" data-c="c1">Comprobar ecuación</button><button class="b" type="button" data-c="show1">Ver la ecuación</button></div><p class="fb">${S.f1||''}</p>`;
+<h3>1. Escribe la ecuación de aceleraciones</h3><p style="margin:6px 0 0">Lado izquierdo</p>${row('l')}<p style="margin:6px 0 0">Lado derecho</p>${row('r')}<div class="pleq">${eq}</div><div class="btns"><button class="b p" type="button" data-c="c1">Comprobar ecuación</button>${S.ph>=2?'':`<button class="b" type="button" data-c="show1"${(S.n1||0)>=2||PR.prof()?'':' disabled'}>Ver la ecuación${(S.n1||0)>=2||PR.prof()?'':' (tras 2 intentos)'}</button>`}</div><p class="fb">${S.f1||''}</p>`;
  if(S.ph>=2){const terms=[...e.L,...e.R];
   h+=`<h3>2. ¿Qué sabes de cada vector?</h3><div class="tw"><table><thead><tr><th>Vector</th><th>Módulo</th><th>Dirección</th><th></th></tr></thead><tbody>`+
   terms.map((t,j)=>{const r=(S.tb||{})[t]||{};return`<tr><td>${tnA(t)}</td><td><select data-row="${j}" data-f="m" aria-label="Módulo de ${ttA(t)}"><option value="">elige</option>${Object.entries(MODA).map(([k,v])=>`<option value="${k}"${r.m===k?' selected':''}>${v}</option>`).join('')}</select></td><td>${r.m==='0'?'<span style="color:var(--mute)">—</span>':`<select data-row="${j}" data-f="d" aria-label="Dirección de ${ttA(t)}"><option value="">elige</option>${e.d.map(x=>`<option${r.d===x?' selected':''}>${x}</option>`).join('')}</select>`}</td><td>${r.ok===true?'<span class="ok">✓</span>':r.ok===false?'<span class="ko">✗</span>':''}</td></tr>`;}).join('')+
-  `</tbody></table></div><div class="btns" style="margin-top:8px"><button class="b p" type="button" data-c="c2">Comprobar tabla</button><button class="b" type="button" data-c="show2">Ver la tabla resuelta</button></div><div>${S.f2||''}</div>`;}
+  `</tbody></table></div><div class="btns" style="margin-top:8px"><button class="b p" type="button" data-c="c2">Comprobar tabla</button>${S.ok?'':`<button class="b" type="button" data-c="show2"${(S.n2||0)>=2||PR.prof()?'':' disabled'}>Ver la tabla${(S.n2||0)>=2||PR.prof()?' resuelta':' (tras 2 intentos)'}</button>`}</div><div>${S.f2||''}</div>`;}
  if(S.ok){const unk=[...e.L,...e.R].filter(t=>e.k[t][0]==='u');
   h+=`<h3>3. Fórmulas vectoriales</h3>${[...e.L,...e.R].map(k=>`<p class="exp">${tnA(k)} = ${vfTxt(M[cur].id,k)}</p>`).join('')}<h3>4. Incógnitas y polígono de aceleraciones</h3><p>Incógnitas: ${unk.map(t=>'módulo de '+tnA(t)).join(' y ')}. Dos ecuaciones escalares (x e y) para dos incógnitas. Los vectores conocidos van en trazo continuo y los que salen de resolver, en discontinuo. Mueve la entrada y mira cómo cambia.</p><div class="poly"><svg id="pa" viewBox="0 0 360 260" role="img" aria-label="Polígono de aceleraciones"></svg><div class="vals" id="pavals"></div></div>`;}
  box.innerHTML=h;updAc();}
@@ -493,22 +542,24 @@ function updAc(){if(mode!=='ac'||!ac.ok||!$('pa')||!acOf())return;const m=M[cur]
  pa.innerHTML=s;pv.innerHTML=[...e.L,...e.R].map(k=>`<div><span>|${tnA(k)}|</span><b>${e.k[k][0]==='0'?'0':len(A[k]).toFixed(1)+' mm/s²'}</b></div>`).join('')+'<p class="fb" style="color:var(--mute)">Con ω2 = 1 rad/s constante, antihoraria. El lado izquierdo va en negro.</p>';}
 function acClick(b){const e=acOf(),S=ac,a=b.dataset.c;
  if(a==='chip'){const side=b.dataset.side,tk=b.dataset.t,o=side==='l'?'r':'l';S[side]=S[side].includes(tk)?S[side].filter(x=>x!==tk):[...S[side],tk];S[o]=S[o].filter(x=>x!==tk);return buildAc();}
+ if(a==='c1'&&!(S.l.length&&S.r.length)){S.f1='<span class="ko">Pon al menos un vector a cada lado.</span>';return buildAc();}
  if(a==='c1'||a==='show1'){if(a==='show1'){S.l=[...e.L];S.r=[...e.R];}
   const okk=(same(S.l,e.L)&&same(S.r,e.R))||(same(S.l,e.R)&&same(S.r,e.L));
   if(okk){S.ph=Math.max(S.ph,2);S.f1='<span class="ok">Correcta.</span> Cada aceleración de un punto que gira se descompone en normal y tangencial, y cuando un punto desliza sobre un eslabón que gira aparece Coriolis.';}
-  else{const want=[...e.L,...e.R],have=[...S.l,...S.r],extra=have.filter(x=>!want.includes(x)),miss=want.filter(x=>!have.includes(x));
+  else{S.n1=(S.n1||0)+1;const want=[...e.L,...e.R],have=[...S.l,...S.r],extra=have.filter(x=>!want.includes(x)),miss=want.filter(x=>!have.includes(x));
    S.f1=`<span class="ko">No es correcta.</span> `+(extra.length?`Sobra algún término (${extra.map(tnA).join(', ')}). `:'')+(miss.length?`Falta${miss.length>1?'n':''} ${miss.length} término${miss.length>1?'s':''}. Incluye también los que serán nulos: en la tabla se marcan como «Nulo». `:'')+(!extra.length&&!miss.length?'Los términos están bien, pero no en el lado correcto.':'');}
   return buildAc();}
+ if(a==='c2'&&[...e.L,...e.R].some(tk=>{const r=(S.tb||{})[tk]||{};return!r.m||(r.m!=='0'&&!r.d);})){S.f2='<p class="fb ko">Rellena todas las filas antes de comprobar.</p>';return buildAc();}
  if(a==='c2'||a==='show2'){let all=true,msg='';S.tb=S.tb||{};
-  [...e.L,...e.R].forEach(tk=>{const k=e.k[tk];if(a==='show2')S.tb[tk]={m:k[0],d:k[1]};const r=S.tb[tk]=S.tb[tk]||{};const okk=r.m===k[0]&&(k[0]==='0'||r.d===k[1]);r.ok=okk;if(!okk){all=false;msg+=`<p class="exp"><b>${tnA(tk)}</b>: ${MODA[k[0]].toLowerCase()}${k[0]==='0'?'':', '+k[1]}. ${k[2]}</p>`;}});
-  if(all){S.ok=true;S.f2='<p class="fb ok">Todo correcto.</p>'+[...e.L,...e.R].map(tk=>`<p class="exp"><b>${tnA(tk)}</b>: ${e.k[tk][2]}</p>`).join('');}
-  else{S.ok=false;S.f2='<p class="fb ko">Revisa las filas con ✗.</p>'+msg;}
+  [...e.L,...e.R].forEach(tk=>{const k=e.k[tk];if(a==='show2')S.tb[tk]={m:k[0],d:k[1]};const r=S.tb[tk]=S.tb[tk]||{};const okk=r.m===k[0]&&(k[0]==='0'||r.d===k[1]);r.ok=okk;if(!okk){all=false;msg+=`<p class="exp"><b>${tnA(tk)}</b>: ${r.m!==k[0]?'revisa el módulo. ¿Es un dato, se calcula con las velocidades o se anula?':'revisa la dirección. ¿Es hacia el centro, perpendicular al radio o según la guía?'}</p>`;}});
+  if(all){S.ok=true;$('tAcc').checked=true;setTimeout(render,0);S.f2='<p class="fb ok">Todo correcto.</p>'+[...e.L,...e.R].map(tk=>`<p class="exp"><b>${tnA(tk)}</b>: ${e.k[tk][2]}</p>`).join('');}
+  else{S.ok=false;S.n2=(S.n2||0)+1;S.f2='<p class="fb ko">Revisa las filas con ✗.</p>'+msg;}
   return buildAc();}}
 $('ex').addEventListener('click',ev=>{const b=ev.target.closest('[data-c]');if(b&&mode==='ac')acClick(b);});
 $('ex').addEventListener('change',ev=>{const el=ev.target;if(mode!=='ac'||!el.dataset.row)return;const e=acOf(),tk=[...e.L,...e.R][+el.dataset.row];ac.tb=ac.tb||{};ac.tb[tk]=ac.tb[tk]||{};ac.tb[tk][el.dataset.f]=el.value;delete ac.tb[tk].ok;if(el.dataset.f==='m')buildAc();});
-function setMode(md){mode=md;$('mMov').setAttribute('aria-pressed',md==='mov');$('mEq').setAttribute('aria-pressed',md==='eq');$('mAc').setAttribute('aria-pressed',md==='ac');$('ex').hidden=md==='mov';if(md!=='mov')setPlay(false);if(md==='eq')buildEx();if(md==='ac'){buildAc();$('tAcc').checked=true;render();}save();}
-$('mMov').addEventListener('click',()=>setMode('mov'));$('mEq').addEventListener('click',()=>setMode('eq'));$('mAc').addEventListener('click',()=>setMode('ac'));
-nav.addEventListener('click',()=>{ex={step:1};ac={l:[],r:[],ph:1};if(mode==='eq')buildEx();if(mode==='ac')buildAc();});
+function setMode(md){mode=md;$('mMov').setAttribute('aria-pressed',md==='mov');$('mEq').setAttribute('aria-pressed',md==='eq');$('mAc').setAttribute('aria-pressed',md==='ac');$('ex').hidden=md==='mov';if(md!=='mov'){setPlay(false);$('pred').hidden=true;}if(md==='eq')buildEx();if(md==='ac'){buildAc();$('tAcc').checked=!!ac.ok;}render();save();}
+$('mMov').addEventListener('click',()=>{$('pred').hidden=true;setMode('mov');});$('mEq').addEventListener('click',()=>setMode('eq'));$('mAc').addEventListener('click',()=>setMode('ac'));
+nav.addEventListener('click',()=>{$('pred').hidden=true;setPlay(false);ex={step:1};ac={l:[],r:[],ph:1};if(mode==='eq')buildEx();if(mode==='ac')buildAc();});
 
 /* ---- fórmulas vectoriales y polígonos en la leyenda ---- */
 const VF={
@@ -536,7 +587,7 @@ const colA=k=>{const[t0,x]=k.split(':');return t0==='Ac'?'#d1342f':x.includes('/
 const svV=k=>{const x=k.slice(2);return`V<tspan baseline-shift="sub" font-size="9">${x}</tspan>`;};
 function velEqHTML(m,q){const e=EX[m.id];if(!e||(e.ok&&!e.ok(m,q)))return'';const vs=e.vec(m,q),[L,Rr]=[e.eq[0],e.eq[1]],unk=k=>e.ans[k][0]==='u';
  return`<p style="margin-top:10px"><b>Ecuación de velocidades</b>: ${vn(L)} = ${Rr.map(vn).join(' + ')}</p>`+[L,...Rr].map(k=>`<p>${vn(k)} = ${vfTxt(m.id,k)} → <b style="color:var(--ink)">${len(vs[k]).toFixed(1)} mm/s</b></p>`).join('')+
- `<p style="color:var(--mute)">Polígono de velocidades (recuadro del dibujo): desde o, ${vn(L)} en negro y la suma ${Rr.map(vn).join(' + ')} en color; las incógnitas en discontinuo.</p>`+((polyV=polySVG([L],Rr,vs,unk,svV,colV,k=>e.ans[k][1].replace(/ \(.*\)/,''))),'');}
+ (lv()<4?'':`<p style="color:var(--mute)">Polígono de velocidades (recuadro del dibujo): desde o, ${vn(L)} en negro y la suma ${Rr.map(vn).join(' + ')} en color; las incógnitas en discontinuo.</p>`)+((polyV=polySVG([L],Rr,vs,unk,svV,colV,k=>e.ans[k][1].replace(/ \(.*\)/,''))),'');}
 /* ---- los 3 mecanismos básicos resueltos ---- */
 const BAS=[
  {i:1,tag:'B',name:'Biela-manivela',deg:60,dat:'O2A = 50 mm, AB = 160 mm, θ2 = 60°, ω2 = 10 rad/s antihoraria y constante.',pide:'ω3, v<sub>B</sub>, α3 y a<sub>B</sub>.',
@@ -555,12 +606,12 @@ function miniSVG(m,q,vecs){const xs=[],ys=[];for(let k=0;k<72;k++){const s=m.sol
  (vecs||[]).forEach(([P,v,c,l])=>{g+=arrow(P,v,u,c)+`<text x="${P.x+v.x+u}" y="${-(P.y+v.y)-u}" font-size="${u*3.4}" font-weight="700" fill="${c}">${l}</text>`;});
  return`<svg viewBox="${x0} ${-y1} ${W} ${H}" style="width:100%;height:auto;max-height:340px;background:var(--bg);border-radius:10px" role="img" aria-label="Esquema de ${m.name}">${g}</svg>`;}
 const cm=x=>x.replace('.',',');const sgn=(w,n,un)=>`${cm(Math.abs(w).toFixed(n))} ${un}${Math.abs(w)<1e-9?'':w>0?', antihoraria':', horaria'}`;
-function basHTML(k){const b=BAS[k],m=M[b.i],q=b.deg*D2R,E=EX[m.id],A=AC[m.id],vs=E.vec(m,q),as=A.acc(m,q),W=10;
+function basHTML(k,q=BAS[k].deg*D2R,W=10,dat=BAS[k].dat){const b=BAS[k],m=M[b.i],E=EX[m.id],A=AC[m.id],vs=E.vec(m,q),as=A.acc(m,q);
  const vU=v=>cm((len(v)*W/1000).toFixed(3)),aU=v=>cm((len(v)*W*W/1000).toFixed(3));
  const L=E.eq[0],R=E.eq[1],sv0=m.solve(q),va=vs[L];
  const fig=miniSVG(m,q,[[sv0.p[m.vec[0]],mul(vs[E.eq[1][0]]||va,0),'var(--l5)','']]);
  const rates=(m.rates||[]).map(([l0,ak])=>[ak.slice(1),angQ(m,q,ak)*W,alQ(m,q,ak)*W*W]);
- let h=`<div class="basg"><div>${fig}<p class="fb" style="margin-top:8px"><b>Datos:</b> ${b.dat}</p><p class="fb"><b>Piden:</b> ${b.pide}</p><p class="fb" style="color:var(--mute)"><b>Cómo reconocerlo en un examen:</b> ${b.rec}</p><div class="btns" style="margin-top:6px"><button class="b p" type="button" data-bas="mov" data-i="${b.i}" data-d="${b.deg}">Verlo moverse con sus vectores y polígonos</button></div></div><div>`;
+ let h=`<div class="basg"><div>${fig}<p class="fb" style="margin-top:8px"><b>Datos:</b> ${dat}</p><p class="fb"><b>Piden:</b> ${b.pide}</p><p class="fb" style="color:var(--mute)"><b>Cómo reconocerlo en un examen:</b> ${b.rec}</p><div class="btns" style="margin-top:6px"><button class="b p" type="button" data-bas="mov" data-i="${b.i}" data-d="${q/D2R}">Verlo moverse con sus vectores y polígonos</button></div></div><div>`;
  h+=`<h3>1. Velocidades</h3><p class="pleq">${vn(L)} = ${R.map(vn).join(' + ')}</p><div class="tw"><table class="bt"><thead><tr><th>Vector</th><th>Fórmula</th><th>Módulo</th><th>Dirección</th></tr></thead><tbody>`+
   [L,...R].map(t=>{const a=E.ans[t];return`<tr><td>${vn(t)}</td><td>${vfTxt(m.id,t)}</td><td>${a[0]==='k'?'Conocido':'<b>Incógnita</b>'}</td><td>${a[1]}</td></tr>`;}).join('')+`</tbody></table></div>`;
  h+=`<p class="fb">Dos incógnitas y dos ecuaciones (componentes x e y). Resultado:</p><ul class="res">`+[L,...R].map(t=>`<li>|${vn(t)}| = ${vU(vs[t])} m/s</li>`).join('')+rates.map(([n,w])=>`<li>ω${n} = ${sgn(w,3,'rad/s')}</li>`).join('')+`</ul>`;
@@ -570,26 +621,84 @@ function basHTML(k){const b=BAS[k],m=M[b.i],q=b.deg*D2R,E=EX[m.id],A=AC[m.id],vs
  h+=`<p class="fb">Los términos conocidos se calculan con las ω de velocidades; quedan dos incógnitas. Resultado:</p><ul class="res">`+[...A.L,...A.R].filter(t=>A.k[t][0]!=='0').map(t=>`<li>|${tnA(t)}| = ${aU(as[t])} m/s²</li>`).join('')+rates.map(([n,w,al])=>`<li>α${n} = ${sgn(al,2,'rad/s²')}</li>`).join('')+`</ul>`;
  h+=`<svg viewBox="0 0 360 260" class="bpoly">${polySVG(A.L,A.R,as,t=>A.k[t][0]==='u',t=>svA(t),colA)}</svg>`;
  return h+`<p class="fb" style="color:var(--mute)">Polígonos: lado izquierdo en negro, derecho en color, incógnitas en discontinuo con su recta de dirección.</p></div></div>`;}
-function drawBas(){$('basT').innerHTML=BAS.map((b,k)=>`<button type="button" data-k="${k}" aria-pressed="${k===basCur}"><span class="tag" style="background:${TAGC[b.tag]}">${b.tag}</span> ${b.name}</button>`).join('');$('bas').innerHTML=basHTML(basCur);}
+/* Tres pasos por mecanismo: resuelto, con huecos (mismos datos) y en blanco (otros datos en cada intento). */
+const BM=[['res','1. Resuelto'],['hue','2. Con huecos'],['bla','3. En blanco']];
+let basM='res';const basS={};
+function basNew(k,md){const b=BAS[k],m=M[b.i];if(md==='hue')return{q:b.deg*D2R,W:10,v:{},sn:{},r:{},sel:{},n:0,h:0};
+ for(let i=0;i<300;i++){const deg=5*Math.round((20+Math.random()*320)/5),W=[4,5,6,8,12,15,20][Math.floor(Math.random()*7)],q=deg*D2R,an=basAns(k,q,W);
+  if(deg%180>12&&deg%180<168&&deg!==b.deg&&an.every(a=>Math.abs(a.v)>=.02*a.ref))return{q,W,deg,v:{},sn:{},r:{},sel:{},n:0,h:0};}
+ return{q:120*D2R,W:5,deg:120,v:{},sn:{},r:{},sel:{},n:0,h:0};}
+function basAns(k,q,W){const b=BAS[k],m=M[b.i],E=EX[m.id],A=AC[m.id],vs=E.vec(m,q),as=A.acc(m,q),o=[],rt=(m.rates||[]).map(x=>x[1]);
+ rt.forEach(a=>o.push({t:'v',n:'ω'+a.slice(1),v:angQ(m,q,a)*W,u:'rad/s',s:1,ref:W}));
+ if(m.id==='biela')o.push({t:'v',n:'v<sub>B</sub>',v:len(vs.V_B)*W/1000,u:'m/s',ref:W*.05});
+ if(m.id==='retorno')o.push({t:'v',n:'V<sub>A3/4</sub>',v:len(vs['V_A3/4'])*W/1000,u:'m/s',ref:W*.04});
+ rt.forEach(a=>o.push({t:'a',n:'α'+a.slice(1),v:alQ(m,q,a)*W*W,u:'rad/s²',s:1,ref:W*W}));
+ if(m.id==='biela')o.push({t:'a',n:'a<sub>B</sub>',v:len(as['A:B'])*W*W/1000,u:'m/s²',ref:W*W*.05});
+ if(m.id==='retorno')o.push({t:'a',n:'A<sup>t</sup><sub>A3/4</sub>',v:len(as['At:A3/4'])*W*W/1000,u:'m/s²',ref:W*W*.04});
+ return o;}
+const basSt=()=>basS[basCur+basM]=basS[basCur+basM]||basNew(basCur,basM);
+const basRow=(a,i,S)=>{const r=S.r[i];return`<div class="inp"><span>${a.n}</span><input type="text" inputmode="decimal" autocomplete="off" data-bi="${i}" aria-label="Valor de ${a.n.replace(/<[^>]+>/g,'')}" value="${PR.esc(S.v[i]??'')}"${r===true?' disabled':''}><span>${a.u}</span>${a.s?`<select data-bs="${i}" aria-label="Sentido de ${a.n}"${r===true?' disabled':''}><option value="">Sentido…</option><option value="1"${S.sn[i]==='1'?' selected':''}>Antihorario</option><option value="-1"${S.sn[i]==='-1'?' selected':''}>Horario</option></select>`:''}${r===true?'<span class="ok">✓</span>':r?`<span class="ko">${r}</span>`:''}</div>`;};
+function basEx(k,md){const b=BAS[k],m=M[b.i],E=EX[m.id],A=AC[m.id],S=basSt(),an=basAns(k,S.q,S.W),W=S.W,vs=E.vec(m,S.q),as=A.acc(m,S.q),all=an.every((_,i)=>S.r[i]===true)&&(md!=='hue'||S.tok);
+ const dat=md==='hue'?b.dat:b.dat.replace(/θ2 = 60°/,'<b>θ2 = '+S.deg+'°</b>').replace(/ω2 = 10 rad\/s/,'<b>ω2 = '+S.W+' rad/s</b>');
+ if(S.sol)return basHTML(k,S.q,W,dat)+`<div class="btns" style="margin-top:10px"><button class="b p" type="button" data-bx="new">Probar con otros datos</button></div>`;
+ const vf=(x,p)=>cm((len(x)*(p?W*W:W)/1000).toFixed(3));
+ const tab=(ts,ans,tn0,p)=>`<div class="tw"><table class="bt"><thead><tr><th>Vector</th><th>Módulo</th><th>Dirección</th></tr></thead><tbody>${ts.filter(t=>ans[t][0]!=='0').map(t=>{const a=ans[t],r=S.sel[t],dl=p?A.d:E.dirs;return`<tr><td>${tn0(t)}</td><td>${a[0]==='k'?vf(p?as[t]:vs[t],p)+(p?' m/s²':' m/s'):'<b>Incógnita</b>'}</td><td>${S.tok?a[1]:`<select data-bd="${t}" aria-label="Dirección"><option value="">elige</option>${dl.map(x=>`<option${r===x?' selected':''}>${x}</option>`).join('')}</select>${S.tb&&S.tb[t]===false?' <span class="ko">✗</span>':S.tb&&S.tb[t]?' <span class="ok">✓</span>':''}`}</td></tr>`;}).join('')}</tbody></table></div>`;
+ let h=`<div class="basg"><div>${miniSVG(m,S.q,[])}<p class="fb" style="margin-top:8px"><b>Datos:</b> ${dat}</p><p class="fb"><b>Piden:</b> ${b.pide}</p></div><div>`;
+ const eqs=(hd)=>`<h3>${hd}Velocidades</h3><p class="pleq">${vn(E.eq[0])} = ${E.eq[1].map(vn).join(' + ')}</p>`,eqa=hd=>`<h3>${hd}Aceleraciones</h3><p class="pleq">${A.L.map(tnA).join(' + ')} = ${A.R.map(tnA).join(' + ')}</p>`;
+ if(md==='hue'){h+=eqs('1. ')+tab([E.eq[0],...E.eq[1]],E.ans,vn,0)+an.map((a,i)=>a.t==='v'?basRow(a,i,S):'').join('')+eqa('2. ')+tab([...A.L,...A.R],A.k,tnA,1)+an.map((a,i)=>a.t==='a'?basRow(a,i,S):'').join('');}
+ else{h+=`<h3>Resuélvelo en papel</h3><p class="fb">Sin mirar el resuelto: ecuación, tabla de módulos y direcciones, y cuentas. Escribe los números en positivo.</p>`+an.map((a,i)=>basRow(a,i,S)).join('');
+  if(S.h>=1)h+=`<div style="margin-top:8px"><p class="fb"><b>Ayuda 1:</b> las ecuaciones.</p>${eqs('')}${eqa('')}</div>`;}
+ if(S.msg)h+=`<p class="fb ko">${S.msg}</p>`;
+ if(all){h+=`<p class="fb ok"><b>${md==='hue'?'Completo.':S.h?'Correcto, con ayuda.':'Correcto y sin ayuda.'}</b></p><div class="btns">${md==='hue'?'<button class="b p" type="button" data-bm="bla">Ahora en blanco, con otros datos</button>':'<button class="b p" type="button" data-bx="new">Otro con datos distintos</button><button class="b" type="button" data-bx="sol">Ver el desarrollo</button>'}</div>`;}
+ else{const f=PR.prof();h+=`<div class="btns" style="margin-top:8px"><button class="b p" type="button" data-bx="chk">Comprobar</button>${md==='bla'&&S.h<1?`<button class="b" type="button" data-bx="h1"${S.n>=1||f?'':' disabled'}>Ayuda: las ecuaciones</button>`:''}<button class="b" type="button" data-bx="sol"${S.n>=2||f?'':' disabled'}>Ver resuelto${S.n>=2||f?'':' (tras 2 intentos)'}</button></div>`;}
+ return h+'</div></div>';}
+function drawBas(){const pb=PR.d.bas,id=BAS[basCur].tag,dn=pb[id]||{};$('basT').innerHTML=BAS.map((b,k)=>`<button type="button" data-k="${k}" aria-pressed="${k===basCur}"><span class="tag" style="background:${TAGC[b.tag]}">${b.tag}</span> ${b.name}${(pb[b.tag]||{}).bla?' ✓':''}</button>`).join('');
+ $('bas').innerHTML=`<div class="mode" style="margin-bottom:12px">${BM.map(([k,t0])=>`<button type="button" data-bm="${k}" aria-pressed="${k===basM}">${t0}${dn[k]?' ✓':''}</button>`).join('')}</div>`+(basM==='res'?basHTML(basCur)+`<div class="btns" style="margin-top:12px"><button class="b p" type="button" data-bm="hue">Ahora tú: complétalo con huecos</button></div>`:basEx(basCur,basM));}
+function basChk(){const S=basSt(),md=basM,b=BAS[basCur],m=M[b.i],an=basAns(basCur,S.q,S.W);S.msg='';let tried=false;
+ if(md==='hue'&&!S.tok){const E=EX[m.id],A=AC[m.id],al=[...[E.eq[0],...E.eq[1]].map(x=>[x,E.ans[x]]),...[...A.L,...A.R].filter(x=>A.k[x][0]!=='0').map(x=>[x,A.k[x]])];S.tb={};
+  al.forEach(([x,a])=>{if(S.sel[x]){tried=true;S.tb[x]=S.sel[x]===a[1];}});S.tok=al.every(([x])=>S.tb[x]);if(!S.tok&&al.some(([x])=>!S.sel[x]))S.msg='Faltan direcciones por elegir.';}
+ an.forEach((a,i)=>{if(S.r[i]===true)return;const raw=String(S.v[i]??'').trim();if(!raw){delete S.r[i];return;}tried=true;const v=PR.num(raw),t0=Math.max(.02*Math.abs(a.v),.0006);
+  S.r[i]=isNaN(v)?'no es un número':Math.abs(v-Math.abs(a.v))<=t0?(!a.s?true:!S.sn[i]?'falta el sentido':+S.sn[i]===Math.sign(a.v)?true:'el sentido no'):Math.abs(v/1000-Math.abs(a.v))<=t0?'está en mm: pásalo a metros':'no sale';});
+ if(!tried)S.msg='Escribe algo antes de comprobar.';else S.n++;
+ if(an.every((_,i)=>S.r[i]===true)&&(md!=='hue'||S.tok)){const d=PR.d.bas[b.tag]=PR.d.bas[b.tag]||{};if(md==='hue'||!S.h)d[md]=Date.now();d.res=d.res||1;PR.save();}
+ drawBas();if(typeof drawPlan==='function')drawPlan();}
 $('basT').addEventListener('click',ev=>{const b=ev.target.closest('[data-k]');if(!b)return;basCur=+b.dataset.k;drawBas();});
-$('bas').addEventListener('click',ev=>{const b=ev.target.closest('[data-bas]');if(!b)return;cur=+b.dataset.i;t=+b.dataset.d*D2R;ex={step:1};ac={l:[],r:[],ph:1};$('tVel').checked=true;$('tAcc').checked=true;setPlay(false);setMode('mov');prep();render();$('mov').scrollIntoView({behavior:'smooth'});});
+$('bas').addEventListener('input',ev=>{const e=ev.target,S=basM==='res'?null:basSt();if(!S)return;if(e.dataset.bi)S.v[e.dataset.bi]=e.value;if(e.dataset.bs)S.sn[e.dataset.bs]=e.value;if(e.dataset.bd)S.sel[e.dataset.bd]=e.value;});
+$('bas').addEventListener('click',ev=>{const x=ev.target.closest('[data-bm],[data-bx]');if(x){if(x.dataset.bm){basM=x.dataset.bm;drawBas();$('basT').scrollIntoView({block:'nearest'});return;}
+  const a=x.dataset.bx,S=basSt();if(a==='chk')return basChk();if(a==='h1')S.h=1;if(a==='sol'){S.h=2;S.sol=true;}if(a==='new')basS[basCur+basM]=basNew(basCur,basM);drawBas();return;}
+ const b=ev.target.closest('[data-bas]');if(!b)return;cur=+b.dataset.i;t=+b.dataset.d*D2R;ex={step:1};ac={l:[],r:[],ph:1};$('tVel').checked=true;$('tAcc').checked=true;setPlay(false);setMode('mov');$('tAcc').checked=true;prep();render();$('mov').scrollIntoView({behavior:'smooth'});});
 drawBas();
 /* ---- galería de máquinas reales ---- */
 const G=[
- {k:'bici',f:'bici',name:'Bicicleta elíptica',src:'Test de enero de 2023 y problema 3 de junio de 2023',n:4,txt:'1 bastidor (bancada), 2 disco que hace de manivela, 3 barra del pedal, 4 brazo del manillar. Es un cuadrilátero articulado manivela-balancín: m = 3·3 − 2·4 = 1.',anim:0},
- {k:'prensa',f:'prensa',name:'Prensa mecánica',src:'Test de enero de 2023, pregunta 1',n:6,txt:'Bancada 1, palanca 2, bielas 3 y 4, corredera 5 y biela 6. En E/F se unen tres eslabones (par doble). 7 pares de 1 GDL: m = 3·5 − 2·7 = 1.'},
- {k:'prm',f:'prm',name:'Prensa manual de corte',src:'Problema 2 de junio de 2024',n:4,txt:'Bancada 1, herramienta 2 (corredera vertical), biela 3 (AB) y palanca 4 (P, B, C). 3 pares de rotación y 1 prismático: m = 3·3 − 2·4 = 1. Tiene la estructura de una biela-manivela: la palanca 4 hace de manivela y la herramienta de pistón.',anim:1},
- {k:'tab',f:'tab',name:'Taburete plegable',src:'Test de junio de 2023, pregunta 1',n:4,txt:'Tomando el lateral izquierdo como bancada quedan 4 barras con 4 pares de rotación: m = 3·3 − 2·4 = 1. Es un cuadrilátero articulado.',anim:0},
- {k:'excav',f:'excav',name:'Excavadora',src:'Problema 1 de enero de 2019',n:11,txt:'11 eslabones (contando los dos cilindros hidráulicos como camisa + vástago) y 14 pares de 1 GDL (12 de rotación y 2 prismáticos): m = 3·10 − 2·14 = 2. No es desmodrómico: hacen falta dos entradas.'},
- {k:'poleas',f:'poleas',name:'Tren de poleas y ruedas',src:'Problema 1 de enero de 2020',n:6,txt:'Bancada 1, polea A con su árbol 2, correa 3, polea B y rueda C solidarias 4, ruedas D (5) y E (6). j1 = 6 (rotaciones y correa-polea), j2 = 2 (engranajes): D = 3·5 − 2·6 − 2 = 1, desmodrómico.'}
+ {k:'bici',g:1,f:'bici',name:'Bicicleta elíptica',src:'Test de enero de 2023 y problema 3 de junio de 2023',n:4,txt:'1 bastidor (bancada), 2 disco que hace de manivela, 3 barra del pedal, 4 brazo del manillar. Es un cuadrilátero articulado manivela-balancín: m = 3·3 − 2·4 = 1.',anim:0},
+ {k:'prensa',g:1,f:'prensa',name:'Prensa mecánica',src:'Test de enero de 2023, pregunta 1',n:6,txt:'Bancada 1, palanca 2, bielas 3 y 4, corredera 5 y biela 6. En E/F se unen tres eslabones (par doble). 7 pares de 1 GDL: m = 3·5 − 2·7 = 1.'},
+ {k:'prm',g:1,f:'prm',name:'Prensa manual de corte',src:'Problema 2 de junio de 2024',n:4,txt:'Bancada 1, herramienta 2 (corredera vertical), biela 3 (AB) y palanca 4 (P, B, C). 3 pares de rotación y 1 prismático: m = 3·3 − 2·4 = 1. Tiene la estructura de una biela-manivela: la palanca 4 hace de manivela y la herramienta de pistón.',anim:1},
+ {k:'tab',g:1,f:'tab',name:'Taburete plegable',src:'Test de junio de 2023, pregunta 1',n:4,txt:'Tomando el lateral izquierdo como bancada quedan 4 barras con 4 pares de rotación: m = 3·3 − 2·4 = 1. Es un cuadrilátero articulado.',anim:0},
+ {k:'excav',g:2,f:'excav',name:'Excavadora',src:'Problema 1 de enero de 2019',n:11,txt:'11 eslabones (contando los dos cilindros hidráulicos como camisa + vástago) y 14 pares de 1 GDL (12 de rotación y 2 prismáticos): m = 3·10 − 2·14 = 2. No es desmodrómico: hacen falta dos entradas.'},
+ {k:'poleas',g:1,f:'poleas',name:'Tren de poleas y ruedas',src:'Problema 1 de enero de 2020',n:6,txt:'Bancada 1, polea A con su árbol 2, correa 3, polea B y rueda C solidarias 4, ruedas D (5) y E (6). j1 = 6 (rotaciones y correa-polea), j2 = 2 (engranajes): D = 3·5 − 2·6 − 2 = 1, desmodrómico.'}
 ];
-$('gal').innerHTML=G.map((c,i)=>`<article class="card"><div class="pic" id="pic${i}"><img src="img/${c.f}_foto.jpg" alt="${c.name}: máquina real"><img class="off" src="img/${c.f}_esq.jpg" alt="${c.name}: esquema cinemático"></div><h3>${c.name}</h3><p class="src">${c.src}</p><label for="n${i}">¿Cuántos eslabones ves? <input id="n${i}" type="number" min="1" max="20" inputmode="numeric"></label><div class="btns"><button class="b p" type="button" data-g="chk" data-i="${i}">Comprobar y ver esquema</button><button class="b" type="button" data-g="flip" data-i="${i}">Máquina / esquema</button>${c.anim!==undefined?`<button class="b" type="button" data-g="anim" data-i="${i}">Verlo moverse</button>`:''}</div><p class="fb" id="gf${i}"></p></article>`).join('');
-function show(i,esq){const im=$('pic'+i).querySelectorAll('img');im[0].classList.toggle('off',esq);im[1].classList.toggle('off',!esq);}
-$('gal').addEventListener('click',ev=>{const b=ev.target.closest('[data-g]');if(!b)return;const i=+b.dataset.i,c=G[i];
- if(b.dataset.g==='flip'){show(i,!$('pic'+i).querySelectorAll('img')[0].classList.contains('off'));}
- if(b.dataset.g==='chk'){const v=parseInt($('n'+i).value,10);const f=$('gf'+i);f.innerHTML=(isNaN(v)?'':v===c.n?`<span class="ok">Bien: ${c.n} eslabones.</span> `:`<span class="ko">Son ${c.n}, no ${v}.</span> `)+c.txt;show(i,true);}
- if(b.dataset.g==='anim'){cur=c.anim;ex={step:1};prep();render();if(mode==='eq')buildEx();$('mov').scrollIntoView({behavior:'smooth'});setPlay(true);}
-});
+const GCK=['La bancada, con su número 1','Todas las barras numeradas','Los pares de rotación en su sitio','Las guías o correderas (pares prismáticos)','Un par doble donde se unen tres barras','Una barra de más o de menos'];
+const gS=G.map(()=>({n:0}));
+const galCard=(c,i)=>{const S=gS[i],d=PR.d.dib[c.k];return`<div style="display:flex;justify-content:space-between;gap:8px"><h3>${c.name}</h3>${d?`<span class="st ${d.miss.length?'s2':'s1'}">${d.miss.length?'Repetir':'Dibujado'}</span>`:''}</div><p class="src">${c.src}</p>`+
+ (S.step===2||S.step===3?`<div class="cmp"><img src="img/${c.f}_foto.jpg" alt="${c.name}: máquina"><img src="img/${c.f}_esq.jpg" alt="${c.name}: esquema del examen"></div><p class="fb">${c.txt}</p>`:`<div class="pic"><img src="img/${c.f}_foto.jpg" alt="${c.name}: máquina real"></div>`)+
+ (!S.step?`<label>Eslabones, con la bancada <input data-gi="n" type="number" min="1" max="20" inputmode="numeric" value="${S.vn||''}"></label><label>Grados de libertad <input data-gi="g" type="number" min="0" max="9" inputmode="numeric" value="${S.vg||''}"></label>${S.f?`<p class="fb">${S.f}</p>`:''}<div class="btns"><button class="b p" type="button" data-g="chk">Comprobar</button>${S.n>=2||PR.prof()?'<button class="b" type="button" data-g="give">Ver los números</button>':''}</div>`:
+ S.step===1?`<p class="fb">${S.f}</p><p class="fb">Ahora <b>dibuja el esquema en papel</b>: barras numeradas, pares y bancada.</p><div class="btns"><button class="b p" type="button" data-g="cmp">Ya lo he dibujado: comparar</button></div>`:
+ S.step===2?`<p class="fb"><b>¿Qué te faltaba en tu dibujo?</b></p>${GCK.map((x,j)=>`<label class="ck"><input type="checkbox" data-gc="${j}"> ${x}</label>`).join('')}<div class="btns"><button class="b p" type="button" data-g="save">Guardar</button></div>`:
+ `<p class="fb">${d&&d.miss.length?'Guardado. Repítelo otro día sin mirar.':'<span class="ok">Dibujo completo.</span>'}</p><div class="btns"><button class="b" type="button" data-g="again">Hacerlo otra vez</button></div>`)+
+ (c.anim!==undefined&&S.step>=2?`<div class="btns"><button class="b" type="button" data-g="anim">Verlo moverse</button></div>`:'');};
+$('gal').innerHTML=G.map((c,i)=>`<article class="card" data-gk="${i}">${galCard(c,i)}</article>`).join('');
+const galDraw=i=>{$('gal').children[i].innerHTML=galCard(G[i],i);};
+$('gal').addEventListener('input',ev=>{const e=ev.target;if(e.dataset.gi)gS[+e.closest('[data-gk]').dataset.gk]['v'+e.dataset.gi]=e.value;});
+$('gal').addEventListener('click',ev=>{const b=ev.target.closest('[data-g]');if(!b)return;const i=+b.closest('[data-gk]').dataset.gk,c=G[i],S=gS[i],a=b.dataset.g;
+ if(a==='chk'){const n=parseInt(S.vn,10),g=parseInt(S.vg,10);if(isNaN(n)||isNaN(g))S.f='<span class="ko">Rellena los dos números.</span>';
+  else if(n===c.n&&g===c.g){S.step=1;S.f=`<span class="ok">Bien: ${c.n} eslabones y ${c.g} GDL.</span>`;}
+  else{S.n++;S.f='<span class="ko">'+(n!==c.n?`No son ${n} eslabones. ${n<c.n?'Te falta alguno: ¿has contado la bancada? ¿Y las dos piezas de cada cilindro?':'Te sobra alguno: las piezas que se mueven juntas son un solo eslabón.'}`:'Los eslabones están bien. ')+(g!==c.g?` Los grados de libertad tampoco cuadran: m = 3(b − 1) − 2·j1 − j2.`.replace('tampoco cuadran',n!==c.n?'tampoco cuadran':'no cuadran'):'')+'</span>';}}
+ if(a==='give'){S.step=1;S.f=`Son ${c.n} eslabones y ${c.g} GDL.`;}
+ if(a==='cmp')S.step=2;
+ if(a==='save'){const miss=[...b.closest('.card').querySelectorAll('[data-gc]:checked')].map(x=>+x.dataset.gc);PR.d.dib[c.k]={miss,t:Date.now()};PR.save();miss.forEach(j=>PR.error('dib:'+c.name,'Esquema',GCK[j]));S.step=3;drawPlan();}
+ if(a==='again')gS[i]={n:0};
+ if(a==='anim'){cur=c.anim;ex={step:1};ac={l:[],r:[],ph:1};setMode('mov');prep();render();$('mov').scrollIntoView({behavior:'smooth'});return;}
+ galDraw(i);});
 /* ---- banco de problemas de examen ---- */
 const T={rel:'Movimiento relativo',eq:'Equilibrio y dinámica',cir:'CIR y polígonos',gdl:'GDL y esquema',tr:'Transmisiones'};
 const B=[
@@ -631,12 +740,51 @@ const B=[
 ];
 let fil='all';
 $('fil').innerHTML=[['all','Todos'],...Object.entries(T)].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fil}">${v}</button>`).join('');
-function decHTML(k){const d=(window.TMM_DEC||{})[k];if(!d)return'';return`<details class="dec"><summary>Cómo se descompone: ${[...new Set(d.map(x=>x[0]))].map(x=>`<span class="tag" style="background:${TAGC[x]};margin-left:4px" title="${TAGN[x]}">${x}</span>`).join('')}</summary>${d.map(([tg,who,txt])=>`<p><span class="tag" style="background:${TAGC[tg]}">${tg}</span> <b>${TAGN[tg]}: ${who}.</b> ${txt}</p>`).join('')}</details>`;}
-function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${decHTML(img)}<div class="btns">${window.TMM_PL[img]?`<button class="b p" type="button" data-b="pl" data-k="${img}">Plantear velocidades y aceleraciones</button>`:''}${ok?`<button class="b" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>`:''}<button class="b" type="button" data-b="sol" data-k="${img}">Ver solución</button></div></article>`;}).join('');}
-$('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
-$('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;if(b.dataset.k){const r=B.find(x=>x[0]===b.dataset.k);window.TMM_open(r[0],b.dataset.b,{conv:r[1],pp:r[2],tit:r[4],pide:r[6]});return;}cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
+const dS={};// descomposición: el alumno elige antes de verla
+const decTx=d=>d.map(([tg,who,txt])=>`<p><span class="tag" style="background:${TAGC[tg]}">${tg}</span> <b>${TAGN[tg]}: ${who}.</b> ${txt}</p>`).join('');
+function decHTML(k){const d=(window.TMM_DEC||{})[k];if(!d)return'';const S=dS[k]=dS[k]||{s:[]},r=[...new Set(d.map(x=>x[0]))];
+ if(S.ok||PR.prof())return`<details class="dec"${S.ok?' open':''}><summary>Cómo se descompone: ${r.map(x=>`<span class="tag" style="background:${TAGC[x]};margin-left:4px">${x}</span>`).join('')}</summary>${S.ok===2?'<p class="ok">Lo has reconocido.</p>':''}${decTx(d)}</details>`;
+ return`<div class="dq"><p><b>¿En qué se descompone?</b> Marca uno o varios.</p><div class="chips">${Object.keys(TAGN).map(x=>`<button type="button" data-dq="${x}" data-k="${k}" aria-pressed="${S.s.includes(x)}" style="font-size:14px">${TAGN[x]}</button>`).join('')}</div><button class="b" type="button" data-dq="chk" data-k="${k}"${S.s.length?'':' disabled'}>Comprobar</button>${S.m?`<p class="ko">${S.m}</p>`:''}</div>`;}
+function bankCard(b){const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,r=PR.get(img),lb=PR.label(r);return`<div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><div style="display:flex;justify-content:space-between;gap:8px"><p class="src">${conv} · ${pp} · ${T[tm]}</p>${lb?`<span class="st ${r.lv==='solo'&&!PR.due(r)?'s1':'s2'}">${lb}</span>`:''}</div><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${decHTML(img)}<div class="btns">${window.TMM_FZ[img]?`<button class="b p" type="button" data-b="fz" data-k="${img}">Plantear las fuerzas</button>`:''}${window.TMM_PL[img]?`<button class="b p" type="button" data-b="pl" data-k="${img}">Plantear velocidades y aceleraciones</button>`:''}${ok?`<button class="b" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>`:''}<button class="b" type="button" data-b="sol" data-k="${img}">Ver solución</button></div>`;}
+function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>`<article class="card" data-bk="${b[0]}">${bankCard(b)}</article>`).join('');}
+function openP(k,md){const r=B.find(x=>x[0]===k);if(!r)return;window.TMM_open(k,md,{conv:r[1],pp:r[2],tm:r[3],tit:r[4],pide:r[6]});const D=document.getElementById('pldlg');if(!D.dataset.h){D.dataset.h=1;D.addEventListener('close',()=>{drawBank();drawPlan();});}}
+$('fil').insertAdjacentHTML('beforeend','<button type="button" data-f="sor" style="border-style:dashed">Problema sorpresa</button>');
+$('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;if(b.dataset.f==='sor'){const l=B.filter(x=>!(PR.get(x[0])||{}).solo),p=l.length?l:B;return openP(p[Math.floor(Math.random()*p.length)][0],'id');}fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
+$('bank').addEventListener('click',ev=>{const q=ev.target.closest('[data-dq]');if(q){const k=q.dataset.k,S=dS[k],x=q.dataset.dq;if(x==='chk'){const r=[...new Set(window.TMM_DEC[k].map(y=>y[0]))],hit=S.s.length===r.length&&r.every(y=>S.s.includes(y));S.n=(S.n||0)+1;if(hit)S.ok=2;else if(S.n>=2)S.ok=1;else S.m=`No del todo. ${S.s.some(y=>!r.includes(y))?'Sobra alguno. ':''}${r.some(y=>!S.s.includes(y))?'Falta alguno. ':''}¿Hay una guía recta fija, dos apoyos fijos o un punto que desliza sobre una barra que gira?`;}
+  else S.s=S.s.includes(x)?S.s.filter(y=>y!==x):[...S.s,x];q.closest('.card').innerHTML=bankCard(B.find(y=>y[0]===k));return;}
+ const b=ev.target.closest('[data-b]');if(!b)return;if(b.dataset.k)return openP(b.dataset.k,b.dataset.b);cur=+b.dataset.m;ex={step:1};ac={l:[],r:[],ph:1};setMode('mov');prep();render();$('mov').scrollIntoView({behavior:'smooth'});});
 drawBank();
-prep();render();
+/* ---- plan de hoy ---- */
+const PESO={rel:43,eq:40,cir:9,tr:6,gdl:2};// % de los puntos de problemas, exámenes de 2023 a 2025
+const DXT={rel:['vpl','vca','ace'],eq:['equ'],cir:['cir'],tr:['tra'],gdl:['esq']};
+function score(tm){const dx=PR.d.dx,ks=DXT[tm],w=dx?Math.max(.25,1.15-ks.reduce((a,k)=>a+(dx.sk[k]??.5),0)/ks.length):1,n=B.filter(b=>b[3]===tm&&(PR.get(b[0])||{}).lv).length;return PESO[tm]*w/(1+n);}
+function pick(f,no){const l=B.filter(b=>f(b)&&b[0]!==no),fresh=l.filter(b=>!(PR.get(b[0])||{}).lv),dueL=l.filter(b=>PR.due(PR.get(b[0])));return(dueL[0]||fresh.find(b=>window.TMM_FZ[b[0]]||window.TMM_PL[b[0]])||fresh[0]||l[0]||B[0])[0];}
+function today(){const d=PR.day();if(PR.d.pl&&PR.d.pl.d===d&&B.some(b=>b[0]===PR.d.pl.a)&&B.some(b=>b[0]===PR.d.pl.b))return PR.d.pl;
+ const dueP=B.filter(b=>PR.due(PR.get(b[0]))),tp=Object.keys(PESO).sort((x,y)=>score(y)-score(x)),a=dueP.length?dueP[0][0]:pick(b=>b[3]===tp[0]),ta=B.find(b=>b[0]===a)[3];
+ const tb=Object.keys(PESO).filter(x=>x!==ta).sort((x,y)=>score(y)/Math.sqrt(PESO[y])-score(x)/Math.sqrt(PESO[x]))[0];
+ PR.d.pl={d,a,b:pick(b=>b[3]===tb,a)};PR.save();return PR.d.pl;}
+function drawPlan(){const P=today(),d0=PR.day(),qs=Object.values(PR.read('tmm-test-v1').q||{}),nd=qs.filter(r=>(r.q&&Date.now()>=(r.due||0))||(r.q===undefined&&r.last===0)).length,hoyT=qs.filter(r=>r.t&&PR.day(r.t)===d0).length;
+ const f=k=>B.find(b=>b[0]===k),dn=k=>{const r=PR.get(k);return!!(r&&r.lv&&r.t&&PR.day(r.t)===d0);},A=f(P.a),dxs=PR.read('tmm-dx-v1'),dx=PR.d.dx,ls=PR.d.sims[0],hechos=B.filter(b=>(PR.get(b[0])||{}).lv).length,solos=B.filter(b=>(PR.get(b[0])||{}).solo).length;
+ const bs=BAS.filter(b=>(PR.d.bas[b.tag]||{}).bla).length,nb=BAS.findIndex(b=>!(PR.d.bas[b.tag]||{}).bla),ma=window.TMM_FZ[P.a]?'fz':window.TMM_PL[P.a]?'pl':'sol',W=[];
+ if(!dx)W.push([0,'Examen diagnóstico',`60 minutos. ${dxs.start&&!dxs.end?'Lo tienes a medias.':'Dice en qué se pierden los puntos, y el plan se ordena según el resultado.'}`,'<a class="b p" href="diagnostico.html">Hacerlo</a>']);
+ W.push([hoyT>=6||(hoyT>0&&!nd),nd?`Repasar ${nd} ${nd>1?'preguntas falladas':'pregunta fallada'}`:'Seis preguntas de test mezcladas',nd?'Ya toca volver a verlas.':'De todos los temas, para calentar.',`<a class="b" href="test.html${nd?'#repaso':'#mezcla'}">Empezar</a>`]);
+ if(nb>=0&&hechos<3)W.push([PR.day((PR.d.bas[BAS[nb].tag]||{}).bla||0)===d0,`Básico: ${BAS[nb].name}`,'Primero con huecos y luego en blanco.',`<button class="b" type="button" data-t="bas" data-i="${nb}">Empezar</button>`]);
+ W.push([dn(P.a),A[4],`${PR.due(PR.get(P.a))?'Toca repetirlo. ':''}${T[A[3]]}, ${A[1]}. En papel; las ayudas se abren tras un intento.`,`<button class="b${dx?' p':''}" type="button" data-t="p" data-k="${P.a}" data-m="${ma}">Empezar</button>`]);
+ W.push([dn(P.b),'Problema sorpresa','Otro tema. Decide tú el método, como en el examen.',`<button class="b" type="button" data-t="p" data-k="${P.b}" data-m="id">Empezar</button>`]);
+ if(hechos>=4&&(!ls||Date.now()-ls.t>7*864e5))W.push([0,'Simulacro completo','Test y tres problemas, con el tiempo real.','<a class="b" href="simulacro.html">Preparar</a>']);
+ const er=PR.d.err,cnt={};er.forEach(e=>cnt[e.kind]=(cnt[e.kind]||0)+1);
+ const op=$('hoy').querySelector('details');const isOp=op&&op.open;
+ $('hoy').innerHTML=`<h2>Hoy te toca</h2><p>Mejor un rato casi todos los días que una tarde entera.</p>`+W.map((w,i)=>`<div class="tk${w[0]?' ok':''}"><span class="n">${w[0]?'✓':i+1}</span><div><b>${w[1]}</b><p>${w[2]}</p></div>${w[3]}</div>`).join('')+
+ `<div class="pg"><span>Problemas resueltos solo: <b>${solos} de ${B.length}</b></span><span>Básicos en blanco: <b>${bs} de 3</b></span><span>Diagnóstico: <b>${dx?String(+dx.total.toFixed(1)).replace('.',',')+' de 10':'sin hacer'}</b></span><span>Último simulacro: <b>${ls?String(+ls.n.toFixed(1)).replace('.',',')+' de 10':'sin hacer'}</b></span></div>
+ <details${isOp?' open':''}><summary>Mis errores${er.length?` (${er.length})`:''} y ajustes</summary>${er.length?`<p>${Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${k}: <b>${n}</b>`).join(' · ')}</p>`+er.slice(0,12).map((e,i)=>{const b=f(e.k);return`<div class="er"><p><b>${b?b[4]:PR.esc(e.k.replace(/^dib:/,''))}</b>: ${PR.esc(e.kind)}${e.txt?'. '+PR.esc(e.txt):''}</p><button class="b" type="button" data-t="del" data-i="${i}" aria-label="Quitar este error">Quitar</button></div>`;}).join(''):'<p>Aquí se guardan los errores que apuntes al comparar con la solución.</p>'}
+ <label class="ck" style="margin-top:8px"><input type="checkbox" id="prof"${PR.prof()?' checked':''} style="width:20px;height:20px"> Modo profesor: abrir ayudas y soluciones sin intento previo</label><p style="color:var(--mute)">Todo se guarda solo en este dispositivo.</p></details>`;}
+$('hoy').addEventListener('click',ev=>{const b=ev.target.closest('[data-t]');if(!b)return;const a=b.dataset.t;
+ if(a==='p')return openP(b.dataset.k,b.dataset.m);
+ if(a==='del'){PR.d.err.splice(+b.dataset.i,1);PR.save();return drawPlan();}
+ if(a==='bas'){basCur=+b.dataset.i;const d=PR.d.bas[BAS[basCur].tag]||{};basM=d.hue?'bla':'hue';drawBas();$('basicos').scrollIntoView({behavior:'smooth'});}});
+$('hoy').addEventListener('change',ev=>{if(ev.target.id!=='prof')return;PR.d.prof=ev.target.checked;PR.save();drawBank();drawBas();G.forEach((_,i)=>galDraw(i));if(mode==='eq')buildEx();if(mode==='ac')buildAc();render();});
+prep();render();drawPlan();
+{const m=location.hash.match(/^#p=([\w-]+)$/);if(m)openP(m[1],window.TMM_FZ[m[1]]?'fz':window.TMM_PL[m[1]]?'pl':'sol');}
 }
 </script>
 </body>

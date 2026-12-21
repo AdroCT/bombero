@@ -1,11 +1,21 @@
 # Mecanismos en movimiento (TMM)
 
-Prototipo web para preparar Teoría de Máquinas y Mecanismos (ETSIDI-UPM).
+Web para preparar Teoría de Máquinas y Mecanismos (ETSIDI-UPM). El alumno intenta primero, en papel, y las ayudas se abren después de un intento.
 
-- **De la máquina real al esquema**: el alumno cuenta eslabones en una máquina real (bicicleta elíptica, prensas, excavadora, taburete, tren de poleas) y comprueba con el esquema cinemático.
-- **Mecanismos en movimiento**: 8 mecanismos de examen que aparecen quietos y se animan cuando el alumno lo pide, con trayectorias, vectores velocidad y números de eslabón.
-- **Banco de problemas**: los 35 problemas de los exámenes de 2018 a 2025 con su figura, filtrables por tema, enlazados al modelo animado cuando existe.
-- **Plantear velocidades**: el alumno escribe la ecuación (p. ej. V_B = V_A + V_BA), indica módulo conocido/desconocido y dirección de cada vector, y ve el polígono de velocidades resuelto.
+- **Hoy te toca**: plan diario con repaso espaciado y temas mezclados, ordenado según el diagnóstico.
+- **Los 3 básicos**: biela-manivela, cuadrilátero y guía-deslizadera, resueltos, con huecos y en blanco con otros datos.
+- **De la máquina real al esquema**: contar eslabones y GDL, dibujar el esquema en papel y compararlo.
+- **Mecanismos en movimiento**: 8 mecanismos; el alumno predice antes de animar y ve los vectores por capas.
+- **Problemas de examen**: los 35 problemas de 2018 a 2025, con planteamiento guiado de velocidades, aceleraciones y fuerzas, y la solución del examen.
+- **Test** (`test.html`), **simulacro completo** (`simulacro.html`) y **diagnóstico** (`diagnostico.html`).
+
+El modo profesor, en «Mis errores y ajustes», abre las ayudas sin intento previo.
+
+## Archivos
+
+- `progreso.js`: progreso y repaso espaciado en `localStorage` (`tmm-prog-v1`; el test usa `tmm-test-v1` y el simulacro `tmm-sim-v1`). Se guarda solo en cada dispositivo.
+- `plantear.js`: ventana de cada problema. `fuerzas.js` y `fuerzas-data.js`: práctica de equilibrio. `descomp.js`: descomposición en básicos.
+- `img/en/`: enunciados. `img/ex/`: figuras. `img/sol/`: soluciones.
 
 ## Uso
 

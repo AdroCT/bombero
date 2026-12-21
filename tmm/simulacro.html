@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro completo de TMM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--blue:light-dark(#1f5fd1,#5b93ff);--ok:light-dark(#0b7f5f,#2fc597);--ko:#d1342f;--okbg:light-dark(#dff3ec,#12352b);--kobg:light-dark(#fbe3e2,#3d1918)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif}
+header{padding:20px max(4vw,16px) 6px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 4px;font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--mute);max-width:70ch}
+.wrap{max-width:900px;margin:0 auto;padding:8px max(4vw,16px) 40px}
+.b{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.b.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}.b.a{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.b:focus-visible,.opt:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}.box h2{margin:0 0 6px;font-size:22px;line-height:1.2}.box h3{margin:14px 0 4px;font-size:17px}.box p{margin:4px 0}
+.ex{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line)}.ex small{color:var(--mute);display:block}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:22px}
+.fig{background:#fff;border-radius:10px;padding:8px;margin:6px 0 12px;text-align:center}.fig img{max-width:100%;height:auto}.q .fig img{max-height:52vh}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;text-align:left;width:100%;min-height:48px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.45 Geist,system-ui,sans-serif;cursor:pointer}
+.opt b{flex:none;width:22px}.opt[aria-pressed=true]{border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.ko{background:var(--kobg);border-color:var(--ko)}
+.exp{margin-top:12px;padding:10px 12px;border-left:4px solid var(--blue);background:var(--bg);border-radius:6px;font-size:15px}
+.res{font-size:44px;font-weight:700;line-height:1}
+.rb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.seg{display:flex;gap:4px}.seg button{min-height:42px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Geist,system-ui,sans-serif;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mute{color:var(--mute);font-size:14px}.ko-t{color:var(--ko)}.ok-t{color:var(--ok)}
+details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+@media(max-width:560px){.rb{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div><h1>Simulacro completo</h1><p>El examen entero: primero el test y después los problemas, en papel y con reloj.</p></div><a class="b" href="index.html">← Inicio</a></header>
+<div class="wrap" id="app"></div>
+<script src="progreso.js"></script>
+<script src="test-data.js"></script>
+<script src="fuerzas-data.js"></script>
+<script src="plantear.js"></script>
+<script>
+{
+const PR=window.TMM_PR,KEY='tmm-sim-v1',TK='tmm-test-v1',app=document.getElementById('app');
+const EX=window.TMM_EXAMS,NOIMG=new Set(['2223e-5','2425o-3']);
+const XQ=window.TMM_X.map(q=>({...q,img:NOIMG.has(q.id)?null:'img/test/'+q.id+'.jpg'})),PQ=window.TMM_P.map((q,i)=>({...q,id:'p'+(i+1)})),BY=Object.fromEntries([...XQ,...PQ].map(q=>[q.id,q]));
+// tq/tp: minutos de test y de problemas. s: falta el dato en el examen y se ha supuesto. ord: test y problemas van cada uno sobre 10.
+const E={'2425e':{y:'2025e',tq:25,tp:120,s:1},'2425o':{y:'2025o',tq:45,tp:120,s:1,ord:1},'2324e':{y:'2024e',tq:25,tp:120},'2324o':{y:'2024o',tq:50,tp:120,s:1,ord:1},'2223e':{y:'2023e',tq:30,tp:90},'2223o':{y:'2023o',tq:45,tp:120,s:1,ord:1}};
+// apartados y puntos tal como los da cada examen
+const RB={'2025e-1':['Cruz de Malta',['a) ω3',1],['b) α3',2]],'2025e-2':['Punzonadora de pedal',['a) P en equilibrio estático',2],['b) P en equilibrio dinámico',1]],'2025e-3':['Tren de poleas con carga',['a) Relación de transmisión',.25],['b) Velocidad y sentido de salida',.25],['c) Potencia de salida',.25],['d) Carga máxima',.25]],
+'2025o-1':['Pasador en guía curva',['a) Dirección de la velocidad relativa',.5],['b) Velocidad de la barra 3',1],['c) Aceleración normal aparente',1],['d) Aceleración de la barra 3',1.5]],'2025o-2':['Disco excéntrico',['Disco 2',2.4],['Barra 3',.6],['Pistón 4',1]],'2025o-3':['Torno con reductora',['Los tres apartados',2]],
+'2024e-1':['Yugo escocés de 8 barras',['a) Velocidades de B y C',1],['b) Aceleraciones de B y C',2]],'2024e-2':['Prensa manual de corte',['a) Diagrama de barras',.3],['b) Todos los CIR',.4],['c) Velocidad en P, con su vector',.8]],'2024e-3':['Elevador de tijera',['a) Diagrama de barras',.5],['b) Reacción de BCD sobre DE',.5],['c) Fuerza F',1],['d) Reacción en A',.5]],
+'2024o-1':['Rueda con clavija',['Los cuatro apartados',4]],'2024o-2':['Engranajes y poleas',['1. Relación de transmisión',1],['2. Sentidos',.25],['3. ω3, ω5 y ω7',.75]],'2024o-3':['Barra con extremos guiados',['a) Aceleración de G',.5],['b) Fuerza F4',2.5],['c) Reacción en A',.5],['d) Reacción en B',.5]],
+'2023e-1':['Corredera en guía giratoria',['a) ω2',.75],['b) Velocidad de B',.5],['c) α2',1],['d) Aceleración de B',.75]],'2023e-2':['Barra suspendida de dos bielas',['Los dos apartados',3]],'2023e-3':['Bicicleta elíptica (Grashof)',['Comprobación de Grashof',1]],
+'2023o-1':['Rueda y mecanismo de barras',['a) Los seis CIR',1.5],['b) ω5, módulo y sentido',.75],['c) Velocidad de B',.75]],'2023o-2':['Mecanismo de 8 eslabones',['a) Reacción sobre 6',.5],['b) Reacción sobre 8',.5],['c) Fuerza de 4 sobre 3',1],['d) Par en 2',1]],'2023o-3':['Disco con ranura',['1. Velocidad de B',1.75],['2. Aceleración de B',2.25]]};
+const MIXP={rel:['2025e-1','2024e-1','2023e-1'],eq:['2025e-2','2023e-2','2023o-2'],ot:['2025e-3','2023e-3']};
+const f1=n=>(Math.round(n*100)/100).toString().replace('.',','),any=l=>l[Math.floor(Math.random()*l.length)],shuf=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+let S=null,tm=null;try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
+const save=()=>{try{S?localStorage.setItem(KEY,JSON.stringify(S)):localStorage.removeItem(KEY);}catch(e){}};
+const max=p=>RB[p].slice(1).reduce((a,x)=>a+x[1],0);
+function home(){clearInterval(tm);const last=k=>PR.d.sims.find(s=>s.k===k);
+ app.innerHTML=`<div class="box"><h2>Antes de empezar</h2><ul style="margin:4px 0;padding-left:20px"><li>Papel, bolígrafo, regla y calculadora. Sin apuntes ni otras páginas.</li><li>El test se contesta aquí: +1 por acierto y −0,25 por fallo.</li><li>Los problemas se hacen en papel. Al acabar los corriges con la solución, apartado por apartado.</li><li>El reloj no se para aunque cierres la página.</li></ul></div>
+ <div class="box"><h2>Elige examen</h2><p class="mute">Guarda uno o dos sin tocar para la última semana.</p>${Object.entries(E).map(([k,e])=>{const l=last(k);return`<div class="ex"><div><b>${EX[k]}</b><small>Test ${e.tq} min y problemas ${e.tp} min${e.s?' (el examen no dice el de problemas)':''}${l?`. Última nota: ${f1(l.n)} de 10`:''}</small></div><button class="b p" data-a="go" data-k="${k}">Hacer</button></div>`;}).join('')}
+ <div class="ex"><div><b>Mezclado</b><small>6 preguntas de todos los temas y tres problemas de exámenes distintos. Test 25 min y problemas 120 min.</small></div><button class="b" data-a="go" data-k="mix">Hacer</button></div></div>
+ ${PR.d.sims.length?`<div class="box"><h2>Tus simulacros</h2>${PR.d.sims.slice(0,10).map(s=>`<div class="ex"><div><b>${s.k==='mix'?'Mezclado':EX[s.k]}</b><small>${new Date(s.t).toLocaleDateString('es-ES')}. Test ${f1(s.te)} y problemas ${f1(s.pr)}, los dos sobre 10</small></div><b>${f1(s.n)}</b></div>`).join('')}</div>`:''}`;}
+function start(k){const mix=k==='mix',e=mix?{tq:25,tp:120}:E[k];const ts=Object.keys(window.TMM_TEMAS);
+ S={k,ph:'t',q:mix?shuf(ts).slice(0,6).map(t=>any([...XQ,...PQ].filter(q=>q.t===t)).id):XQ.filter(q=>q.id.split('-')[0]===k).map(q=>q.id),p:mix?[any(MIXP.rel),any(MIXP.eq),any(MIXP.ot)]:[1,2,3].map(i=>e.y+'-'+i),a:{},d:{},r:{},ord:e.ord?1:0,end:Date.now()+e.tq*6e4,tp:e.tp};save();draw();scrollTo(0,0);}
+function clock(){const c=document.getElementById('clk');if(!S||!c)return;const s=Math.ceil((S.end-Date.now())/1000);if(s<=0){return S.ph==='t'?toProb():toCor();}const h=Math.floor(s/3600);c.textContent=`${h?h+':':''}${String(Math.floor(s/60)%60).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;c.style.color=s<300?'var(--ko)':'';}
+function toProb(){S.ph='i';save();draw();scrollTo(0,0);}
+function toCor(){S.ph='c';save();draw();scrollTo(0,0);}
+const qh=(id,n,rev)=>{const q=BY[id],a=S.a[id];return`<section class="box q"><p class="mute">Pregunta ${n}</p><p style="font-size:18px;margin-bottom:10px">${q.q}</p>${q.img?`<div class="fig"><img src="${q.img}" alt="Figura de la pregunta"></div>`:''}<div class="opts">${q.o.map((o,j)=>`<button class="opt ${rev?(j===q.a?'ok':a===j?'ko':''):''}" data-a="o" data-q="${id}" data-j="${j}" aria-pressed="${a===j}"${rev?' disabled':''}><b>${'abc'[j]})</b><span>${o}</span></button>`).join('')}</div>${rev?`<div class="exp">${a==null?'<b>En blanco.</b> ':a===q.a?'<b class="ok-t">Correcta.</b> ':`<b class="ko-t">Incorrecta${S.d[id]?'':', y no marcaste duda'}.</b> `}${q.e}</div>`:`<label class="row" style="min-height:42px;margin-top:6px"><input type="checkbox" data-d="${id}"${S.d[id]?' checked':''} style="width:20px;height:20px"> He dudado</label>`}</section>`;};
+const st=()=>{let ok=0,ko=0;S.q.forEach(i=>{if(S.a[i]==null)return;S.a[i]===BY[i].a?ok++:ko++;});return{ok,ko,n:Math.max(0,ok-.25*ko)};};
+const pts=p=>RB[p].slice(1).reduce((a,x,j)=>a+x[1]*(S.r[p+j]??0),0);
+const rated=()=>S.p.every(p=>RB[p].slice(1).every((_,j)=>S.r[p+j]!=null));
+function nota(){const t=st().n/S.q.length*10,mx=S.p.reduce((a,p)=>a+max(p),0),pr=S.p.reduce((a,p)=>a+pts(p),0)/mx*10;return{te:t,pr,n:.3*t+.7*pr};}
+function draw(){clearInterval(tm);if(!S)return home();
+ const bar=(t,b)=>`<div class="top"><span class="clock" id="clk"></span><span class="mute">${t}</span>${b}</div>`;
+ if(S.ph==='t'){app.innerHTML=bar('Parte 1: test','')+S.q.map((q,i)=>qh(q,i+1)).join('')+`<div class="box" id="fin"><h2>¿Has terminado el test?</h2><p class="mute">Si sobra tiempo, repasa las dudosas. La corrección sale al final de todo.</p><button class="b p" data-a="endt">Entregar el test</button></div>`;}
+ else if(S.ph==='i'){app.innerHTML=`<div class="box"><h2>Test entregado</h2><p>Ahora vienen los tres problemas: ${S.tp} minutos en papel. Reparte el tiempo según los puntos y deja escritas las ecuaciones aunque no llegues al número.</p><div class="row" style="margin-top:10px"><button class="b a" data-a="sp">Empezar los problemas</button></div></div>`;return;}
+ else if(S.ph==='p'){app.innerHTML=bar('Parte 2: problemas','')+S.p.map((p,i)=>`<section class="box"><h2>Problema ${i+1} (${f1(max(p))} puntos)</h2><div class="fig"><img src="img/en/${p}.jpg" alt="Enunciado del problema ${i+1}"></div></section>`).join('')+`<div class="box" id="fin"><h2>¿Has terminado?</h2><p class="mute">Comprueba unidades y sentidos antes de entregar.</p><button class="b p" data-a="endp">Entregar y corregir</button></div>`;}
+ else{const r=st(),n=nota(),ok=rated();
+  app.innerHTML=(S.done?`<div class="box"><p class="mute">Nota del simulacro</p><div class="res">${f1(n.n)} <small style="font-size:20px;color:var(--mute)">de 10</small></div><p>Test: ${f1(n.te)} sobre 10. Problemas: ${f1(n.pr)} sobre 10. El test cuenta un 30 % y los problemas un 70 %${S.ord||S.k==='mix'?', un reparto supuesto: este examen no lo indica':''}.</p><p>Lo fallado ya está en tu plan de repaso.</p><div class="row" style="margin-top:10px"><a class="b p" href="index.html#hoy">Ir a mi plan</a><button class="b" data-a="new">Otro simulacro</button></div></div>`:`<div class="box"><h2>Corrige tus problemas</h2><p>Abre cada solución y compárala con tu hoja, apartado por apartado. Sé estricto: «A medias» es planteamiento bien y resultado mal.</p></div>`)+
+  S.p.map((p,i)=>`<section class="box"><h2>Problema ${i+1}: ${RB[p][0]}</h2><p class="mute">${f1(pts(p))} de ${f1(max(p))} puntos${p==='2025o-3'?'. El examen no indica los puntos de este problema: se han puesto 2 para sumar 10':''}</p>${RB[p].slice(1).map((x,j)=>`<div class="rb"><span>${x[0]} <span class="mute">(${f1(x[1])})</span></span><span class="seg" role="group" aria-label="${x[0]}">${[[1,'Bien'],[.5,'A medias'],[0,'Mal']].map(([v,t])=>`<button data-a="r" data-p="${p}" data-j="${j}" data-v="${v}" aria-pressed="${S.r[p+j]===v}"${S.done?' disabled':''}>${t}</button>`).join('')}</span></div>`).join('')}<details><summary>Enunciado</summary><div class="fig"><img src="img/en/${p}.jpg" alt="Enunciado" loading="lazy"></div></details><details><summary>Solución del examen</summary>${window.TMM_SOL[p].map(x=>`<div class="fig"><img src="img/sol/${x}.jpg" alt="Solución" loading="lazy"></div>`).join('')}</details></section>`).join('')+
+  (S.done?`<div class="box"><h2>Corrección del test</h2><p>${r.ok} bien, ${r.ko} mal y ${S.q.length-r.ok-r.ko} en blanco.</p></div>`+S.q.map((q,i)=>qh(q,i+1,true)).join(''):`<div class="box"><button class="b a" data-a="grade"${ok?'':' disabled style="opacity:.5"'}>${ok?'Ver mi nota':'Valora todos los apartados para ver la nota'}</button></div>`);return;}
+ tm=setInterval(clock,500);clock();}
+function finish(){if(S.done)return;S.done=1;const n=nota();PR.d.sims.unshift({k:S.k,t:Date.now(),...n});PR.d.sims=PR.d.sims.slice(0,40);
+ const T=PR.read(TK);T.q=T.q||{};T.ex=T.ex||{};S.q.forEach(i=>{if(S.a[i]==null)return;const ok=S.a[i]===BY[i].a,r=T.q[i]||{ok:0,ko:0};ok?r.ok++:r.ko++;r.last=ok?1:0;if(!ok&&!S.d[i])r.seg=(r.seg||0)+1;PR.sched(r,ok,!!S.d[i]);T.q[i]=r;});
+ try{localStorage.setItem(TK,JSON.stringify(T));}catch(e){}
+ S.p.forEach(p=>PR.problem(p,pts(p)>=.8*max(p)?'solo':'mal'));PR.save();save();draw();scrollTo(0,0);}
+app.addEventListener('click',ev=>{const b=ev.target.closest('[data-a]');if(!b||b.disabled)return;const a=b.dataset.a;
+ if(a==='go')return start(b.dataset.k);if(a==='new'){S=null;save();home();return scrollTo(0,0);}
+ if(a==='o'&&S.ph==='t'){const q=b.dataset.q,j=+b.dataset.j;S.a[q]=S.a[q]===j?null:j;b.parentElement.querySelectorAll('.opt').forEach((o,i)=>o.setAttribute('aria-pressed',S.a[q]===i));return save();}
+ if(a==='endt'||a==='endp'){if(!b.dataset.ok){b.dataset.ok=1;const n=S.q.filter(q=>S.a[q]==null).length;b.textContent=a==='endt'&&n?`Quedan ${n} en blanco. Pulsa otra vez para entregar`:'Pulsa otra vez para entregar';return;}return a==='endt'?toProb():toCor();}
+ if(a==='sp'){S.ph='p';S.end=Date.now()+S.tp*6e4;save();draw();return scrollTo(0,0);}
+ if(a==='r'&&!S.done){S.r[b.dataset.p+b.dataset.j]=+b.dataset.v;save();const y=scrollY,op=[...app.querySelectorAll('details')].map(d=>d.open);draw();app.querySelectorAll('details').forEach((d,i)=>d.open=op[i]);return scrollTo(0,y);}
+ if(a==='grade')finish();});
+app.addEventListener('change',ev=>{const q=ev.target.dataset.d;if(q&&S){S.d[q]=ev.target.checked?1:0;save();}});
+draw();
+}
+</script>
+</body>
+</html>

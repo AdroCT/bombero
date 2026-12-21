@@ -42,7 +42,7 @@ skills:{
  vpl:{n:'Plantear velocidades',go:'Antes de calcular, escribir la ecuación vectorial y la tabla módulo/dirección. Empezar por los 3 mecanismos básicos.',l:[['Los 3 básicos resueltos','index.html#basicos'],['Plantear velocidades','index.html#mov']]},
  vca:{n:'Resolver las velocidades',go:'Proyectar sobre la barra y la perpendicular a la barra, dibujar el polígono y comprobar que cierra.',l:[['Los 3 básicos resueltos','index.html#basicos']]},
  ace:{n:'Aceleraciones y Coriolis',go:'Hacer la lista de términos (normal, tangencial, relativa, Coriolis) de cada punto antes de sustituir números.',l:[['Guía-deslizadera resuelta','index.html#basicos'],['Plantear aceleraciones','index.html#mov']]},
- equ:{n:'Equilibrio y fuerzas de inercia',go:'Dibujar un diagrama de cuerpo libre por eslabón: primero las barras de dos fuerzas, luego la fuerza de inercia y el peso.',l:[['Problemas de equilibrio','index.html#banco']]},
+ equ:{n:'Equilibrio y fuerzas de inercia',go:'Dibujar un diagrama de cuerpo libre por eslabón: primero las barras de dos fuerzas, luego la fuerza de inercia y el peso.',l:[['Disco excéntrico, fuerzas paso a paso','index.html#p=2025o-2'],['Barra guiada, con inercia','index.html#p=2024o-3']]},
  tra:{n:'Transmisiones, potencia y par',go:'Trabajar etapa a etapa: relación, sentido y rendimiento, con ω siempre en rad/s.',l:[['Problemas de transmisiones','index.html#banco']]}
 },
 blocks:[
