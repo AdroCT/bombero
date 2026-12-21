@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mecanismos en movimiento</title>
-<meta name="claude:search" content="Prototipo de app para estudiar Teoría de Máquinas y Mecanismos. Muestra máquinas reales y su esquema cinemático, ocho mecanismos de examen que se animan al pulsar un botón, un ejercicio guiado para plantear la ecuación de velocidades relativas y un banco filtrable con los problemas de examen de 2018 a 2025 con su figura.">
+<meta name="claude:search" content="Prototipo de app para estudiar Teoría de Máquinas y Mecanismos. Muestra máquinas reales y su esquema cinemático, los tres mecanismos básicos resueltos (biela-manivela, cuadrilátero y guía-deslizadera), ocho mecanismos de examen que se animan al pulsar un botón, un ejercicio guiado para plantear la ecuación de velocidades relativas y un banco filtrable con los problemas de examen de 2018 a 2025 con su figura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -80,6 +80,15 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 #vwhy b{color:var(--l5)}
 .vals div{display:flex;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums;padding:3px 0;border-bottom:1px solid var(--line)}
 .exp{font-size:14px;margin:4px 0;padding-left:18px}
+.basw{margin:6px max(4vw,16px) 8px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.basg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px}
+@media(max-width:860px){.basg{grid-template-columns:minmax(0,1fr)}}
+.basw h3{margin:6px 0 4px;font-size:18px}
+.bt{border-collapse:collapse;width:100%;font-size:14px}.bt td,.bt th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.res{margin:4px 0 6px;font-variant-numeric:tabular-nums;font-size:15px}
+.bpoly{width:100%;max-width:380px;height:auto;background:var(--bg);border-radius:10px;display:block;margin:6px 0}
+.tag{display:inline-block;min-width:22px;padding:1px 6px;border-radius:6px;color:#fff;font-weight:700;font-size:13px;text-align:center}
+.dec{border-top:1px solid var(--line);padding-top:6px}.dec summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}.dec p{font-size:14px;margin:6px 0}
 </style>
 </head>
 <body>
@@ -88,6 +97,10 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 <p>Primero la máquina real y su esquema. Después el mecanismo quieto, como en el enunciado, que se mueve cuando pulsas «Ver cómo se mueve». Y por último, plantea tú las ecuaciones de velocidades y de aceleraciones. Con «Vectores velocidad» verás también de dónde sale la dirección de cada velocidad.</p>
 <p style="margin-top:12px"><a href="test.html" style="display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none">📝 Test de examen: 134 preguntas</a></p>
 </header>
+<h2 class="sec" id="basicos">Los 3 mecanismos básicos, resueltos</h2>
+<p class="sec">Cualquier mecanismo de examen se puede partir en estos tres: <b style="color:var(--l2)">biela-manivela</b>, <b style="color:var(--l3)">cuadrilátero articulado</b> y <b style="color:var(--l4)">guía-deslizadera</b> (un punto que desliza sobre un eslabón que gira, con Coriolis). Domínalos aquí y luego, en cada problema del banco, mira «Cómo se descompone».</p>
+<div class="mode" id="basT" style="margin:8px max(4vw,16px)"></div>
+<div id="bas" class="basw"></div>
 <h2 class="sec">De la máquina real al esquema</h2>
 <p class="sec">Cuenta los eslabones mirando la máquina, incluida la bancada, y comprueba con el esquema del examen.</p>
 <div class="gal" id="gal"></div>
@@ -134,6 +147,7 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 <p class="note">Prototipo. Las imágenes de máquinas y sus esquemas están recortadas de los exámenes resueltos; para una app pública habría que sustituirlas por imágenes propias o con licencia. Las geometrías salen de enunciados de examen reales de TMM o se aproximan a ellos; las velocidades se calculan con la entrada girando a 1 rad/s en sentido antihorario.</p>
 
 <script src="plantear.js"></script>
+<script src="descomp.js"></script>
 <script>
 {
 const D2R = Math.PI/180;
@@ -517,12 +531,49 @@ function polySVG(L,R,vs,unk,lab,col,dirf){const nz=k=>vs[k]&&len(vs[k])>1e-9,cha
  let s='';cr.forEach(([k,a,b])=>s+=ar(a,b,col(k),k,unk(k)));cl.forEach(([k,a,b])=>s+=ar(a,b,'var(--ink)',k,unk(k)));const O=P(V(0,0));
  s+=`<circle cx="${O.x}" cy="${O.y}" r="5" fill="var(--ink)"/><text x="${O.x-8}" y="${O.y-8}" font-size="20" fill="var(--ink)" text-anchor="end">o</text>`;
  return s.replace(/font-size="9"/g,'font-size="16"');}
-const colV=k=>k.includes('/')?'var(--l5)':'var(--l3)';
+const colV=k=>k.includes('/')||/^V_[A-Z][A-Z]/.test(k)?'var(--l5)':'var(--l3)';
 const colA=k=>{const[t0,x]=k.split(':');return t0==='Ac'?'#d1342f':x.includes('/')?'var(--l5)':t0==='An'?'var(--l3)':t0==='At'?'var(--l4)':'var(--l2)';};
 const svV=k=>{const x=k.slice(2);return`V<tspan baseline-shift="sub" font-size="9">${x}</tspan>`;};
 function velEqHTML(m,q){const e=EX[m.id];if(!e||(e.ok&&!e.ok(m,q)))return'';const vs=e.vec(m,q),[L,Rr]=[e.eq[0],e.eq[1]],unk=k=>e.ans[k][0]==='u';
  return`<p style="margin-top:10px"><b>Ecuación de velocidades</b>: ${vn(L)} = ${Rr.map(vn).join(' + ')}</p>`+[L,...Rr].map(k=>`<p>${vn(k)} = ${vfTxt(m.id,k)} → <b style="color:var(--ink)">${len(vs[k]).toFixed(1)} mm/s</b></p>`).join('')+
  `<p style="color:var(--mute)">Polígono de velocidades (recuadro del dibujo): desde o, ${vn(L)} en negro y la suma ${Rr.map(vn).join(' + ')} en color; las incógnitas en discontinuo.</p>`+((polyV=polySVG([L],Rr,vs,unk,svV,colV,k=>e.ans[k][1].replace(/ \(.*\)/,''))),'');}
+/* ---- los 3 mecanismos básicos resueltos ---- */
+const BAS=[
+ {i:1,tag:'B',name:'Biela-manivela',deg:60,dat:'O2A = 50 mm, AB = 160 mm, θ2 = 60°, ω2 = 10 rad/s antihoraria y constante.',pide:'ω3, v<sub>B</sub>, α3 y a<sub>B</sub>.',
+  rec:'La reconoces cuando un eslabón que gira (manivela) mueve, mediante una barra (biela), un punto obligado a ir por una recta (pistón, collarín, herramienta). Variante muy habitual: biela entre dos correderas, donde la "manivela" es otra corredera.'},
+ {i:0,tag:'C',name:'Cuadrilátero articulado',deg:60,dat:'O2O4 = 981 mm, O2A = 190,5 mm, AB = 840,5 mm, O4B = 709,3 mm (bicicleta elíptica), θ2 = 60°, ω2 = 10 rad/s antihoraria y constante.',pide:'ω3, ω4, α3 y α4.',
+  rec:'Lo reconoces cuando hay dos barras que giran alrededor de puntos fijos unidas por una tercera (acopladora), todo con pares de rotación. Los paralelogramos (acopladora que solo traslada) son un caso particular.'},
+ {i:2,tag:'G',name:'Guía-deslizadera',deg:60,dat:'O2O4 = 100 mm, O2A = 40 mm. La corredera 3 va articulada a la manivela 2 en A y desliza por la barra 4, que gira en O4. θ2 = 60°, ω2 = 10 rad/s antihoraria y constante.',pide:'ω4, la velocidad de deslizamiento V<sub>A3/4</sub>, α4 y la aceleración de deslizamiento.',
+  rec:'La reconoces cuando un punto desliza sobre un eslabón que gira: corredera sobre barra, pasador en ranura, rodillo en guía, cilindro hidráulico. Siempre lleva Coriolis 2·ω × V<sub>rel</sub>; si la guía es curva, además normal relativa v²<sub>rel</sub>/ρ; si la guía solo traslada, Coriolis = 0.'}
+];
+const TAGC={B:'var(--l2)',C:'var(--l3)',G:'var(--l4)',T:'var(--gnd)'};
+const TAGN={B:'Biela-manivela',C:'Cuadrilátero',G:'Guía-deslizadera',T:'Tren de transmisión'};
+let basCur=0;
+function miniSVG(m,q,vecs){const xs=[],ys=[];for(let k=0;k<72;k++){const s=m.solve(k/72*2*Math.PI);Object.values(s.p).forEach(v=>{xs.push(v.x);ys.push(v.y);});}
+ let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);const pad=Math.max(x1-x0,y1-y0)*.12;x0-=pad;x1+=pad;y0-=pad;y1+=pad;const W=x1-x0,H=y1-y0,u=Math.max(W,H)/100,s=m.solve(q);
+ let g=m.draw(s,u)+m.nums(s).map(([n,p])=>num(n,p,u)).join('');
+ (vecs||[]).forEach(([P,v,c,l])=>{g+=arrow(P,v,u,c)+`<text x="${P.x+v.x+u}" y="${-(P.y+v.y)-u}" font-size="${u*3.4}" font-weight="700" fill="${c}">${l}</text>`;});
+ return`<svg viewBox="${x0} ${-y1} ${W} ${H}" style="width:100%;height:auto;max-height:340px;background:var(--bg);border-radius:10px" role="img" aria-label="Esquema de ${m.name}">${g}</svg>`;}
+const cm=x=>x.replace('.',',');const sgn=(w,n,un)=>`${cm(Math.abs(w).toFixed(n))} ${un}${Math.abs(w)<1e-9?'':w>0?', antihoraria':', horaria'}`;
+function basHTML(k){const b=BAS[k],m=M[b.i],q=b.deg*D2R,E=EX[m.id],A=AC[m.id],vs=E.vec(m,q),as=A.acc(m,q),W=10;
+ const vU=v=>cm((len(v)*W/1000).toFixed(3)),aU=v=>cm((len(v)*W*W/1000).toFixed(3));
+ const L=E.eq[0],R=E.eq[1],sv0=m.solve(q),va=vs[L];
+ const fig=miniSVG(m,q,[[sv0.p[m.vec[0]],mul(vs[E.eq[1][0]]||va,0),'var(--l5)','']]);
+ const rates=(m.rates||[]).map(([l0,ak])=>[ak.slice(1),angQ(m,q,ak)*W,alQ(m,q,ak)*W*W]);
+ let h=`<div class="basg"><div>${fig}<p class="fb" style="margin-top:8px"><b>Datos:</b> ${b.dat}</p><p class="fb"><b>Piden:</b> ${b.pide}</p><p class="fb" style="color:var(--mute)"><b>Cómo reconocerlo en un examen:</b> ${b.rec}</p><div class="btns" style="margin-top:6px"><button class="b p" type="button" data-bas="mov" data-i="${b.i}" data-d="${b.deg}">Verlo moverse con sus vectores y polígonos</button></div></div><div>`;
+ h+=`<h3>1. Velocidades</h3><p class="pleq">${vn(L)} = ${R.map(vn).join(' + ')}</p><div class="tw"><table class="bt"><thead><tr><th>Vector</th><th>Fórmula</th><th>Módulo</th><th>Dirección</th></tr></thead><tbody>`+
+  [L,...R].map(t=>{const a=E.ans[t];return`<tr><td>${vn(t)}</td><td>${vfTxt(m.id,t)}</td><td>${a[0]==='k'?'Conocido':'<b>Incógnita</b>'}</td><td>${a[1]}</td></tr>`;}).join('')+`</tbody></table></div>`;
+ h+=`<p class="fb">Dos incógnitas y dos ecuaciones (componentes x e y). Resultado:</p><ul class="res">`+[L,...R].map(t=>`<li>|${vn(t)}| = ${vU(vs[t])} m/s</li>`).join('')+rates.map(([n,w])=>`<li>ω${n} = ${sgn(w,3,'rad/s')}</li>`).join('')+`</ul>`;
+ h+=`<svg viewBox="0 0 360 260" class="bpoly">${polySVG([L],R,vs,t=>E.ans[t][0]==='u',svV,colV,t=>E.ans[t][1].replace(/ \(.*\)/,''))}</svg>`;
+ h+=`<h3>2. Aceleraciones</h3><p class="pleq">${A.L.map(tnA).join(' + ')} = ${A.R.map(tnA).join(' + ')}</p><div class="tw"><table class="bt"><thead><tr><th>Vector</th><th>Fórmula</th><th>Módulo</th><th>Dirección</th></tr></thead><tbody>`+
+  [...A.L,...A.R].map(t=>{const a=A.k[t];return`<tr><td>${tnA(t)}</td><td>${vfTxt(m.id,t)}</td><td>${a[0]==='k'?'Conocido':a[0]==='0'?'Nulo':'<b>Incógnita</b>'}</td><td>${a[1]||'—'}</td></tr>`;}).join('')+`</tbody></table></div>`;
+ h+=`<p class="fb">Los términos conocidos se calculan con las ω de velocidades; quedan dos incógnitas. Resultado:</p><ul class="res">`+[...A.L,...A.R].filter(t=>A.k[t][0]!=='0').map(t=>`<li>|${tnA(t)}| = ${aU(as[t])} m/s²</li>`).join('')+rates.map(([n,w,al])=>`<li>α${n} = ${sgn(al,2,'rad/s²')}</li>`).join('')+`</ul>`;
+ h+=`<svg viewBox="0 0 360 260" class="bpoly">${polySVG(A.L,A.R,as,t=>A.k[t][0]==='u',t=>svA(t),colA)}</svg>`;
+ return h+`<p class="fb" style="color:var(--mute)">Polígonos: lado izquierdo en negro, derecho en color, incógnitas en discontinuo con su recta de dirección.</p></div></div>`;}
+function drawBas(){$('basT').innerHTML=BAS.map((b,k)=>`<button type="button" data-k="${k}" aria-pressed="${k===basCur}"><span class="tag" style="background:${TAGC[b.tag]}">${b.tag}</span> ${b.name}</button>`).join('');$('bas').innerHTML=basHTML(basCur);}
+$('basT').addEventListener('click',ev=>{const b=ev.target.closest('[data-k]');if(!b)return;basCur=+b.dataset.k;drawBas();});
+$('bas').addEventListener('click',ev=>{const b=ev.target.closest('[data-bas]');if(!b)return;cur=+b.dataset.i;t=+b.dataset.d*D2R;ex={step:1};ac={l:[],r:[],ph:1};$('tVel').checked=true;$('tAcc').checked=true;setPlay(false);setMode('mov');prep();render();$('mov').scrollIntoView({behavior:'smooth'});});
+drawBas();
 /* ---- galería de máquinas reales ---- */
 const G=[
  {k:'bici',f:'bici',name:'Bicicleta elíptica',src:'Test de enero de 2023 y problema 3 de junio de 2023',n:4,txt:'1 bastidor (bancada), 2 disco que hace de manivela, 3 barra del pedal, 4 brazo del manillar. Es un cuadrilátero articulado manivela-balancín: m = 3·3 − 2·4 = 1.',anim:0},
@@ -580,7 +631,8 @@ const B=[
 ];
 let fil='all';
 $('fil').innerHTML=[['all','Todos'],...Object.entries(T)].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fil}">${v}</button>`).join('');
-function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p><div class="btns">${window.TMM_PL[img]?`<button class="b p" type="button" data-b="pl" data-k="${img}">Plantear velocidades y aceleraciones</button>`:''}${ok?`<button class="b" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>`:''}<button class="b" type="button" data-b="sol" data-k="${img}">Ver solución</button></div></article>`;}).join('');}
+function decHTML(k){const d=(window.TMM_DEC||{})[k];if(!d)return'';return`<details class="dec"><summary>Cómo se descompone: ${[...new Set(d.map(x=>x[0]))].map(x=>`<span class="tag" style="background:${TAGC[x]};margin-left:4px" title="${TAGN[x]}">${x}</span>`).join('')}</summary>${d.map(([tg,who,txt])=>`<p><span class="tag" style="background:${TAGC[tg]}">${tg}</span> <b>${TAGN[tg]}: ${who}.</b> ${txt}</p>`).join('')}</details>`;}
+function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${decHTML(img)}<div class="btns">${window.TMM_PL[img]?`<button class="b p" type="button" data-b="pl" data-k="${img}">Plantear velocidades y aceleraciones</button>`:''}${ok?`<button class="b" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>`:''}<button class="b" type="button" data-b="sol" data-k="${img}">Ver solución</button></div></article>`;}).join('');}
 $('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
 $('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;if(b.dataset.k){const r=B.find(x=>x[0]===b.dataset.k);window.TMM_open(r[0],b.dataset.b,{conv:r[1],pp:r[2],tit:r[4],pide:r[6]});return;}cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
 drawBank();
