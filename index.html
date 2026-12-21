@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mecanismos en movimiento</title>
-<meta name="claude:search" content="Prototipo de app para estudiar Teoría de Máquinas y Mecanismos. Muestra máquinas reales (bicicleta elíptica, prensas, excavadora, taburete, tren de poleas) y su esquema cinemático, mecanismos que se animan al pulsar un botón y un ejercicio guiado para plantear la ecuación de velocidades relativas, rellenar módulo y dirección de cada vector y ver el polígono de velocidades resuelto.">
+<meta name="claude:search" content="Prototipo de app para estudiar Teoría de Máquinas y Mecanismos. Muestra máquinas reales y su esquema cinemático, ocho mecanismos de examen que se animan al pulsar un botón, un ejercicio guiado para plantear la ecuación de velocidades relativas y un banco filtrable con los problemas de examen de 2018 a 2025 con su figura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -117,6 +117,10 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 </section>
 </aside>
 </main>
+<h2 class="sec" id="banco">Problemas de examen, 2018–2025</h2>
+<p class="sec">Los 35 problemas de los exámenes resueltos, del más reciente al más antiguo. Filtra por tema; si el mecanismo tiene modelo, puedes verlo moverse o plantear sus velocidades.</p>
+<nav id="fil" aria-label="Filtrar por tema"></nav>
+<div class="gal" id="bank"></div>
 <p class="note">Prototipo. Las imágenes de máquinas y sus esquemas están recortadas de los exámenes resueltos; para una app pública habría que sustituirlas por imágenes propias o con licencia. Las geometrías salen de enunciados de examen reales de TMM o se aproximan a ellos; las velocidades se calculan con la entrada girando a 1 rad/s en sentido antihorario.</p>
 
 <script>
@@ -188,6 +192,15 @@ const M = [
  draw(s,u){const p=s.p;return gear(p.O2,16,4,s.a.t2,'var(--l2)')+gear(p.O3,40,4,s.a.t3,'var(--l3)')+bar(p.O2,p.M2,'var(--l2)',3)+bar(p.O3,p.M3,'var(--l3)',3)+pins([p.O2,p.O3],u)+`<circle cx="${p.M2.x}" cy="${-p.M2.y}" r="${u*1.2}" fill="var(--l2)"/><circle cx="${p.M3.x}" cy="${-p.M3.y}" r="${u*1.2}" fill="var(--l3)"/>`;},
  nums(s){return[[2,V(0,-18)],[3,V(112,-40)]];}},
 
+{id:'excentrica',name:'Disco excéntrico con pistón',where:'Problema 2 de enero de 2025: disco 2 que gira alrededor de O con el centro C desplazado 25 mm, biela 3 y pistón 4 vertical (cotas del enunciado).',
+ look:'El disco no gira alrededor de su centro C sino de O: por eso su centro de masas tiene aceleración y aparece una fuerza de inercia. El pistón 4 baja y sube por la guía vertical que pasa por debajo de O.',
+ links:['1 bancada (eje O y guía vertical)','2 disco: OA = 116,16 mm, OC = 25 mm','3 biela AB = 350 mm','4 pistón vertical','3 pares de rotación + 1 prismático (4–1)'],
+ kz:'m = 3·3 − 2·4 − 0 = 1',
+ solve(q){const O=V(0,0),A=pol(116.16,q),C=pol(25,q+(90-45.15)*D2R),B=V(0,A.y-Math.sqrt(350*350-A.x*A.x));return{p:{O,A,B,C},a:{t2:q,t3:Math.atan2(B.y-A.y,B.x-A.x)},s:{yB:B.y}};},
+ tr:'C', vec:['A','B'], rates:[['ω3 / ω2','t3']], lin:[['vB / ω2 (mm)','yB']],
+ draw(s,u){const p=s.p;return guide(V(-22,-200),V(-22,-320),u)+guide(V(22,-200),V(22,-320),u,1)+`<circle cx="${p.C.x}" cy="${-p.C.y}" r="150" fill="var(--l2)" fill-opacity=".12" stroke="var(--l2)" stroke-width="2.5" vector-effect="non-scaling-stroke"/><circle cx="${p.C.x}" cy="${-p.C.y}" r="100" fill="none" stroke="var(--l2)" stroke-dasharray="5 5" stroke-width="1" vector-effect="non-scaling-stroke"/>`+gnd(p.O,u)+bar(p.A,p.B,'var(--l3)')+bar(p.O,p.A,'var(--l2)',4)+block(p.B,Math.PI/2,40,26,'var(--l4)')+pins([p.O,p.A,p.B],u)+`<circle cx="${p.C.x}" cy="${-p.C.y}" r="${u*.8}" fill="var(--ink)"/>`+lbl(p.A,'A',u)+lbl(p.B,'B',u)+lbl(p.C,'C',u);},
+ nums(s){const p=s.p;return[[1,V(85,-330)],[2,add(p.C,V(-100,60))],[3,add(mid(p.A,p.B),V(18,0))],[4,add(p.B,V(40,0))]];}},
+
 {id:'rodadura',name:'Rueda que rueda con clavija en ranura',where:'Problema 1 de enero de 2024: la clavija B de la rueda 2 desliza por la ranura de la barra 3 (r = 150 mm, AB = 600 mm en la posición del enunciado).',
  look:'La rueda avanza y retrocede rodando sin deslizar: su centro se mueve r·ω y el punto de contacto con el suelo tiene velocidad nula. La clavija B dibuja un trozo de cicloide y obliga a la barra 3 a oscilar mientras B se desliza por su ranura (aquí también hay Coriolis).',
  links:['1 bancada (suelo y articulación A)','2 rueda de radio 150 mm con la clavija B','3 barra ranurada, gira en A','Rodadura sin deslizar 1–2 (1 GDL), rotación en A, clavija en ranura 2–3 (par de 2 GDL)'],
@@ -229,7 +242,7 @@ function prep(){const m=M[cur];let xs=[],ys=[],vmax=0;const N=360;trace='';const
  for(let i=0;i<N;i++){const tt=i/N*2*Math.PI,s=S(m,tt);Object.values(s.p).forEach(v=>{xs.push(v.x);ys.push(v.y);});if(m.tr)tp.push(s.p[m.tr]);
   m.vec.forEach(k=>{const v=vel(m,tt,k);vmax=Math.max(vmax,len(v));});}
  let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
- if(m.id==='engranajes'){x0=-56;x1=212;y0=-104;y1=104;}if(m.id==='malta'){x0=-70;x1=150;y0=-70;y1=70;}if(m.id==='yugo'){x0=-70;x1=240;y0=-75;y1=75;}
+ if(m.id==='engranajes'){x0=-56;x1=212;y0=-104;y1=104;}if(m.id==='malta'){x0=-70;x1=150;y0=-70;y1=70;}if(m.id==='yugo'){x0=-70;x1=240;y0=-75;y1=75;}if(m.id==='excentrica'){x0=-190;x1=190;y0=-335;y1=190;}
  const w=x1-x0,h=y1-y0,pad=Math.max(w,h)*.1;x0-=pad;x1+=pad;y0-=pad*1.2;y1+=pad*1.7;
  let W=x1-x0,H=y1-y0;const asp=1.6;if(W/H<asp){const nw=H*asp;x0-=(nw-W)/2;W=nw;}else{const nh=W/asp;y0-=(nh-H)/2;H=nh;}
  box={x0,y0,W,H,u:W/100};sv.setAttribute('viewBox',`${x0} ${-(y0+H)} ${W} ${H}`);
@@ -294,6 +307,10 @@ const EX={
   ans:{V_A2:['k','⊥ O2A','El pasador A gira con la manivela 2: ω2·O2A, perpendicular a O2A.'],V_A3:['u','⊥ O3A','A3 es el punto de la rueda 3 que coincide con el pasador: gira alrededor de O3, perpendicular a O3A, con ω3 desconocida.'],'V_A2/3':['u','∥ O3A (ranura)','El pasador desliza a lo largo de la ranura, que apunta hacia O3: dirección O3A.']},
   ok(m,q){return Math.abs(wrap(q))<=Math.PI/4;},
   vec(m,q){const s=m.solve(q),w3=angQ(m,q,'t3'),a2=velQ(m,q,'A'),a3=crs(w3,sub(s.p.A,s.p.O3));return{V_A2:a2,V_A3:a3,'V_A2/3':sub(a2,a3)};}},
+ excentrica:{chips:['V_B','V_A','V_BA','V_AB','V_C'],eq:['V_B',['V_A','V_BA']],rev:['V_A',['V_B','V_AB']],neg:{V_AB:'V_BA'},
+  dirs:['⊥ OA','⊥ CA','⊥ AB','∥ AB','Vertical (guía)','Horizontal'],hint:'Relaciona el pistón B con el punto A, que pertenece al disco y a la biela.',
+  ans:{V_B:['u','Vertical (guía)','El pistón 4 solo se mueve por la guía vertical: dirección conocida, módulo desconocido.'],V_A:['k','⊥ OA','El disco gira alrededor de O (no de su centro C): V_A = ω2·OA, perpendicular a OA.'],V_BA:['u','⊥ AB','Giro de B alrededor de A en la biela 3: perpendicular a AB, con ω3 desconocida.']},
+  vec(m,q){const A=velQ(m,q,'A'),B=velQ(m,q,'B');return{V_B:B,V_A:A,V_BA:sub(B,A)};}},
  rodadura:{chips:['V_B2','V_B3','V_B2/3','V_B3/2','V_O','V_C'],eq:['V_B2',['V_B3','V_B2/3']],rev:['V_B3',['V_B2','V_B3/2']],neg:{'V_B3/2':'V_B2/3'},
   dirs:['⊥ OB','⊥ CB (C: punto de contacto)','⊥ AB','∥ AB (ranura)','Horizontal'],hint:'Relaciona la clavija B2 de la rueda con el punto B3 de la barra ranurada.',
   ans:{V_B2:['k','⊥ CB (C: punto de contacto)','La rueda rueda sin deslizar: su CIR es el punto de contacto C. V_B2 = ω2·CB, perpendicular a CB (no a OB, porque el centro O también se mueve).'],V_B3:['u','⊥ AB','B3 es el punto de la barra 3 bajo la clavija: gira alrededor de A, perpendicular a AB, con ω3 desconocida.'],'V_B2/3':['u','∥ AB (ranura)','La clavija desliza por la ranura de la barra 3: dirección de AB.']},
@@ -358,6 +375,51 @@ $('gal').addEventListener('click',ev=>{const b=ev.target.closest('[data-g]');if(
  if(b.dataset.g==='chk'){const v=parseInt($('n'+i).value,10);const f=$('gf'+i);f.innerHTML=(isNaN(v)?'':v===c.n?`<span class="ok">Bien: ${c.n} eslabones.</span> `:`<span class="ko">Son ${c.n}, no ${v}.</span> `)+c.txt;show(i,true);}
  if(b.dataset.g==='anim'){cur=c.anim;ex={step:1};prep();render();if(mode==='eq')buildEx();$('mov').scrollIntoView({behavior:'smooth'});setPlay(true);}
 });
+/* ---- banco de problemas de examen ---- */
+const T={rel:'Movimiento relativo',eq:'Equilibrio y dinámica',cir:'CIR y polígonos',gdl:'GDL y esquema',tr:'Transmisiones'};
+const B=[
+ ['2025e-1','Junio 2025','P1 · 3 puntos','rel','Cruz de Malta','La barra 2 gira a ω2 = 10 rad/s constante y mueve la rueda 3 de forma intermitente. O2O3 = 82 mm, O2A = 60 mm, θ2 = 120°.','ω3 y α3 de la rueda, analíticamente.',4],
+ ['2025e-2','Junio 2025','P2 · 3 puntos','eq','Punzonadora de pedal','Pedal en escuadra con F = 200 N en un plano vertical; barras 3, 4 y 6 concurren en M y empujan el punzón 5.','Fuerza de punzonado en equilibrio estático y después dinámico, con peso e inercia del punzón.'],
+ ['2025e-3','Junio 2025','P3 · 1 punto','tr','Tren de poleas con carga','Poleas con diámetros, velocidad y potencia de entrada y rendimientos dados; la carga cuelga de la última polea.','Relación de transmisión, rpm y sentido de salida, potencia de salida y carga máxima.'],
+ ['2025o-1','Enero 2025','P1 · 4 puntos','rel','Pasador en guía curva que traslada','La barra 2 gira a 2 rad/s constante; su pasador P desliza por la ranura curva (R = 0,2 m) de la placa 3, que solo traslada en horizontal.','Dirección de la velocidad relativa, velocidad de la placa, aceleración normal aparente y aceleración de la placa.'],
+ ['2025o-2','Enero 2025','P2 · 4 puntos','eq','Disco excéntrico con biela y pistón','Disco de 5,55 kg que gira alrededor de O con su centro C a 25 mm; ω2 = 10 rad/s, α2 = 20 rad/s², plano vertical, fuerza vertical en B.','Fuerzas y momentos que equilibran dinámicamente el disco, la biela y el pistón.',6],
+ ['2025o-3','Enero 2025','P3','tr','Torno con reductora','Motor a 400 rpm, reductora de engranajes, torno de 200 mm que sube 10.000 N a velocidad constante con rendimiento del 90 %.','Relación de transmisión, velocidad de subida y par del motor.'],
+ ['2024e-1','Junio 2024','P1 · 3 puntos','rel','Yugo escocés de 8 barras','Disco que gira a 1 rad/s constante con R = 5 cm; el yugo en T mueve dos barras con correderas verticales.','Velocidad y aceleración de los puntos B y C.',3],
+ ['2024e-2','Junio 2024','P2 · 1,5 puntos','cir','Prensa manual de corte','Se acciona en P y la herramienta baja en vertical; vA = 15 cm/s.','Dibujar el diagrama de barras, localizar todos los CIR y hallar la velocidad en P por CIR.'],
+ ['2024e-3','Junio 2024','P3 · 2,5 puntos','eq','Elevador de tijera','Carga de 228 kg con el centro de masas en G, sostenida por una fuerza F de dirección dada.','Dibujar el diagrama, reacción de BCD sobre DE, fuerza F y reacción en A.'],
+ ['2024o-1','Enero 2024','P1 · 4 puntos','rel','Rueda con clavija en una barra ranurada','La rueda rueda sin deslizar (vO = 3 m/s, aO = 1,5 m/s²); su clavija B desliza por la ranura de la barra 3 (r = 150 mm, AB = 600 mm).','ω2 y α2, ω3 y α3, velocidad y aceleración de B, y velocidad y aceleración relativas.',7],
+ ['2024o-2','Enero 2024','P2 · 2 puntos','tr','Engranajes y poleas','ω2 = 180 rad/s; Z2 = 16, Z3 = 40, d4 = 228 mm, d5 = 513 mm, Z6 = 15, Z7 = 30.','Relación de transmisión, sentidos de giro y velocidad de las ruedas 3, 5 y 7.',5],
+ ['2024o-3','Enero 2024','P3 · 4 puntos','eq','Barra con extremos guiados','Barra AB de 0,6 m y 10 kg en plano vertical; A se mueve a velocidad constante; actúa F2 = 200 N.','Aceleración de G, fuerza vertical F4 que equilibra dinámicamente y reacciones en A y B.'],
+ ['2023e-1','Junio 2023','P1 · 3 puntos','rel','Corredera en guía giratoria','El punto C se mueve hacia la derecha a 100 mm/s constante y arrastra la barra 2 a través de la corredera 3.','ω2, velocidad de B, α2 y aceleración de B, analíticamente.',2],
+ ['2023e-2','Junio 2023','P2 · 3 puntos','eq','Barra suspendida de dos bielas','La biela BE gira a 5 rad/s y frena a 4 rad/s²; BE = CF = 300 mm; barra AD de 6 kg en plano vertical.','Fuerza P que equilibra dinámicamente y reacciones en E y F.'],
+ ['2023e-3','Junio 2023','P3 · 1 punto','gdl','Bicicleta elíptica (Grashof)','Bicicleta de gimnasio con sus cotas en mm.','Comprobar con Grashof que el disco da vueltas completas.',0],
+ ['2023o-1','Enero 2023','P1 · 3 puntos','cir','Rueda que rueda y mecanismo de barras','ω2 = 1 rad/s antihoraria; la rueda 5 rueda sin deslizar sobre el suelo y con deslizamiento sobre la barra 2.','Localizar I12, I13, I14, I15, I23 e I25, ω5 por CIR y velocidad de B.'],
+ ['2023o-2','Enero 2023','P2 · 3 puntos','eq','Mecanismo de 8 eslabones','F = 1000 N en C equilibrada por un par en el eslabón 2.','Reacciones de la bancada sobre 6 y 8, fuerza de 4 sobre 3 y par en 2, analíticamente.'],
+ ['2023o-3','Enero 2023','P3 · 4 puntos','rel','Disco con ranura y corredera','El disco 2 gira a 10,53 rad/s; la corredera 3 desliza por su ranura y mueve la barra 4 en horizontal.','Velocidad y aceleración de B.'],
+ ['2021-1','Junio 2021','1 · 1,5 puntos','gdl','Grados de libertad','Sistema de 7 barras con pares de rotación y prismáticos.','Numerar las barras y aplicar Kutzbach.'],
+ ['2021-2','Junio 2021','2 · 1,5 puntos','cir','Corredera en una placa','La barra 2 mueve una corredera por una ranura curva de la placa 4, que traslada.','Localizar los CIR.'],
+ ['2021-3','Junio 2021','3 · 1 punto','tr','Engranajes y correa','Par de engranajes R2, R3 que mueve una polea R4 unida por correa a otra R5.','Relación de transmisión entre entrada y salida.'],
+ ['2021-4','Junio 2021','4 · 3 puntos','cir','Mecanismo con par superior','Tres barras; la 2 se une a la 3 con un par de 2 GDL en A; ω2 = 200 rad/s.','ω3 y α3 con los polígonos de velocidades y aceleraciones a escala.'],
+ ['2021-5','Junio 2021','5 · 3 puntos','eq','Disco, biela y collarín','Disco de 8 kg con par motor T, biela de masa despreciable y collarín de 25 kg en plano vertical.','Fuerzas y momentos de inercia, reacción de la bancada sobre 4 y par motor.'],
+ ['2020-1','Enero 2020','P1 · 1 punto','gdl','Tren de poleas y ruedas','Dos poleas A y B y tres ruedas dentadas C, D y E solidarias a sus árboles.','Grados de libertad por Kutzbach, tipo de cada par y tipo de mecanismo.'],
+ ['2020-2','Enero 2020','P2 · 3 puntos','cir','Mecanismo de seis barras','ω2 = 10 rad/s y α2 = 15 rad/s² horarias; O2A = 60 mm, AB = BC = BD = 240 mm.','Polígonos de velocidades y aceleraciones: velocidad de C y D y ω3, ω4.'],
+ ['2020-3','Enero 2020','P3 · 3 puntos','rel','Bola sobre un disco giratorio','La bola sigue una trayectoria circular sobre el disco a 1,2 m/s relativa; R = 0,3 m.','ω del disco y aceleración absoluta de la bola, con Coriolis.'],
+ ['2020-4','Enero 2020','P4 · 3 puntos','eq','Pala de excavadora','Pala de 100 kg con I = 102,5 kg·m², ω = 0,5 rad/s, α = 1 rad/s², resistencia del suelo FH = 1000 N.','Fuerza del pistón en A y reacciones en O2.'],
+ ['2019-1','Enero 2019','P1 · 1 punto','gdl','Excavadora','Brazo y pala de una excavadora con dos cilindros hidráulicos.','Numerar las barras y calcular los GDL por Kutzbach.'],
+ ['2019-2','Enero 2019','P2 · 3 puntos','rel','Disco que rueda con barra prismática','Disco de R = 1,5 m que rueda sin deslizar a 2 rad/s constante; la barra 3 desliza por el eslabón 4.','ω3 y α3, analíticamente.'],
+ ['2019-3','Enero 2019','P3','cir','Mecanismo de seis barras (CIR)','vD = 15 cm/s, dibujado a escala.','Velocidad de E por el método de los CIR.'],
+ ['2019-4','Enero 2019','P4 · 3 puntos','eq','Barra semicircular guiada','Barra semicircular de 1,5 kg guiada por dos bloques; B debe moverse a 5 m/s constante.','Fuerza P necesaria, analíticamente.'],
+ ['2018-1','Enero 2018','P1','gdl','Grübler','Dos mecanismos dados por su lista de barras y pares.','Grados de libertad por Grübler.'],
+ ['2018-2','Enero 2018','P2','cir','Pistón en barra giratoria','ω4 = 1 rad/s constante; el pistón 3 desliza por la barra 4 y mueve la placa triangular 2.','Velocidad y aceleración de B con los polígonos a escala.'],
+ ['2018-3','Enero 2018','P3','rel','Pasador en ranura circular','El pasador P desliza a 16 cm/s por la ranura circular de una placa que gira a 6 rad/s y acelera a 20 rad/s².','Velocidad y aceleración absolutas de P para θ = 120°.'],
+ ['2018-4','Enero 2018','P4','eq','Equilibrio estático gráfico','Mecanismo con las fuerzas P y Q conocidas.','Momento en la barra 2 por el método gráfico.']
+];
+let fil='all';
+$('fil').innerHTML=[['all','Todos'],...Object.entries(T)].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fil}">${v}</button>`).join('');
+function drawBank(){$('bank').innerHTML=B.filter(b=>fil==='all'||b[3]===fil).map(b=>{const [img,conv,pp,tm,tit,txt,pide,an]=b,ok=an!==undefined,hasEx=ok&&EX[M[an].id];return`<article class="card"><div class="pic"><img src="img/ex/${img}.jpg" alt="${tit}: figura del enunciado" loading="lazy"></div><p class="src">${conv} · ${pp} · ${T[tm]}</p><h3>${tit}</h3><p class="fb">${txt}</p><p class="fb"><b>Piden:</b> ${pide}</p>${ok?`<div class="btns"><button class="b p" type="button" data-b="mov" data-m="${an}">Verlo moverse</button>${hasEx?`<button class="b" type="button" data-b="eq" data-m="${an}">Plantear velocidades</button>`:''}</div>`:''}</article>`;}).join('');}
+$('fil').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b)return;fil=b.dataset.f;[...$('fil').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawBank();});
+$('bank').addEventListener('click',ev=>{const b=ev.target.closest('[data-b]');if(!b)return;cur=+b.dataset.m;ex={step:1};prep();render();setMode(b.dataset.b==='eq'?'eq':'mov');$('mov').scrollIntoView({behavior:'smooth'});if(b.dataset.b==='mov')setPlay(true);});
+drawBank();
 prep();render();
 }
 </script>
