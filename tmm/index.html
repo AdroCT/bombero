@@ -241,7 +241,8 @@ function num(n,p,u){const c=['var(--gnd)','var(--gnd)','var(--l2)','var(--l3)','
 function arrow(p,v,u,c){const e=add(p,v),L=len(v);if(L<u*.6)return'';const d=mul(v,1/L),h=u*2.4,b=sub(e,mul(d,h)),n=V(-d.y,d.x);const a1=add(b,mul(n,h*.45)),a2=sub(b,mul(n,h*.45));return`<line x1="${p.x}" y1="${-p.y}" x2="${b.x}" y2="${-b.y}" stroke="${c}" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M${fmt(e)} L${fmt(a1)} L${fmt(a2)} Z" fill="${c}"/>`;}
 
 
-let dirT='';
+let dirT='',polyV='',polyA='';
+function inset(i,title,inner){const b=box,w=b.W*.37,h=w*280/360,pd=b.W*.01,x=b.x0+b.W+pd,y=-(b.y0+b.H)+pd+i*(h+pd);return`<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 -20 360 280"><rect x="1" y="-19" width="358" height="278" rx="10" fill="var(--panel)" fill-opacity=".92" stroke="var(--line)" stroke-width="1.5"/><text x="12" y="6" font-size="22" font-weight="700" fill="var(--ink)">${title}</text>${inner}</svg>`;}
 function aQ(m,q,k){const h=1e-3,a=m.solve(q+h).p[k],b=m.solve(q).p[k],c=m.solve(q-h).p[k];return mul(V(a.x-2*b.x+c.x,a.y-2*b.y+c.y),1/(h*h));}
 function accDraw(m,s,q,u){let g='',tx='',wh='';const c='var(--l6)';
  const E=AC[m.id],eqOk=E&&!(E.ok&&!E.ok(m,q)),eqPt=eqOk?E.L[0].split(':')[1][0]:null;
@@ -255,7 +256,7 @@ function accDraw(m,s,q,u){let g='',tx='',wh='';const c='var(--l6)';
   const rk=Object.keys(EX[m.id]&&EX[m.id].vec?EX[m.id].vec(m,q):{}).find(x=>x.includes('/')),vr=rk?len(EX[m.id].vec(m,q)[rk]):null;
   let om=(m.rates||[]).map(([l0,ak])=>`ω${ak.slice(1)} = ${angQ(m,q,ak).toFixed(3)} rad/s, α${ak.slice(1)} = ${alQ(m,q,ak).toFixed(3)} rad/s²`).join('; ');
   wh+=`<p><b style="color:${c}">Ecuación en ${eqPt}</b>: ${E.L.map(tnA).join(' + ')} = ${E.R.map(tnA).join(' + ')}. Sobre el dibujo, la flecha ámbar gruesa es el lado izquierdo y la cadena de colores (punta con cola) el derecho: deben llegar al mismo punto. En trazo discontinuo, las incógnitas que se obtienen al resolver.</p><p style="color:var(--mute)">ω2 = 1 rad/s, α2 = 0${om?'; '+om:''}${vr!==null?`; |V<sub>${rk.slice(2)}</sub>| = ${vr.toFixed(1)} mm/s`:''}.</p>`;
-  wh+=[...E.L,...E.R].map(k=>`<p><span style="color:${E.L.includes(k)?c:colOf(k)};font-weight:700">${tnA(k)}</span> = ${vfTxt(m.id,k)}</p><p style="padding-left:14px;color:var(--mute)"> ${E.f[k]}${k.startsWith('Ac')&&vr!==null&&(m.rates||[]).length&&E.k[k][0]!=='0'?` = 2·${Math.abs(angQ(m,q,m.rates.slice(-1)[0][1])).toFixed(3)}·${vr.toFixed(1)}`:''}${E.k[k][0]==='0'?'':` → <b style="color:var(--ink)">${len(A[k]).toFixed(1)} mm/s²</b>`}</p>`).join('')+`<p style="color:var(--mute)">Polígono de aceleraciones: desde o', el lado izquierdo en negro y el derecho en color; las incógnitas en discontinuo.</p>`+polySVG(E.L,E.R,A,k=>E.k[k][0]==='u',k=>svA(k),colA);}
+  wh+=[...E.L,...E.R].map(k=>`<p><span style="color:${E.L.includes(k)?c:colOf(k)};font-weight:700">${tnA(k)}</span> = ${vfTxt(m.id,k)}</p><p style="padding-left:14px;color:var(--mute)"> ${E.f[k]}${k.startsWith('Ac')&&vr!==null&&(m.rates||[]).length&&E.k[k][0]!=='0'?` = 2·${Math.abs(angQ(m,q,m.rates.slice(-1)[0][1])).toFixed(3)}·${vr.toFixed(1)}`:''}${E.k[k][0]==='0'?'':` → <b style="color:var(--ink)">${len(A[k]).toFixed(1)} mm/s²</b>`}</p>`).join('')+`<p style="color:var(--mute)">Polígono de aceleraciones (recuadro del dibujo): desde o', el lado izquierdo en negro y el derecho en color; las incógnitas en discontinuo.</p>`+((polyA=polySVG(E.L,E.R,A,k=>E.k[k][0]==='u',k=>svA(k),colA)),'');}
  [...m.vec].filter(k=>k!==eqPt).forEach(k=>{const d=(m.vd||{})[k]||{},P=s.p[k],a=aQ(m,q,k),la=len(a);
   if(la<1e-6){tx+=`<text x="${P.x-u*2}" y="${-P.y-u*6}" text-anchor="end" font-size="${u*3}" fill="${c}" font-weight="700" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">a${k} = 0</text>`;wh+=`<p><b style="color:${c}">a<sub>${k}</sub> = 0</b>: ${d.g?'se mueve en línea recta a velocidad constante.':'con ω2 constante, este punto no acelera.'}</p>`;return;}
   const A=mul(a,ascale),cen=d.ac||(d.g?null:d.c);
@@ -306,7 +307,7 @@ function wrap(d){while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;retu
 function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
  if($('tTr').checked)g+=trace;
  g+=m.draw(s,u);
- dirT='';let accT='',accW='';if($('tAcc').checked){const r=accDraw(m,s,qOf(m,t),u);g+=r[0];accT=r[1];accW=r[2];}
+ dirT='';polyV='';polyA='';let accT='',accW='';if($('tAcc').checked){const r=accDraw(m,s,qOf(m,t),u);g+=r[0];accT=r[1];accW=r[2];}
  const vw=$('vwhy');vw.hidden=!$('tVel').checked&&!accW;if(!$('tVel').checked)vw.innerHTML=accW;
  if($('tVel').checked){let wh='<p style="margin-top:0"><b>¿De dónde sale la dirección?</b> La línea discontinua es la referencia: el radio desde el punto fijo (o el CIR) cuando el punto gira, o la guía cuando desliza.</p>';
   [...m.vec,...Object.keys(m.vd||{}).filter(k=>!m.vec.includes(k))].forEach(k=>{const d=(m.vd||{})[k],P=s.p[k],v=d&&d.z?V(0,0):mul(vel(m,t,k),vscale);g+=dirRef(s,k,d,v,u)+arrow(P,v,u,'var(--l5)')+(len(v)<u*.6?'':`<text x="${P.x+v.x}" y="${-(P.y+v.y)-u*1.5}" font-size="${u*3.2}" fill="var(--l5)" font-weight="700">v${k}</text>`);
@@ -314,6 +315,7 @@ function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
   vw.innerHTML=wh+velEqHTML(m,qOf(m,t))+accW;}
  if($('tNum').checked)g+=m.nums(s).map(([n,p])=>num(n,p,u)).join('');
  g+=dirT+accT;
+ sv.setAttribute('viewBox',`${box.x0} ${-(box.y0+box.H)} ${box.W*((polyV||polyA)?1.39:1)} ${box.H}`);{let i=0;if(polyV)g+=inset(i++,'Polígono de velocidades',polyV);if(polyA)g+=inset(i++,'Polígono de aceleraciones',polyA);}
  sv.innerHTML=g;
  const q=qOf(m,t),deg=((q/D2R)%360+360)%360;
  let ro=`<b>θ2 (entrada)</b><span>${deg.toFixed(0)}°</span>`;
@@ -509,18 +511,18 @@ function vfTxt(id,k){const f=(VF[id]||{})[k];if(!f)return'';const r=x=>`<b>r</b>
  return x+(f[3]?` (${f[3]})`:'');}
 function polySVG(L,R,vs,unk,lab,col,units){const nz=k=>vs[k]&&len(vs[k])>1e-9,chain=ts=>{let p=V(0,0);return ts.filter(nz).map(k=>{const a=p;p=add(p,vs[k]);return[k,a,p];});};
  const cl=chain(L),cr=chain(R),pts=[V(0,0),...cl.map(x=>x[2]),...cr.map(x=>x[2])],xs=pts.map(v=>v.x),ys=pts.map(v=>v.y),w=Math.max(...xs)-Math.min(...xs),hh=Math.max(...ys)-Math.min(...ys);
- if(Math.max(w,hh)<1e-6)return'<p style="color:var(--mute)">Posición singular: todo es nulo.</p>';
- const sc=Math.min(280/Math.max(w,1e-9),190/Math.max(hh,1e-9)),cx=180-sc*(Math.min(...xs)+w/2),cy=130+sc*(Math.min(...ys)+hh/2),P=v=>V(cx+sc*v.x,cy-sc*v.y);
- const ar=(p,q2,c,k,dash)=>{const a=P(p),b=P(q2),d=sub(b,a),l=len(d);if(l<2)return'';const u=mul(d,1/l),n=V(-u.y,u.x),bb=sub(b,mul(u,9)),m2=mid(a,b);return`<line x1="${a.x}" y1="${a.y}" x2="${bb.x}" y2="${bb.y}" stroke="${c}" stroke-width="3"${dash?' stroke-dasharray="7 4"':''}/><path d="M${b.x} ${b.y} L${bb.x+n.x*4.5} ${bb.y+n.y*4.5} L${bb.x-n.x*4.5} ${bb.y-n.y*4.5} Z" fill="${c}"/><text x="${m2.x+n.x*14}" y="${m2.y+n.y*14+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${c}">${lab(k)}</text>`;};
+ if(Math.max(w,hh)<1e-6)return'<text x="180" y="135" text-anchor="middle" font-size="14" fill="var(--mute)">Posición singular: todo es nulo</text>';
+ const sc=Math.min(300/Math.max(w,1e-9),200/Math.max(hh,1e-9)),cx=180-sc*(Math.min(...xs)+w/2),cy=130+sc*(Math.min(...ys)+hh/2),P=v=>V(cx+sc*v.x,cy-sc*v.y);
+ const ar=(p,q2,c,k,dash)=>{const a=P(p),b=P(q2),d=sub(b,a),l=len(d);if(l<2)return'';const u=mul(d,1/l),n=V(-u.y,u.x),bb=sub(b,mul(u,15)),m2=mid(a,b);return`<line x1="${a.x}" y1="${a.y}" x2="${bb.x}" y2="${bb.y}" stroke="${c}" stroke-width="4"${dash?' stroke-dasharray="7 4"':''}/><path d="M${b.x} ${b.y} L${bb.x+n.x*7} ${bb.y+n.y*7} L${bb.x-n.x*7} ${bb.y-n.y*7} Z" fill="${c}"/><text x="${m2.x+n.x*22}" y="${m2.y+n.y*22+7}" text-anchor="middle" font-size="22" font-weight="700" fill="${c}" paint-order="stroke" stroke="var(--panel)" stroke-width="4">${lab(k)}</text>`;};
  let s='';cr.forEach(([k,a,b])=>s+=ar(a,b,col(k),k,unk(k)));cl.forEach(([k,a,b])=>s+=ar(a,b,'var(--ink)',k,unk(k)));const O=P(V(0,0));
- s+=`<circle cx="${O.x}" cy="${O.y}" r="3.5" fill="var(--ink)"/><text x="${O.x-8}" y="${O.y-6}" font-size="12" fill="var(--ink)" text-anchor="end">o</text>`;
- return`<svg viewBox="0 0 360 260" style="width:100%;max-width:420px;height:auto;background:var(--panel);border-radius:8px;display:block;margin:6px 0">${s}</svg>`;}
+ s+=`<circle cx="${O.x}" cy="${O.y}" r="5" fill="var(--ink)"/><text x="${O.x-8}" y="${O.y-8}" font-size="20" fill="var(--ink)" text-anchor="end">o</text>`;
+ return s.replace(/font-size="9"/g,'font-size="16"');}
 const colV=k=>k.includes('/')?'var(--l5)':'var(--l3)';
 const colA=k=>{const[t0,x]=k.split(':');return t0==='Ac'?'#d1342f':x.includes('/')?'var(--l5)':t0==='An'?'var(--l3)':t0==='At'?'var(--l4)':'var(--l2)';};
 const svV=k=>{const x=k.slice(2);return`V<tspan baseline-shift="sub" font-size="9">${x}</tspan>`;};
 function velEqHTML(m,q){const e=EX[m.id];if(!e||(e.ok&&!e.ok(m,q)))return'';const vs=e.vec(m,q),[L,Rr]=[e.eq[0],e.eq[1]],unk=k=>e.ans[k][0]==='u';
  return`<p style="margin-top:10px"><b>Ecuación de velocidades</b>: ${vn(L)} = ${Rr.map(vn).join(' + ')}</p>`+[L,...Rr].map(k=>`<p>${vn(k)} = ${vfTxt(m.id,k)} → <b style="color:var(--ink)">${len(vs[k]).toFixed(1)} mm/s</b></p>`).join('')+
- `<p style="color:var(--mute)">Polígono de velocidades: desde o, ${vn(L)} en negro y la suma ${Rr.map(vn).join(' + ')} en color; las incógnitas en discontinuo.</p>`+polySVG([L],Rr,vs,unk,svV,colV);}
+ `<p style="color:var(--mute)">Polígono de velocidades (recuadro del dibujo): desde o, ${vn(L)} en negro y la suma ${Rr.map(vn).join(' + ')} en color; las incógnitas en discontinuo.</p>`+((polyV=polySVG([L],Rr,vs,unk,svV,colV)),'');}
 /* ---- galería de máquinas reales ---- */
 const G=[
  {k:'bici',f:'bici',name:'Bicicleta elíptica',src:'Test de enero de 2023 y problema 3 de junio de 2023',n:4,txt:'1 bastidor (bancada), 2 disco que hace de manivela, 3 barra del pedal, 4 brazo del manillar. Es un cuadrilátero articulado manivela-balancín: m = 3·3 − 2·4 = 1.',anim:0},
