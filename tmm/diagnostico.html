@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen diagnóstico de TMM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--blue:light-dark(#1f5fd1,#5b93ff);--ok:light-dark(#0b7f5f,#2fc597);--ko:#d1342f;--okbg:light-dark(#dff3ec,#12352b);--kobg:light-dark(#fbe3e2,#3d1918)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif}
+header{padding:20px max(4vw,16px) 6px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 4px;font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--mute);max-width:70ch}
+a{color:var(--blue)}
+.wrap{max-width:900px;margin:0 auto;padding:8px max(4vw,16px) 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card h2,.card h3{margin:0;font-size:20px;line-height:1.2}
+.card p{margin:0;color:var(--mute);font-size:15px}
+h2.sec{font-size:24px;margin:22px 0 8px}
+.b{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer}
+.b.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.b.a{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.b:disabled{opacity:.45;cursor:default}
+.b:focus-visible,.opt:focus-visible,.chip:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 14px Geist,system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ex{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.ex b{font-weight:500}.ex small{color:var(--mute);display:block}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.bar{flex:1 1 200px;height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.clock{font-variant-numeric:tabular-nums;font-weight:700}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+.q .src{font-size:13px;color:var(--mute);margin:0 0 6px}
+.q .st{font-size:18px;margin:0 0 10px}
+.fig{background:#fff;border-radius:10px;padding:8px;margin:6px 0 12px;text-align:center}
+.fig img{max-width:100%;max-height:52vh;height:auto}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:48px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.45 Geist,system-ui,sans-serif;cursor:pointer}
+.opt .l{flex:none;font-weight:700;width:22px}
+.opt[aria-pressed=true]{border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.ko{background:var(--kobg);border-color:var(--ko)}
+.opt:disabled{cursor:default}
+.exp{margin-top:12px;padding:10px 12px;border-left:4px solid var(--blue);background:var(--bg);border-radius:6px;font-size:15px}
+.res{font-size:44px;font-weight:700;line-height:1}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.dots button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 14px Geist,system-ui,sans-serif;cursor:pointer}
+.dots .ok{background:var(--okbg);border-color:var(--ok)}.dots .ko{background:var(--kobg);border-color:var(--ko)}.dots .an{border-color:var(--blue)}.dots .cur{box-shadow:inset 0 0 0 2px var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute);margin-top:24px}
+.ok-t{color:var(--ok)}.ko-t{color:var(--ko)}
+
+.fig svg{width:100%;max-width:520px;max-height:44vh;height:auto}
+.q .st b{white-space:normal}
+.num{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.num input,.q select{font:18px Geist,system-ui,sans-serif;min-height:48px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.num input{width:150px;font-variant-numeric:tabular-nums}
+.num input:focus-visible,.q select:focus-visible,.q input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.dud{display:inline-flex;gap:8px;align-items:center;margin-top:10px;min-height:40px;color:var(--mute);font-size:14px;cursor:pointer}
+.dud input{width:20px;height:20px}
+.dirs{display:grid;grid-template-columns:auto minmax(0,220px);gap:8px 14px;align-items:center;justify-content:start}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sk .bar{grid-column:1/-1;flex:none}.sk ul{grid-column:1/-1;margin:4px 0 0;padding-left:20px;font-size:15px}.sk p{grid-column:1/-1;margin:4px 0 0;font-size:15px;color:var(--mute)}
+.q.bad{border-left:5px solid var(--ko)}.q.good{border-left:5px solid var(--ok)}.q.mid{border-left:5px solid var(--acc)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+.box .res{margin:4px 0}
+.box h2{margin:0 0 8px;font-size:22px;line-height:1.2}
+.box textarea{width:100%;min-height:90px;font:14px/1.4 Geist,system-ui,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px}
+@media print{.top,.noprint{display:none!important}.q,.box{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<div><h1>Examen diagnóstico</h1>
+<p>60 minutos para saber en qué se pierden los puntos.</p></div>
+<a class="b noprint" href="index.html" style="text-decoration:none;display:inline-flex;align-items:center">← Mecanismos</a>
+</header>
+<div class="wrap" id="app"></div>
+<script src="diagnostico-data.js"></script>
+<script>
+{
+const D=window.TMM_DX,KEY='tmm-dx-v1',DUR=D.min*60000,app=document.getElementById('app'),$=i=>document.getElementById(i);
+const ITEMS=D.blocks.flatMap(b=>b.items.map(i=>({...i,b:b.id})));
+const SEN={1:[['a','Antihorario'],['h','Horario']],2:[['i','Hacia la izquierda'],['d','Hacia la derecha']]};
+const L='abcdef';
+const cm=(x,n=2)=>String(+(+x).toFixed(n)).replace('.',',');
+const sb=s=>s.replace(/\b([VvaFIT])_([A-Za-z0-9/]+)/g,'$1<sub>$2</sub>');
+const parse=s=>{if(s==null)return NaN;s=String(s).trim().replace(/[\u2212\u2013]/g,'-').replace(',','.');return /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s)?Math.abs(+s):NaN;};
+const near=(x,y)=>Math.abs(x-Math.abs(y))<=Math.max(.02*Math.abs(y),1e-9);
+let st=null;try{st=JSON.parse(localStorage.getItem(KEY));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
+let tick=null;
+
+/* ---- corrección ---- */
+const answered=(i,a)=>{const v=a[i.id];if(!v)return false;if(i.k==='c')return v.v!=null;if(i.k==='n')return String(v.v??'').trim()!=='';if(i.k==='d')return(v.v||[]).some(x=>x!=null&&x!=='');return(v.v||[]).length>0;};
+function grade(a){const nums={};ITEMS.filter(i=>i.k==='n').forEach(i=>nums[i.id]=parse((a[i.id]||{}).v));
+ const r={};ITEMS.forEach(i=>{const x=a[i.id]||{},o={got:0,st:'blank',why:[],type:null,doubt:!!x.d};r[i.id]=o;if(!answered(i,a))return;
+  if(i.k==='c'){if(x.v===i.a){o.got=i.p;o.st='ok';}else{o.st='ko';o.got=i.b==='A'?-i.p/4:0;o.type='con';o.why.push(i.w[x.v]);}}
+  else if(i.k==='d'){const bad=i.a.filter((c,j)=>x.v[j]==null||x.v[j]===''||+x.v[j]!==c).length;o.got=i.p*(1-bad/i.a.length);o.st=bad?(bad<i.a.length?'mid':'ko'):'ok';if(bad){o.type='con';o.why.push('Direcciones mal puestas o sin poner: '+i.v.filter((v,j)=>x.v[j]==null||x.v[j]===''||+x.v[j]!==i.a[j]).join(', ')+'.');}}
+  else if(i.k==='m'){const wrong=i.o.map((_,j)=>j).filter(j=>i.a.includes(j)!==x.v.includes(j));o.got=i.p*Math.max(0,1-wrong.length/3);o.st=!wrong.length?'ok':o.got>0?'mid':'ko';if(wrong.length){o.type='con';wrong.forEach(j=>o.why.push(i.mw[j]));}}
+  else{const v=nums[i.id];let okm=false;
+   if(isNaN(v)){o.st='ko';o.type='cal';o.why.push('No es un número que se pueda leer.');return;}
+   const own=i.ft?i.ft(nums).filter(y=>isFinite(y)):[];
+   if(near(v,i.a))okm=true;
+   else if(own.some(y=>near(v,y))){okm=true;o.carry=true;}
+   else{o.type='cal';const e=(i.er||[]).find(e=>near(v,e[0]));
+    if(e){o.type=e[2];o.why.push(e[1]);}
+    else if([1000,100,10].some(f=>near(v,i.a*f)||near(v,i.a/f)))o.why.push('El número es correcto salvo un factor 10, 100 o 1000: unidades o coma.');
+    else o.why.push('Resultado que no corresponde a ningún error típico: hay que ver el desarrollo en papel.');}
+   if(okm){const sOk=!i.sen||x.s===i.sa;o.got=i.p*(sOk?1:.7);o.st=sOk?'ok':'mid';if(!sOk){o.type='con';o.why.push(`${i.q.replace(' (módulo)','')}: el módulo está bien, pero ${x.s?'el sentido no':'no indica el sentido'}.`);}}
+   else o.st='ko';}
+ });
+ const blk=Object.fromEntries(D.blocks.map(b=>[b.id,Math.max(0,b.items.reduce((s,i)=>s+r[i.id].got,0))]));
+ const sk=Object.entries(D.skills).map(([k,s])=>{const it=ITEMS.filter(i=>i.s===k),max=it.reduce((a,i)=>a+i.p,0),got=it.reduce((a,i)=>a+Math.max(0,r[i.id].got),0);
+  return{k,...s,it,max,got,lost:max-got,pc:got/max,blank:it.filter(i=>r[i.id].st==='blank').length};});
+ return{r,blk,sk,total:Object.values(blk).reduce((a,b)=>a+b,0)};}
+
+/* ---- enlace para compartir (solo respuestas y tiempos) ---- */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function clean(o){const a={};ITEMS.forEach(i=>{const x=(o.a||{})[i.id];if(!x||typeof x!=='object')return;const y={};if(x.d)y.d=1;
+  if(i.k==='c'&&Number.isInteger(x.v)&&x.v>=0&&x.v<i.o.length)y.v=x.v;
+  if(i.k==='n'){if(x.v!=null)y.v=String(x.v).slice(0,20);if(typeof x.s==='string'&&/^[ahid]$/.test(x.s))y.s=x.s;}
+  if(i.k==='d'&&Array.isArray(x.v))y.v=i.a.map((_,j)=>x.v[j]===''||x.v[j]==null?'':(+x.v[j]||0));
+  if(i.k==='m'&&Array.isArray(x.v))y.v=x.v.filter(j=>Number.isInteger(j)&&j>=0&&j<i.o.length);
+  a[i.id]=y;});
+ const t={};D.blocks.forEach(b=>t[b.id]=Math.max(0,+((o.t||{})[b.id])||0));return{a,t,start:+o.start||0,end:+o.end||0};}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---- pantallas ---- */
+function intro(){document.title='Examen diagnóstico de TMM';app.innerHTML=`<div class="box"><h2>Antes de empezar</h2>
+ <ul><li><b>Una hora seguida.</b> El reloj no se para aunque cierres la página, y al llegar a cero se entrega solo.</li>
+ <li>Ten a mano <b>papel, bolígrafo y calculadora</b>. Haz el desarrollo en papel y escribe aquí los resultados. Guarda las hojas para tu profesor.</li>
+ <li>Hazlo <b>sin apuntes</b> y sin abrir el resto de la app.</li>
+ <li>Marca <b>«He dudado»</b> cuando no lo tengas claro: ayuda a distinguir lo que sabes de lo que has acertado por suerte.</li>
+ <li>Puedes ir y volver entre apartados. Si un resultado anterior está mal, los siguientes se corrigen con tu propio número.</li>
+ <li>Escribe los números en positivo; el sentido se elige aparte. Se admite un 2 % de diferencia por redondeo.</li></ul>
+ <table><tr><th>Parte</th><th>Tiempo orientativo</th><th>Puntos</th></tr>${D.blocks.map(b=>`<tr><td>${b.t}</td><td>${b.min} min</td><td>${cm(b.items.reduce((s,i)=>s+i.p,0))}</td></tr>`).join('')}</table>
+ <div class="row" style="margin-top:14px"><button class="b a" type="button" data-x="start">Empezar los 60 minutos</button></div></div>`;}
+
+function itemHTML(i,n){const x=st.a[i.id]||{};let h=`<section class="q" id="q-${i.id}" data-id="${i.id}"><p class="src">${n} · ${cm(i.p,3)} puntos</p>${i.fig?`<div class="fig">${i.fig}</div>`:''}<p class="st" id="s-${i.id}">${i.q}</p>`;
+ if(i.k==='c')h+=`<div class="opts" role="group" aria-labelledby="s-${i.id}">${i.o.map((o,j)=>`<button class="opt" type="button" data-x="c" data-j="${j}" aria-pressed="${x.v===j}"><span class="l">${L[j]})</span><span>${o}</span></button>`).join('')}</div>`;
+ if(i.k==='m')h+=`<div class="opts" role="group" aria-labelledby="s-${i.id}">${i.o.map((o,j)=>`<button class="opt" type="button" data-x="m" data-j="${j}" aria-pressed="${(x.v||[]).includes(j)}"><span class="l">${(x.v||[]).includes(j)?'✓':''}</span><span>${o}</span></button>`).join('')}</div>`;
+ if(i.k==='n')h+=`<div class="num"><input type="text" inputmode="decimal" autocomplete="off" data-x="n" aria-labelledby="s-${i.id}" value="${esc(x.v??'')}"><span>${i.u}</span>${i.sen?`<select data-x="s" aria-label="Sentido"><option value="">Sentido…</option>${SEN[i.sen].map(([v,t])=>`<option value="${v}"${x.s===v?' selected':''}>${t}</option>`).join('')}</select>`:''}</div>`;
+ if(i.k==='d')h+=`<div class="dirs">${i.v.map((v,j)=>`<span>${v}</span><select data-x="d" data-j="${j}" aria-label="Dirección del vector ${j+1}"><option value="">Dirección…</option>${i.o.map((o,m)=>`<option value="${m}"${(x.v||[])[j]!==''&&(x.v||[])[j]===m?' selected':''}>${o}</option>`).join('')}</select>`).join('')}</div>`;
+ return h+`<label class="dud"><input type="checkbox" data-x="dud"${x.d?' checked':''}> He dudado</label></section>`;}
+
+function exam(){document.title='Examen en curso · TMM';let n=0;
+ app.innerHTML=`<div class="top"><span class="clock" id="clk" style="font-size:22px"></span><span id="cnt" style="font-size:14px;color:var(--mute)"></span><nav class="row" aria-label="Partes">${D.blocks.map((b,j)=>`<a class="chip" style="text-decoration:none;color:var(--ink)" href="#b-${b.id}" data-x="go">${j?'P'+j:'Test'}</a>`).join('')}</nav></div>`+
+ D.blocks.map(b=>`<h2 class="sec" id="b-${b.id}" style="scroll-margin-top:120px">${b.t}</h2><div class="box" style="margin-top:0">${b.fig?`<div class="fig">${b.fig}</div>`:''}<p style="margin:0">${b.intro}</p></div>`+b.items.map(i=>itemHTML(i,++n)).join('')).join('')+
+ `<div class="box" id="fin"></div>`;finBox(false);count();clearInterval(tick);tick=setInterval(clock,500);clock();}
+function finBox(ask){const bl=ITEMS.filter(i=>!answered(i,st.a)).length;$('fin').innerHTML=ask?`<h2>¿Entregar ya?</h2><p>${bl?`Quedan ${bl} apartados sin responder. `:''}Después no podrás cambiar nada.</p><div class="row"><button class="b a" type="button" data-x="end">Sí, entregar</button><button class="b" type="button" data-x="no">Seguir con el examen</button></div>`:`<h2>¿Has terminado?</h2><p>Si sobra tiempo, repasa lo que hayas marcado como dudoso.</p><button class="b p" type="button" data-x="ask">Entregar el examen</button>`;}
+function count(){const c=ITEMS.filter(i=>answered(i,st.a)).length;if($('cnt'))$('cnt').textContent=`${c} de ${ITEMS.length} respondidas`;}
+function clock(){if(!st||st.end)return clearInterval(tick);const left=st.start+DUR-Date.now();if(left<=0)return finish(st.start+DUR);const s=Math.ceil(left/1000),c=$('clk');if(c){c.textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;c.style.color=s<=300?'var(--ko)':'';}}
+function touch(b){const now=Date.now();st.t[b]=(st.t[b]||0)+Math.max(0,now-(st.last||st.start));st.last=now;st.lb=b;}
+function finish(end){clearInterval(tick);end=end||Date.now();const b=st.lb||'A';st.t[b]=(st.t[b]||0)+Math.max(0,end-(st.last||st.start));st.end=end;save();report(clean(st),false);scrollTo(0,0);}
+
+const HEAD={ok:'bien',mid:'a medias',ko:'mal',blank:'en blanco'};
+function verdict(G,o){const used=(o.end-o.start)/60000,v=Object.values(G.r),bl=v.filter(x=>x.st==='blank').length,con=v.filter(x=>x.type==='con').length,cal=v.filter(x=>x.type==='cal').length,
+  luck=v.filter(x=>x.st==='ok'&&x.doubt).length,sure=v.filter(x=>(x.st==='ko'||x.st==='mid')&&!x.doubt).length;const out=[];
+ if(con||cal)out.push(con>cal?`Falla más por <b>concepto o planteamiento</b> (${con}) que por cálculo (${cal}).`:cal>con?`Falla más por <b>cálculo</b> (${cal}) que por concepto (${con}).`:`Fallos repartidos entre concepto (${con}) y cálculo (${cal}).`);
+ if(bl)out.push(`Deja <b>${bl} de ${ITEMS.length}</b> apartados en blanco${used>=D.min-1?' y agota el tiempo':', y le sobra tiempo: no es falta de tiempo'}.`);
+ if(sure)out.push(`Falla <b>${sure}</b> sin haber marcado duda: ahí puede creer que lo sabe.`);
+ if(luck)out.push(`Acierta <b>${luck}</b> con dudas: conviene repasarlo igual.`);
+ if(!out.length)out.push('Todo correcto y sin dudas.');return out;}
+const answerTxt=(i,x)=>{if(!x)return'—';if(i.k==='c')return x.v==null?'—':L[x.v]+') '+i.o[x.v];if(i.k==='n')return String(x.v??'').trim()===''?'—':esc(x.v)+' '+i.u+(x.s&&i.sen?', '+((SEN[i.sen].find(s=>s[0]===x.s)||[])[1]||'').toLowerCase():'');
+ if(i.k==='d')return i.v.map((v,j)=>v+': '+((x.v||[])[j]===''||(x.v||[])[j]==null?'—':i.o[x.v[j]]||'—')).join('; ');return(x.v||[]).length?x.v.map(j=>i.o[j]).join('; '):'—';};
+const rightTxt=i=>i.k==='c'?L[i.a]+') '+i.o[i.a]:i.k==='n'?cm(i.a,i.a<10?2:1)+' '+i.u+(i.sen?', '+SEN[i.sen].find(s=>s[0]===i.sa)[1].toLowerCase():''):i.k==='d'?i.v.map((v,j)=>v+': '+i.o[i.a[j]]).join('; '):i.a.map(j=>i.o[j]).join('; ');
+
+function report(o,shared){document.title='Resultado del diagnóstico · TMM';const G=grade(o.a),order=[...G.sk].sort((a,b)=>b.lost-a.lost),bad=order.filter(s=>s.pc<.75),used=Math.min(D.min,Math.max(0,(o.end-o.start)/60000));let n=0;
+ const strip=h=>h.replace(/<[^>]+>/g,''),link=location.href.split('#')[0]+'#r='+enc({a:o.a,t:o.t,start:o.start,end:o.end}),V=verdict(G,o);
+ const txt=`Examen diagnóstico de TMM: ${cm(G.total,1)} de 10 en ${Math.round(used)} min.\n${bad.length?'Falla sobre todo en: '+bad.slice(0,3).map(s=>`${s.n} (${Math.round(s.pc*100)} %)`).join(', ')+'.':'Ninguna parte por debajo del 75 %.'}\n${V.map(strip).join(' ')}\nInforme completo: ${link}`;
+ app.innerHTML=`<div class="box"><p class="res">${cm(G.total,1)}<span style="font-size:22px;color:var(--mute)"> / 10</span></p><p style="margin:8px 0 0">${G.total>=5?'Aprobado en este examen':'Suspenso en este examen'} · ${Math.round(used)} de ${D.min} minutos${o.start?' · '+new Date(o.start).toLocaleDateString('es-ES'):''}</p><ul>${V.map(x=>`<li>${x}</li>`).join('')}</ul>
+ ${shared?'':`<div class="row noprint"><button class="b a" type="button" data-x="share">Copiar resultado para mi profesor</button><button class="b" type="button" data-x="print">Imprimir o guardar en PDF</button></div><p id="cp" class="note" role="status" style="margin-top:8px">El enlace lleva solo las respuestas y los tiempos, sin nombre.</p>`}</div>
+ <div class="box"><h2>Dónde está fallando</h2><p style="margin:0;color:var(--mute)">De más a menos puntos perdidos.</p>${order.map(s=>{const lv=s.pc>=.75?['Bien','ok-t']:s.pc>=.5?['Flojo','']:['Falla','ko-t'],why=[...new Set(s.it.flatMap(i=>G.r[i.id].why))];
+  return`<div class="sk"><b>${s.n}</b><span><b class="${lv[1]}">${lv[0]}</b> · ${cm(s.got)} de ${cm(s.max)}</span><div class="bar"><i style="width:${Math.round(s.pc*100)}%;background:${s.pc>=.75?'var(--ok)':s.pc>=.5?'var(--acc)':'var(--ko)'}"></i></div>${why.length||s.blank?`<ul>${why.map(w=>`<li>${sb(w)}</li>`).join('')}${s.blank?`<li>${s.blank===1?'Un apartado':s.blank+' apartados'} en blanco.</li>`:''}</ul>`:''}${s.pc<.75?`<p><b>Qué hacer:</b> ${s.go} ${s.l.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join(' · ')}</p>`:''}</div>`;}).join('')}</div>
+ <div class="box"><h2>Puntos y tiempo por parte</h2><table><tr><th>Parte</th><th>Tiempo</th><th>Puntos</th></tr>${D.blocks.map(b=>`<tr><td>${b.t}</td><td>${Math.round(o.t[b.id]/60000)} min (previsto ${b.min})</td><td>${cm(G.blk[b.id])} / ${cm(b.items.reduce((s,i)=>s+i.p,0))}</td></tr>`).join('')}</table><p class="note" style="margin-top:8px">El tiempo por parte es aproximado: se mide entre una respuesta y la siguiente.</p></div>
+ <h2 class="sec">Corrección apartado por apartado</h2>${D.blocks.map(b=>`<h3 style="margin:22px 0 0">${b.t}</h3>${b.fig?`<div class="box"><div class="fig">${b.fig}</div><p style="margin:0">${b.intro}</p></div>`:''}`+b.items.map(i=>{const g=G.r[i.id];n++;return`<section class="q ${g.st==='ok'?'good':g.st==='mid'?'mid':'bad'}"><p class="src">${n} · ${D.skills[i.s].n} · ${HEAD[g.st]} · ${cm(g.got,2)} de ${cm(i.p,2)}${g.doubt?' · dudó':''}</p>${i.fig?`<div class="fig">${i.fig}</div>`:''}<p class="st">${i.q}</p><p style="margin:0"><b>Respuesta:</b> ${answerTxt(i,o.a[i.id])}</p>${g.st==='ok'&&!g.carry?'':`<p style="margin:0"><b>Correcta:</b> ${rightTxt(i)}</p>`}${g.carry?'<p style="margin:0" class="ok-t">Cuenta como bien: el método es correcto y arrastra un error de un apartado anterior.</p>':''}${g.why.map(w=>`<p style="margin:0" class="ko-t">${sb(w)}</p>`).join('')}<div class="exp">${sb(i.e)}</div></section>`;}).join('')).join('')}
+ ${shared?'':`<div class="box noprint" id="again"><h2>Repetirlo</h2><p>Borra este resultado de este dispositivo. Copia antes el enlace si lo quieres conservar.</p><button class="b" type="button" data-x="reset">Borrar y empezar de nuevo</button></div>`}`;
+ report.txt=txt;}
+
+/* ---- eventos ---- */
+const ctx=el=>{const q=el.closest('.q');if(!q||!q.dataset.id)return null;const i=ITEMS.find(x=>x.id===q.dataset.id);return[i,st.a[i.id]=st.a[i.id]||{}];};
+const live=()=>{if(!st||st.end)return false;if(Date.now()>=st.start+DUR){finish(st.start+DUR);return false;}return true;};
+app.addEventListener('click',async ev=>{const b=ev.target.closest('[data-x]');if(!b)return;const x=b.dataset.x;
+ if(x==='start'){st={start:Date.now(),a:{},t:{},end:0};save();exam();scrollTo(0,0);return;}
+ if(x==='go'){ev.preventDefault();document.querySelector(b.getAttribute('href')).scrollIntoView({behavior:'smooth'});return;}
+ if(x==='share'){try{await navigator.clipboard.writeText(report.txt);$('cp').textContent='Copiado. Pégalo en el mensaje para tu profesor.';}catch(e){$('cp').innerHTML='Copia este texto: <textarea readonly></textarea>';const t=$('cp').querySelector('textarea');t.value=report.txt;t.focus();t.select();}return;}
+ if(x==='print')return print();
+ if(x==='reset'){if(b.dataset.ok){localStorage.removeItem(KEY);st=null;intro();scrollTo(0,0);}else{b.dataset.ok=1;b.textContent='Pulsa otra vez para borrarlo';}return;}
+ if(!['c','m','ask','no','end'].includes(x)||!live())return;
+ if(x==='ask')return finBox(true);if(x==='no')return finBox(false);if(x==='end')return finish();
+ const[i,a]=ctx(b),j=+b.dataset.j;touch(i.b);
+ if(x==='c')a.v=a.v===j?null:j;else a.v=(a.v||[]).includes(j)?a.v.filter(k=>k!==j):[...(a.v||[]),j].sort();
+ b.parentElement.querySelectorAll('.opt').forEach((o,k)=>{const on=x==='c'?a.v===k:a.v.includes(k);o.setAttribute('aria-pressed',on);if(x==='m')o.querySelector('.l').textContent=on?'✓':'';});
+ save();count();});
+const onIn=ev=>{const el=ev.target,x=el.dataset.x;if(!['n','s','d','dud'].includes(x)||!live())return;const[i,a]=ctx(el);touch(i.b);
+ if(x==='n')a.v=el.value;if(x==='s')a.s=el.value;if(x==='dud')a.d=el.checked?1:0;if(x==='d'){a.v=a.v||i.a.map(()=>'');a.v[+el.dataset.j]=el.value===''?'':+el.value;}
+ save();count();};
+app.addEventListener('input',onIn);
+function boot(){clearInterval(tick);const m=location.hash.match(/^#r=(.+)$/);if(m){try{report(clean(dec(m[1])),true);return;}catch(e){app.innerHTML='<div class="box"><h2>El enlace está incompleto</h2><p>Pide que te lo vuelvan a copiar entero: es largo y a veces se corta.</p></div>';return;}}
+ if(!st)return intro();if(st.end)return report(clean(st),false);if(Date.now()>=st.start+DUR)return finish(st.start+DUR);exam();}
+addEventListener('hashchange',boot);boot();
+}
+</script>
+</body>
+</html>
