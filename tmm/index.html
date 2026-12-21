@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--l2:#ff4f00;--l3:light-dark(#1f5fd1,#5b93ff);--l4:light-dark(#0b7f5f,#2fc597);--l5:light-dark(#a3237a,#e062b8);--gnd:light-dark(#7d828a,#8b9098)}
+:root{--l6:light-dark(#9a5b00,#f0a830);color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#e9eaec);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--l2:#ff4f00;--l3:light-dark(#1f5fd1,#5b93ff);--l4:light-dark(#0b7f5f,#2fc597);--l5:light-dark(#a3237a,#e062b8);--gnd:light-dark(#7d828a,#8b9098)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -106,6 +106,7 @@ p.sec{margin:0 max(4vw,16px) 6px;color:var(--mute);max-width:75ch}
 <label><input id="tNum" type="checkbox" checked> Números de eslabón</label>
 <label><input id="tTr" type="checkbox"> Trayectoria</label>
 <label><input id="tVel" type="checkbox"> Vectores velocidad</label>
+<label><input id="tAcc" type="checkbox"> Vectores aceleración</label>
 </div>
 <div id="vwhy" hidden></div>
 <div id="ex" hidden></div>
@@ -217,7 +218,7 @@ const M = [
  kz:'m = 3·2 − 2·2 − 1 = 1',
  map:t=>1.25*Math.sin(t),
  solve(q){const r=150,O=V(-r*q,0),B=add(O,pol(r,q+Math.PI/2)),A=V(519.6,-150),d=sub(B,A),uu=mul(d,1/len(d)),E=add(A,mul(uu,760));return{p:{O,B,A,E,C:V(O.x,-150)},a:{t2:q,t3:Math.atan2(d.y,d.x)},s:{AB:len(d)}};},
- tr:'B', vec:['O','B'], vd:{O:{g:[1,0],t:'∥ suelo',w:'El centro O de la rueda avanza paralelo al suelo: v<sub>O</sub> = ω2·r, horizontal.'},B:{c:'C',t:'⊥ CB',w:'La rueda rueda sin deslizar: su centro instantáneo de rotación es el punto de contacto C. Por eso v<sub>B</sub> ⊥ CB (no ⊥ OB, porque O también se mueve).'},C:{z:1,w:'C es el punto de contacto con el suelo: velocidad nula. Es el CIR de la rueda.'}}, rates:[['ω3 / ω2','t3']], lin:[['v(B/3) / ω2 (mm)','AB']],
+ tr:'B', vec:['O','B'], vd:{O:{g:[1,0],t:'∥ suelo',w:'El centro O de la rueda avanza paralelo al suelo: v<sub>O</sub> = ω2·r, horizontal.'},B:{c:'C',ac:'O',t:'⊥ CB',w:'La rueda rueda sin deslizar: su centro instantáneo de rotación es el punto de contacto C. Por eso v<sub>B</sub> ⊥ CB (no ⊥ OB, porque O también se mueve).'},C:{z:1,w:'C es el punto de contacto con el suelo: velocidad nula. Es el CIR de la rueda.'}}, rates:[['ω3 / ω2','t3']], lin:[['v(B/3) / ω2 (mm)','AB']],
  draw(s,u){const p=s.p;let g=guide(V(-420,-150),V(700,-150),u,0,1)+`<circle cx="${p.O.x}" cy="${-p.O.y}" r="150" fill="var(--l2)" fill-opacity=".14" stroke="var(--l2)" stroke-width="3" vector-effect="non-scaling-stroke"/>`;
   const sp=[0,1,2].map(k=>pol(150,s.a.t2+k*2*Math.PI/3));sp.forEach(v=>g+=bar(p.O,add(p.O,v),'var(--l2)',2));
   const ang=Math.atan2(p.E.y-p.A.y,p.E.x-p.A.x);g+=`<g transform="translate(${p.A.x} ${-p.A.y}) rotate(${-ang/D2R})"><rect x="-12" y="-14" width="784" height="28" rx="14" fill="var(--l4)" fill-opacity=".22" stroke="var(--l4)" stroke-width="3" vector-effect="non-scaling-stroke"/><line x1="40" y1="0" x2="756" y2="0" stroke="var(--l4)" stroke-width="2" stroke-dasharray="1 0" vector-effect="non-scaling-stroke"/></g>`;
@@ -241,6 +242,18 @@ function arrow(p,v,u,c){const e=add(p,v),L=len(v);if(L<u*.6)return'';const d=mul
 
 
 let dirT='';
+function aQ(m,q,k){const h=1e-3,a=m.solve(q+h).p[k],b=m.solve(q).p[k],c=m.solve(q-h).p[k];return mul(V(a.x-2*b.x+c.x,a.y-2*b.y+c.y),1/(h*h));}
+function accDraw(m,s,q,u){let g='',tx='',wh='';const c='var(--l6)';
+ [...m.vec].forEach(k=>{const d=(m.vd||{})[k]||{},P=s.p[k],a=aQ(m,q,k),la=len(a);
+  if(la<1e-6){tx+=`<text x="${P.x-u*2}" y="${-P.y-u*6}" text-anchor="end" font-size="${u*3}" fill="${c}" font-weight="700" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">a${k} = 0</text>`;wh+=`<p><b style="color:${c}">a<sub>${k}</sub> = 0</b>: ${d.g?'se mueve en línea recta a velocidad constante.':'con ω2 constante, este punto no acelera.'}</p>`;return;}
+  const A=mul(a,ascale),cen=d.ac||(d.g?null:d.c);
+  if(cen&&s.p[cen]){const r=sub(s.p[cen],P),L=len(r);if(L>1e-9){const en=mul(r,1/L),an=mul(en,a.x*en.x+a.y*en.y),at=sub(a,an);
+    const dash=`stroke-dasharray="5 4"`,ar2=(v,lab)=>{const e=add(P,mul(v,ascale));if(len(mul(v,ascale))<u*1.2)return'';return`<line x1="${P.x}" y1="${-P.y}" x2="${e.x}" y2="${-e.y}" stroke="${c}" stroke-width="2" ${dash} opacity=".75" vector-effect="non-scaling-stroke"/><circle cx="${e.x}" cy="${-e.y}" r="${u*.7}" fill="${c}" opacity=".75"/>`+(tx+=`<text x="${e.x+u}" y="${-e.y+u*3.5}" font-size="${u*2.6}" fill="${c}" font-weight="600" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.8}">${lab}</text>`,'');};
+    if(Math.min(len(an),len(at))>.08*la)g+=ar2(an,'aⁿ'+k)+ar2(at,'aᵗ'+k);
+    wh+=`<p><b style="color:${c}">a<sub>${k}</sub></b>: ${len(an)<1e-3*la?'normal nula (ω = 0 en este instante)':'normal '+len(an).toFixed(0)+' hacia '+cen+' (ω²·r)'}${len(at)>1e-3*la?`, tangencial ${len(at).toFixed(0)} ⊥ ${cen}${k} (α·r)`:', sin tangencial (α = 0)'}${d.ac&&d.ac!==d.c?`. Ojo: se descompone respecto de ${d.ac}, que no acelera, y no respecto del CIR.`:''}</p>`;}}
+  else if(d.g)wh+=`<p><b style="color:${c}">a<sub>${k}</sub></b>: va según la guía, como la velocidad: el punto solo puede moverse en esa recta.</p>`;
+  g+=arrow(P,A,u,c);const e=add(add(P,A),mul(A,u*3/len(A)));tx+=`<text text-anchor="middle" x="${e.x}" y="${-e.y+u*1.2}" font-size="${u*3.2}" fill="${c}" font-weight="700" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">a${k}</text>`;});
+ return[g,tx,'<p style="margin-top:6px"><b style="color:'+c+'">Aceleraciones</b> (ω2 = 1 rad/s constante, en mm/s²): la total en trazo grueso y, en discontinuo, sus componentes normal (hacia el centro de giro) y tangencial.</p>'+wh];}
 function dirTxt(k,d){return d.t||('⊥ '+d.c+k);}
 function dirRef(s,k,d,v,u){if(!d)return'';const P=s.p[k],c='var(--l5)',T=[],da=`stroke="${c}" stroke-width="1.6" stroke-dasharray="6 5" opacity=".8" vector-effect="non-scaling-stroke"`,tx=(p,str)=>(T.push(`<text x="${p.x}" y="${-p.y}" font-size="${u*3}" fill="${c}" font-weight="600" paint-order="stroke" stroke="var(--panel)" stroke-width="${u*.9}">${str}</text>`),'');
  if(d.z){const r0=`<circle cx="${P.x}" cy="${-P.y}" r="${u*2.4}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/>`+tx(add(P,V(u*3,-u*5)),'v'+k+' = 0 (CIR)');dirT+=T.join('');return r0;}
@@ -253,21 +266,21 @@ function dirRef(s,k,d,v,u){if(!d)return'';const P=s.p[k],c='var(--l5)',T=[],da=`
 /* ---- estado ---- */
 const $=i=>document.getElementById(i);
 const sv=$('sv'),nav=$('nav');
-let cur=0,t=40*D2R,playing=false,last=0,box=null,vscale=1,trace='';
+let cur=0,t=40*D2R,playing=false,last=0,box=null,vscale=1,ascale=1,trace='';
 const st0=window.claude?.hot?.data||{};
 if(Number.isInteger(st0.cur)&&M[st0.cur])cur=st0.cur;if(typeof st0.t==='number')t=st0.t;
 const qOf=(m,tt)=>m.map?m.map(tt):tt;
 const S=(m,tt)=>m.solve(qOf(m,tt));
 
-function prep(){const m=M[cur];let xs=[],ys=[],vmax=0;const N=360;trace='';const tp=[];
+function prep(){const m=M[cur];let xs=[],ys=[],vmax=0,amax=0;const N=360;trace='';const tp=[];
  for(let i=0;i<N;i++){const tt=i/N*2*Math.PI,s=S(m,tt);Object.values(s.p).forEach(v=>{xs.push(v.x);ys.push(v.y);});if(m.tr)tp.push(s.p[m.tr]);
-  m.vec.forEach(k=>{const v=vel(m,tt,k);vmax=Math.max(vmax,len(v));});}
+  m.vec.forEach(k=>{const v=vel(m,tt,k);vmax=Math.max(vmax,len(v));amax=Math.max(amax,len(aQ(m,qOf(m,tt),k)));});}
  let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
  if(m.id==='engranajes'){x0=-56;x1=212;y0=-104;y1=104;}if(m.id==='malta'){x0=-70;x1=150;y0=-70;y1=70;}if(m.id==='yugo'){x0=-70;x1=240;y0=-75;y1=75;}if(m.id==='excentrica'){x0=-190;x1=190;y0=-335;y1=190;}
  const w=x1-x0,h=y1-y0,pad=Math.max(w,h)*.1;x0-=pad;x1+=pad;y0-=pad*1.2;y1+=pad*1.7;
  let W=x1-x0,H=y1-y0;const asp=1.6;if(W/H<asp){const nw=H*asp;x0-=(nw-W)/2;W=nw;}else{const nh=W/asp;y0-=(nh-H)/2;H=nh;}
  box={x0,y0,W,H,u:W/100};sv.setAttribute('viewBox',`${x0} ${-(y0+H)} ${W} ${H}`);
- vscale=vmax>0?box.u*16/vmax:1;
+ vscale=vmax>0?box.u*16/vmax:1;ascale=amax>0?box.u*16/amax:1;
  if(m.tr&&tp.length)trace=`<path d="M${tp.map(fmt).join(' L')}" fill="none" stroke="var(--acc)" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke" opacity=".85"/>`;
  $('mName').textContent=m.name;$('mWhere').textContent=m.where;$('mLook').textContent=m.look;
  $('mLinks').innerHTML=m.links.map(x=>`<li>${x}</li>`).join('');$('mKz').textContent='Kutzbach: '+m.kz;
@@ -281,13 +294,14 @@ function wrap(d){while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;retu
 function render(){const m=M[cur],s=S(m,t),u=box.u;let g='';
  if($('tTr').checked)g+=trace;
  g+=m.draw(s,u);
- dirT=''; const vw=$('vwhy');vw.hidden=!$('tVel').checked;
+ dirT='';let accT='',accW='';if($('tAcc').checked){const r=accDraw(m,s,qOf(m,t),u);g+=r[0];accT=r[1];accW=r[2];}
+ const vw=$('vwhy');vw.hidden=!$('tVel').checked&&!accW;if(!$('tVel').checked)vw.innerHTML=accW;
  if($('tVel').checked){let wh='<p style="margin-top:0"><b>¿De dónde sale la dirección?</b> La línea discontinua es la referencia: el radio desde el punto fijo (o el CIR) cuando el punto gira, o la guía cuando desliza.</p>';
   [...m.vec,...Object.keys(m.vd||{}).filter(k=>!m.vec.includes(k))].forEach(k=>{const d=(m.vd||{})[k],P=s.p[k],v=d&&d.z?V(0,0):mul(vel(m,t,k),vscale);g+=dirRef(s,k,d,v,u)+arrow(P,v,u,'var(--l5)')+(len(v)<u*.6?'':`<text x="${P.x+v.x}" y="${-(P.y+v.y)-u*1.5}" font-size="${u*3.2}" fill="var(--l5)" font-weight="700">v${k}</text>`);
    if(d)wh+=`<p><b>v<sub>${k}</sub> ${d.z?'= 0':dirTxt(k,d)}</b>: ${d.w}</p>`;});
-  vw.innerHTML=wh;}
+  vw.innerHTML=wh+accW;}
  if($('tNum').checked)g+=m.nums(s).map(([n,p])=>num(n,p,u)).join('');
- g+=dirT;
+ g+=dirT+accT;
  sv.innerHTML=g;
  const q=qOf(m,t),deg=((q/D2R)%360+360)%360;
  let ro=`<b>θ2 (entrada)</b><span>${deg.toFixed(0)}°</span>`;
@@ -304,7 +318,7 @@ function setPlay(on){playing=on;$('play').textContent=on?'❚❚ Parar':'▶ Ver
 $('play').addEventListener('click',()=>setPlay(!playing));
 function tick(now){if(!playing)return;const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt*parseFloat($('spd').value)*2.2;render();requestAnimationFrame(tick);}
 $('pos').addEventListener('input',e=>{setPlay(false);t=e.target.value*D2R;render();save();});
-['tNum','tTr','tVel'].forEach(i=>$(i).addEventListener('change',render));
+['tNum','tTr','tVel','tAcc'].forEach(i=>$(i).addEventListener('change',render));
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;if(e.key===' '){e.preventDefault();setPlay(!playing);}});
 /* ---- ejercicio: plantear velocidades ---- */
 const hq=1e-4;
@@ -464,7 +478,7 @@ function acClick(b){const e=acOf(),S=ac,a=b.dataset.c;
   return buildAc();}}
 $('ex').addEventListener('click',ev=>{const b=ev.target.closest('[data-c]');if(b&&mode==='ac')acClick(b);});
 $('ex').addEventListener('change',ev=>{const el=ev.target;if(mode!=='ac'||!el.dataset.row)return;const e=acOf(),tk=[...e.L,...e.R][+el.dataset.row];ac.tb=ac.tb||{};ac.tb[tk]=ac.tb[tk]||{};ac.tb[tk][el.dataset.f]=el.value;delete ac.tb[tk].ok;if(el.dataset.f==='m')buildAc();});
-function setMode(md){mode=md;$('mMov').setAttribute('aria-pressed',md==='mov');$('mEq').setAttribute('aria-pressed',md==='eq');$('mAc').setAttribute('aria-pressed',md==='ac');$('ex').hidden=md==='mov';if(md!=='mov')setPlay(false);if(md==='eq')buildEx();if(md==='ac')buildAc();save();}
+function setMode(md){mode=md;$('mMov').setAttribute('aria-pressed',md==='mov');$('mEq').setAttribute('aria-pressed',md==='eq');$('mAc').setAttribute('aria-pressed',md==='ac');$('ex').hidden=md==='mov';if(md!=='mov')setPlay(false);if(md==='eq')buildEx();if(md==='ac'){buildAc();$('tAcc').checked=true;render();}save();}
 $('mMov').addEventListener('click',()=>setMode('mov'));$('mEq').addEventListener('click',()=>setMode('eq'));$('mAc').addEventListener('click',()=>setMode('ac'));
 nav.addEventListener('click',()=>{ex={step:1};ac={l:[],r:[],ph:1};if(mode==='eq')buildEx();if(mode==='ac')buildAc();});
 
