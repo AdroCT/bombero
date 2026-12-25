@@ -367,6 +367,7 @@ VIEWS.home = () => {
       <button class="mode" id="m-mix"><span class="tag">Rápido</span><h3>Test mixto</h3><p>20 preguntas de cualquier tema y nivel, con corrección al momento.</p></button>
     </div>
     ${(D.short||[]).length ? `<button class="mode" id="m-short" style="width:100%"><span class="tag">Nuevo · ${D.short.length} preguntas</span><h3>Respuesta corta</h3><p>Sin opciones: escribe tú la respuesta (una cifra, un término o una expresión corta) y la app la corrige.</p></button>` : ""}
+    <a class="mode" href="atletismo/" style="width:100%;color:inherit;text-decoration:none"><span class="tag">Pruebas físicas</span><h3>Atletismo: 200 y 1.500 m</h3><p>Pruebas iniciales, cómo grabar la técnica, datos del Garmin y ritmos de entrenamiento.</p></a>
     <div class="eyebrow">Bloque II · Conocimientos específicos</div>
     <div class="list">${b2.map(topicRow).join("")}</div>
     <div class="eyebrow">Bloque I · Conocimientos comunes</div>

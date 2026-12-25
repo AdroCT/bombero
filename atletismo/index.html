@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atletismo · Bombero Madrid</title>
+<meta name="claude:search" content="Guía de pruebas iniciales de carrera para 200 y 1.500 metros: sesiones de test, cómo grabar la técnica en vídeo, cómo exportar datos del Garmin y una calculadora de velocidad crítica, nota y ritmos de entrenamiento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Mismos colores y tipografía que la app principal. Una columna, pensada para el móvil. */
+:root{
+  --bg:#f3f1ee; --surface:#ffffff; --sunken:#e9e6e1; --line:#d8d3cc;
+  --ink:#1d2129; --muted:#5d6370; --accent:#c8102e; --accent-ink:#ffffff;
+  --ok:#1f7a4d; --ko:#b3261e; --warn:#9a6700; --warn-soft:#fbefcf;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:12px; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121417; --surface:#1b1e23; --sunken:#24282e; --line:#33383f;
+  --ink:#eceae6; --muted:#a2a7b0; --accent:#ff4d5e; --accent-ink:#1a0005;
+  --ok:#5cc98f; --ko:#ff7a70; --warn:#f0b43c; --warn-soft:#3a2f14; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121417; --surface:#1b1e23; --sunken:#24282e; --line:#33383f;
+  --ink:#eceae6; --muted:#a2a7b0; --accent:#ff4d5e; --accent-ink:#1a0005;
+  --ok:#5cc98f; --ko:#ff7a70; --warn:#f0b43c; --warn-soft:#3a2f14; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top div,main{max-width:680px;margin:0 auto;padding-inline:16px}
+.top h1{font-size:22px;padding-block:13px 9px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding-bottom:8px}
+nav button{border:0;border-radius:8px;background:transparent;color:var(--muted);font:600 17px var(--display);min-height:44px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--accent);color:var(--accent-ink)}
+main{padding-block:20px 56px}
+section{display:flex;flex-direction:column;gap:14px}
+section[hidden],[hidden]{display:none!important}
+section>h2{font-size:28px}
+p{margin:0}
+.muted{color:var(--muted)} .small{font-size:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:21px}
+.when{color:var(--muted);font-size:14px}
+ol,ul{margin:0;padding-left:21px} li{margin:5px 0}
+.note{background:var(--warn-soft);border-radius:var(--r);padding:12px 14px;font-size:15px}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
+label small{font-weight:400;color:var(--muted)}
+input,select{font:16px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%;min-height:46px}
+input[aria-invalid=true]{border-color:var(--ko)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px 16px;font:700 16px var(--body);min-height:48px;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted)}
+td.n{white-space:nowrap}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.stat b{display:block;font:700 30px/1 var(--display);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:14px;margin-top:5px}
+.stat small{color:var(--muted);font-size:13px}
+.ok{color:var(--ok)} .ko{color:var(--ko)}
+a{color:var(--accent)}
+svg{width:100%;height:auto;display:block}
+svg text{font:13px var(--body);fill:var(--ink)} svg .m{fill:var(--muted)}
+summary{cursor:pointer;font-weight:700;min-height:32px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media print{.top{position:static}nav,.btn{display:none}section[hidden]{display:flex!important}}
+</style>
+</head>
+<body>
+<header class="top"><div>
+  <a id="volver" href="../" class="small" style="display:inline-block;padding:10px 0 0" hidden>‹ Volver a la app</a>
+  <h1>Atletismo: 200 y 1.500 metros</h1>
+  <nav role="tablist" aria-label="Secciones">
+    <button role="tab" id="t-pruebas" aria-controls="pruebas">Pruebas</button>
+    <button role="tab" id="t-video" aria-controls="video">Vídeo</button>
+    <button role="tab" id="t-garmin" aria-controls="garmin">Garmin</button>
+    <button role="tab" id="t-ritmos" aria-controls="ritmos">Ritmos</button>
+  </nav>
+</div></header>
+<main>
+
+<section id="pruebas" role="tabpanel" aria-labelledby="t-pruebas">
+  <h2>Cuatro sesiones para saber de dónde partes</h2>
+  <p>Deja al menos 48 horas entre sesiones y no entrenes fuerte el día anterior. Usa siempre la misma pista, las mismas zapatillas y una hora parecida. Así podrás repetirlo dentro de 6 a 8 semanas y comparar.</p>
+  <p class="note"><b>No hagas las pruebas</b> con dolor, fiebre o una lesión reciente. Son esfuerzos máximos: conviene tener al día el reconocimiento médico. Para si notas dolor en el pecho, mareo o un pinchazo muscular.</p>
+
+  <div class="card"><h3>Calentamiento, igual todos los días</h3>
+    <ol><li>12 minutos de trote suave.</li><li>5 minutos de movilidad de tobillo y cadera, y ejercicios de técnica.</li><li>4 progresivos de 80 m, el último casi a la velocidad de la prueba.</li><li>5 minutos de descanso.</li></ol></div>
+
+  <div class="card"><h3>Sesión 1. Velocidad y 200 m</h3><p class="when">Día 1 · se graba en vídeo</p>
+    <ol>
+      <li><b>2 × 30 m lanzados.</b> Coge velocidad durante 30 m y cronometra los 30 siguientes. Descansa 6 minutos entre los dos y apunta el mejor.</li>
+      <li>Descansa 15 minutos.</li>
+      <li><b>200 m con las reglas del examen:</b> salida en curva, a la voz, sin tacos y un solo intento.</li>
+    </ol>
+    <p class="small muted">Cronometra los 30 m con vídeo, porque dos décimas cambian mucho el resultado. Pon un cono al principio y otro al final, en la línea de su calle. Un ayudante se coloca a la altura del centro, a unos 20 m, y sigue al alumno girando el móvil. El tiempo es lo que tarda la cadera en ir de un cono al otro.</p></div>
+
+  <div class="card"><h3>Sesión 2. 1.500 m</h3><p class="when">Día 3 o 4 · se graba en vídeo</p>
+    <ol>
+      <li><b>1.500 m al máximo</b>, un solo intento y sin clavos, como en el examen.</li>
+      <li>Apunta el paso por 300, 700, 1.100 y 1.500 m.</li>
+      <li>Sal a un ritmo que puedas mantener. Si la primera vuelta es mucho más rápida que las demás, la prueba mide peor tu umbral.</li>
+    </ol></div>
+
+  <div class="card"><h3>Sesión 3. 3.000 m</h3><p class="when">Día 7 u 8</p>
+    <ol><li><b>3.000 m al máximo</b> en pista: 7 vueltas y media, con ritmo regular.</li><li>Apunta el tiempo de cada kilómetro.</li></ol>
+    <p class="small muted">Junto con el 1.500, permite calcular la velocidad crítica, que separa lo que puedes sostener de lo que te agota.</p></div>
+
+  <div class="card"><h3>Sesión 4. Pulso a cada ritmo</h3><p class="when">Día 10 u 11 · se graba en vídeo</p>
+    <ol><li><b>4 bloques de 6 minutos</b> a los ritmos que aparecen en la pestaña Ritmos. Descansa 1 minuto entre bloques.</li><li>Apunta el pulso medio de los 2 últimos minutos de cada bloque y el esfuerzo de 0 a 10.</li></ol>
+    <p class="small muted">No es una prueba máxima. Asocia un pulso a cada ritmo y sirve para revisar la forma cada mes. Si el tercer bloque ya cuesta 8 sobre 10, el umbral calculado sale alto y hay que bajarlo.</p></div>
+
+  <details class="card"><summary>800 m, opcional</summary><p style="margin-top:8px">Un tercer esfuerzo máximo, otro día, permite comprobar si el cálculo es coherente. Con dos carreras no se puede estimar el error. Hazlo solo si el alumno recupera bien.</p></details>
+</section>
+
+<section id="video" role="tabpanel" aria-labelledby="t-video" hidden>
+  <h2>Cómo grabar la carrera</h2>
+  <p>El análisis solo es tan bueno como la grabación. Lo que más importa es que la cámara esté quieta y perpendicular a la calle.</p>
+  <div class="card">
+    <svg viewBox="0 0 600 250" role="img" aria-label="Vista desde arriba: el corredor cruza de izquierda a derecha entre dos conos separados 5 metros. La cámara está a 8 metros, perpendicular a la calle y centrada.">
+      <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs>
+      <path d="M300 214L95 40H505Z" fill="var(--sunken)"/>
+      <path d="M20 40H580M20 82H580" stroke="var(--line)" stroke-width="2"/>
+      <path d="M40 61H555" stroke="var(--accent)" stroke-width="3" marker-end="url(#f)"/>
+      <path d="M190 92l-8 16h16zM410 92l-8 16h16z" fill="var(--warn)"/>
+      <path d="M204 101H396" stroke="var(--muted)" stroke-dasharray="4 4"/><text x="300" y="121" text-anchor="middle">5 m entre conos</text>
+      <path d="M300 132V204" stroke="var(--muted)" stroke-dasharray="4 4"/><text x="310" y="170">8 m</text>
+      <rect x="282" y="210" width="36" height="22" rx="4" fill="var(--ink)"/><text x="330" y="227">Móvil en trípode</text>
+      <text x="40" y="28" class="m">Calle por la que corre</text>
+    </svg>
+    <ol>
+      <li>Móvil en <b>horizontal</b>, en trípode o apoyado, a la altura de la cadera. No lo muevas para seguir al corredor.</li>
+      <li><b>Cámara lenta a 240 imágenes por segundo</b> (120 si no hay más). El pie está en el suelo unas dos décimas: a 30 imágenes por segundo solo se vería en unas seis.</li>
+      <li>Dos conos en el borde de la calle, a <b>5 m</b> exactos. Dan la escala para medir la zancada.</li>
+      <li>De día, con el sol detrás de la cámara. Pantalón corto y camiseta ajustada, de color distinto al fondo.</li>
+    </ol></div>
+  <div class="card"><h3>Qué clips hacen falta</h3>
+    <div class="tbl"><table><thead><tr><th>Cuándo</th><th>Qué</th><th>Clips</th></tr></thead><tbody>
+      <tr><td class="n">Sesión 1</td><td>30 m lanzados, de lado, en la zona cronometrada</td><td class="n">2</td></tr>
+      <tr><td class="n">Sesión 2</td><td>1.500 m, de lado en la recta, <b>en cada paso</b> y siempre desde el mismo sitio</td><td class="n">3 o 4</td></tr>
+      <tr><td class="n">Sesión 4</td><td>Ritmo suave, de lado: 3 pasadas por cada lado</td><td class="n">6</td></tr>
+      <tr><td class="n">Sesión 4</td><td>Ritmo suave, desde atrás, alejándose en línea recta</td><td class="n">2</td></tr>
+    </tbody></table></div>
+    <p class="small muted">Se piden varias pasadas porque hay que promediar al menos 7 apoyos. En cada una solo se ven 3 o 4.</p></div>
+  <div class="card"><h3>Qué se mide</h3>
+    <ul><li>Cadencia, longitud de zancada, tiempo de apoyo y tiempo de vuelo.</li><li>Dónde cae el pie respecto a la cadera e inclinación de la tibia.</li><li>Flexión de rodilla en el apoyo, extensión de cadera e inclinación del tronco.</li><li>Diferencias entre pierna izquierda y derecha.</li><li>Qué cambia entre la primera y la última vuelta del 1.500, cuando llega el cansancio.</li></ul>
+    <p class="small muted">Las medidas de lado son más fiables que las de atrás. El vídeo orienta el trabajo de técnica, pero no diagnostica lesiones.</p></div>
+  <p class="note"><b>Privacidad.</b> Esta web no recibe vídeos. Pide permiso al alumno antes de grabarlo, y a su familia si es menor. Entrégale el archivo original al preparador: WhatsApp lo comprime y puede perderse la cámara lenta.</p>
+</section>
+
+<section id="garmin" role="tabpanel" aria-labelledby="t-garmin" hidden>
+  <h2>Preparar el Garmin y sacar los datos</h2>
+  <div class="card"><h3>Antes de la primera prueba</h3>
+    <ul><li>Revisa edad, sexo y peso en el perfil.</li><li>Pon la grabación de datos en <b>cada segundo</b>, si tu modelo lo permite.</li><li>En las pruebas, usa la actividad <b>Carrera en pista</b> si la tienes y elige la calle correcta.</li><li>Lleva <b>banda de pecho</b> si puedes. El pulso de muñeca suele valer en carrera continua, pero puede desviarse unos 15 latidos en momentos puntuales.</li><li>Pulsa Lap al empezar y al terminar cada prueba.</li></ul></div>
+  <div class="card"><h3>Qué archivos hacen falta</h3>
+    <ul><li>Las 4 sesiones de prueba.</li><li>Los entrenamientos de carrera de las últimas <b>6 a 8 semanas</b>. Indican cuánto volumen tolera ahora, y de ahí sale la carga del plan.</li></ul></div>
+  <div class="card"><h3>Cómo exportarlos</h3>
+    <ol><li>En un ordenador, entra en <a href="https://connect.garmin.com" target="_blank" rel="noopener">Garmin Connect</a> y abre <b>Actividades</b>.</li><li>Haz clic en la actividad y después en la rueda dentada, arriba a la derecha.</li><li>Elige <b>Exportar original</b>. Se descarga un ZIP con el archivo FIT, que trae pulso, ritmo y cadencia.</li></ol>
+    <p class="small muted">No compartas la contraseña de Garmin: con los archivos basta. El recorrido GPS puede mostrar dónde vive el alumno, así que no los publiques.</p></div>
+  <div class="card"><h3>Datos que el reloj no sabe</h3>
+    <ul><li>Mejores marcas en 200 y 1.500 m, con fecha.</li><li>Lesiones del último año y molestias actuales.</li><li>Días que puede correr y qué otros entrenamientos hace: fuerza, natación, cuerda.</li><li>Fecha prevista de las pruebas físicas.</li></ul></div>
+</section>
+
+<section id="ritmos" role="tabpanel" aria-labelledby="t-ritmos" hidden>
+  <h2>Tus umbrales y tus ritmos</h2>
+  <p>Escribe los tiempos de las pruebas. Se guardan solo en este dispositivo.</p>
+  <form class="card" id="form" novalidate>
+    <div class="form">
+      <label>Baremo<select name="sexo"><option value="h">Hombres</option><option value="m">Mujeres</option></select></label>
+      <label>30 m lanzados <small>segundos, ej. 3,85</small><input name="t30" inputmode="decimal" autocomplete="off"></label>
+      <label>200 m <small>segundos, ej. 26,40</small><input name="t200" inputmode="decimal" autocomplete="off"></label>
+      <label>1.500 m <small>ej. 4:45</small><input name="t1500" autocomplete="off"></label>
+      <label>3.000 m <small>ej. 10:20</small><input name="t3000" autocomplete="off"></label>
+      <label>800 m, opcional <small>ej. 2:18</small><input name="t800" autocomplete="off"></label>
+    </div>
+    <p id="err" class="ko small" role="alert" hidden></p>
+    <button class="btn primary">Calcular</button>
+    <button class="btn" type="button" id="borrar">Borrar los datos</button>
+  </form>
+  <div id="out" aria-live="polite" style="display:flex;flex-direction:column;gap:14px"></div>
+  <details class="card"><summary>Baremo y de dónde sale</summary>
+    <div class="tbl" style="margin-top:8px"><table><thead><tr><th>Nota</th><th>200 m H</th><th>200 m M</th><th>1.500 m H</th><th>1.500 m M</th></tr></thead><tbody id="baremo"></tbody></table></div>
+    <p class="small" style="margin-top:10px">Tabla de las <a href="https://sede.madrid.es/UnidadWeb/Contenidos/Oposiciones/2025/BomberoEspecialista2025/BombEspec2025_DecretoBases.pdf" target="_blank" rel="noopener">bases de 2025</a> de Bombero/a Especialista del Ayuntamiento de Madrid. En diciembre de 2026 se publicaron bases nuevas. Según <a href="https://formacion.ninja/blog/bomberos-ayuntamiento-madrid" target="_blank" rel="noopener">una academia</a>, el mínimo masculino no cambia y el femenino baja a 30,38 s y 5:30,60. <b>Falta confirmarlo en el anexo IV oficial</b>, así que la nota de mujeres es orientativa.</p></details>
+  <details class="card"><summary>Cómo se calcula y qué margen tiene</summary>
+    <ul style="margin-top:8px">
+      <li>La velocidad crítica es la pendiente de la recta distancia-tiempo entre tus carreras máximas. La reserva es lo que puedes correr por encima de ella antes de agotarte.</li>
+      <li>La velocidad crítica suele repetirse bien. La reserva, mucho peor: en un test de 3 minutos con 12 corredores, el error fue de alrededor del 2 % y del 27 % (<a href="https://doi.org/10.1123/ijspp.2023-0518" target="_blank" rel="noopener">Busso, 2024</a>).</li>
+      <li>Los porcentajes de cada zona son una convención de entrenamiento, no una medida. Por eso se comprueban con la sesión 4.</li>
+      <li>Vídeo: medias de al menos 7 apoyos (<a href="https://doi.org/10.1016/j.ptsp.2018.06.009" target="_blank" rel="noopener">Dingenen, 2018</a>) y más fiabilidad de lado que de atrás (<a href="https://pubmed.ncbi.nlm.nih.gov/30038831/" target="_blank" rel="noopener">Reinking, 2018</a>).</li>
+      <li>Pulso de muñeca frente a banda: <a href="https://doi.org/10.1186/s13102-018-0098-0" target="_blank" rel="noopener">Sartor, 2018</a>.</li>
+    </ul><p class="small muted">Estudios localizados en PubMed.</p></details>
+</section>
+</main>
+<script>
+"use strict";
+const $ = s => document.querySelector(s), KEY = "bm-atletismo";
+const store = {
+  get(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } },
+  set(v){ try { localStorage.setItem(KEY, JSON.stringify(v)); } catch(e){} },
+  clear(){ try { localStorage.removeItem(KEY); } catch(e){} }
+};
+
+/* El enlace a la portada solo existe en la web publicada */
+$("#volver").hidden = !/github\.io$|^localhost$/.test(location.hostname);
+
+/* Pestañas */
+const TABS = ["pruebas", "video", "garmin", "ritmos"];
+function show(id, focus){
+  if(!TABS.includes(id)) id = "pruebas";
+  TABS.forEach(t => { const on = t === id, b = $("#t-" + t); $("#" + t).hidden = !on; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; if(on && focus) b.focus(); });
+}
+TABS.forEach((t, i) => {
+  const b = $("#t-" + t);
+  b.onclick = () => { show(t); try { history.replaceState(null, "", "#" + t); } catch(e){} scrollTo(0, 0); };
+  b.onkeydown = e => { const d = { ArrowRight:1, ArrowLeft:-1 }[e.key]; if(d) show(TABS[(i + d + 4) % 4], true); };
+});
+show(location.hash.slice(1));
+
+/* Baremo de las bases de 2025: segundos para un 5 y para un 10 */
+const BAREMO = { t200:{ h:[27, 24], m:[31.05, 27.6] }, t1500:{ h:[290, 240], m:[348, 288] } };
+const nota = (k, s, t) => { const [a, b] = BAREMO[k][s]; return t > a ? null : Math.min(10, 5 + 5 * (a - t) / (a - b)); };
+const tiempoNota = (k, s, n) => { const [a, b] = BAREMO[k][s]; return a - (a - b) * (n - 5) / 5; };
+
+/* Formato */
+const coma = (n, d) => n.toFixed(d).replace(".", ",");
+function mmss(s, d = 0){ const f = 10 ** d, r = Math.round(s * f) / f, m = Math.floor(r / 60), x = r - m * 60; return m + ":" + (x < 10 ? "0" : "") + coma(x, d); }
+const seg = s => s >= 60 ? mmss(s) : coma(s, 1) + " s";
+function parse(v){
+  v = String(v || "").trim().replace(/[′']/g, ":").replace(/[″"]/g, "").replace(",", "."); if(!v) return null;
+  const m = v.match(/^(?:(\d+):)?(\d+(?:\.\d+)?)$/); if(!m || (m[1] && +m[2] >= 60)) return NaN;
+  return (+m[1] || 0) * 60 + +m[2];
+}
+$("#baremo").innerHTML = [5,6,7,8,9,10].map(n => `<tr><td>${n}</td>${["t200","t1500"].map(k => ["h","m"].map(s => `<td class="n">${k === "t200" ? coma(tiempoNota(k, s, n), 2) : mmss(tiempoNota(k, s, n))}</td>`).join("")).join("")}</tr>`).join("");
+
+/* Velocidad crítica: recta d = reserva + vc · t por mínimos cuadrados */
+function critica(pts){
+  const n = pts.length, mt = pts.reduce((a, p) => a + p.t, 0) / n, md = pts.reduce((a, p) => a + p.d, 0) / n;
+  const vc = pts.reduce((a, p) => a + (p.t - mt) * (p.d - md), 0) / pts.reduce((a, p) => a + (p.t - mt) ** 2, 0);
+  const res = md - vc * mt;
+  return { vc, res, err: n > 2 ? Math.max(...pts.map(p => Math.abs((p.d - res) / vc - p.t) / p.t * 100)) : null };
+}
+
+const LIM = { t30:[2.5, 7], t200:[19, 60], t800:[100, 360], t1500:[205, 720], t3000:[440, 1500] };
+const NOM = { t30:"30 m", t200:"200 m", t800:"800 m", t1500:"1.500 m", t3000:"3.000 m" };
+const form = $("#form");
+
+function calcular(){
+  const d = { sexo: form.sexo.value }, bad = [];
+  for(const k in LIM){ const v = parse(form[k].value), ko = v !== null && !(v >= LIM[k][0] && v <= LIM[k][1]); form[k].setAttribute("aria-invalid", ko); if(ko) bad.push(NOM[k]); else d[k] = v; }
+  const err = $("#err"); err.hidden = !bad.length;
+  if(bad.length){ err.textContent = "Revisa el tiempo de " + bad.join(", ") + ". Usa minutos:segundos (4:45) o segundos (26,40)."; $("#out").innerHTML = ""; return; }
+  store.set(Object.fromEntries([...new FormData(form)]));
+  $("#out").innerHTML = informe(d);
+}
+
+function informe(d){
+  let h = "";
+  const stat = (v, t, s) => `<div class="stat"><b>${v}</b><span>${t}</span><small>${s}</small></div>`;
+  const st = [];
+  ["t200", "t1500"].forEach(k => { if(!d[k]) return;
+    const n = nota(k, d.sexo, d[k]), falta = d[k] - BAREMO[k][d.sexo][0];
+    st.push(n === null ? stat(`<span class="ko" style="font-size:inherit;margin:0">No apto</span>`, "en " + NOM[k], `A ${coma(falta, k === "t200" ? 2 : 0)} s del 5`)
+      : stat(coma(Math.floor(n * 100 + 1e-6) / 100, 2), "nota en " + NOM[k], n >= 10 ? "Nota máxima" : `Un punto más: ${k === "t200" ? coma(d[k] - .2 * (BAREMO[k][d.sexo][0] - BAREMO[k][d.sexo][1]), 2) + " s" : mmss(d[k] - .2 * (BAREMO[k][d.sexo][0] - BAREMO[k][d.sexo][1]))}`)); });
+
+  const pts = [[800, d.t800], [1500, d.t1500], [3000, d.t3000]].filter(p => p[1]).map(([x, t]) => ({ d:x, t }));
+  let c = null, aviso = "";
+  if(d.t1500 && d.t3000){
+    c = critica(pts); const v15 = 1500 / d.t1500;
+    if(!(c.res > 30 && c.res < 450 && c.vc > 0 && c.vc < v15)){ aviso = "Los tiempos no encajan entre sí: el ritmo debe bajar al aumentar la distancia, y no demasiado. Revisa si alguna carrera no fue al máximo o si hay un error al copiarla. No doy ritmos con estos datos."; c = null; }
+  } else aviso = "Faltan los tiempos de 1.500 y 3.000 m para calcular el umbral y los ritmos.";
+  if(c){ st.push(stat(mmss(1000 / c.vc) + "/km", "velocidad crítica", coma(c.vc * 3.6, 1) + " km/h")); st.push(stat(Math.round(c.res) + " m", "reserva por encima", "Dato poco preciso")); }
+  if(st.length) h += `<div class="stats">${st.join("")}</div>`;
+  if(aviso) h += `<p class="note">${aviso}</p>`;
+  if(c && c.err !== null) h += c.err > 3 ? `<p class="note">Las tres carreras no cuadran del todo: alguna se aparta un ${coma(c.err, 1)} % de la recta. Conviene repetir la que saliera peor antes de fijar ritmos.</p>` : `<p class="small muted">Las tres carreras son coherentes: ninguna se aparta más de un ${coma(c.err, 1)} % de la recta.</p>`;
+
+  if(c){
+    const v15 = 1500 / d.t1500, r = (a, b, m) => { const x = m / (c.vc * a / 100), y = m / (c.vc * b / 100); return m === 1000 ? `${mmss(y)} a ${mmss(x)}/km` : `${seg(y)} a ${seg(x)}`; };
+    const Z = [
+      ["Suave", r(68, 78, 1000), "30 a 60 min de charla cómoda"],
+      ["Medio", r(82, 88, 1000), "20 a 40 min seguidos"],
+      ["Umbral", r(92, 97, 1000), "4 × 6 min, descanso 1 min 30 s"],
+      ["Potencia aeróbica", r(101, 106, 400) + " cada 400 m", "5 × 800 m, descanso 2 min 30 s"],
+      ["Ritmo de 1.500", seg(400 / v15) + " cada 400 m", "6 × 300 m, descanso 2 min"]
+    ];
+    if(d.t200) Z.push(["Ritmo de 200", coma(d.t200 / 2, 1) + " s cada 100 m", "4 × 120 m, descanso 6 min"]);
+    if(d.t30) Z.push(["Velocidad máxima", coma(30 / d.t30 * 3.6, 1) + " km/h", "4 × 30 m lanzados, descanso 5 min"]);
+    h += `<div class="card"><h3>Ritmos de entrenamiento</h3><div class="tbl"><table><thead><tr><th>Zona</th><th>Ritmo</th><th>Ejemplo de sesión</th></tr></thead><tbody>${Z.map(z => `<tr><td><b>${z[0]}</b></td><td>${z[1]}</td><td>${z[2]}</td></tr>`).join("")}</tbody></table></div><p class="small muted">Son ejemplos para entender cada zona, no el plan. El plan se hace después de ver el Garmin y los vídeos.</p></div>`;
+    h += `<div class="card"><h3>Ritmos para la sesión 4</h3><div class="tbl"><table><thead><tr><th>Bloque de 6 min</th><th>Ritmo</th><th>Cada 400 m</th></tr></thead><tbody>${[75, 82, 89, 95].map((p, i) => `<tr><td>${i + 1}</td><td class="n">${mmss(1000 / (c.vc * p / 100))}/km</td><td class="n">${seg(400 / (c.vc * p / 100))}</td></tr>`).join("")}</tbody></table></div></div>`;
+  }
+  return h;
+}
+form.onsubmit = e => { e.preventDefault(); calcular(); };
+$("#borrar").onclick = () => { store.clear(); form.reset(); form.querySelectorAll("[aria-invalid]").forEach(i => i.removeAttribute("aria-invalid")); $("#err").hidden = true; $("#out").innerHTML = ""; };
+const prev = store.get(); let hay = false;
+for(const k in prev) if(form[k]){ form[k].value = prev[k]; if(k !== "sexo" && prev[k]) hay = true; }
+if(hay) calcular();
+</script>
+</body>
+</html>
