@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mis gastos</title>
+<meta name="description" content="Control de gastos e ingresos, sincronizado entre el móvil y el ordenador.">
+<meta name="theme-color" content="#2f9e6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mis gastos">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="top"></header>
+<nav id="per" aria-label="Periodo"></nav>
+<main id="main">
+  <section id="graf" aria-label="Gastos por categoría"></section>
+  <section id="lista" aria-label="Movimientos"></section>
+</main>
+<footer id="pie"></footer>
+<dialog id="dlg"></dialog>
+<dialog id="dlg2"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
